@@ -1,0 +1,37 @@
+entry: ch12
+decisions:
+  - pdf_page: 242
+    pdf_pages: [242, 244, 246]
+    where: "raised decimal points: e row (2·71828), PDF 244 rows θ, π, ω, PDF 246 heights table"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints raised decimal points, as transcribed. conventions.md says to flag each one until the rule is settled. FLAG comments added at e, θ, π, ω and at the heights table; the readings are unchanged."
+  - pdf_page: 245
+    where: "List of symbols, partition coefficient of W. Schmidt"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["≋ (three wavy lines)", "two stacked wavy lines"]
+    note: "Zoomed at 300 dpi, the sign is two stacked wavy lines, not three. The FLAG comment now says so. The \\schmidtpartition macro in main.ptx (read-only to me) still gives ≋. Someone must change it to a two-line form (e.g. \\approx or a wide double tilde) and correct the description in conventions.md. On the same page, the scatterivity FLAG comment now describes the printed shape (see that decision)."
+  - pdf_page: 245
+    where: "List of symbols, rate of evaporation from leaf"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zoom leaf-photo) shows the sign clearly. It is a thin heart outline, point down, with a straight stalk rising from the top-right lobe, like a leaf with its stem. The FLAG comment already says this. The sign appears only once on these pages, so there is nothing nearby to compare it with. The photograph settles the shape but not the rendering. The \\leafevaporation macro (\\heartsuit, in main.ptx) has no stalk, and no standard glyph has one. Someone must choose the book-wide rendering of this invented sign (conventions: not settled). This rests on the photograph; the mathematics plays no part."
+  - pdf_page: 245
+    where: "List of symbols, latent heat of evaporation per mass (he)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zooms he-photo, coptic-compare-photo) shows a solid black drop, point up. Two horns curl outward and down from its top, ending in small balls, and the drop narrows to a short neck between them. It is drawn in the same heavy, ball-terminal style as the mi sign just above it, and unlike the light-stroked shai and janja below it. The book names it only 'he' (after Petrie). Nothing on the page shows which Unicode Coptic letter the printer meant. Reading it as hori ϩ (the \\coptiche macro) remains uncertain. A person must decide which Unicode form to use for the whole book. This rests on the photograph; the mathematics plays no part."
+  - pdf_page: 245
+    where: "List of symbols, scatterivity per density"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zooms scatter-photo, scatter-compare-photo, italicf-compare-photo) shows the shape clearly. A straight, thin stem slopes down to the left. Its top is a many-rayed star of the same form and size as the asterisk printed after 'Scatterivity' on the same line. A short cross-bar sits near its foot. It has no curve or hook, unlike the italic F of 'Vapour density in soil' higher on the page, so it is not a struck-through script f. The FLAG comment already describes it this way. The \\scatterivity macro (ꞙ, in main.ptx) is only an approximation. A person must choose the book-wide rendering and update the description in conventions.md. This rests on the photograph; the mathematics plays no part."
+summary: "The transcription matches the scan. I added the FLAG comments the conventions require for raised decimal points (PDF 242, 244, 246) and corrected the Schmidt sign's description to two wavy lines. Three invented or Coptic signs on PDF 245 (leaf, he, scatterivity) and the Schmidt sign's ≋ macro need book-wide rendering choices in main.ptx, which I cannot edit; they are left as questions. The 400-dpi photograph confirms each sign's printed shape, but it cannot choose a rendering, so they stay questions."
