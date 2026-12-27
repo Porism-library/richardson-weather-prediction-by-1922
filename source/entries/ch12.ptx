@@ -1,8 +1,870 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XII. Units and notation -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 223 (PDF 241) -->
     <title>Units and notation</title>
-    <p>
-        Not yet transcribed (printed pages 223-229).
-    </p>
+
+    <!-- Original: Ch. 12/1 -->
+    <section xml:id="ch12-section-units">
+        <title>Units</title>
+        <p>
+            Except where otherwise stated, centimetre-gram-second units are employed.
+            Temperatures are in degrees absolute centigrade.
+            Energy, whether by itself or as involved in entropy or in specific heat, is expressed not in calories but in ergs.
+            A power of ten standing at the beginning of a row or column of figures, and followed by a multiplication sign, is intended to multiply each number in the row or column.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 12/2 -->
+    <section xml:id="ch12-section-list-of-symbols">
+        <title>List of symbols</title>
+        <p>
+            The following list shows the meanings which have been used throughout the book.
+            Where the symbol requires an extended definition reference is made to the place where the definition will be found.
+        </p>
+        <p>
+            Mathematical notation is international, so that a foreigner, who is unable to read the letterpress, may yet grasp the purport of the book if he knows the meanings of the symbols only.
+            So here I should like to explain the symbols in <q>the second language for all mankind,</q> if there were such a one.
+            Unfortunately there are several rivals, each apparently easier to learn than any national language.
+            Thus there are Esperanto<!-- Original: footnote * --><fn>British Esperanto Association, 17 Hart Street, London, W.C. 1.</fn>,
+            Ido<!-- Original: footnote † --><fn>International Language (Ido) Society of Great Britain, Hon. Sec. J. W. Baxter, 57 Limes Grove, Lewisham, London, S.E. 13.</fn>,
+            Esperantido<!-- Original: footnote ‡ --><fn><q>Esperantido,</q> 10 Hôtelgasse, Bern, Switzerland.</fn>,
+            all much alike, and differing considerably from Interlingua<!-- Original: footnote § --><fn>Headquarters in Turin, Italy.</fn>.
+        </p>
+        <p>
+            A comparative study of these languages is being made by a committee of the International Research Council (at Washington, U.S.A.)<!-- Original: footnote ¶ --><fn>1701 Massachusetts Avenue, Washington, D.C., U.S.A.</fn>
+            and the choice of one language should rest with some supremely authoritative body.
+            Here without expressing any opinion as to which language is best, one namely Ido is selected for illustration.
+            In making the translations I have been guided by my brother Gilbert H. Richardson and by the large <q><pubtitle>Dictionnaire Français</pubtitle>=Ido par Beaufort et Couturat.</q><!-- Original: footnote ||, printed before the full stop and the closing quotation mark; PreTeXt allows no footnote inside q --><fn>1915 Paris, Imprimerie Chaix, 11 Boul. St Michel.</fn>
+            Words marked with an asterisk * are not in the dictionary and so are merely suggestions.
+        </p>
+
+        <!-- page 224 (PDF 242) -->
+        <tabular top="minor" bottom="minor">
+            <col halign="right" right="minor" width="10%"/>
+            <col right="minor" width="34%"/>
+            <col right="minor" width="36%"/>
+            <col width="20%"/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell halign="center">English</cell>
+                <cell halign="center">Ido</cell>
+                <cell halign="center"><line>Further</line><line>definition</line><line>or reference</line></cell>
+            </row>
+            <row>
+                <cell><m>a</m></cell>
+                <cell>Radius of the earth</cell>
+                <cell>Radio di la tero</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>b</m></cell>
+                <cell>Gas constant</cell>
+                <cell>Gasala konstanto</cell>
+                <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
+            </row>
+            <row>
+                <cell><m>c</m></cell>
+                <cell>Eddy-viscosity</cell>
+                <cell>Viskozeso efektigata da vortici</cell>
+                <cell>Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 --></cell>
+            </row>
+            <row>
+                <cell><m>d, \partial</m></cell>
+                <cell>Differentiators</cell>
+                <cell>Infinitezima kreskuri di</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>e</m></cell>
+                <cell>Base of natural logarithms</cell>
+                <cell>Bazo di logaritmi naturala</cell>
+                <cell>2·71828</cell>
+            </row>
+            <row>
+                <cell><m>\partial e</m></cell>
+                <cell><m>\equiv a\,.\,\cos\phi\,.\,\partial\lambda =</m> distance eastwards<!-- Original: footnote † below the table (English; the same mark is printed again at ∂n) --><tn>Caution: <m>\frac{\partial^2}{\partial n\,\partial e}</m> is not equal to <m>\frac{\partial^2}{\partial e\,\partial n}</m>.</tn></cell>
+                <cell>Disto vers esto<!-- Original: footnote † below the table (Ido; the same mark is printed again at "Disto vers nordo") --><tn>Atencez: <m>\frac{\partial^2}{\partial n\,\partial e}</m> ne egalas <m>\frac{\partial^2}{\partial e\,\partial n}</m>.</tn></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>f</m></cell>
+                <cell>Various functions</cell>
+                <cell>Diversa funcioni</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>g</m></cell>
+                <cell>Acceleration of gravity</cell>
+                <cell>Accelero efektigata da gravito</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>h</m></cell>
+                <cell>Height above mean sea-level</cell>
+                <cell>Alteso super la meza surfaco dil maro</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>i</m></cell>
+                <cell>Subscript for arbitrary height</cell>
+                <cell>Subskribajo indikanta alteso segun-vola</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>j</m></cell>
+                <cell>Special coordinate in soil</cell>
+                <cell>Specala mezuro di profundeso en la sulo</cell>
+                <cell>Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></cell>
+            </row>
+            <row>
+                <cell><m>k</m></cell>
+                <cell>Thermal conductivity</cell>
+                <cell>Konduktiveso kalorala</cell>
+                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+            </row>
+            <row>
+                <cell><m>l</m></cell>
+                <cell>Length. Distance</cell>
+                <cell>Longeso. Disto</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>m</m></cell>
+                <cell>Momentum per volume</cell>
+                <cell>Rapideso multiplikata per denseso</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\mathfrak{m}</m></cell>
+                <cell>Mass of molecule</cell>
+                <cell>Maso di molekulo</cell>
+                <cell>p. 37<!-- XREF: ch4, Ch. 4/5/0, page 37 (PDF 55), where m (Fraktur) is the mass of a molecule --></cell>
+            </row>
+            <row>
+                <cell><m>n</m></cell>
+                <cell>Number</cell>
+                <cell>Nombro o numero</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\partial n</m></cell>
+                <cell><m>\equiv a\partial\phi =</m> distance northwards<!-- Original: a second footnote mark † here; the note is attached at ∂e --></cell>
+                <cell>Disto vers nordo<!-- Original: a second footnote mark † here; the note is attached at "Disto vers esto" --></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>p</m></cell>
+                <cell>Pressure</cell>
+                <cell>Preso</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>q</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>r</m></cell>
+                <cell>Radius. Correlation coefficient</cell>
+                <cell>Radio. Korelatala koeficiento</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>s</m></cell>
+                <cell>Diffusivity of soil for temperature</cell>
+                <cell>Difuziveso di la sulo ye temperaturo</cell>
+                <cell>Ch. 4/10/2 # 6<!-- XREF: ch4, Ch. 4/10/2 # 6 --></cell>
+            </row>
+            <row>
+                <cell><m>t</m></cell>
+                <cell>Time</cell>
+                <cell>Tempo</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>u</m></cell>
+                <cell>Thermal capacity per volume</cell>
+                <cell>Kalorala kapaceso po volumino</cell>
+                <cell>Ch. 4/10/2 # 7<!-- XREF: ch4, Ch. 4/10/2 # 7 --></cell>
+            </row>
+            <row>
+                <cell><m>v</m></cell>
+                <cell>Velocity</cell>
+                <cell>Rapideso</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>w</m></cell>
+                <cell>Mass of water-substance per volume</cell>
+                <cell>Maso di aquo-substanco po volumino</cell>
+                <cell><m>= \mu\rho</m></cell>
+            </row>
+            <row>
+                <!-- Original: x and y joined by a brace -->
+                <cell><line><m>x</m></line><line><m>y</m></line></cell>
+                <cell>Horizontal rectangular coordinates</cell>
+                <cell>Horizontala koordinati ortangula</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>z</m></cell>
+                <cell>Depth in ground</cell>
+                <cell>Profundeso en la sulo</cell>
+                <cell>Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></cell>
+            </row>
+        </tabular>
+
+        <!-- page 225 (PDF 243) -->
+        <tabular top="minor" bottom="minor">
+            <col halign="right" right="minor" width="10%"/>
+            <col right="minor" width="34%"/>
+            <col right="minor" width="36%"/>
+            <col width="20%"/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell halign="center">English</cell>
+                <cell halign="center">Ido</cell>
+                <cell halign="center"><line>Further</line><line>definition</line><line>or reference</line></cell>
+            </row>
+            <row>
+                <!-- Original: A, B, C joined by a brace -->
+                <cell><line><m>A</m></line><line><m>B</m></line><line><m>C</m></line></cell>
+                <cell>Various meanings</cell>
+                <cell>Diversa signifiki</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>D</m></cell>
+                <cell>Infinitesimal increase, accompanying the motion, of<ellipsis/></cell>
+                <cell>Infinitezima kreskuro, akompananta la movo, di<ellipsis/></cell>
+                <cell/>
+            </row>
+            <row>
+                <!-- Original: E with a brace over its two meanings -->
+                <cell><m>E</m></cell>
+                <cell><line>Subscript for eastwards</line><line>Radiant activity in a <q>parcel</q></line></cell>
+                <cell><line>Subskribajo indikanta ulo direktata vers esto</line><line>Radiada energio trairanta <q>pako</q> po tempo</line></cell>
+                <cell><line/><line>pp. 50, 51<!-- XREF: ch4, Ch. 4/7/1, pages 50-51 (PDF 68-69), radiant activity in a parcel --></line></cell>
+            </row>
+            <row>
+                <cell><m>F</m></cell>
+                <cell>Various functions</cell>
+                <cell>Diversa funcioni</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>G</m></cell>
+                <cell>Subscript for ground level</cell>
+                <cell>Subskribajo signifikanta ulo ye la surfaco di la sulo</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>H</m></cell>
+                <cell>Subscript for upwards</cell>
+                <cell>Subskribajo indikanta vers supre</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>I</m></cell>
+                <cell>Brightness</cell>
+                <cell>Grado di brilo</cell>
+                <cell>pp. 50, 51<!-- XREF: ch4, Ch. 4/7/1, pages 50-51 (PDF 68-69), brightness I of the sky --></cell>
+            </row>
+            <row>
+                <cell><m>J</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>K</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>L</m></cell>
+                <cell>Subscript for upper surface of vegetation</cell>
+                <cell>Subskribajo indikanta ulo ye la supera surfaco di la vegetantaro</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>M</m></cell>
+                <cell>Momentum per area of stratum</cell>
+                <cell>Denses-opla rapideso po areo stratala</cell>
+                <cell>Ch. 4/2 # 7<!-- XREF: ch4, Ch. 4/2 # 7 --></cell>
+            </row>
+            <row>
+                <cell><m>N</m></cell>
+                <cell>Subscript for northwards</cell>
+                <cell>Subskribajo signifikanta vers nordo</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>P</m></cell>
+                <cell><m>= \int p\,dh</m> across stratum</cell>
+                <cell><m>= \int p\,dh</m> tra strato</cell>
+                <cell>Ch. 4/4 # 9<!-- XREF: ch4, Ch. 4/4 # 9 --></cell>
+            </row>
+            <row>
+                <cell><m>Q</m></cell>
+                <cell>Liquid water per area of stratum</cell>
+                <cell>Liquida aquo po areo stratala</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>R</m></cell>
+                <cell>Mass per area of stratum</cell>
+                <cell>Maso po areo stratala</cell>
+                <cell>Ch. 4/2 # 6<!-- XREF: ch4, Ch. 4/2 # 6 --></cell>
+            </row>
+            <row>
+                <cell><m>S</m></cell>
+                <cell>Entropy per area of stratum</cell>
+                <cell>Entropio* po areo stratala</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>T</m></cell>
+                <cell>Time</cell>
+                <cell>Tempo</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>U</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <!-- Original: a script (calligraphic) capital V, distinct from the italic V of the next row -->
+                <cell><m>\mathcal{V}</m></cell>
+                <cell>Velocity of cloud particles relative to air</cell>
+                <cell>Rapideso, relativa al aero, di nubala partikuli</cell>
+                <cell>Ch. 4/6<!-- XREF: ch4, Ch. 4/6 --></cell>
+            </row>
+            <row>
+                <cell><m>V</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>W</m></cell>
+                <cell>Water-substance per area of stratum</cell>
+                <cell>Juntata maso di vaporo, aquo e glacio po areo di strato</cell>
+                <cell>p. 27<!-- XREF: ch4, Ch. 4/3, page 27 (PDF 45), where W is defined as the mass of water-substance per horizontal area of the stratum --></cell>
+            </row>
+            <row>
+                <!-- Original: X and Y joined by a brace -->
+                <cell><line><m>X</m></line><line><m>Y</m></line></cell>
+                <cell>Subscripts indicating horizontal rectangular components</cell>
+                <cell>Subskribaji indikanta horizontala kompozanti ortangula</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>Z</m></cell>
+                <cell>In theory of stirring</cell>
+                <cell>Ye teorio pri vortici</cell>
+                <cell>Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 --></cell>
+            </row>
+        </tabular>
+
+        <!-- page 226 (PDF 244) -->
+        <tabular top="minor" bottom="minor">
+            <col halign="right" right="minor" width="10%"/>
+            <col right="minor" width="34%"/>
+            <col right="minor" width="36%"/>
+            <col width="20%"/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell halign="center">English</cell>
+                <cell halign="center">Ido</cell>
+                <cell halign="center"><line>Further</line><line>definition</line><line>or reference</line></cell>
+            </row>
+            <row>
+                <!-- Original: α and β joined by a brace; the first sign, small, is read as α by its meaning (conventions: a / α) -->
+                <cell><line><m>\alpha</m></line><line><m>\beta</m></line></cell>
+                <cell>Coefficients relating to entropy</cell>
+                <cell>Koeficienti pri entropio*</cell>
+                <!-- Original: the two references joined by a brace -->
+                <cell><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line><line>(Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->)</line></cell>
+            </row>
+            <row>
+                <cell><m>\gamma_v, \gamma_p</m></cell>
+                <cell>Thermal capacities per mass</cell>
+                <cell>Kalorala kapacesi po maso</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\delta</m></cell>
+                <cell>Finite difference operator</cell>
+                <cell>Finite-mikra kreskuro di<ellipsis/></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\epsilon</m></cell>
+                <cell>Energy per mass</cell>
+                <cell>Energio po maso</cell>
+                <cell>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></cell>
+            </row>
+            <row>
+                <cell><m>\zeta</m></cell>
+                <cell>Zenith distance</cell>
+                <cell>Angulo inter zenito ed ula direciono</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\eta</m></cell>
+                <cell>Absorptance of stratum</cell>
+                <cell>Fraciono di radiada energio absorbata da strato</cell>
+                <cell>Ch. 4/7/1 # 13<!-- XREF: ch4, Ch. 4/7/1 # 13 --></cell>
+            </row>
+            <row>
+                <cell><m>\theta</m></cell>
+                <cell>Temperature, absolute</cell>
+                <cell>Temperaturo de <m>-273^\circ{\cdot}1</m> C.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\kappa</m></cell>
+                <cell>Molecular diffusivity</cell>
+                <cell>Molekulala difuziveso</cell>
+                <cell>Ch. 4/9/8<!-- XREF: ch4, Ch. 4/9/8 --></cell>
+            </row>
+            <row>
+                <cell><m>\lambda</m></cell>
+                <cell>Longitude, always eastwards</cell>
+                <cell>Longitudo (sempre vers esto)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\mu</m></cell>
+                <cell>Joint mass of vapour, water and ice per mass of atmosphere</cell>
+                <cell>Juntata maso di vaporo, aquo e glacio po maso di atmosfero</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\nu</m></cell>
+                <cell>Mass of liquid water per mass of atmosphere</cell>
+                <cell>Maso di liquida aquo po maso di atmosfero</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\xi</m></cell>
+                <cell>Turbulivity *</cell>
+                <cell>Specala mezuro di vorticado</cell>
+                <cell>Ch. 4/8/0 # 15<!-- XREF: ch4, Ch. 4/8/0 # 15 --></cell>
+            </row>
+            <row>
+                <cell><m>\pi</m></cell>
+                <cell>3·14159<ellipsis/></cell>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\rho</m></cell>
+                <cell>Density</cell>
+                <cell>Denseso</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\sigma</m></cell>
+                <cell>Entropy per mass of atmosphere</cell>
+                <cell>Entropio* po maso di atmosfero</cell>
+                <!-- Original: the two references joined by a brace -->
+                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line></cell>
+            </row>
+            <row>
+                <cell><m>\tau</m></cell>
+                <cell>Potential temperature</cell>
+                <cell>Temperaturo ye ula preso normala se nek kaloro nek aquo esas perdita</cell>
+                <!-- Original: the two references joined by a brace -->
+                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line></cell>
+            </row>
+            <row>
+                <cell><m>\upsilon</m></cell>
+                <cell>Internal energy per mass of atmosphere</cell>
+                <cell>Interna energio po maso di atmosfero</cell>
+                <cell>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></cell>
+            </row>
+            <row>
+                <cell><m>\phi</m></cell>
+                <cell>Latitude (reckoned negative in the southern hemisphere)</cell>
+                <cell>Latitudo (negativa en la suda mi-sfero)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\chi</m></cell>
+                <cell>In theory of stirring</cell>
+                <cell>Ye teorio pri vortici</cell>
+                <cell>Ch. 4/8/0 # 6<!-- XREF: ch4, Ch. 4/8/0 # 6 --></cell>
+            </row>
+            <row>
+                <cell><m>\psi</m></cell>
+                <cell>Gravity potential (increasing upwards)</cell>
+                <cell>Gravitala potencialo (kreskanta ad-supre)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\omega</m></cell>
+                <cell>Angular velocity of earth</cell>
+                <cell>Angulala rapideso di la tero</cell>
+                <cell><m>0{\cdot}729211\times 10^{-4}\,\text{sec}^{-1}</m></cell>
+            </row>
+        </tabular>
+
+        <!-- page 227 (PDF 245) -->
+        <tabular top="minor" bottom="minor">
+            <col halign="right" right="minor" width="10%"/>
+            <col right="minor" width="34%"/>
+            <col right="minor" width="36%"/>
+            <col width="20%"/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell halign="center">English</cell>
+                <cell halign="center">Ido</cell>
+                <cell halign="center"><line>Further</line><line>definition</line><line>or reference</line></cell>
+            </row>
+            <row>
+                <cell><m>\Gamma</m></cell>
+                <cell>Radiant energy absorbed at interface per area and per time</cell>
+                <!-- The page shows "c" between "areo" and "po", the bar of the e worn away: read "e" (Ido "and"), as in the row for Ξ. -->
+                <cell>Radiada energio absorbata an interfaco po areo e po tempo</cell>
+                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+            </row>
+            <row>
+                <cell><m>\Delta</m></cell>
+                <cell>Increase of</cell>
+                <cell>Kreskuro di</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\Theta</m></cell>
+                <cell>Eddy-heat per mass</cell>
+                <cell>Energio di vortici po maso</cell>
+                <cell>p. 77<!-- XREF: ch4, Ch. 4/8/1, page 77 (PDF 95), the kinetic energy of eddies per mass of atmosphere --></cell>
+            </row>
+            <row>
+                <cell><m>\Lambda</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\Pi</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>\Xi</m></cell>
+                <cell>Mass of water evaporating from interface per horizontal area and per time</cell>
+                <cell>Maso di aquo vaporeskanta de interfaco po horizontala areo e po tempo</cell>
+                <cell>Ch. 8/2/11, 12<!-- XREF: ch8, Ch. 8/2/11, 12 --></cell>
+            </row>
+            <row>
+                <cell><m>\Sigma</m></cell>
+                <cell>Summing operator</cell>
+                <cell>Sumigilo</cell>
+                <cell/>
+            </row>
+            <row>
+                <!-- FLAG: Ψ printed with curled arms (conventions: capital Greek of Ch. 12/2, not settled) -->
+                <cell><m>\Psi</m></cell>
+                <cell>Pressure in water in soil</cell>
+                <cell>Preso en aquo en sulo</cell>
+                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+            </row>
+            <row>
+                <!-- Original: Φ and Υ joined by a brace, in the English and Ido columns alike -->
+                <!-- FLAG: Υ printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+                <cell><line><m>\Phi</m></line><line><m>\Upsilon</m></line></cell>
+                <cell>Relate to vertical velocity in the stratosphere</cell>
+                <cell>Relatas vertikala rapideso en la supra strato</cell>
+                <cell><line>Ch. 6/6 # 23<!-- XREF: ch6, Ch. 6/6 # 23 --></line><line>Ch. 6/6 # 22<!-- XREF: ch6, Ch. 6/6 # 22 --></line></cell>
+            </row>
+            <row>
+                <cell><m>\Omega</m></cell>
+                <cell><m>= 2\omega\sin\phi</m></cell>
+                <cell><m>= 2\omega\sin\phi</m></cell>
+                <cell>p. 15<!-- XREF: ch2, page 15 (PDF 33), where Ω = 2ω sin ϕ is introduced --></cell>
+            </row>
+            <row>
+                <!-- FLAG: an italic F with curled hooks (conventions: invented signs of Ch. 12/2, not settled); macro \soilvapourdensity -->
+                <cell><m>\soilvapourdensity</m></cell>
+                <cell>Vapour density in soil</cell>
+                <cell>Denseso di vaporo en sulo</cell>
+                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: a leaf-shaped sign, a heart outline point down with a stalk at the top right (conventions: invented signs, not settled); macro \leafevaporation -->
+                <cell><m>\leafevaporation</m></cell>
+                <cell>Rate of evaporation from leaf</cell>
+                <cell>Vaporeskala rapideso de folio</cell>
+                <cell>Ch. 4/10/3 # 1<!-- XREF: ch4, Ch. 4/10/3 # 1 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: Coptic dalda (conventions: Coptic letters, not settled); macro \copticdalda -->
+                <!-- The page sets "(dalda)" under the sign; on one line here, since a table note is not allowed inside a line. -->
+                <cell><m>\copticdalda</m> (dalda)<!-- Original: footnote † below the table --><tn>I am indebted to Prof. Flinders Petrie for the names of these Coptic letters.</tn></cell>
+                <cell>Correction to the estimate of surface temperature</cell>
+                <cell>Korektilo al konjekturo di temperaturo interfacala</cell>
+                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: Coptic mi (conventions: Coptic letters, not settled); macro \copticmi -->
+                <cell><line><m>\copticmi</m></line><line>(mi)</line></cell>
+                <cell>See flux of heat at the interface</cell>
+                <cell>Pri fluado di kaloro ad o de l'interfaco</cell>
+                <cell>Ch. 4/8/4 # 7<!-- XREF: ch4, Ch. 4/8/4 # 7 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: Coptic he, a bold horned sign (conventions: Coptic 'he', not settled); macro \coptiche -->
+                <cell><line><m>\coptiche</m></line><line>(he)</line></cell>
+                <cell>Latent heat of evaporation per mass</cell>
+                <cell>Energio vaporigiva mezur-unajo di maso</cell>
+                <cell/>
+            </row>
+            <row>
+                <!-- FLAG: Coptic shai (conventions: Coptic letters, not settled); macro \copticshai -->
+                <cell><line><m>\copticshai</m></line><line>(shai)</line></cell>
+                <cell>Conductivity of soil to soil-water</cell>
+                <cell>Konduktiveso di sulo por aquo sulala</cell>
+                <cell>Ch. 4/10/2 # 1<!-- XREF: ch4, Ch. 4/10/2 # 1 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: Coptic janja (conventions: Coptic letters, not settled); macro \copticjanja -->
+                <cell><line><m>\copticjanja</m></line><line>(janja)</line></cell>
+                <cell>Porosity of soil to vapour</cell>
+                <cell>Porozeso di sulo por vaporo</cell>
+                <cell>Ch. 4/10/2 # 3<!-- XREF: ch4, Ch. 4/10/2 # 3 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: three stacked wavy lines (conventions: invented signs, not settled); macro \schmidtpartition -->
+                <cell><m>\schmidtpartition</m></cell>
+                <cell>Partition coefficient of W. Schmidt</cell>
+                <cell>Koeficiento di W. Schmidt pri divido</cell>
+                <cell>p. 89<!-- XREF: ch4, Ch. 4/8/4, page 89 (PDF 107), the partition coefficient --></cell>
+            </row>
+            <row>
+                <!-- FLAG: a reversed C (conventions: invented signs, not settled); macro \stefanconstant -->
+                <cell><m>\stefanconstant</m></cell>
+                <cell>Stefan's radiation constant</cell>
+                <cell>Konstanto di Stefan pri radiado</cell>
+                <!-- As printed: no equation number after # -->
+                <cell>Ch. 4/7/1 #<!-- XREF: ch4, Ch. 4/7/1 (no equation number printed) --></cell>
+            </row>
+            <row>
+                <!-- FLAG: a small-capital Λ (conventions: invented signs, not settled); macro \absorptivity -->
+                <cell><m>\absorptivity</m></cell>
+                <cell>Absorptivity per density</cell>
+                <cell>Absorbiveso po denseso</cell>
+                <cell>Ch. 4/7/2 # 5<!-- XREF: ch4, Ch. 4/7/2 # 5 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: a script f struck through (conventions: invented signs, not settled); macro \scatterivity -->
+                <cell><m>\scatterivity</m></cell>
+                <cell>Scatterivity * per density</cell>
+                <cell>Dissemiveso po denseso</cell>
+                <cell>Ch. 4/7/2 # 5<!-- XREF: ch4, Ch. 4/7/2 # 5 --></cell>
+            </row>
+            <row>
+                <!-- FLAG: a ȣ-like loop sign (conventions: invented signs, not settled); macro \interfaceemissivity -->
+                <cell><m>\interfaceemissivity</m></cell>
+                <cell>Emissivity of interface for long waves</cell>
+                <cell>Emisiveso di interfaco por ondi longa</cell>
+                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- page 228 (PDF 246) -->
+    <!-- Original: Ch. 12/3 -->
+    <section xml:id="ch12-section-relationships">
+        <title>Relationships between certain symbols</title>
+        <p>
+            The symbol in the third column below is equal to <m>\rho</m> times the corresponding symbol in the second column.
+            The symbol in the fourth column is the integral, with respect to height across a conventional stratum, of the symbol in the third column, or if that is absent, of <m>\rho</m> times the symbol in the second column.
+        </p>
+        <!-- The dot leaders after the entries of column I are left out. -->
+        <tabular top="major" bottom="major">
+            <col right="minor" width="31%"/>
+            <col right="minor" halign="center" width="20%"/>
+            <col right="minor" halign="center" width="20%"/>
+            <col halign="center" width="29%"/>
+            <row header="yes">
+                <cell halign="center">I</cell>
+                <cell>II</cell>
+                <cell>III</cell>
+                <cell>IV</cell>
+            </row>
+            <row bottom="minor">
+                <cell/>
+                <cell>Per mass of atmosphere</cell>
+                <cell>Per volume of atmosphere</cell>
+                <cell>Per horizontal area of conventional stratum</cell>
+            </row>
+            <row>
+                <cell>Mass</cell>
+                <cell><m>1</m></cell>
+                <cell><m>\rho</m></cell>
+                <cell><m>R</m></cell>
+            </row>
+            <row>
+                <cell>Momentum</cell>
+                <cell><m>v</m></cell>
+                <cell><m>m</m></cell>
+                <cell><m>M</m></cell>
+            </row>
+            <row>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><m>p</m></cell>
+                <cell><m>P</m></cell>
+            </row>
+            <row>
+                <cell>Mass of water in all forms jointly</cell>
+                <cell><m>\mu</m></cell>
+                <cell><m>w</m></cell>
+                <cell><m>W</m></cell>
+            </row>
+            <row>
+                <cell>Mass of condensed water</cell>
+                <cell><m>\nu</m></cell>
+                <cell/>
+                <cell><m>Q</m></cell>
+            </row>
+            <row>
+                <cell>Entropy</cell>
+                <cell><m>\sigma</m></cell>
+                <cell/>
+                <cell><m>S</m></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: Ch. 12/4 -->
+    <section xml:id="ch12-section-subscripts-height">
+        <title>Subscripts for height</title>
+        <p>
+            We have to do with many quantities which are functions of height.
+            Any of these, say <m>\rho</m> for illustration, may be limited to one particular height by a subscript.
+            Thus <m>\rho_8</m> means the value of <m>\rho</m> at the dividing surface between two conventional strata, a surface at which the normal pressure is roughly 8 decibars.
+            Similarly <m>\rho_6</m>, <m>\rho_4</m>, <m>\rho_2</m>, <m>\rho_0</m> refer to conventional heights at which the normal pressure is about 6, 4, 2, 0 decibars.
+            The actual heights selected are exactly as follows:
+        </p>
+        <!-- The dot leaders after the row heads are left out. -->
+        <tabular>
+            <col/>
+            <col halign="right"/>
+            <col halign="center"/>
+            <col halign="center"/>
+            <col halign="center"/>
+            <row>
+                <cell>Height above M.S.L.</cell>
+                <cell>2·0 km</cell>
+                <cell>4·2</cell>
+                <cell>7·2</cell>
+                <cell>11·8</cell>
+            </row>
+            <row>
+                <cell>Subscripts</cell>
+                <cell>8</cell>
+                <cell>6</cell>
+                <cell>4</cell>
+                <cell>2</cell>
+            </row>
+        </tabular>
+        <p>
+            For intermediate levels the odd numbers are occasionally used as subscripts.
+            The following letters are also used as subscripts for height:
+            <dl width="narrow">
+                <li>
+                    <title><m>G</m></title>
+                    <p>Ground level</p>
+                </li>
+                <li>
+                    <title><m>C</m></title>
+                    <p>Base of stratosphere</p>
+                </li>
+                <li>
+                    <title><m>L</m></title>
+                    <p>Upper surface of vegetation</p>
+                </li>
+                <li>
+                    <title><m>A</m></title>
+                    <p>Height in vegetation at which radiation is converted to heat</p>
+                </li>
+                <li>
+                    <title><m>i</m></title>
+                    <p>Arbitrary height.</p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            To make the foregoing notation run on without a break from air to soil, the surface of the soil is denoted by <m>z_{10}</m> and successive depths by <m>z_{11}</m>, <m>z_{12}</m>, <m>z_{13}</m>, etc.
+            (See Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 -->.)
+        </p>
+        <p>
+            The same subscripts are used to denote limits of integration with respect to height, thus
+            <md>
+                <mrow>\int_G^8 w\,.\,dh \qquad \text{is a convenient abbreviation for} \qquad \int_{h_G}^{h_8} w\,.\,dh.</mrow>
+            </md>
+        </p>
+        <!-- page 229 (PDF 247) -->
+        <p>
+            Again the same subscripts are used in pairs to denote the particular stratum to which <m>R</m>, <m>M</m>, <m>P</m>, <m>W</m>, <m>Q</m>, <m>S</m> refer; thus for example
+            <md>
+                <mrow>W_{G8} = \int_G^8 w\,.\,dh.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Ch. 12/5 -->
+    <section xml:id="ch12-section-vector-notation">
+        <title>Vector notation</title>
+        <p>
+            Scalar quantities are denoted by ordinary letters, vectors by black letters (Clarendon type), their tensors by ordinary letters, and their components by ordinary letters with the suffixes <m>E</m>, <m>N</m>, <m>H</m> attached.
+            In conformity with the custom in mathematical physics the subscripts <m>E</m> and <m>N</m> denote to, not from, the east and north.
+            As this is opposite to the usage in practical meteorology it may sometimes be desirable to emphasize the sense by writing for example <m>v_{WE}</m>, <m>v_{SN}</m> for the velocities to the east and to the north respectively.
+            The subscript <m>H</m> denotes the component directed vertically upwards.
+        </p>
+        <p>
+            Scalar products are represented by simple juxtaposition, with a dot to separate the factors and parentheses to enclose them, when either or both of these are needed to make the meaning clear.
+            Thus <m>\mathbf{v}\,(\nabla\mathbf{v})</m> can be distinguished from <m>(\mathbf{v}\nabla)\,\mathbf{v}</m>.
+            Vector products are enclosed in square brackets with if necessary a dot to separate the factors.
+            The right-handed screw rule is used.
+            The Laplacian operator
+            <md>
+                <mrow>\partial^2/\partial x^2 + \partial^2/\partial y^2 + \partial^2/\partial z^2</mrow>
+            </md>
+            is denoted by <m>\nabla^2</m> not by <m>\Delta</m>.
+        </p>
+        <p>
+            To denote the divergence which a vector would have, if its vertical component became zero, while its horizontal components remained unchanged, the operator <m>\mathit{div}_{EN}</m> is used.
+            So that
+            <md>
+                <mrow>\mathit{div}_{EN}\mathbf{v} = \frac{\partial v_E}{\partial e} + \frac{\partial v_N}{\partial n} - v_N\frac{\tan\phi}{a}\,.</mrow>
+            </md>
+        </p>
+        <p>
+            In describing spatial variation it is very desirable, as Sir Napier Shaw has pointed out, to have a word which makes a clear distinction between vertical and horizontal directions, and for this reason he uses <q>gradient</q> for the horizontal, <q>lapse-rate</q> for the vertical.
+            This entire change of term gives no reminder that the horizontal and vertical changes are components of the same vector.
+            Again <q>lapse-rate</q> is to be reckoned positive when the quantity which varies is greater below than above, and this convention of signs is not always convenient.
+            Lastly, some writers use lapse-rate without specifying the quantity which lapses; one assumes it to be temperature; but having done that, one hesitates to speak of the lapse-rate of anything else.
+            As a way out of these difficulties the following notation is suggested.
+            Let <m>p</m> be any scalar
+            <md>
+                <mrow>\frac{\partial p}{\partial h} = \text{up-gradient of } p\,; \qquad \frac{\partial p}{\partial e} = \text{east-gradient of } p\,; \qquad \frac{\partial p}{\partial n} = \text{north-gradient of } p.</mrow>
+                <mrow>-\frac{\partial p}{\partial h} = \text{down-gradient of } p\,; \qquad -\frac{\partial p}{\partial e} = \text{west-gradient of } p\,; \qquad -\frac{\partial p}{\partial n} = \text{south-gradient of } p.</mrow>
+                <mrow>\sqrt{\left(\frac{\partial p}{\partial e}\right)^2 + \left(\frac{\partial p}{\partial n}\right)^2} = \text{level-gradient of } p\,; \qquad \sqrt{\left(\frac{\partial p}{\partial e}\right)^2 + \left(\frac{\partial p}{\partial n}\right)^2 + \left(\frac{\partial p}{\partial h}\right)^2} = \text{gradient of } p.</mrow>
+            </md>
+        </p>
+        <p>
+            In the foregoing pages <q>grade</q> is sometimes used for <q>gradient,</q> but that was perhaps a mistake.
+        </p>
+    </section>
 </chapter>
