@@ -172,8 +172,8 @@
             from <q>The Upper Air Calculus</q><!-- Original: footnote * (PDF 145) --><fn xml:id="ch6-fn-upper-air-calculus"><pubtitle>Nature</pubtitle>, 1913 Sept. 18, also <pubtitle>J. Scott. Met. Soc.</pubtitle> 1913.</fn>
             of Sir Napier Shaw. The dynamical equations may be written
             <md>
-                <!-- Original: (1) -->
-                <mrow xml:id="ch6-eq-3-1" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial e} = -2\omega\sin\phi\,.\,v_N + v_E\,\frac{\partial v_E}{\partial e} + v_N\,\frac{\partial v_E}{\partial n} + \frac{\partial v_E}{\partial t} + \text{etc.},</mrow>
+                <!-- Original: (1). As printed (PDF 145): the third term reads v_N \partial v_N/\partial n, a misprint for v_N \partial v_E/\partial n -->
+                <mrow xml:id="ch6-eq-3-1" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial e} = -2\omega\sin\phi\,.\,v_N + v_E\,\frac{\partial v_E}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_E}{\partial t} + \text{etc.},</mrow>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch6-eq-3-2" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial n} = +2\omega\sin\phi\,.\,v_E + v_E\,\frac{\partial v_N}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_N}{\partial t} + \text{etc.}</mrow>
             </md>
@@ -788,8 +788,8 @@
             values given by <xref ref="ch6-eq-6-11"/> and <xref ref="ch6-eq-6-14"/>
             <md>
                 <mrow>\frac{A_1}{g} \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \frac{\partial}{\partial n}\left(\frac{M_{N20}}{R_{20}}\right) - \frac{\tan\phi}{a}\left(\frac{M_{N20}}{R_{20}}\right) + \frac{b\theta}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\left(\frac{\tan\phi + \cot\phi}{a}\right)</mrow>
-                <!-- Original: (17); one number for the two lines -->
-                <mrow xml:id="ch6-eq-6-17" number="yes">\amp \quad + \frac{1}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial n}\right\},</mrow>
+                <!-- Original: (17); one number for the two lines. As printed (PDF 156): the last density is rho_3, a misprint for rho_2 -->
+                <mrow xml:id="ch6-eq-6-17" number="yes">\amp \quad + \frac{1}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_3}\,\frac{\partial p_2}{\partial n}\right\},</mrow>
                 <!-- Original: (18) -->
                 <mrow xml:id="ch6-eq-6-18" number="yes">\frac{B_1}{g} \amp = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e}\left(\frac{\tan\phi + \cot\phi}{a}\right).</mrow>
             </md>
