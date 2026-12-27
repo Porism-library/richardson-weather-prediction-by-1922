@@ -2,7 +2,1005 @@
 <!-- Original: II. Introductory example -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introductory example</title>
+    <!-- page 4 (PDF 22) -->
     <p>
-        Not yet transcribed (printed pages 4-15).
+        Before attending to the complexities of the actual atmosphere and their treatment by
+        this numerical method, it may be well to exhibit the working of a much simplified
+        case. Lest the reader, catching sight of numbers of 7 digits, should suppose that these
+        are necessary, let me at once point out that they have been introduced in order to
+        measure the errors due to finite differences, which in this example are very small. An
+        intelligible picture of the sequence of phenomena would remain after the last 4 places
+        of digits had been cut off everywhere.
+    </p>
+    <p>
+        Suppose now that there is no precipitation, clouds or water vapour, neither solar nor
+        terrestrial radiation, no eddies, and no mountains or land, but an atmosphere in which
+        we can ignore or summarize variations with height moving upon a globe covered by
+        sea. Further to simplify the problem, let us neglect all the quadratic terms in
+        the dynamical equations. Then, in order to summarize the vertical velocity and the
+        density, let us perform an integration with respect to height upon the horizontal
+        dynamical equations and upon the equation of continuity of mass. If the limits of
+        integration are sea-level, and a height so great that the density there is negligible, we
+        thus arrive at a set of equations similar to those used by Laplace in his discussion of
+        Tides on a Rotating Globe (<em>vide</em> Lamb, <pubtitle>Hydrodynamics</pubtitle>,
+        4th ed. § 214):
+        <!-- Original: (1) -->
+        <md xml:id="ch2-eq-1" number="yes">
+            \frac{\partial M_E}{\partial t} = -H'\frac{\partial p_G}{\partial e} + 2\omega\sin\phi\,.\,M_N,
+        </md>
+        <!-- Original: (2) -->
+        <md xml:id="ch2-eq-2" number="yes">
+            \frac{\partial M_N}{\partial t} = -H'\frac{\partial p_G}{\partial n} - 2\omega\sin\phi\,.\,M_E,
+        </md>
+        <!-- Original: (3) -->
+        <md xml:id="ch2-eq-3" number="yes">
+            \frac{\partial p_G}{\partial t} = -g\left\{\frac{\partial M_E}{\partial e} + \frac{\partial M_N}{\partial n} - \frac{M_N\tan\phi}{a}\right\}
+        </md>
+        <!-- Original: (3a); printed as the second line of the display that holds (3) -->
+        <md xml:id="ch2-eq-3a">
+            = -g\left\{\frac{\partial M_E}{\partial e} + \frac{1}{\cos\phi}\frac{\partial}{\partial n}\left(M_N\cos\phi\right)\right\}.\tag{3a}
+        </md>
+    </p>
+    <p>
+        Here <m>M_E</m>, <m>M_N</m> are the components of the whole momentum of the column of
+        atmosphere standing upon a horizontal square centimetre at sea-level, <m>p_G</m> is the
+        pressure at sea-level, <m>g</m> is gravity, <m>t</m> is time, <m>\phi</m> is latitude,
+        <m>a</m> is the radius of the earth, <m>\omega</m> its angular velocity,
+        <m>\partial e</m> and <m>\partial n</m> are distances to east and to north, and
+        <m>H'</m> is an empirical height, used to convert
+        <m>\int_{h=0}^{h=\infty}\frac{\partial p}{\partial e}\,dh</m> into
+        <m>H'\frac{\partial p_G}{\partial e}</m>. The data given by Mr W. H. Dines for the
+        difference of pressure between cyclones and anticyclones up to 14 km, and at 20 km, when
+        combined with the extrapolation into the stratosphere according to the method to be
+        described in <xref ref="ch6" text="custom">Ch. 6</xref> below, indicate that
+        <m>H' = 9{\cdot}2\ \text{km} = 0{\cdot}92\times 10^6\ \text{cm}</m>, on the average.
+    </p>
+    <p>
+        Proof of <xref ref="ch2-eq-1" text="global"/>, <xref ref="ch2-eq-2" text="global"/>,
+        <xref ref="ch2-eq-3" text="global"/> is not here given, because at this stage we are
+        more concerned
+        <!-- page 5 (PDF 23) -->
+        with the procedure of solving these equations, than with their naturalness. Let it
+        suffice to point out that this is a set of three simultaneous equations, involving three
+        dependent variables <m>M_E</m>, <m>M_N</m> and <m>p_G</m> and three independent
+        variables, time, latitude and longitude.
+    </p>
+    <p>
+        The atmospheric pressure at sea-level, <m>p_G</m>, plays the same rôle in these equations
+        as does the elevation of the sea above its equilibrium level in the tidal equations.
+        Much of tidal theory<fn xml:id="ch2-fn-1">E.g. Lamb, <pubtitle>Hydrodynamics</pubtitle>,
+        4th ed. §§ 213 to 223 and 314 to 316. <em>Vide</em> also Gold in M. O. publication 203 on
+        diurnal variation of the trade winds of the Atlantic Ocean.</fn> is directly applicable,
+        but its interest has centered mainly in forced and free oscillations, whereas now we are
+        concerned with unsteady circulations.
+    </p>
+    <p>
+        The free periods of oscillation of the hypothetical atmosphere governed by equations
+        <xref ref="ch2-eq-1" text="global"/>, <xref ref="ch2-eq-2" text="global"/>,
+        <xref ref="ch2-eq-3" text="global"/> are the same as those of an ocean
+        of<!-- The page shows a stray stroke through "of" (a mark on the paper, not a letter). -->
+        uniform depth <m>H'</m> in which the particles of water do not attract one another to an
+        appreciable extent.
+    </p>
+    <p>
+        To proceed to the numerical solution of <xref ref="ch2-eq-1" text="global"/>,
+        <xref ref="ch2-eq-2" text="global"/> and <xref ref="ch2-eq-3" text="global"/> we take a
+        piece of paper ruled in large squares, like a chessboard, and let it represent a map. The
+        lines forming the squares are taken as meridians and parallels of
+        longitude<mdash/>an unusual thing in map projection. Next, we lay down the convention that
+        all numbers written inside a square relate to the latitude and longitude of its centre.
+        The longitude of the centres of the squares is written down at the top of the table, and
+        the latitude along the left-hand margin. The difference <m>\delta n</m> is constant and
+        equal to 400 km between the points where like quantities such as <m>p</m> and <m>p</m>,
+        or <m>M</m> and <m>M</m>, are tabulated, although the squares are only 200 km in the
+        side. The distance <m>\delta e</m>, between the points where like quantities are
+        tabulated, is that between meridians equally spaced at the rate of 64 to the
+        equator; it is nearly 400 km in latitude <m>50^\circ</m>.
+    </p>
+    <p>
+        The symbols <m>p_G</m>, <m>M_E</m>, <m>M_N</m> are written in the squares in the places
+        shown in the table. It is seen that pressure and momentum alternate in a pattern, which is
+        such that, if a chessboard had been used, the pressures would all appear on the red
+        squares, and the momenta all on the white ones, or vice versa. The reason for this pattern
+        will appear as we go on.
+    </p>
+    <p>
+        Now to represent the initial observations of pressure we are at liberty to write
+        down any arbitrary set of numbers, at the points of the map where <m>p_G</m> is required,
+        only with this qualification: that if the assumed pressure gradients be unnaturally steep,
+        the consequent changes will be perplexingly violent. Since <m>p_G</m> enters the equations
+        only by way of its differential, we may dispense with superfluous digits by tabulating
+        differences of pressure from any standard value such as the general mean. These
+        differences are here denoted by <m>\Delta p_G</m>.
+    </p>
+    <p>
+        When the pressure distribution has been chosen, we have next to represent the
+        initial observations of momentum-per-area by writing down numbers in the alternate
+        chequers. These numbers might have been chosen independently of the pressure, and
+        in fact quite arbitrarily, with a qualification similar to that mentioned above. But it
+        has been thought to be more interesting to sacrifice the arbitrariness in order to test
+        our familiar idea, the geostrophic wind, by assuming it initially and watching the
+        ensuing changes.
+    </p>
+    <!-- page 6 (PDF 24) -->
+    <p>
+        In order to convince the reader of the reliability of the numerical method, a
+        problem has been selected which has been solved analytically. This has imposed a
+        further great restriction on the arbitrariness. One of the most powerful of analytic
+        methods is that of expansion in a series, by Maclaurin's Theorem. (<em>Vide</em> Forsyth's
+        <pubtitle>Differential Equations</pubtitle>.) But in order that this method may be
+        applicable, the initial distribution must be free from discontinuities even in remote
+        regions. To get isobars running partly north and south, we may try
+        <m>p_G = \sin\lambda</m>, where <m>\lambda</m> is longitude eastward.
+        To avoid a discontinuity of pressure at the pole we can multiply by <m>\cos\phi</m>.
+        To avoid an infinite geostrophic wind at the equator we can multiply by
+        <m>(\sin\phi)^2</m>.
+    </p>
+    <p>
+        So the selected form of the initial pressure distribution has been
+        <!-- Original: (4) -->
+        <md xml:id="ch2-eq-4" number="yes">
+            \Delta p_G = \sin\lambda\cos\phi\,(\sin\phi)^2\times 10^5\ \text{dynes cm}^{-2},
+        </md>
+        where <m>\Delta p_G</m> signifies the deviation from the general mean.
+    </p>
+    <p>
+        The isobars are shown in <xref ref="ch2-fig-1" text="custom">Fig. 1</xref> on the map of
+        the globe. The equator and the meridian of Greenwich are isobars. There is high pressure
+        over Asia, and over the south Indian Ocean. Low pressure is at the antipodes of each
+        high. The maxima and minima of pressure occur in latitude <m>54^\circ{\cdot}7</m>, that is
+        <m>6{\cdot}08\times 10^8</m> cm from the equator, and amount to 38·5 millibars above or
+        below the mean.
+    </p>
+    <!-- Original: Fig. 1 -->
+    <figure xml:id="ch2-fig-1">
+        <caption>Isopleths of <m>\sin l\cos\phi\,(\sin\phi)^2</m> corresponding to the isobars of
+        the initial distribntion studied in <xref ref="ch2" text="custom">Chapter II</xref>.</caption>
+        <!-- Caption as printed: "sin l" (an italic l, not lambda) and "distribntion". -->
+        <image source="ch2-figure-1" width="60%">
+            <description>
+                <p>
+                A map of the globe seen from above the equator, with meridians and parallels drawn
+                every ten degrees and the coastlines of Europe, Asia, Africa and Australia. Heavy
+                closed curves (isobars) surround a high-pressure centre over Asia, marked
+                <q>0·385 HIGH</q>, with the surrounding curves labelled 0·8 <times/> 0·385,
+                0·6 <times/> 0·385, 0·4 <times/> 0·385 and 0·2 <times/> 0·385; a matching set
+                surrounds a second <q>HIGH</q> over the south Indian Ocean. The equator and a
+                meridian are marked <q>ZERO</q>, and arrows show the geostrophic winds circulating
+                round the highs.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        A small portion of this distribution of pressure near England is entered numerically
+        on the table.
+    </p>
+    <p>
+        To find the geostrophic momenta-per-area, we next insert the above value of
+        <m>\Delta p_G</m>
+        <!-- page 7 (PDF 25) -->
+        in equations <xref ref="ch2-eq-1" text="global"/> and <xref ref="ch2-eq-2" text="global"/>,
+        at the same time putting <m>\partial M_E/\partial t = 0</m>;
+        <m>\partial M_N/\partial t = 0</m>. Then it follows that initially
+        <!-- Original: (5) -->
+        <md xml:id="ch2-eq-5" number="yes">
+            M_E = -\frac{H'}{2\omega a}\sin\lambda\left\{\tfrac12 + \tfrac32\cos 2\phi\right\}\times 10^5\ \text{grm sec}^{-1}\,\text{cm}^{-1},
+        </md>
+        <!-- Original: (6) -->
+        <md xml:id="ch2-eq-6" number="yes">
+            M_N = +\frac{H'}{2\omega a}\cos\lambda\sin\phi\times 10^5\ \text{grm sec}^{-1}\,\text{cm}^{-1}.
+        </md>
+    </p>
+    <p>
+        These initial momenta-per-area, expressed in numbers, are entered at the appropriate
+        points of the numerical table.
+    </p>
+    <p>
+        Next, inserting the numbers from the table into equations
+        <xref ref="ch2-eq-1" text="global"/>, <xref ref="ch2-eq-2" text="global"/>,
+        <xref ref="ch2-eq-3" text="global"/>, and treating difference-ratios as if they were
+        differential coefficients, we get the rates of increase of <m>M_E</m>, <m>M_N</m>,
+        <m>p_G</m>. These rates have been multiplied by a <m>\delta t</m> equal to 2700 seconds,
+        that is by <m>\tfrac34</m> hour, in order to get the increases in that time. An example of
+        the calculation of the increase of <m>M_E</m> will now be given at the point having
+        longitude <m>-3\delta\lambda</m>, latitude <m>6{\cdot}4\times 10^8</m> cm from equator,
+        which will be found in the top left-hand corner of the table of initial data:
+        <md>
+            <mrow>M_N = 827578{\cdot}6\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
+            <mrow>2\omega\sin\phi\,.\,\delta t = 0{\cdot}3324746, \text{ a pure number};</mrow>
+        </md>
+        multiplying these together we get
+        <md>
+            <mrow>2\omega\sin\phi\,.\,M_N \amp = +275148{\cdot}9\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
+            <mrow>\text{Nearest } \Delta p_G \text{ to east} \amp = -3744{\cdot}11\ \text{grm cm}^{-1}\,\text{sec}^{-2}</mrow>
+            <mrow>\text{Nearest } \Delta p_G \text{ to west} \amp = \underline{-7452{\cdot}17}\qquad\text{,,}\qquad\text{,,}</mrow>
+            <mrow>\text{difference} \amp \phantom{=}\ \ {+3708{\cdot}06}\qquad\text{,,}\qquad\text{,,}</mrow>
+        </md>
+        but
+        <md>
+            \frac{\delta t\,.\,H'}{\delta e} = +74{\cdot}17322\ \text{seconds};
+        </md>
+        multiplying, we get
+        <md>
+            -\frac{\delta t\,.\,H'\,.\,\delta p_G}{\delta e} = -275038{\cdot}8\ \text{grm cm}^{-1}\,\text{sec}^{-1};
+        </md>
+        adding, we get from equation <xref ref="ch2-eq-1" text="global"/>,
+        <md>
+            \frac{\partial M_E}{\partial t}\,\delta t = +110{\cdot}1\ \text{grm cm}^{-1}\,\text{sec}^{-1}.
+        </md>
+    </p>
+    <p>
+        This change of 110·1 is entered on the initial table in parenthesis under the value of
+        <m>M_E</m>. Its value is, in this case, a measure of the error due to the finite
+        difference, for we took <m>M_N</m> such as to make <m>\partial M_E/\partial t</m> vanish,
+        when the calculation was performed
+        exactly<!-- A stray stroke on the paper runs through the start of "exactly". --> by
+        analysis. It is seen that the error is in this example quite small, being only 1/7000
+        of the resultant of <m>M_E</m> and <m>M_N</m>. That is why such large numbers of digits
+        have been taken. The changes in <m>M_E</m> at other points are all worked in the same way,
+        but of course the coefficients vary with latitude. The computation of
+        <m>\delta t\,.\,\partial M_N/\partial t</m> from equation
+        <xref ref="ch2-eq-2" text="global"/> is so similar that it need not be illustrated.
+    </p>
+    <!-- page 8 (PDF 26): a table set sideways on a page of its own, without a printed page -->
+    <!-- number or caption.  It is placed here, between the paragraph that ends on page 7 and -->
+    <!-- the one that begins at the foot of page 7 and runs on to page 9. -->
+    <table xml:id="ch2-table-initial">
+        <title>Initial distribution and auxiliary functions of latitude</title>
+        <!-- The table has no printed caption; this title is supplied from its two column -->
+        <!-- headings.  Each cell is printed on several lines; "(...)" is the increase in 3/4 hour. -->
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row header="yes" bottom="minor">
+                <cell colspan="4">Auxiliary functions of latitude</cell>
+                <cell/>
+                <cell colspan="9">Initial distribution, with, in parentheses, increases in <m>\tfrac34</m> hour</cell>
+            </row>
+            <row header="yes" bottom="minor">
+                <cell><m>\dfrac{2700\,H'}{\delta e}</m></cell>
+                <cell><line><m>2700\times</m></line><line><m>2\omega\sin\phi</m></line></cell>
+                <cell><m>\dfrac{2700\,g}{\delta e}</m></cell>
+                <cell><m>\dfrac{\delta e}{\delta n}</m></cell>
+                <cell><line>Distance</line><line>north of</line><line>equator</line><line>centim</line><line><m>10^8\times</m></line></cell>
+                <cell><m>-4\delta\lambda</m></cell>
+                <cell><m>-3\delta\lambda</m></cell>
+                <cell><m>-2\delta\lambda</m></cell>
+                <cell><m>-\delta\lambda</m></cell>
+                <cell><line>Longitude</line><line>0</line></cell>
+                <cell><m>\delta\lambda</m></cell>
+                <cell><m>2\delta\lambda</m></cell>
+                <cell><m>3\delta\lambda</m></cell>
+                <cell><m>4\delta\lambda</m></cell>
+            </row>
+            <!-- row 6.6 -->
+            <row bottom="minor">
+                <cell><m>78{\cdot}07616</m></cell>
+                <cell><m>0{\cdot}3389380</m></cell>
+                <cell><m>8{\cdot}308322\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}7953772</m></cell>
+                <cell><m>6{\cdot}6</m></cell>
+                <cell/>
+                <cell><m>\Delta p_G\ {-5533{\cdot}74}</m></cell>
+                <cell><m>M_N\ 848791{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ {-1850{\cdot}52}</m></cell>
+                <cell><m>M_N\ 852898{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ 1850{\cdot}52</m></cell>
+                <cell><m>M_N\ 848791{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ 5533{\cdot}74</m></cell>
+                <cell/>
+            </row>
+            <!-- row 6.4 -->
+            <row bottom="minor">
+                <cell><m>74{\cdot}17322</m></cell>
+                <cell><m>{\cdot}3324746</m></cell>
+                <cell><m>7{\cdot}892998\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}8372294</m></cell>
+                <cell><m>6{\cdot}4</m></cell>
+                <cell><m>\Delta p_G\ {-7452{\cdot}17}</m></cell>
+                <cell><line><m>M_E\ {-20161{\cdot}5}</m></line><line><m>(+110{\cdot}1)</m></line><line><m>M_N\ 827578{\cdot}6</m></line><line><m>(-6{\cdot}7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3744{\cdot}11}</m></line><line><m>(+2192{\cdot}21)</m></line></cell>
+                <cell><line><m>M_E\ {-6742{\cdot}2}</m></line><line><m>(+111{\cdot}7)</m></line><line><m>M_N\ 835626{\cdot}0</m></line><line><m>(-2{\cdot}1)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2202{\cdot}79)</m></line></cell>
+                <cell><line><m>M_E\ 6742{\cdot}2</m></line><line><m>(+111{\cdot}7)</m></line><line><m>M_N\ 835626{\cdot}0</m></line><line><m>(+2{\cdot}1)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3744{\cdot}11</m></line><line><m>(+2192{\cdot}21)</m></line></cell>
+                <cell><line><m>M_E\ 20161{\cdot}5</m></line><line><m>(+110{\cdot}1)</m></line><line><m>M_N\ 827578{\cdot}6</m></line><line><m>(+6{\cdot}7)</m></line></cell>
+                <cell><m>\Delta p_G\ 7452{\cdot}17</m></cell>
+            </row>
+            <!-- row 6.2; two increases are printed without a sign: (2285.89) and (2308.14) -->
+            <row bottom="minor">
+                <cell><m>70{\cdot}70837</m></cell>
+                <cell><m>{\cdot}3256830</m></cell>
+                <cell><m>7{\cdot}524293\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}8782553</m></cell>
+                <cell><m>6{\cdot}2</m></cell>
+                <cell><m>M_E\ {-10088{\cdot}4}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5641{\cdot}79}</m></line><line><m>(2285{\cdot}89)</m></line></cell>
+                <cell><line><m>M_E\ {-5068{\cdot}6}</m></line><line><m>(+106{\cdot}3)</m></line><line><m>M_N\ 815597{\cdot}2</m></line><line><m>(-7{\cdot}9)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1886{\cdot}65}</m></line><line><m>(+2308{\cdot}14)</m></line></cell>
+                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+107{\cdot}5)</m></line><line><m>M_N\ 819543{\cdot}4</m></line><line><m>(0{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1886{\cdot}65</m></line><line><m>(2308{\cdot}14)</m></line></cell>
+                <cell><line><m>M_E\ 5068{\cdot}6</m></line><line><m>(+106{\cdot}3)</m></line><line><m>M_N\ 815597{\cdot}2</m></line><line><m>(+7{\cdot}9)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5641{\cdot}79</m></line><line><m>(+2285{\cdot}89)</m></line></cell>
+                <cell><m>M_E\ 10088{\cdot}4</m></cell>
+            </row>
+            <!-- row 6.0 -->
+            <row bottom="minor">
+                <cell><m>67{\cdot}61653</m></cell>
+                <cell><m>{\cdot}3185700</m></cell>
+                <cell><m>7{\cdot}195281\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}9184145</m></cell>
+                <cell><m>6{\cdot}0</m></cell>
+                <cell><m>\Delta p_G\ {-7505{\cdot}32}</m></cell>
+                <cell><line><m>M_E\ {+5303{\cdot}1}</m></line><line><m>(+101{\cdot}8)</m></line><line><m>M_N\ 792967{\cdot}7</m></line><line><m>(-17{\cdot}7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3770{\cdot}82}</m></line><line><m>(+2405{\cdot}14)</m></line></cell>
+                <!-- A stray vertical stroke is printed before this M_N; not transcribed. -->
+                <cell><line><m>M_E\ {+1773{\cdot}2}</m></line><line><m>(+102{\cdot}5)</m></line><line><m>M_N\ 800679{\cdot}0</m></line><line><m>(-6{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2416{\cdot}75)</m></line></cell>
+                <cell><line><m>M_E\ {-1773{\cdot}2}</m></line><line><m>(+102{\cdot}5)</m></line><line><m>M_N\ 800679{\cdot}0</m></line><line><m>(+6{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3770{\cdot}82</m></line><line><m>(+2405{\cdot}14)</m></line></cell>
+                <cell><line><m>M_E\ {-5303{\cdot}1}</m></line><line><m>(+101{\cdot}8)</m></line><line><m>M_N\ 792967{\cdot}7</m></line><line><m>(+17{\cdot}7)</m></line></cell>
+                <cell><m>\Delta p_G\ 7505{\cdot}32</m></cell>
+            </row>
+            <!-- row 5.8 -->
+            <row bottom="minor">
+                <cell><m>64{\cdot}84507</m></cell>
+                <cell><m>{\cdot}3111427</m></cell>
+                <cell><m>6{\cdot}900361\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}9576673</m></cell>
+                <cell><m>5{\cdot}8</m></cell>
+                <cell><m>M_E\ {+24543{\cdot}9}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5614{\cdot}87}</m></line><line><m>(+2492{\cdot}95)</m></line></cell>
+                <cell><line><m>M_E\ 12331{\cdot}3</m></line><line><m>(+97{\cdot}2)</m></line><line><m>M_N\ 779184{\cdot}4</m></line><line><m>(-15{\cdot}8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1877{\cdot}65}</m></line><line><m>(+2517{\cdot}16)</m></line></cell>
+                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+97{\cdot}9)</m></line><line><m>M_N\ 782954{\cdot}5</m></line><line><m>(0{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1877{\cdot}65</m></line><line><m>(+2517{\cdot}16)</m></line></cell>
+                <cell><line><m>M_E\ {-12331{\cdot}3}</m></line><line><m>(+97{\cdot}2)</m></line><line><m>M_N\ 779184{\cdot}4</m></line><line><m>(+15{\cdot}8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5614{\cdot}87</m></line><line><m>(+2492{\cdot}95)</m></line></cell>
+                <cell><m>M_E\ {-24543{\cdot}9}</m></cell>
+            </row>
+            <!-- row 5.6 -->
+            <row bottom="minor">
+                <cell><m>62{\cdot}35096</m></cell>
+                <cell><m>{\cdot}3034082</m></cell>
+                <cell><m>6{\cdot}634956\times 10^{-2}</m></cell>
+                <cell><m>{\cdot}9959750</m></cell>
+                <cell><m>5{\cdot}6</m></cell>
+                <cell><m>\Delta p_G\ {-7382{\cdot}85}</m></cell>
+                <cell><line><m>M_E\ {+31830{\cdot}7}</m></line><line><m>(+92{\cdot}4)</m></line><line><m>M_N\ 755228{\cdot}0</m></line><line><m>(-28{\cdot}5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3709{\cdot}29}</m></line><line><m>(+2608{\cdot}54)</m></line></cell>
+                <cell><line><m>M_E\ 10644{\cdot}4</m></line><line><m>(+92{\cdot}8)</m></line><line><m>M_N\ 762572{\cdot}0</m></line><line><m>(-9{\cdot}7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2621{\cdot}15)</m></line></cell>
+                <cell><line><m>M_E\ {-10644{\cdot}4}</m></line><line><m>(+92{\cdot}8)</m></line><line><m>M_N\ 762572{\cdot}0</m></line><line><m>(+9{\cdot}7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3709{\cdot}29</m></line><line><m>(+2608{\cdot}54)</m></line></cell>
+                <cell><line><m>M_E\ {-31830{\cdot}7}</m></line><line><m>(+92{\cdot}4)</m></line><line><m>M_N\ 755228{\cdot}0</m></line><line><m>(+28{\cdot}5)</m></line></cell>
+                <cell><m>\Delta p_G\ 7382{\cdot}85</m></cell>
+            </row>
+            <!-- row 5.4 -->
+            <row bottom="minor">
+                <cell><m>60{\cdot}09873</m></cell>
+                <cell><m>{\cdot}2953744</m></cell>
+                <cell><m>6{\cdot}395288\times 10^{-2}</m></cell>
+                <cell><m>1{\cdot}0332998</m></cell>
+                <cell><m>5{\cdot}4</m></cell>
+                <cell><m>M_E\ {+60313{\cdot}5}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5459{\cdot}81}</m></line><line><m>(+2690{\cdot}07)</m></line></cell>
+                <cell><line><m>M_E\ 30302{\cdot}7</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 739696{\cdot}5</m></line><line><m>(-22{\cdot}5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1825{\cdot}80}</m></line><line><m>(+2716{\cdot}23)</m></line></cell>
+                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 743275{\cdot}3</m></line><line><m>(0{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1825{\cdot}80</m></line><line><m>(+2716{\cdot}23)</m></line></cell>
+                <cell><line><m>M_E\ {-30302{\cdot}7}</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 739696{\cdot}5</m></line><line><m>(+22{\cdot}5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5459{\cdot}81</m></line><line><m>(+2690{\cdot}07)</m></line></cell>
+                <cell><m>M_E\ {-60313{\cdot}5}</m></cell>
+            </row>
+            <!-- row 5.2; one increase is printed without a sign: (2815.24) -->
+            <row bottom="minor">
+                <cell><m>58{\cdot}05882</m></cell>
+                <cell><m>{\cdot}2870490</m></cell>
+                <cell><m>6{\cdot}178216\times 10^{-2}</m></cell>
+                <cell><m>1{\cdot}0696048</m></cell>
+                <cell><m>5{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ {-7096{\cdot}70}</m></cell>
+                <cell><line><m>M_E\ {+59004{\cdot}1}</m></line><line><m>(+82{\cdot}5)</m></line><line><m>M_N\ 714507{\cdot}5</m></line><line><m>(-39{\cdot}0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3565{\cdot}52}</m></line><line><m>(+2801{\cdot}67)</m></line></cell>
+                <cell><line><m>M_E\ 19731{\cdot}4</m></line><line><m>(+83{\cdot}2)</m></line><line><m>M_N\ 721455{\cdot}5</m></line><line><m>(-12{\cdot}8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(2815{\cdot}24)</m></line></cell>
+                <cell><line><m>M_E\ {-19731{\cdot}4}</m></line><line><m>(+83{\cdot}2)</m></line><line><m>M_N\ 721455{\cdot}5</m></line><line><m>(+12{\cdot}8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3565{\cdot}52</m></line><line><m>(+2801{\cdot}67)</m></line></cell>
+                <cell><line><m>M_E\ {-59004{\cdot}1}</m></line><line><m>(+82{\cdot}5)</m></line><line><m>M_N\ 714507{\cdot}5</m></line><line><m>(+39{\cdot}0)</m></line></cell>
+                <cell><m>\Delta p_G\ 7096{\cdot}70</m></cell>
+            </row>
+            <!-- row 5.0 -->
+            <row>
+                <cell><m>56{\cdot}20651</m></cell>
+                <cell><m>{\cdot}2784404</m></cell>
+                <cell><m>5{\cdot}981105\times 10^{-2}</m></cell>
+                <cell><m>1{\cdot}1048544</m></cell>
+                <cell><m>5{\cdot}0</m></cell>
+                <cell/>
+                <cell><m>\Delta p_G\ {-5187{\cdot}70}</m></cell>
+                <cell><m>M_N\ 697289{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ {-1734{\cdot}80}</m></cell>
+                <cell><m>M_N\ 700663{\cdot}0</m></cell>
+                <cell><m>\Delta p_G\ 1734{\cdot}80</m></cell>
+                <cell><m>M_N\ 697289{\cdot}2</m></cell>
+                <cell><m>\Delta p_G\ 5187{\cdot}70</m></cell>
+                <cell/>
+            </row>
+        </tabular>
+    </table>
+    <p>
+        Note: <m>\dfrac{2700\,H'}{\delta n}</m> and <m>\dfrac{2700\,g}{\delta n}</m> are constant
+        and equal to 62·1 exactly and 0·06608250 respectively. For <m>H'</m>, <m>g</m> and
+        <m>\omega</m> see <xref ref="ch2-p-constants" text="custom">page 13</xref>.
+    </p>
+    <p>
+        Next, as to the pressure changes: it happens conveniently that
+        <m>\cos\phi\,.\,\delta n</m> is a fixed
+        <!-- page 9 (PDF 27) -->
+        multiple of <m>\delta e</m>, so that by combining the multiplier with
+        <m>M_N\cos\phi</m>, the arithmetic is considerably shortened. Equation
+        <xref ref="ch2-eq-3a" text="custom">(3a)</xref> may then be written
+        <!-- Original: (7) -->
+        <md xml:id="ch2-eq-7" number="yes">
+            \delta_t p_G = -\frac{g\delta t}{\delta e}\left\{\delta_E M_E + \delta_N\left(M_N\frac{\delta e}{\delta n}\right)\right\},
+        </md>
+        where the suffixes in <m>\delta_t</m>, <m>\delta_E</m>, <m>\delta_N</m> indicate the
+        variable which alone is varied. As an example of the computation of these
+        pressure-changes we may take the following, which refers to the point at longitude
+        <m>-3\delta\lambda</m>, latitude <m>6{\cdot}2\times 10^8</m> cm north.
+    </p>
+    <tabular halign="left">
+        <col/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row>
+            <cell>Cm from equator</cell>
+            <cell halign="right"><m>10^8\times 6{\cdot}4</m></cell>
+            <cell halign="center"><m>10^8\times 6{\cdot}2</m></cell>
+            <cell><m>10^8\times 6{\cdot}0</m></cell>
+        </row>
+        <row>
+            <cell><m>M_N</m></cell>
+            <cell halign="right"><m>827578{\cdot}6</m></cell>
+            <cell halign="center"><mdash/></cell>
+            <cell><m>792967{\cdot}7\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
+        </row>
+        <row>
+            <cell><m>M_N\dfrac{\delta e}{\delta n}</m></cell>
+            <cell halign="right"><m>692873{\cdot}1</m></cell>
+            <cell/>
+            <cell><m>728273{\cdot}0\qquad\text{,,}\qquad\text{,,}</m></cell>
+        </row>
+        <row>
+            <cell><m>\delta_N\left(M_N\dfrac{\delta e}{\delta n}\right)</m></cell>
+            <cell/>
+            <cell><m>-35399{\cdot}9\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
+            <cell/>
+        </row>
+        <row>
+            <cell><m>\delta_E M_E</m></cell>
+            <cell/>
+            <cell bottom="minor"><m>+\ \ 5019{\cdot}8\qquad\text{,,}\qquad\text{,,}</m></cell>
+            <cell/>
+        </row>
+        <row>
+            <cell>Sum</cell>
+            <cell/>
+            <cell><m>-30380{\cdot}1\qquad\text{,,}\qquad\text{,,}</m></cell>
+            <cell/>
+        </row>
+    </tabular>
+    <p>
+        <md>
+            \text{Sum}\times -g\,.\,\delta t/\delta e = +2285{\cdot}89 = \delta_t p\ \text{ expressed in dynes cm}^{-2}\text{ per 2700 secs.}
+        </md>
+        This time-change is written in parenthesis under the initial pressure. The
+        pressure-changes at all the points are worked in the same way, except that the
+        coefficients vary with latitude. The advantage of the chessboard pattern is now seen to
+        be that the time-rates are given at the points at which the variables are initially
+        tabulated. By adding the changes in <m>\tfrac34</m> hour we obtain a new table which has
+        the same pattern as the initial one, so that it can in turn be taken as a starting-point.
+        In this way the process can be continued with no limit; except that set by the loss of
+        a strip, round the edge of the map, at every step.
+    </p>
+    <p>
+        If we had begun with <m>p_G</m>, <m>M_E</m>, <m>M_N</m> all three tabulated in every
+        square, the distribution might have been regarded as two interpenetrating chessboard
+        patterns. In the subsequent steps these interpenetrating systems would have been
+        propagated quite independently of each other.
+    </p>
+    <p>
+        Let us now compare with observation the result so far obtained. In this deduction
+        the distribution distorts and moves west. Actual cyclones move eastward. It is
+        natural to expect a slip of a sign in the process, but that expectation may be very
+        simply disposed of. For, substitute the geostrophic momenta from
+        <xref ref="ch2-eq-1" text="global"/> and <xref ref="ch2-eq-2" text="global"/> into
+        <xref ref="ch2-eq-3" text="global"/>, then there results
+        <!-- Original: (8).  The Additional errata slip (PDF 17) corrects this equation; it is -->
+        <!-- transcribed here as printed on p. 9. -->
+        <md xml:id="ch2-eq-8" number="yes">
+            \frac{\partial p_G}{\partial t} = \frac{gH'}{2\omega\sin\phi}\,.\,\frac{\partial p_G}{\partial e}\,.\,\cot\phi.
+        </md>
+        The deduction of this equation has been abundantly verified. It means that where
+        pressure increases towards the east, there the pressure is rising if the wind be
+        momentarily geostrophic. This statement may be taken as a criticism of the geostrophic
+        wind as an adequate idea when pressure-changes have to be deduced.
+    </p>
+    <p>
+        The same point was brought to notice by Sir Napier Shaw in his <pubtitle>Principia
+        Atmospherica</pubtitle>. But he was able to escape from the dilemma by supposing that the
+        <!-- page 10 (PDF 28) -->
+        congestion of air in a northward wind was somehow relieved in an upper level. Here
+        we are dealing with the effect of all levels combined by integration, and the dilemma
+        remains.
+    </p>
+    <p>
+        I am indebted to Dr E. H. Chapman for a value of the correlation between
+        <m>\partial p_G/\partial t</m> and <m>\partial p_G/\partial e</m>. Taking
+        <m>\delta p_G/\delta t</m> for 12 hours at Pembroke and representing
+        <m>\delta p_G/\delta e</m> by the excess of pressure at Bath over that at Roche's Point,
+        an interval of space which has Pembroke nearly at its centre, he finds for observations
+        at <m>7^{\text{h}}</m> and <m>18^{\text{h}}</m> on 1915 July 1st to 26th a correlation of
+        <m>-0{\cdot}5_7</m>, the negative sign of which is in direct conflict with the equation
+        above.
+    </p>
+    <p>
+        These facts bring one into sympathy with the view emphasized by Dr Harold
+        Jeffreys (<pubtitle>Phil. Mag.</pubtitle> Jan. 1919) that, to understand cyclones, it is
+        essential that the small terms in the equations be taken into account. But owing to
+        treating latitude as constant in deducing his equation (9) from his (6), Dr Jeffreys
+        concludes that a geostrophic wind implies no change of pressure. The success of Sir
+        Napier Shaw's comparison between theory and the weather map for the case of a rigid
+        portion of air, moving like a wheel with its hub rolling along a parallel of latitude
+        (<pubtitle>Manual of Meteorology</pubtitle>, IV, Ch. 9), again turns on the fact that he
+        has taken exact account of the small terms in the dynamical equations.
+    </p>
+    <table xml:id="ch2-table-second">
+        <title><m>(\delta t)^2\dfrac{\partial^2}{\partial t^2}</m> (of initial distribution) with, written below, <m>(\delta t)^3\dfrac{\partial^3}{\partial t^3}</m> of the same</title>
+        <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+            <row header="yes" bottom="minor">
+                <cell right="minor"/>
+                <cell right="minor"><m>-3\delta\lambda</m></cell>
+                <cell right="minor"><m>-2\delta\lambda</m></cell>
+                <cell right="minor"><m>-\delta\lambda</m></cell>
+                <cell right="minor"><m>0</m></cell>
+                <cell right="minor"><m>\delta\lambda</m></cell>
+                <cell right="minor"><m>2\delta\lambda</m></cell>
+                <cell><m>3\delta\lambda</m></cell>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>6{\cdot}4</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"/>
+                <cell right="minor"><m>M_E''\ {-785{\cdot}5}</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"><m>M_E''\ 785{\cdot}5</m></cell>
+                <cell right="minor"/>
+                <cell/>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>6{\cdot}2</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"><line><m>M_E''\ {-1575{\cdot}9}</m></line><line><m>M_N''\ 13188{\cdot}4</m></line></cell>
+                <cell right="minor"><m>p_G''\ {-0{\cdot}43}</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(4255{\cdot}1)</m></line><line><m>M_N''\ 13251{\cdot}9</m></line><line><m>(0{\cdot}0)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0{\cdot}43</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1575{\cdot}9</m></line><line><m>M_N''\ 13188{\cdot}4</m></line></cell>
+                <cell/>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>6{\cdot}0</m></cell>
+                <cell right="minor"><m>M_N''\ 12826{\cdot}0</m></cell>
+                <cell right="minor"><m>p_G''\ {-0{\cdot}64}</m></cell>
+                <cell right="minor"><line><m>M_E''\ {-786{\cdot}9}</m></line><line><m>(4081{\cdot}4)</m></line><line><m>M_N''\ 12947{\cdot}4</m></line><line><m>(256{\cdot}3)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ 0{\cdot}00</m></line><line><m>(-78{\cdot}12)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ 786{\cdot}9</m></line><line><m>(4081{\cdot}4)</m></line><line><m>M_N''\ 12947{\cdot}4</m></line><line><m>(-256{\cdot}3)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0{\cdot}64</m></cell>
+                <cell><m>M_N''\ 12826{\cdot}0</m></cell>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>5{\cdot}8</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"><line><m>M_E''\ {-1574{\cdot}8}</m></line><line><m>M_N''\ 12600{\cdot}9</m></line><line><m>(+494{\cdot}3)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ {-0{\cdot}34}</m></line><line><m>(-81{\cdot}53)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3895{\cdot}8)</m></line><line><m>M_N''\ {+12662{\cdot}7}</m></line><line><m>(0{\cdot}0)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ \ {+0{\cdot}34}</m></line><line><m>(-81{\cdot}53)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1574{\cdot}8</m></line><line><m>M_N''\ 12600{\cdot}9</m></line><line><m>(-494{\cdot}3)</m></line></cell>
+                <cell/>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>5{\cdot}6</m></cell>
+                <cell right="minor"><m>M_N''\ 12213{\cdot}2</m></cell>
+                <cell right="minor"><m>p_G''\ {-0{\cdot}57}</m></cell>
+                <cell right="minor"><line><m>M_E''\ {-789{\cdot}1}</m></line><line><m>(3706{\cdot}7)</m></line><line><m>M_N''\ 12334{\cdot}0</m></line><line><m>(244{\cdot}4)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ 0{\cdot}00</m></line><line><m>(-84{\cdot}75)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ 789{\cdot}1</m></line><line><m>(3706{\cdot}7)</m></line><line><m>M_N''\ 12334{\cdot}0</m></line><line><m>(-244{\cdot}4)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0{\cdot}57</m></cell>
+                <cell><m>M_N''\ 12213{\cdot}2</m></cell>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>5{\cdot}4</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"><line><m>M_E''\ {-1579{\cdot}2}</m></line><line><m>M_N''\ 11967{\cdot}4</m></line></cell>
+                <cell right="minor"><m>p_G''\ {-0{\cdot}26}</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3521{\cdot}2)</m></line><line><m>M_N''\ 12027{\cdot}0</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0{\cdot}26</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1579{\cdot}2</m></line><line><m>M_N''\ 11967{\cdot}4</m></line></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell right="minor"><m>5{\cdot}2</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"/>
+                <cell right="minor"><m>M_E''\ {-791{\cdot}6}</m></cell>
+                <cell right="minor"/>
+                <cell right="minor"><m>M_E''\ 791{\cdot}6</m></cell>
+                <cell right="minor"/>
+                <cell/>
+            </row>
+        </tabular>
+    </table>
+    <!-- page 11 (PDF 29): a table set sideways on a page of its own, without a caption. -->
+    <table xml:id="ch2-table-expansions">
+        <title>Expansions of <m>M_E</m>, <m>M_N</m> and <m>p_G</m> in powers of <m>t</m></title>
+        <!-- The table has no printed caption; this title is supplied from its column headings. -->
+        <!-- The first heading is printed "Coeff. 0" (perhaps "Coeff. of" with the f lost); kept as printed. -->
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row header="yes" bottom="minor">
+                <cell right="minor">Coeff. 0</cell>
+                <cell right="minor">In expansion of <m>M_E\times 10^{-5}</m></cell>
+                <cell right="minor">In expansion of <m>M_N\times 10^{-5}</m></cell>
+                <cell>In expansion of <m>p_G\times 10^{-5}</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>1</m></cell>
+                <cell right="minor"><m>-\dfrac{H'}{2\omega a}\sin\lambda\left\{\cos 2\phi + (\cos\phi)^2\right\}</m></cell>
+                <cell right="minor"><m>+\dfrac{H'}{2\omega a}\cos\lambda\,.\,\sin\phi</m></cell>
+                <cell><m>\sin\lambda\,.\,\cos\phi\,.\,(\sin\phi)^2</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>t</m></cell>
+                <cell right="minor">zero</cell>
+                <cell right="minor">zero</cell>
+                <cell><m>+\cos\lambda\,.\,\cos\phi\,\dfrac{gH'}{2\omega a^2}</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>\dfrac{t^2}{2\,!}</m></cell>
+                <cell right="minor"><m>+\dfrac{gH'^2}{2\omega a^3}\sin\lambda</m></cell>
+                <cell right="minor"><m>+\dfrac{gH'^2}{2\omega a^3}\cos\lambda\,.\,\sin\phi</m></cell>
+                <cell>zero</cell>
+            </row>
+            <row>
+                <cell right="minor"><m>\dfrac{t^3}{3\,!}</m></cell>
+                <cell right="minor"><m>+\dfrac{gH'^2}{a^3}\cos\lambda\,.\,(\sin\phi)^2</m></cell>
+                <cell right="minor"><m>-\dfrac{gH'^2}{a^3}\sin\lambda\,.\,\sin\phi</m></cell>
+                <cell><m>-\dfrac{g^2H'^2}{\omega a^4}\cos\lambda\,.\,\cos\phi</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>\dfrac{t^4}{4\,!}</m></cell>
+                <cell right="minor"><m>-\dfrac{g^2H'^3}{\omega a^5}\sin\lambda\left\{1 + \dfrac{2\omega^2a^2}{gH'}(\sin\phi)^2\right\}</m></cell>
+                <cell right="minor"><m>-\dfrac{g^2H'^3}{\omega a^5}\cos\lambda\,.\,\sin\phi\left\{1 + \dfrac{2\omega^2a^2}{gH'}(\sin\phi)^2\right\}</m></cell>
+                <cell><m>+\dfrac{g^2H'^2}{a^4}\sin\lambda\,.\,\cos\phi</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>\dfrac{t^5}{5\,!}</m></cell>
+                <cell right="minor"><m>-\dfrac{g^2H'^3}{a^5}\cos\lambda\left[1 + 2(\sin\phi)^2\left\{1 + \dfrac{2\omega^2a^2}{gH'}(\sin\phi)^2\right\}\right]</m></cell>
+                <cell right="minor"><m>\dfrac{g^2H'^3}{a^5}\sin\lambda\,.\,\sin\phi\left[3 + 4\,\dfrac{\omega^2a^2}{gH'}(\sin\phi)^2\right]</m></cell>
+                <cell><m>+\dfrac{2g^3H'^3}{\omega a^6}\cos\lambda\,.\,\cos\phi\left\{1 + \dfrac{4\omega^2a^2}{gH'}(\sin\phi)^2\right\}</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>\dfrac{t^6}{6\,!}</m></cell>
+                <cell right="minor"><m>+\dfrac{2g^3H'^4}{\omega a^7}\sin\lambda\left[1 + \dfrac{\omega^2a^2}{gH'}(\sin\phi)^2\left\{7 + 4\,\dfrac{\omega^2a^2}{gH'}(\sin\phi)^2\right\}\right]</m></cell>
+                <cell right="minor"><m>\dfrac{2g^3H'^4}{\omega a^7}\cos\lambda\,.\,\sin\phi\left[1 + \dfrac{\omega^2a^2}{gH'}\left\{-7\cos 2\phi + 4\,\dfrac{\omega^2a^2}{gH'}(\sin\phi)^4\right\}\right]</m></cell>
+                <cell><m>-4\,\dfrac{g^3H'^3}{a^6}\sin\lambda\,.\,\cos\phi\left\{1 + 3\,\dfrac{\omega^2a^2}{gH'}(\sin\phi)^2\right\}</m></cell>
+            </row>
+        </tabular>
+    </table>
+    <!-- page 12 (PDF 30) -->
+    <p>
+        But it is quite possible that the present discrepancy may arise from treating <m>H'</m>
+        as a constant height, while in reality it may be different in different portions of the
+        pressure distribution.
+    </p>
+    <p>
+        Nevertheless it is generally agreed that the terms on the left-hand sides of our
+        equations <xref ref="ch2-eq-1" text="global"/>, <xref ref="ch2-eq-2" text="global"/>,
+        <xref ref="ch2-eq-3" text="global"/> are far larger than the terms which have been
+        neglected. On this account it will be of interest, in spite of the disagreement with
+        observation, to make several further time-steps in order to observe the errors which arise
+        from finite differences and from the curtailment of digits. The ordinary procedure would
+        be to add to the initial distribution the changes in the first interval of time, so as to
+        obtain a complete new distribution; and then to find its rate of change. If the
+        non-linear terms had been included in the dynamical equations, that would probably have
+        been the best way. But here, as equatious<!-- Misprint kept as printed: "equatious" for "equations". --> <xref ref="ch2-eq-1" text="global"/>,
+        <xref ref="ch2-eq-2" text="global"/>, <xref ref="ch2-eq-3" text="global"/> are linear in
+        <m>M_E</m>, <m>M_N</m>, <m>p_G</m> we can simplify the process, because the second
+        time-rates <m>\partial^2M_E/\partial t^2</m>, <m>\partial^2M_N/\partial t^2</m>,
+        <m>\partial^2p_G/\partial t^2</m> are given by inserting, in the equations, the first
+        time-rates <m>\partial M_E/\partial t</m>, <m>\partial M_N/\partial t</m>,
+        <m>\partial p_G/\partial t</m> in place of <m>M_E</m>, <m>M_N</m>, <m>p_G</m>
+        respectively. This would not have been the case if the squares and products of
+        <m>M_E</m>, <m>M_N</m> had been retained. By taking advantage of this fact we save
+        arithmetic. The result is a set of tables of successive time-rates, all referring to the
+        initial instant. The unit for <m>t</m> is taken as 1 second throughout. But as one second
+        is an uncomfortably small unit of time, for this purpose, the <m>n</m>th time-rates have
+        been multiplied by <m>(\delta t)^n</m> where
+        <m>\delta t = \tfrac34\ \text{hour} = 2700\ \text{seconds}</m>. The actual progress of the
+        variables in time is easily obtained from Maclaurin's expansion.
+    </p>
+    <p>
+        Now let us put the foregoing solution by finite differences to the test, by
+        comparing it with the analytical solution. To obtain the latter we expand <m>M_E</m>,
+        <m>M_N</m>, <m>p_G</m> separately in powers of the time by Maclaurin's Theorem. For
+        instance, if suffix zero denote values at the initial instant, then
+        <!-- Original: (9) -->
+        <md xml:id="ch2-eq-9" number="yes">
+            M_E = (M_E)_0 + t\left(\frac{\partial M_E}{\partial t}\right)_0 + \frac{t^2}{2\,!}\left(\frac{\partial^2M_E}{\partial t^2}\right)_0 + \frac{t^3}{3\,!}\left(\frac{\partial^3M_E}{\partial t^3}\right)_0 + \text{etc.}
+        </md>
+        And there are similar series for <m>M_N</m> and <m>p_G</m>. Now
+        <m>(\partial M_E/\partial t)_0</m> is given by the left-hand side of
+        <xref ref="ch2-eq-1" text="global"/> when the initial values are assigned to <m>p_G</m>
+        and <m>M_N</m>. Next by differentiating <xref ref="ch2-eq-1" text="global"/>
+        <!-- Original: (10) -->
+        <md xml:id="ch2-eq-10" number="yes">
+            \left(\frac{\partial^2M_E}{\partial t^2}\right)_0 = -H'\frac{\partial}{\partial e}\left(\frac{\partial p_G}{\partial t}\right)_0 + 2\omega\sin\phi\left(\frac{\partial M_N}{\partial t}\right)_0,
+        </md>
+        and the differential coefficients on the left of <xref ref="ch2-eq-10" text="global"/>
+        are supplied by equations <xref ref="ch2-eq-2" text="global"/> and
+        <xref ref="ch2-eq-3" text="global"/>. If the expansions of <m>M_E</m>, <m>M_N</m>,
+        <m>p_G</m> be worked simultaneously, all the differential coefficients come to hand as
+        they are required, those of any order being derived from those of the next lower order,
+        which in turn have already been expressed in terms of the initial distribution. For the
+        special initial distribution defined by <xref ref="ch2-eq-4" text="global"/>,
+        <xref ref="ch2-eq-5" text="global"/>, and <xref ref="ch2-eq-6" text="global"/> the
+        expansions are set out in the adjoining table
+        (<xref ref="ch2-table-expansions" text="custom">p. 11</xref>), which goes as far as the
+        sixth power.
+    </p>
+    <p>
+        Looking at these coefficients in the Maclaurin expansion we see that, broadly
+        speaking, they describe the following succession of atmospheric changes in the
+        neighbourhood of England. The isobars initially run north and south, and the high
+        pressure is to the east. The winds at first do not change because they are geostrophic
+        and because non-linear terms are omitted from the dynamical equations. But the pressure
+        rises, especially in the south, so that the isobars swing round in the sense of
+        <q>veering.</q>
+        <!-- page 13 (PDF 31) -->
+        The greater increase of pressure to the south subsequently produces an increase in the
+        northward component of the wind<fn xml:id="ch2-fn-2">Since the geostrophic condition is
+        only initial.</fn>, while there is still no eastward component across the meridian of
+        Greenwich. The pressure changes continue at first at a uniform rate, because at first the
+        winds have not changed. The wind begins to veer perceptibly only when the effect of the
+        coefficient of <m>t^3/3\,!</m> begins to show itself; and there is a corresponding slowing
+        down of the rate of rise of pressure.
+    </p>
+    <p xml:id="ch2-p-constants">
+        The numerical constants which occur in the coefficients of these expansions have
+        been given precisely the same values as those used in the finite difference solution,
+        namely: the earth is taken as a sphere having a circumference of
+        <m>4\times 10^9</m> centim,
+        <md>
+            H' = 0{\cdot}92\times 10^6\ \text{cm},\quad g = 979\ \text{cm sec}^{-2},\quad 2\omega = 1{\cdot}458423\times 10^{-4}\ \text{sec}^{-1}.
+        </md>
+        The numbers obtained by finite and infinitesimal differences are contrasted in the
+        tables below. Bearing in mind that the resultant momentum is of the order of a million,
+        it is seen that the discrepancies are relatively very small. The finite-difference
+        equivalent for <m>\partial^2p_G/\partial t^2</m> is small, where it should be zero. The
+        higher differential coefficients change signs at the central meridian in the proper way.
+        The errors are small chiefly because the initial distribution varies slowly with latitude
+        and longitude. If an ordinary cyclone were analysed in this way, the errors would be much
+        greater; though still, I think, within the useful limit.
+    </p>
+    <p>
+        The error due to the curtailment of digits can be recognised in the finite difference
+        tables as the cause of the irregularities in the last digit or two digits. The
+        calculations were performed by a Mercedes-Euklid multiplying machine lent by the
+        Statistical Division of the Meteorological Office.
+    </p>
+    <!-- Original: a centred heading in capitals, with a subheading in small capitals -->
+    <paragraphs xml:id="ch2-expansion-tables">
+        <title>Tables of expansions in powers of <m>t/2700</m></title>
+        <p>
+            Where, as usual, <m>t</m> is in seconds, so that <m>t/2700</m> becomes unity after
+            <m>\tfrac34</m> hour
+        </p>
+        <p>
+            For <m>M_E</m>, <m>M_N</m>, at the centre of the region, in longitude
+            <m>0^\circ</m>, latitude <m>5{\cdot}8\times 10^8</m> cm north from the equator.
+        </p>
+        <table xml:id="ch2-table-centre">
+            <title>At longitude 0; latitude <m>5{\cdot}8\times 10^8</m> cm north of equator</title>
+            <!-- No caption is printed over this table; the title is supplied from the sentence -->
+            <!-- before it, to match the captions of the two tables on page 14. -->
+            <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+                <row header="yes" bottom="minor">
+                    <cell right="minor">Coefficient of</cell>
+                    <cell colspan="2" right="minor">Expansion of <m>M_E</m></cell>
+                    <cell colspan="2">Expansion of <m>M_N</m></cell>
+                </row>
+                <row header="yes" bottom="minor">
+                    <cell right="minor"/>
+                    <cell right="minor"><line>by finite</line><line>differences</line></cell>
+                    <cell right="minor"><line>by</line><line>infinitesimals</line></cell>
+                    <cell right="minor"><line>by finite</line><line>differences</line></cell>
+                    <cell><line>by</line><line>infinitesimals</line></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>t/2700</m></cell>
+                    <cell right="minor"><m>97{\cdot}9</m></cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor">zero</cell>
+                    <cell>zero</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor"><m>12662{\cdot}7</m></cell>
+                    <cell><m>12684{\cdot}53</m></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
+                    <cell right="minor"><m>3895{\cdot}8</m></cell>
+                    <cell right="minor"><m>3946{\cdot}7</m></cell>
+                    <cell right="minor">zero</cell>
+                    <cell>zero</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{4\,!}(t/2700)^4</m></cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor"><m>-1623{\cdot}8</m></cell>
+                    <cell><m>-1639{\cdot}0</m></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{5\,!}(t/2700)^5</m></cell>
+                    <cell right="minor">unfindable</cell>
+                    <cell right="minor"><m>-612{\cdot}4</m></cell>
+                    <cell right="minor">unfindable</cell>
+                    <cell>zero</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{6\,!}(t/2700)^6</m></cell>
+                    <cell right="minor">unfindable</cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor">unfindable</cell>
+                    <cell><m>219{\cdot}53</m></cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            <!-- The page prints a raised point after 800000 here; read as a speck. -->
+            <em>Note: The resultant initial momentum is here as large as</em> 800000
+            <em>roughly. The higher coefficients are unfindable because of the limited extent
+            of the initial table.</em>
+        </p>
+        <!-- page 14 (PDF 32) -->
+        <p>
+            To show up the terms in <m>\sin\lambda</m> the following comparison has been made at a
+            point away from the origin of longitude.
+        </p>
+        <table xml:id="ch2-table-minus-dl-me">
+            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>6{\cdot}0\times 10^8</m> cm north of equator</title>
+            <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+                <row header="yes" bottom="minor">
+                    <cell right="minor">Coefficient of</cell>
+                    <cell colspan="2" right="minor">Expansion of <m>M_E</m></cell>
+                    <cell colspan="2">Expansion of <m>M_N</m></cell>
+                </row>
+                <row header="yes" bottom="minor">
+                    <cell right="minor"/>
+                    <cell right="minor">by differences</cell>
+                    <cell right="minor">by differentials</cell>
+                    <cell right="minor">by differences</cell>
+                    <cell>by differentials</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>t/2700</m></cell>
+                    <cell right="minor"><m>+102{\cdot}5</m></cell>
+                    <cell right="minor">zero</cell>
+                    <cell right="minor"><m>-6{\cdot}0</m></cell>
+                    <cell>zero</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
+                    <cell right="minor"><m>-786{\cdot}9</m></cell>
+                    <cell right="minor"><m>-787{\cdot}7</m></cell>
+                    <cell right="minor"><m>+12947{\cdot}4</m></cell>
+                    <cell><m>12971{\cdot}7</m></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
+                    <cell right="minor"><m>4081{\cdot}4</m></cell>
+                    <cell right="minor"><m>4132{\cdot}4</m></cell>
+                    <cell right="minor"><m>256{\cdot}3</m></cell>
+                    <cell><m>250{\cdot}9</m></cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            <em>Note: The resultant initial momentum is here about</em> 800000.
+        </p>
+        <p>
+            To test the progress of <m>p_G</m>, a comparison has been made as follows:
+        </p>
+        <table xml:id="ch2-table-minus-dl-pg">
+            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>5{\cdot}8\times 10^8</m> cm north of equator</title>
+            <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+                <row header="yes" bottom="minor">
+                    <cell right="minor">Coefficient of</cell>
+                    <cell colspan="2">Expansion of <m>\Delta p_G</m></cell>
+                </row>
+                <row header="yes" bottom="minor">
+                    <cell right="minor"/>
+                    <cell right="minor">Finite</cell>
+                    <cell>Infinitesimal</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>t/2700</m></cell>
+                    <cell right="minor"><m>2517{\cdot}16</m></cell>
+                    <cell><m>2518{\cdot}62</m></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
+                    <cell right="minor"><m>-0{\cdot}34</m></cell>
+                    <cell>zero</cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
+                    <cell right="minor"><m>-81{\cdot}53</m></cell>
+                    <cell><m>-81{\cdot}61</m></cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            <em>Note: The maximum initial</em> <m>\Delta p_G</m> <em>is as large as</em> 38500,
+            <em>but occurs in a distant part of the globe.</em>
+        </p>
+    </paragraphs>
+    <p>
+        There are many alternative ways of utilizing these successive differential
+        coefficients in order to obtain a chart of the progress of the variables. The discussion
+        as to which way is the neatest may be left over to
+        <xref ref="ch7" text="custom">Ch. 7</xref>.
+    </p>
+    <p>
+        Enough has been done to show the power and the limitations of arithmetical
+        finite differences in dealing with a set of simultaneous differential equations known to
+        resemble those of the weather.
+    </p>
+    <p>
+        It has been made abundantly clear that a geostrophic wind behaving in accordance
+        with the linear equations <xref ref="ch2-eq-1" text="global"/>,
+        <xref ref="ch2-eq-2" text="global"/>, <xref ref="ch2-eq-3" text="global"/> cannot serve
+        as an illustration of a cyclone. These equations are of the same form as those which
+        successfully describe free Tidal oscillations. We may question whether the inadequacy
+        resides in the equations <xref ref="ch2-eq-1" text="global"/>,
+        <xref ref="ch2-eq-2" text="global"/>, <xref ref="ch2-eq-3" text="global"/> or in the
+        initial geostrophic wind, or in both. In any case we receive a hint that it would be well
+        to analyse weather maps more closely, in order to find out what are the real
+        relationships.
+    </p>
+    <!-- page 15 (PDF 33) -->
+    <p>
+        Before leaving equations <xref ref="ch2-eq-1" text="global"/>,
+        <xref ref="ch2-eq-2" text="global"/>, <xref ref="ch2-eq-3" text="global"/>, it may be
+        noted that on eliminating <m>M_E</m>, <m>M_N</m> they yield what purports to be the
+        general equation for an isobaric map at sea-level. It runs
+        <md>
+            <mrow>0 = -\frac{a}{g}\left[\frac{\partial^2}{\partial t^2} + \Omega^2\right]^2\frac{\partial p_G}{\partial t} + H'a\left(\frac{\partial^2}{\partial t^2} + \Omega^2\right)\nabla^2\frac{\partial p_G}{\partial t} - \frac{H'2\omega}{a}\left(\frac{\partial^2}{\partial t^2} + \Omega^2\right)\frac{\partial p_G}{\partial\lambda}</mrow>
+            <mrow>\qquad - \frac{H'}{a}\,8\omega^2\sin\phi\,.\,\cos\phi\left(\frac{\partial^2p_G}{\partial t\,\partial\phi} - \frac{2\omega\sin\phi}{\cos\phi}\frac{\partial p_G}{\partial\lambda}\right),</mrow>
+        </md>
+        where <m>\Omega = 2\omega\sin\phi</m> and <m>\nabla^2</m> stands for
+        <md>
+            \frac{1}{a^2}\left(\frac{\partial^2}{\partial\phi^2} - \tan\phi\,\frac{\partial}{\partial\phi} - \frac{1}{(\cos\phi)^2}\frac{\partial^2}{\partial\lambda^2}\right).
+        </md>
+        No wonder that isobaric maps look complicated, if this be their differential equation,
+        derived from most stringently restricted hypotheses.
+    </p>
+    <p>
+        I am indebted to Mr W. H. Dines, F.R.S., for having read and criticised the
+        manuscript of this chapter.
     </p>
 </chapter>

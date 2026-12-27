@@ -1,0 +1,38 @@
+entry: ch2
+decisions:
+  - pdf_page: 24
+    where: "Fig. 1, caption"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the caption clearly prints 'distribntion' (an n where u belongs); the transcription keeps the misprint with a comment, which is right."
+  - pdf_page: 26
+    where: "initial-distribution table, title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints no caption, but a PreTeXt table needs a title (the skill's form is table/title/tabular). The title is made from the printed column-group headings, and an XML comment already says it was supplied."
+  - pdf_page: 29
+    where: "analytical-expansion table, title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints no caption, but a PreTeXt table needs a title, and p. 10 links to this table. The source comment already says the title was supplied from the column headings."
+  - pdf_page: 30
+    where: "printed p. 12, 'But here, as equatious (1), (2), (3) are linear'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At zoom the page prints 'equatious'. The transcription had silently corrected it to 'equations'; it is now kept as printed, with a comment."
+  - pdf_page: 31
+    where: "table at longitude 0, title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints no caption, but a PreTeXt table needs a title. The supplied title repeats the location from the sentence before it, in the form of the printed captions on p. 14, and a source comment already says so."
+summary: "One real error fixed: the misprint 'equatious' on p. 12 (PDF 30), which had been silently corrected, is now kept as printed. The 'distribntion' finding was a misread: the caption really prints that misprint. The three supplied table titles stay, because PreTeXt tables need a title and each one already has a comment saying it was supplied."
