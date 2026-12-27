@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: richardson-weather-prediction-by-1922
+scan: {provider: internet-archive, provider_id: "weatherpredictio00richrich", sha256: 5814ae4590c4beddfd1e3e5dabf000e09cc51a80b78dfd84ebd5aa8ceea0baba}
