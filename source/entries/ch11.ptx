@@ -2,7 +2,406 @@
 <!-- Original: XI. Some remaining problems -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Some remaining problems</title>
-    <p>
-        Not yet transcribed (printed pages 217-222).
-    </p>
+    <!-- page 217 (PDF 235) -->
+
+    <!-- Original: Ch. 11/0. Introduction (PreTeXt numbers it 11.1) -->
+    <section xml:id="ch11-sec-0">
+        <title>Introduction</title>
+        <p>
+            The two great outstanding difficulties are those connected with the completeness
+            necessary in the initial observations and with the elaborateness of the subsequent
+            process of computing. These are discussed in
+            <xref ref="ch11-sec-1" text="custom">Ch. 11/1</xref> and
+            <xref ref="ch11-sec-2" text="custom">Ch. 11/2</xref>. The scheme of
+            numerical forecasting has developed so far that it is<!-- a hairline stroke runs through "is" on the scan (PDF 235); the word is printed -->
+            reasonable to expect that when
+            the smoothing of <xref ref="ch10" text="custom">Ch. 10</xref> has been arranged, it
+            may give forecasts agreeing with the
+            actual smoothed weather. When that stage has been attained, the other difficulties
+            will tend to group themselves with questions of the desirability of weather forecasts
+            and of their cost. We need here an estimate of the economic value of a forecast reliable
+            for <m>n</m> days ahead, given as a function of <m>n</m>. As with improved methods
+            <m>n</m> is likely to
+            increase, so forecasts will become of more value to agriculturalists. Now the annual
+            value of the world's food crops is at least £1000,000,000, so that a very tiny fractional
+            saving would correspond to a large sum.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 11/1. The problem of obtaining initial observations (PreTeXt numbers it 11.2) -->
+    <section xml:id="ch11-sec-1">
+        <title>The problem of obtaining initial observations</title>
+
+        <!-- Original: unnumbered centred subhead "Pattern", page 217 -->
+        <paragraphs xml:id="ch11-pattern">
+            <title>Pattern</title>
+            <p>
+                When the observations are taken at stations scattered irregularly, an interpolation
+                has to be made to find the initial data at the centres of the chequers of our
+                chessboard. It has been mentioned in Ch. 9/1<!-- XREF: ch9, Ch. 9/1 --> that this
+                interpolation was found to be both troublesome and inaccurate, as may be evident
+                from the map on p. 184<!-- XREF: ch9, Ch. 9/1, page 184 (PDF 202), map of points for pressure (P) and momentum (M) -->.
+            </p>
+            <p>
+                An existing meteorological station in the British Isles has been either an outgrowth
+                from an astronomical or magnetic observatory, or it has adjoined the house of an
+                enthusiast who lived there for reasons unconnected with meteorology, or it has been
+                pushed out to the confines of the islands to grasp as much weather as possible, or it
+                has been placed in charge of coastguards because they are on duty at night, or it has
+                been set on a mountain to test the upper air. Excellent practical reasons all these,
+                but it is remarkable that the properties of the atmosphere, which are expressed by its
+                dynamical equations and its equation of continuity, appear to have had no influence
+                on the selection<!-- Original: footnote * --><fn xml:id="ch11-fn-resolution">See
+                resolution XXI in the <pubtitle>Report of the International Commission for the
+                Investigation of the Upper Air</pubtitle>, Bergen 1921.</fn>.
+            </p>
+            <p>
+                There would be a great advantage, from the point of view of meteorological science,
+                if observing stations for pressure and for velocity could be arranged alternately in
+                rectangular order in the pattern shown in the
+                <xref ref="frontispiece" text="custom">frontispiece</xref>, modified where necessary
+                by devices such as those proposed in Ch. 7/3<!-- XREF: ch7, Ch. 7/3 -->,
+                7/4<!-- XREF: ch7, Ch. 7/4 -->, 7/5<!-- XREF: ch7, Ch. 7/5 -->.
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered centred subhead "Wind", page 217 -->
+        <paragraphs xml:id="ch11-wind">
+            <title>Wind</title>
+            <p>
+                Velocities given, as is customary, to 0·1 metre/sec, and at stations 400 km apart,
+                have been found to be nearly but not quite sufficiently accurate (supposing the decimal
+                <!-- page 218 (PDF 236) -->
+                figure correct) to give reasonable values of <m>\partial p_G/\partial t</m> when they
+                are inserted in the equation
+                of continuity of mass. Greater accuracy could, of course, be obtained by using larger
+                theodolites. Further, a pilot balloon observation naturally gives
+                <m>\int v_E dh</m>, <m>\int v_N dh</m> and
+                if these integrals were published for certain limits of <m>h</m>, the calculation of
+                <md>
+                    <mrow>M_E = \int v_E\,\rho\,.\,dh, \quad M_N = \int v_N\rho\,.\,dh</mrow>
+                </md>
+                could be improved. There remains the problem of gusts and local eddies of larger size
+                which has been discussed in <xref ref="ch10" text="custom">Chapter 10</xref>.
+            </p>
+            <p>
+                The circumstances, in which wind can be observed, are extending. Thus during the
+                war it became customary to observe pilot balloons at night by attaching to the balloon
+                a candle in a small paper lantern. The wind data available at present relate mainly
+                to clear air. But for observing the wind above fog, or low cloud, kite-balloons can be
+                used, or the elaborate method of location by sound<!-- Original: footnote * --><fn xml:id="ch11-fn-schereschewsky">Schereschewsky,
+                <pubtitle>Report Intern. Commiss. Upper Air</pubtitle>, Bergen 1921, p. 22.</fn>.
+                For the same purpose projectiles
+                have been used at Benson up to heights of 600 m. The projectiles have been spheres
+                of about the size of a cherry and they have been projected nearly vertically but in a
+                direction slightly inclined towards the wind so that the returning sphere struck earth
+                near to the hut which protected the observer.
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered centred subhead "Temperature", page 218 -->
+        <paragraphs xml:id="ch11-temperature">
+            <title>Temperature</title>
+            <p>
+                The example of <xref ref="ch9" text="custom">Ch. 9</xref> sets out from the records
+                of registering balloons. But these
+                would not serve as a basis for actual forecasts because the balloon is often not found
+                until a week or more after its ascent.
+            </p>
+            <p>
+                During and since the war temperature observations by aeroplanes have been taken
+                in great number up to about 5 kilometres. Also kite-balloons have been utilized.
+            </p>
+            <p>
+                Experiments have recently been conducted at Benson Observatory with a view to
+                finding methods of observing temperature, or its equivalent, which should give
+                immediate records and which should be cheaper than aeroplane ascents. The results
+                obtained are described in publications entitled
+                <!-- The page sets each footnote mark inside the quotation marks (before the closing comma or full stop); PreTeXt allows no fn inside articletitle or q, so the marks follow the closing quotation marks -->
+                <articletitle>Lizard Balloons for signalling the ratio
+                of pressure to temperature,</articletitle><!-- Original: footnote mark † printed here as well; its note (Professional Notes, Nos. 18 and 19) covers both titles and is attached to the second mark -->
+                <articletitle>Cracker balloons for signalling temperature</articletitle><!-- Original: footnote † --><fn xml:id="ch11-fn-professional-notes">Meteorological
+                Office, London, <pubtitle>Professional Notes</pubtitle>, Nos. 18 and 19.</fn>
+                and
+                <articletitle>Sun-flash balloons for continuous signalling.</articletitle><!-- Original: footnote ‡ --><fn xml:id="ch11-fn-sun-flash"><pubtitle>Q. J. R. Met.
+                Soc.</pubtitle> 1920 July, p. 293.</fn>
+                It is hoped also to describe some
+                experiments in which the time of flight of a projectile shot upwards served as an
+                indication of the temperature aloft.
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered centred subhead "Water in Clouds", page 218 -->
+        <paragraphs xml:id="ch11-water-in-clouds">
+            <title>Water in Clouds</title>
+            <p>
+                Another gap in the existing observational data relates to the amount of water in
+                clouds. Attempts have been made to measure this photometrically. And it has been
+                shown to be possible<!-- Original: footnote § --><fn xml:id="ch11-fn-water-in-clouds">L. F.
+                Richardson, <articletitle>Water in Clouds,</articletitle> <pubtitle>Roy. Soc. Lond.
+                Proc.</pubtitle> A, Vol. 96 (1919), p. 19.</fn> when the cloud particles are all of
+                one known size. But in actual
+                cases we are often without definite information concerning the size of the particles.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 219 (PDF 237) -->
+    <!-- Original: Ch. 11/2. The speed and organization of computing (PreTeXt numbers it 11.3) -->
+    <section xml:id="ch11-sec-2">
+        <title>The speed and organization of computing</title>
+        <p>
+            It took me the best part of six weeks to draw up the computing forms and to work
+            out the new distribution in two vertical columns for the first time. My office was a
+            heap of hay in a cold rest billet. With practice the work of an average computer
+            might go perhaps ten times faster. If the time-step were 3 hours, then 32 individuals
+            could just compute two points so as to keep pace with the weather, if we allow nothing
+            for the very great gain in speed which is invariably noticed when a complicated
+            operation is divided up into simpler parts, upon which individuals specialize. If the
+            co-ordinate chequer were 200 km square in plan, there would be 3200 columns on
+            the complete map of the globe. In the tropics the weather is often foreknown, so
+            that we may say 2000 active columns. So that <m>32 \times 2000 = 64{,}000</m>
+            computers would
+            be needed to race the weather for the whole globe. That is a staggering figure.
+            Perhaps in some years' time it may be possible to report a simplification of the process.
+            But in any case, the organization indicated is a central forecast-factory for the whole
+            globe, or for portions extending to boundaries where the weather is steady, with
+            individual computers specializing on the separate equations. Let us hope for their sakes
+            that they are moved on from time to time to new operations.
+        </p>
+        <p>
+            After so much hard reasoning, may one play with a fantasy? Imagine a large hall
+            like a theatre, except that the circles and galleries go right round through the space
+            usually occupied by the stage. The walls of this chamber are painted to form a map
+            of the globe. The ceiling represents the north polar regions, England is in the gallery,
+            the tropics in the upper circle, Australia on the dress circle and the antarctic in the
+            pit. A myriad computers are at work upon the weather of the part of the map where
+            each sits, but each computer attends only to one equation or part of an equation. The
+            work of each region is coordinated by an official of higher rank. Numerous little
+            <q>night signs</q> display the instantaneous values so that neighbouring computers can
+            read them.
+            Each number is thus displayed in three adjacent zones so as to maintain
+            communication to the North and South on the map. From the floor of the pit a tall
+            pillar rises
+            to half the height of the hall. It carries a large pulpit on its top. In this sits the
+            man in charge of the whole theatre; he is surrounded by several assistants and
+            messengers. One of his duties is to maintain a uniform speed of progress in all parts of
+            the globe. In this respect he is like the conductor of an orchestra in which the
+            instruments are slide-rules and calculating machines. But instead of waving a baton he
+            turns
+            a beam of rosy light upon any region that is running ahead of the rest, and a beam of
+            blue light upon those who are behindhand.
+        </p>
+        <p>
+            Four senior clerks in the central pulpit are collecting the future weather as fast as
+            it is being computed, and despatching it by pneumatic carrier to a quiet room. There
+            it will be coded and telephoned to the radio transmitting station.
+        </p>
+        <p>
+            Messengers carry piles of used computing forms down to a storehouse in the cellar.
+        </p>
+        <p>
+            In a neighbouring building there is a research department, where they invent
+            improvements. But there is much experimenting on a small scale before any change
+            is made in the complex routine of the computing theatre. In a basement an enthusiast
+            <!-- page 220 (PDF 238) -->
+            is observing eddies in the liquid lining of a huge spinning bowl, but so far the
+            arithmetic proves the better way. In another building are all the usual financial,
+            correspondence and administrative offices. Outside are playing fields, houses, mountains
+            and lakes, for it was thought that those who compute the weather should breathe of
+            it freely.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 11/3. Analytical transformation of the equations (PreTeXt numbers it 11.4) -->
+    <section xml:id="ch11-sec-3">
+        <title>Analytical transformation of the equations</title>
+        <p>
+            It is conceivable that by a change of variables the equations could be much shortened.
+            But as we are always required in the end to arrive at quantities of direct interest to
+            the public, namely wind, rain, temperature and radiation, so it may be that analytical
+            simplicity does not simplify the arithmetic. There is a tale of a philosopher who
+            succeeded in reducing the whole of physics to a single equation <m>H = 0</m>, but the
+            explanation of the meaning of <m>H</m> occupied twelve fat volumes.
+        </p>
+        <p>
+            The sort of transformations that suggest themselves are those to <m>\log p</m>,
+            <m>\log \theta</m>, instead
+            of <m>p</m>, <m>\rho</m> or else to stream functions and velocity
+            potentials<!-- Original: footnote * --><fn xml:id="ch11-fn-love">Compare A. E. H. Love,
+            <articletitle>Notes on the dynamical theory of the tides.</articletitle>
+            <pubtitle>Proc. Lond. Math. Soc.</pubtitle> Ser. 2, Vol. 12, Part 4.</fn>.
+        </p>
+        <p>
+            No use has been made in this book of Mr W. H. Dines' correlations between
+            temperature and pressure, and it is felt that while it would be very rash to assume
+            the correlation to be exactly unity, yet its proved approach towards unity might
+            suggest an economical choice of variables.
+        </p>
+        <p>
+            Then again experience must decide whether the various transformations, from
+            equations true at any level, to equations true for strata as a whole, are worth the
+            extra trouble they involve. Would it be easier and more exact, for example, to
+            compute with 20 strata using un-transformed equations, rather than with 5 strata and
+            the equations given in the computing forms?
+        </p>
+    </section>
+
+    <!-- Original: Ch. 11/4. Horizontal diffusion by large eddies (PreTeXt numbers it 11.5) -->
+    <section xml:id="ch11-sec-4">
+        <title>Horizontal diffusion by large eddies</title>
+        <p>
+            We are led to consider this by the proposal in
+            <xref ref="ch10" text="custom">Ch. 10</xref> that small secondary cyclones
+            should be smoothed out. For any smoothing process requires compensation by the
+            introduction of eddy-diffusion of an appropriate kind.
+        </p>
+        <p>
+            There is the hypothesis<!-- Original: footnote † --><fn xml:id="ch11-fn-taylor-schmidt">Due
+            to G. I. Taylor and W. Schmidt. See p. 76<!-- XREF: ch4, Ch. 4/8/1, page 76 (PDF 94), Taylor's and Schmidt's explanation that the eddy coefficient is the same for whatever the mass carries --> above.</fn> that we may measure the diffusion of heat, water,
+            momentum, dust, etc., by first measuring the diffusion of mass of air and afterwards
+            considering how much heat, water, momentum or dust is carried by unit mass. This
+            process is easy and the numerical estimates for vertical diffusion show that it gives
+            results at least of the right order. Let us apply it to horizontal diffusion.
+        </p>
+        <p>
+            The smoke trails from cities have been observed by aviators to be hundreds of
+            miles long. If aviators would also take note of the horizontal breadth of the trail at
+            various distances from the source, and of the speed of the mean wind, it might be
+            possible to extract a measure of the horizontal diffusivity. The formula has been given
+            by the author<!-- Original: footnote ‡ --><fn xml:id="ch11-fn-phil-trans-221"><pubtitle>Phil.
+            Trans.</pubtitle> A, Vol. 221, p. 6. Compare A. Einstein on Brownian movement,
+            <pubtitle>Ann. Phys.</pubtitle> XVII. 1905.</fn> thus:
+            <!-- page 221 (PDF 239) -->
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch11-eq-eddy-diffusivity" number="yes">\text{Eddy-diffusivity} = \frac{\text{Square of standard deviation of smoke from its middle line}}{\text{Twice time taken by smoke since leaving source}},</mrow>
+            </md>
+            provided always that the time is long enough. There might be difficulties owing to
+            the precipitation of the smoke, or to its becoming too faint to be seen.
+        </p>
+        <p>
+            In these respects manned balloons are better. The Gordon Bennett races furnish
+            suitable data. The balloons simply drifted, the control of the aeronauts being limited
+            to letting out gas or ballast. Even that amount of control rather confuses the data
+            for the present purpose. But as there is no other information this is not to be despised.
+            On 1906 Sept. 30, between <m>16^{\text{h}}</m> and <m>17^{\text{h}}\,20</m> in the
+            afternoon, sixteen manned balloons
+            started from Paris. The landing places of all of them<!-- Original: footnote * --><fn xml:id="ch11-fn-aer-j-1906"><pubtitle>Aer.
+            J.</pubtitle> 1906 Oct.</fn> and the log of one<!-- Original: footnote † --><fn xml:id="ch11-fn-ibid-1907"><em>Ibid.</em>
+            1907 Jan.</fn> are printed
+            in the <pubtitle>Aeronautical Journal</pubtitle>. From these records I estimate, by
+            means of the above
+            formula, that the horizontal eddy-diffusivity<!-- Original: footnote ‡ --><fn xml:id="ch11-fn-race-1921">The
+            corresponding race of 1921 Sept. gives diffusivity
+            <m>= 3{\cdot}6 \times 10^{8}\,\text{cm}\,\text{sec}^{-1}</m>.<!-- As printed (PDF 239): "cm sec⁻¹", without the exponent 2 that a diffusivity needs (the text above has cm² sec⁻¹); probably a misprint --></fn> was of the order of
+            <m>2 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>. This
+            figure is also the ratio of viscosity to density, and it lies between the observed values
+            for shoemakers' wax and for pitch. The eddy-diffusivity when multiplied by the density
+            of the air, which we may put at <m>10^{-3}\,\text{grm}\,\text{cm}^{-3}</m>, gives the
+            eddy viscosity
+            <md>
+                <mrow>2 \times 10^{5}\,\text{cm}^{-1}\,\text{grm}\,\text{sec}^{-1}.</mrow>
+            </md>
+            The mean velocity of one balloon on this occasion was about
+            <m>400\,\text{cm}\,\text{sec}^{-1}</m>.
+        </p>
+        <p>
+            To explain the geometry let us take rectangular axes <m>Ox</m>, <m>Oy</m>, <m>Oh</m>.
+            Let <m>Ox</m> be
+            drawn horizontally in the direction of the mean wind, so that <m>x</m> increases for a
+            particle moving with this smooth motion. Let the <m>y</m> axis be drawn horizontally to
+            the left, and, in accordance with the right-hand screw rule, let the <m>h</m> axis point
+            upwards. Let <m>v_X</m>, <m>v_Y</m>, <m>v_H</m> be the corresponding components of the
+            smoothed wind
+            velocity. Then in a viscous liquid free from eddies there would
+            be<!-- Original: footnote § --><fn xml:id="ch11-fn-lamb">Lamb,
+            <pubtitle>Hydrodynamics</pubtitle>, 3rd edn. Arts. 30, 311 to 314.</fn> three shearing
+            stresses, <m>\overset{\frown}{yh}</m>, <m>\overset{\frown}{hx}</m>,
+            <m>\overset{\frown}{xy}</m>, connected with three rates of shear by the following
+            equations in
+            which <m>C_X</m>, <m>C_Y</m>, <m>C_H</m> would be equal to one another and would be
+            called the viscosity:
+            <!-- Original: (2); one number for the three lines, which a right brace groups -->
+            <md>
+                <mrow xml:id="ch11-eq-shearing-stresses" number="yes">\left.\begin{aligned}
+                    \overset{\frown}{yh} \amp = C_X \left\{\left[\frac{\partial v_H}{\partial y}\right] + \frac{\partial v_Y}{\partial h}\right\}\\
+                    \overset{\frown}{hx} \amp = C_Y \left\{\frac{\partial v_X}{\partial h} + \left[\frac{\partial v_H}{\partial h}\right]\right\}\\
+                    \overset{\frown}{xy} \amp = C_H \left\{\frac{\partial v_Y}{\partial x} + \frac{\partial v_X}{\partial y}\right\}
+                \end{aligned}\right\}.</mrow>
+            </md>
+            <!-- As printed (PDF 239): the bracketed term of the second line has \partial h in its denominator -->
+        </p>
+        <p>
+            In the smoothed motion of the atmosphere the two terms in square brackets are
+            usually negligible. The eddy-viscosity which has usually been measured is either
+            <m>C_X</m> or <m>C_Y</m> or some combination of <m>C_X</m> and <m>C_Y</m> for it has
+            been customary to assume that
+            these viscosities are equal. However in one case the author has found some evidence
+            that <m>C_Y</m> was seven times greater than <m>C_X</m>. (See
+            p. 73<!-- XREF: ch4, Ch. 4/8/1, page 73 (PDF 91), table of observed eddy-viscosity, L. F. Richardson (32), parallel to and across the wind --> above.)
+            It has now been shown
+            that <m>C_H</m> must be taken to be 1000 or more times greater than either <m>C_X</m>
+            or <m>C_Y</m> if we
+            <!-- page 222 (PDF 240) -->
+            are going to smooth out not only gusts but also <q>secondary cyclones</q> as has been
+            proposed in <xref ref="ch10" text="custom">Ch. 10</xref>. All eddy-viscosities imply
+            some conventional coordinate element.
+            The element chosen in this book is shaped like a railway ticket as its edge extends
+            about 200 km on the map, while it is only a few kilometres thick. Apparently the
+            flat shape of the element is the cause of the great excess of <m>C_H</m> over
+            <m>C_X</m> or <m>C_Y</m>.
+        </p>
+        <p>
+            Equations <xref ref="ch11-eq-shearing-stresses"/> are valid if the fluid is isotropic.
+            But, now that we have proved
+            that <m>C_X</m>, <m>C_Y</m>, <m>C_H</m> to be unequal, the form of the relationship
+            between the six eddy-stresses and the six rates of mean strain becomes again an open
+            question. In Ch. 4/9/5<!-- XREF: ch4, Ch. 4/9/5 -->
+            it has even been suggested that there may be nine independent components of stress.
+            But apart from that possibility, the general theory is to be found ready-made in
+            connection with the elasticity of crystals. May we perhaps liken our coordinate
+            element to a crystal having three unequal axes at right angles to each other? If so
+            equations <xref ref="ch11-eq-shearing-stresses"/> would still be
+            correct<!-- Original: footnote * --><fn xml:id="ch11-fn-winkelmann">Winkelmann,
+            <pubtitle>Handb. der Physik</pubtitle>.</fn> and the complications would be confined
+            to the direct stresses.
+        </p>
+        <p>
+            In order to form some idea of the order of magnitude of the eddy-shearing stress
+            <m>\overset{\frown}{xy}</m> which would be produced by this enormous viscosity
+            <m>C_H</m>, an attempt has been
+            made to estimate the rate of shear
+            <m>\partial v_Y/\partial x + \partial v_X/\partial y</m>. For this purpose daily weather
+            maps have been taken, local irregularities have been smoothed out of the isobars, and
+            then the wind has been assumed to be geostrophic. In the well-marked cyclone of
+            1919 March 27 at <m>7^{\text{h}}</m> the rate of shear on the slope of the depression
+            across the
+            British Isles appears to have been of the order of
+            <m>4 \times 10^{-5}\,\text{sec}^{-1}</m>.
+        </p>
+        <p>
+            Taking the viscosity <m>C_H</m> as
+            <m>2 \times 10^{5}\,\text{cm}^{-1}\,\text{grm}\,\text{sec}^{-1}</m> we find by
+            multiplication an eddy
+            shearing stress <m>\overset{\frown}{xy}</m> of <m>8\,\text{dyne}\,\text{cm}^{-2}</m>.
+            This is only some 1 to 10 times greater than the
+            shearing stress on the ground, so that the large viscosity is associated with the small
+            rate-of-mean-shear, and <em>vice versa</em>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 11/5. A survey of reflectivity (PreTeXt numbers it 11.6) -->
+    <section xml:id="ch11-sec-5">
+        <title>A survey of reflectivity</title>
+        <p>
+            We have been led to attribute considerable importance to the fraction of solar
+            radiation which is absorbed at the surface. The mean value of the reflectivity over a
+            large area could perhaps best be observed from aeroplanes. A very light and simple
+            photometer<!-- Original: footnote † --><fn xml:id="ch11-fn-photometer">See, for example,
+            <pubtitle>Roy. Soc. Lond. Proc.</pubtitle> A, Vol. 96 (1919), p. 25.</fn> would serve
+            to compare the brightness of a uniform stratus cloud above
+            the aeroplane with that of the ground beneath.
+        </p>
+    </section>
 </chapter>
