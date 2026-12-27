@@ -1,0 +1,17 @@
+entry: ch10
+decisions:
+  - pdf_page: 232
+    where: "evidence list, item (iii)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "Daily Weather Report is the title of a publication cited in prose (printed in roman, as are the footnote titles); now marked pubtitle, as the skill's cited-title rule requires and as the footnotes of this entry already do"
+  - pdf_page: 233
+    where: "C. Potential Function, after “marching” problem"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page does print a second * there, for the same footnote (See p. 3 above). The standing rules settle a doubled footnote mark: there is one fn at the first mark and an XML comment records the second, which the file already has"
+summary: "Codex's two findings are settled. The cited publication title in item (iii) is now marked pubtitle. The repeated footnote mark on PDF 233 is already handled as the standing rules require. Claude found nothing, and I saw no other errors."
