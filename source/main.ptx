@@ -20,12 +20,9 @@
             \newcommand{\absorptivity}{\text{ᴧ}}
             \newcommand{\scatterivity}{\text{ꞙ}}
             \newcommand{\interfaceemissivity}{\text{ȣ}}
-            \newcommand{\absorptivity}{{\scriptstyle\Lambda}}
             \newcommand{\stefan}{\text{Ↄ}}
-            \newcommand{\scatterivity}{{\not f}}
             \newcommand{\partitioncoef}{\text{≋}}
             \newcommand{\vapourdensity}{\mathcal{F}}
-            \newcommand{\leafevaporation}{\text{♡}}
         </macros>
     </docinfo>
 
