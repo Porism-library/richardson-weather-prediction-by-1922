@@ -1060,9 +1060,9 @@
                 thick stratum, we represent the distribution of entropy per mass by
                 <!-- Original: (1) of Ch. 8/2/14 -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p_8)},</mrow>
+                    <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p\;)},</mrow>
                 </md>
-                <!-- UNREADABLE: PDF page 189, eq. (1) of Ch. 8/2/14: the denominator prints "p" followed by an empty space where the subscript should stand; the subscript 8 is supplied from (2) and from the text ("as (p_G - p_8) does not vary much") -->
+                <!-- As printed: PDF page 189, eq. (1) of Ch. 8/2/14: the denominator prints "p" followed by an empty space and no subscript (a dropped sort); (2) and the text show that p_8 is meant -->
                 where <m>\sigma_G</m> is the potential temperature of air having the surface pressure
                 <m>p_G</m> and having the temperature of the sea water.
             </p>
