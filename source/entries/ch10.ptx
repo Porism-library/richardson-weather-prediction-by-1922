@@ -2,7 +2,172 @@
 <!-- Original: X. Smoothing the initial data -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Smoothing the initial data</title>
+    <!-- page 214 (PDF 232) -->
     <p>
-        Not yet transcribed (printed pages 214-216).
+        We are not concerned to know all about the weather, nor even to trace the entangled
+        detail of the path of every air-particle. A judicious selection is necessary for our
+        peace of mind. For some such reason it is customary, at stations which report wind
+        by telegraph, to replace the instantaneous velocity by a mean value over about ten
+        minutes. An extension of this process must be contemplated, for there is a good deal
+        of evidence to show that the wind is full of small <q>secondary cyclones</q> or other whirls
+        having the most various diameters. The arithmetical process can only take account
+        individually of such whirls as have diameters greater than the distance between the
+        centres of the red chequers in our co-ordinate chessboard, and this length has been
+        taken provisionally as 400 km.
     </p>
+    <p>
+        If we smooth out these whirls we shall have to make amends by introducing
+        suitable eddy-diffusivities. So far meteorologists do not appear to have attended to
+        eddy-diffusivities of this kind. We shall refer to them again in
+        Ch. 11/4<!-- XREF: ch11, 11/4 -->.
+    </p>
+    <p>
+        The evidence for the existence of such eddies includes the following:
+        <ol marker="(i)">
+            <li>
+                The impossible rate of accumulation of air deduced in
+                Ch. 9/3<!-- XREF: ch9, 9/3 --> from observations at three stations.
+            </li>
+            <li>
+                The irregular wind-arrows shown on the unusually detailed wind-maps
+                prepared by the Norwegian weather service. In Norway many of the irregularities
+                are obviously due to mountains. They none the less come under consideration here.
+            </li>
+            <li>
+                The irregularities noticeable on the British Daily Weather Report between
+                the pilot balloon observations at neighbouring
+                stations<fn xml:id="ch10-fn-1">See also especially <articletitle>The variation of wind
+                with place,</articletitle> by Capt. J. Durward, M.A., <pubtitle>London Met. Office
+                Professional Notes</pubtitle>, No. 24.</fn>.
+            </li>
+            <li>
+                The errors of forecasts which have been attributed by G. M. B.
+                Dobson<fn xml:id="ch10-fn-2"><articletitle>Causes of Errors in Forecasting Pressure
+                Gradients and Wind,</articletitle> <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1921
+                Oct.</fn>
+                mainly to small irregular variations in the pressure distribution.
+            </li>
+        </ol>
+    </p>
+    <p>
+        Let us now consider various ways in which the smoothing could be effected.
+    </p>
+    <!-- Original: A. Space Means -->
+    <paragraphs xml:id="ch10-A">
+        <title>A. Space Means</title>
+        <p>
+            If instead of one station observing wind at the centre of each
+            red chequer on our chessboard we had a number of stations distributed, preferably
+            regularly, over the area of the chequer, then some sort of mean of their observations
+            would be the proper quantity to choose as an initial datum for the computing. This
+            plan would be technically preferable to the processes described below, but as
+            observations are scarce and stations costly we should explore other ways.
+        </p>
+    </paragraphs>
+    <!-- Original: B. Time Means -->
+    <paragraphs xml:id="ch10-B">
+        <title>B. Time Means</title>
+        <p>
+            Suppose that there is only one station on each red square of the
+            chessboard, but that the observations of wind at it are made every hour during say
+            <m>n</m> successive hours, and that their mean is taken and used as the initial datum of the
+            computing. If the large eddies are distributed at random, the result will be much the
+            <!-- page 215 (PDF 233) -->
+            same as if we took a space-mean along the line travelled by a point moving with the
+            mean wind during <m>n</m> hours. We want this line to be equal in length to the distance
+            between the centres of our red co-ordinate chequers. So for an ordinary wind velocity
+            of 10 m/s and a chequer 200 km in the side the observations would need to be
+            continued for <m>\frac{400\times 10^3}{10\times 3600}=11</m> hours.
+        </p>
+        <p>
+            The advantage of this scheme over <xref ref="ch10-A" text="custom">A</xref> is that
+            it would require fewer observers. It appears also to be more practical than
+            <xref ref="ch10-C" text="custom">C</xref>, <xref ref="ch10-D" text="custom">D</xref>,
+            <xref ref="ch10-E" text="custom">E</xref> which follow.
+        </p>
+    </paragraphs>
+    <!-- Original: C. Potential Function -->
+    <paragraphs xml:id="ch10-C">
+        <title>C. Potential Function</title>
+        <p>
+            The irregularity in the observations which has forced
+            itself on our attention is the large value of <m>\operatorname{div}_{EN}\mathbf{m}</m>.
+            It may be possible by slight adjustment of <m>\mathbf{m}</m> to remove large values
+            of <m>\operatorname{div}_{EN}\mathbf{m}</m> especially if the latter are scattered
+            at random and if they vary, as is to be anticipated, symmetrically around a mean near
+            to zero. Thus we might introduce a potential function <m>f_1</m>, and replace the
+            observed <m>m_E</m>, <m>m_N</m> by
+            <md>
+                <mrow>m_E+\frac{\partial f_1}{\partial e},\quad m_N+\frac{\partial f_1}{\partial n}.</mrow>
+            </md>
+            Then <m>\operatorname{div}_{EN}</m> of these new momenta per volume would be
+            <md>
+                <mrow>\operatorname{div}_{EN}\mathbf{m}+\nabla^2_{EN}f_1,</mrow>
+            </md>
+            where <m>\nabla^2_{EN}</m> is what <m>\nabla^2</m> becomes when
+            <m>\partial f_1/\partial h</m> is ignored. If then this expression be put
+            equal to zero or to some function of the observed <q>barometric tendency</q> we should
+            have a problem to be solved to determine <m>f_1</m> from
+            <m>\nabla^2_{EN}f_1=</m> a given function of position.
+        </p>
+        <p>
+            Either there is a boundary of the sort contemplated in
+            <xref ref="ch7" text="custom">Ch. 7</xref> in which case we have
+            a <q>jury</q> problem<fn xml:id="ch10-fn-3">See
+            <xref ref="ch1-jury" text="custom">p. 3</xref> above.</fn>. Or else the region
+            covers the whole globe, as if the boundary had contracted to a point. There must be
+            no discontinuity of <m>f_1</m> at this point and for that reason we have to do, not
+            with a <q>marching</q> problem<!-- The footnote mark * is printed here too, for the
+            same footnote (See p. 3 above), which is attached to the first mark, after "jury"
+            problem. -->, but with one more akin to the <q>jury</q> variety.
+        </p>
+        <p>
+            The solution of such problems by analysis is the subject of an extensive
+            literature<fn xml:id="ch10-fn-4">For example Byerly, <pubtitle>Fourier Series and
+            Spherical Harmonics</pubtitle>. Wiley &amp; Co., New York.</fn>
+            and their solution by arithmetic has been illustrated by examples
+            elsewhere<fn xml:id="ch10-fn-5">L. F. Richardson, <pubtitle>Phil. Trans.</pubtitle> A,
+            Vol. 210, p. 307 (1910).</fn>. In any case it is rather troublesome.
+        </p>
+    </paragraphs>
+    <!-- Original: D. Stream Function -->
+    <paragraphs xml:id="ch10-D">
+        <title>D. Stream Function</title>
+        <p>
+            The method <xref ref="ch10-C" text="custom">C</xref> would leave the distribution
+            of <m>\operatorname{curl}\mathbf{m}</m> unaltered by the smoothing. But
+            <m>\operatorname{curl}\mathbf{m}</m> is almost certainly irregular and in need of
+            preliminary smoothing if we are to avoid awkward consequences in the application of
+            the dynamical equations. We might imagine a stream function <m>f_2</m> introduced and
+            <m>m_E</m>, <m>m_N</m> replaced by
+            <md>
+                <mrow>m_E+\frac{\partial f_2}{\partial n},\quad m_N-\frac{\partial f_2}{\partial e}.</mrow>
+            </md>
+            Proceeding as with <m>f_1</m> we could by the solution of a jury problem find a
+            distribution <m>f_2</m> which would remove or diminish the irregular curl, without
+            affecting the divergence.
+        </p>
+    </paragraphs>
+    <!-- page 216 (PDF 234) -->
+    <!-- Original: E. Smoothing during the forecast -->
+    <paragraphs xml:id="ch10-E">
+        <title>E. Smoothing during the forecast</title>
+        <p>
+            While beginning the forecast with the unsmoothed velocities we might temporarily
+            introduce into the dynamical equations terms
+            representing a considerable fictitious viscosity. These would have the effect of
+            smoothing out irregular motions whether waves of compression or whirls. As is well
+            known, the shorter the wave length or the smaller the diameter of the whirl, the more
+            rapidly would the corresponding motion be damped out.
+        </p>
+        <p>
+            Arithmetical processes, somewhat analogous to that here suggested, have been
+            used<fn xml:id="ch10-fn-6">L. F. Richardson, <pubtitle>Phil. Trans.</pubtitle> A,
+            Vol. 210, p. 307 (1910).</fn>
+            to smooth an arbitrary function of position and to make it approach gradually
+            to <m>f_n</m> where <m>\nabla^2 f_n=0</m>. In the atmospheric case we should aim to
+            remove the fictitious viscosity after it had smoothed the irregularities and if
+            possible before its effect on the larger motions had become noticeable.
+        </p>
+    </paragraphs>
 </chapter>
