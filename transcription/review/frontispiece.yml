@@ -1,0 +1,17 @@
+entry: frontispiece
+decisions:
+  - pdf_page: 8
+    where: "image description, second paragraph, longitude labels"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The scan shows each longitude label centred in its column between tick marks at the column boundaries, so the labels give the column centres, as the caption says the coordinates do. The description now says the labels mark column centres 2° 48′ 45″ apart. This is the alt-text only; the printed text is unchanged."
+  - pdf_page: 8
+    where: "image description, third paragraph, station 'Ard an Runair'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "On the page image there is a small mark printed after 'Ard', on the same line, before the coast outline. Its shape fits a small 'an', and the place is Ard an Runair (North Uist). Claude's reviewer checked it as agreeing. Bash was unavailable this session, so I could not zoom in: I judged it from the full page at 150 dpi. It is minor because it sits in the alt-text only."
+summary: "The caption matches the scan. In the image description, the longitude labels now say they mark column centres (codex was right). The 'Ard an Runair' finding is rejected because the page shows a small mark after 'Ard' that fits 'an'. I judged that from the full page only, since I could not zoom this session."
