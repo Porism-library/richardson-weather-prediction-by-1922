@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Lewis F. Richardson, Weather prediction by numerical process, Cambridge, Cambridge University Press, 1922. -->
+<!-- Catalog record: books/richardson-weather-prediction-by-1922.yml.  Scan: internet-archive weatherpredictio00richrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-richardson-weather-prediction-by-1922">
+        <title>Weather prediction by numerical process</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Frontispiece: arrangement of meteorological stations, printed pages iv -->
+            <xi:include href="entries/frontispiece.ptx"/>
+            <!-- Original: Preface, printed pages vii-ix -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Guiding signs, printed pages x -->
+            <xi:include href="entries/guiding-signs.ptx"/>
+            <!-- Original: Errata, printed pages xii -->
+            <xi:include href="entries/errata.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Summary, printed pages 1-3 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Introductory example, printed pages 4-15 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. The choice of coordinate differences, printed pages 16-20 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. The fundamental equations, printed pages 21-114 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Finding the vertical velocity, printed pages 115-124 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Special treatment for the stratosphere, printed pages 125-148 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. The arrangement of points and instants, printed pages 149-155 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Review of operations in sequence, printed pages 156-180 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. An example worked on computing forms, printed pages 181-213 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Smoothing the initial data, printed pages 214-216 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Some remaining problems, printed pages 217-222 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. Units and notation, printed pages 223-229 -->
+        <xi:include href="entries/ch12.ptx"/>
+
+        <backmatter>
+            <!-- Original: Index of persons, printed pages 230-231 -->
+            <xi:include href="entries/index-persons.ptx"/>
+            <!-- Original: Index of subsidiary subjects, printed pages 231-236 -->
+            <xi:include href="entries/index-subjects.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
