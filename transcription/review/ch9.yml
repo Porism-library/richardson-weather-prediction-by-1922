@@ -1,0 +1,37 @@
+entry: ch9
+decisions:
+  - pdf_page: 203
+    where: "Table of initial distribution, note in the bottom right square, last line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "zoomed, the units do print as 'grm em⁻¹ see⁻¹' (damaged c's, as in 'eolumn' above); kept the reading 'cm', 'sec' and added a comment saying what the page shows"
+  - pdf_page: 216
+    where: "Computing Form P XI, heading of the μ column 'δ_H (previous) ÷ δ_H p'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints 'previons'; now kept as printed with a comment saying so"
+  - pdf_page: 218
+    where: "Computing Form P XIII, fifth height label in the first column"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "zoomed beside the h_6 above it, the subscript has two closed loops, an 8, unlike the hooked open 6; h_8 also fits the sequence and every other form"
+  - pdf_page: 223
+    where: "Computing Form P XVIII, heading 'δ(flux)/δz = ∂w/∂t by evaporation'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "the page prints '= ∂w/∂t' with no minus sign, the same as the percolation column; the extra minus sign is removed"
+  - pdf_page: 230
+    where: "Ch. 9/3, paragraph after the Bayreuth table, 'Hohenpeissberg‡'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "a second mark for the same footnote is settled by the standing rules: the note is printed once, and the existing comment records the mark"
+summary: "Five findings. Three fixed: a minus sign the page does not print was removed from the evaporation heading on Form P XVIII, the misprint 'previons' on Form P XI is now kept as printed with a comment, and a comment now records the damaged 'cm'/'sec' on p. 185. Two rejected: the P XIII label is h_8 on the scan, and the doubled footnote mark is settled by the standing rules."
