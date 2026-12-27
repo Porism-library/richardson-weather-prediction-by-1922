@@ -2,7 +2,715 @@
 <!-- Original: V. Finding the vertical velocity -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Finding the vertical velocity</title>
-    <p>
-        Not yet transcribed (printed pages 115-124).
-    </p>
+    <!-- page 115 (PDF 133) -->
+
+    <!-- Original: Ch. 5/0. Preliminary (PreTeXt numbers it 5.1) -->
+    <section xml:id="ch5-sec-0">
+        <title>Preliminary</title>
+        <p>
+            Some observations of vertical velocity have been obtained by J. S.
+            Dines<fn xml:id="ch5-fn-1">Advisory Committee on Aeronautics, <pubtitle>Fourth
+            Report on Wind Structure</pubtitle>.</fn>. He took
+            the difference between the rate of ascent of a balloon, as observed in free air by two
+            theodolites, and its rate of ascent in a closed shed.
+        </p>
+        <p>
+            However, this method is not yet usual and in particular there are no observations
+            of vertical velocity for 1910 May 20 d over the region studied in the example of
+            <xref ref="ch9" text="custom">Ch. 9</xref>. Even if we knew the complete initial
+            distribution of vertical velocity,
+            together with the distributions of <m>m_E</m>, <m>m_N</m>, <m>p</m>, <m>\rho</m>,
+            <m>\sigma</m>, <m>\mu</m> etc. we could hardly compute
+            the new distribution of vertical velocity after an interval <m>\delta t</m> from the
+            expression <m>v_H+\frac{\partial v_H}{\partial t}\,\delta t</m>, because the vertical
+            acceleration <m>\frac{\partial v_H}{\partial t}</m> would have to be found from a tiny
+            difference between two large terms in the vertical dynamical equation. If progress is
+            to be possible it can only be by eliminating the vertical velocity.
+        </p>
+        <p>
+            There are various theories which arrive at the vertical velocity by treating the air
+            as if it were not shearing, or which either neglect, or else fail to eliminate, some of the
+            time changes at fixed points. For such reasons the otherwise interesting discussions
+            by W. H. Dines<fn xml:id="ch5-fn-2"><articletitle>Statical Changes of Pressure and
+            Temperature<ellipsis/>,</articletitle> <pubtitle>Q. J. R. Met. Soc.</pubtitle> Jan.
+            1912.</fn> and by M. Berek<fn xml:id="ch5-fn-3"><articletitle>Die Bestimmung der
+            Vertikal-komponente<ellipsis/>,</articletitle> <pubtitle>Leipzig Geophys.
+            Inst.</pubtitle> Spezial II. 6 (1919).<!-- "II" printed in small capitals --></fn>
+            will not serve for the purposes of numerical
+            prediction. In the theory here presented <m>\partial p/\partial t</m>,
+            <m>\partial\rho/\partial t</m>, <m>\partial\theta/\partial t</m> are all eliminated, the
+            horizontal velocities are quite general, and the air may be either clear or cloudy. The
+            equation for the vertical velocity at which we thus arrive (No.
+            <xref ref="ch5-eq-12" text="custom">12</xref> below) is complicated
+            and I have not succeeded in simplifying it much. But its deduction has been carefully
+            checked and it yields intelligible results when applied to the problem of
+            <xref ref="ch9" text="custom">Ch. 9</xref>.
+        </p>
+        <p>
+            Consider a vertical prism of air. From the known horizontal winds we can find
+            the amount of air entering or leaving the prism at any level. The excess of that
+            entering over that leaving<mdash/>the net amount entering at any level<mdash/>spreads upwards
+            or downwards so as to satisfy the hydrostatic equation. Note that the pressures due
+            to the vertical acceleration <m>\frac{\partial v_H}{\partial t}</m> are here neglected.
+            Now the density <m>\rho</m> may be expressed as a function of the pressure, of the
+            entropy-per-unit-mass, <m>\sigma</m>, and of the
+            water-per-unit-mass-of-atmosphere, <m>\mu</m>. Also a fixed mass of air, in moving, carries its
+            entropy and moisture with it (except in so far as radiation, stirring and precipitation
+            come in), so that the changes in these quantities at any level, depend partly on the
+            <!-- page 116 (PDF 134) -->
+            known horizontal velocities, partly on the unknown vertical velocity. From these
+            relations the vertical velocity can be determined.
+        </p>
+        <p>
+            As the vertical velocity occurs also in other equations, for instance the horizontal
+            dynamical equations, and as we have to remove it from all of them, we may
+            conveniently take the elimination in two stages, first finding the vertical velocity and
+            then substituting it throughout. The two stages have the further advantage that
+            they permit a comparison of the computed vertical velocity with any observed values
+            which there may be.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 5/1. Deduction of a general equation (PreTeXt numbers it 5.2) -->
+    <section xml:id="ch5-sec-1">
+        <title>Deduction of a general equation</title>
+        <p>
+            Analytically we suppose that <m>m_E</m>, <m>m_N</m>, <m>\rho</m>, <m>p</m>,
+            <m>\mu</m>, <m>\sigma</m> are known functions of position
+            at an arbitrary fixed instant, to which all the equations of this
+            <xref ref="ch5" text="custom">Ch. 5</xref> relate; but that
+            the changes of these quantities in time are unknown. Required to find <m>v_H</m> or
+            <m>m_H</m> as a function of position. For the present all variables are regarded as
+            varying continuously;
+            the treatment of conventional strata will be considered later. In writing down the
+            following equations, the terms involving the unknowns <m>m_H</m> and
+            <m>\frac{\partial}{\partial t}</m> have been kept in
+            the first members, consequently the second members are known quantities. The
+            increments <m>D\sigma</m> and <m>D\mu</m> represent the changes in <m>\sigma</m> and
+            <m>\mu</m> which a definite portion of air
+            experiences as it moves. Apart from precipitation, stirring and radiation, these changes
+            would both be zero. We suppose, in <xref ref="ch5" text="custom">Ch. 5</xref>, that
+            <m>D\sigma</m> and <m>D\mu</m> have already been determined by the methods of
+            Ch. 4/6<!-- XREF: ch4, Ch. 4/6 -->, Ch. 4/9/6<!-- XREF: ch4, Ch. 4/9/6 -->,
+            Ch. 4/7<!-- XREF: ch4, Ch. 4/7 -->, Ch. 4/8<!-- XREF: ch4, Ch. 4/8 -->. Accordingly
+            <m>D\sigma</m> and <m>D\mu</m>
+            appear as known quantities and are placed in the second members of the equations.
+        </p>
+        <p>
+            We begin with the equation (Ch. 4/5/2 # 1<!-- XREF: ch4, Ch. 4/5/2 # 1 -->) for the
+            conveyance of heat
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch5-eq-1" number="yes">\frac{\partial\sigma}{\partial t}+v_H\frac{\partial\sigma}{\partial h}=-v_E\frac{\partial\sigma}{\partial e}-v_N\frac{\partial\sigma}{\partial n}+\frac{D\sigma}{Dt},</mrow>
+            </md>
+            the equation (Ch. 4/3 # 5<!-- XREF: ch4, Ch. 4/3 # 5 -->) for the conveyance of water
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch5-eq-2" number="yes">\frac{\partial\mu}{\partial t}+v_H\frac{\partial\mu}{\partial h}=-v_E\frac{\partial\mu}{\partial e}-v_N\frac{\partial\mu}{\partial n}+\frac{D\mu}{Dt},</mrow>
+            </md>
+            and the equation (Ch. 4/2 # 2<!-- XREF: ch4, Ch. 4/2 # 2 -->) for the continuity of mass
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch5-eq-3" number="yes">\frac{\partial\rho}{\partial t}+\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}=-\operatorname{div}_{EN}m,</mrow>
+            </md>
+            where <m>\operatorname{div}_{EN}m</m> is a contraction for an oft-recurring expression,
+            given by
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch5-eq-4" number="yes">\operatorname{div}_{EN}m=\frac{\partial m_E}{\partial e}+\frac{\partial m_N}{\partial n}-m_N\frac{\tan\phi}{a}.</mrow>
+            </md>
+            To obtain an equation soluble for <m>v_H</m> we must first eliminate
+            <m>\frac{\partial\sigma}{\partial t}</m>, <m>\frac{\partial\mu}{\partial t}</m>,
+            <m>\frac{\partial\rho}{\partial t}</m>. Two of
+            these can be removed in the following way. The entropy-per-mass <m>\sigma</m> can be
+            expressed as a function of <m>\mu</m>, <m>\rho</m>, and of one other variable, which it
+            will be convenient later to have taken as <m>p</m>. Let <m>\alpha_\mu</m>,
+            <m>\alpha_\rho</m>, <m>\alpha_p</m> be defined to be such that
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch5-eq-5" number="yes">d\sigma=\alpha_\mu\cdot d\mu+\alpha_\rho\cdot d\rho+\alpha_p\cdot dp.</mrow>
+            </md>
+        </p>
+        <!-- page 117 (PDF 135) -->
+        <p>
+            For clear air the values of <m>\alpha_\mu</m>, <m>\alpha_\rho</m>, <m>\alpha_p</m> have
+            been given in Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->. In general they
+            are functions of <m>\mu</m>, <m>\rho</m>, <m>p</m> and therefore may vary with position
+            and time. Now multiply <xref ref="ch5-eq-2"/> by <m>\alpha_\mu</m>, and
+            <xref ref="ch5-eq-3"/> by <m>\alpha_\rho</m>, and subtract both products from
+            <xref ref="ch5-eq-1"/>. The result is
+            <!-- Original: (6) -->
+            <md>
+                <mrow>\amp \alpha_p\frac{\partial p}{\partial t}+v_H\left(\alpha_p\frac{\partial p}{\partial h}+\alpha_\rho\frac{\partial\rho}{\partial h}\right)-\alpha_\rho\left(\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}\right)</mrow>
+                <mrow xml:id="ch5-eq-6" number="yes">\amp \quad =-v_E\left(\frac{\partial\sigma}{\partial e}-\alpha_\mu\frac{\partial\mu}{\partial e}\right)-v_N\left(\frac{\partial\sigma}{\partial n}-\alpha_\mu\frac{\partial\mu}{\partial n}\right)+\alpha_\rho\cdot\operatorname{div}_{EN}m+\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            Next <m>\partial p/\partial t</m> in <xref ref="ch5-eq-6"/> must be replaced by known
+            quantities. This can be done by
+            bringing in the hydrostatic equation
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch5-eq-7" number="yes">p=\int_h^{h_0}g\rho\,dh,</mrow>
+            </md>
+            where <m>h_0</m> is a height so great that the pressure at it may be neglected. Take the
+            time-rate of <xref ref="ch5-eq-7"/>. The lower limit of integration is independent of
+            time because we require
+            <m>\partial p/\partial t</m> at a height which is fixed. Thus
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ch5-eq-8" number="yes">\frac{\partial p}{\partial t}=\int_h^{h_0}g\frac{\partial\rho}{\partial t}\,dh.</mrow>
+            </md>
+            Substitute in <xref ref="ch5-eq-8"/> the value of <m>\partial\rho/\partial t</m> from
+            <xref ref="ch5-eq-3"/> then
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="ch5-eq-9" number="yes">\frac{\partial p}{\partial t}=-\int_h^{h_0}g\left\{\operatorname{div}_{EN}m+\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}\right\}dh.</mrow>
+            </md>
+        </p>
+        <p>
+            Note that equations <xref ref="ch5-eq-8"/> and <xref ref="ch5-eq-9"/> are exceptions
+            to the rule that the second members
+            are completely known. Next substitute in <xref ref="ch5-eq-6"/> the value of
+            <m>\partial p/\partial t</m> given by <xref ref="ch5-eq-9"/>, and in
+            so doing separate the integral into unknown and known parts, and arrange them
+            respectively in the first and second members. Thus we arrive at
+            <!-- Original: (10) -->
+            <md>
+                <mrow>\amp -\alpha_p\int_h^{h_0}g\left\{\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}\right\}dh+v_H\left(\alpha_p\frac{\partial p}{\partial h}+\alpha_\rho\frac{\partial\rho}{\partial h}\right)-\alpha_\rho\left(\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}\right)</mrow>
+                <mrow>\amp \quad =+\alpha_p\int_h^{h_0}g\cdot\operatorname{div}_{EN}m\cdot dh+\alpha_\rho\cdot\operatorname{div}_{EN}m</mrow>
+                <mrow>\amp \qquad -v_E\left(\frac{\partial\sigma}{\partial e}-\alpha_\mu\frac{\partial\mu}{\partial e}\right)-v_N\left(\frac{\partial\sigma}{\partial n}-\alpha_\mu\frac{\partial\mu}{\partial n}\right)</mrow>
+                <mrow xml:id="ch5-eq-10" number="yes">\amp \qquad +\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            The equation <xref ref="ch5-eq-10"/> involves only the vertical velocity and quantities
+            expressing the
+            instantaneous distribution of other meteorological elements, a distribution which is
+            supposed to be known.
+        </p>
+        <p>
+            But <xref ref="ch5-eq-10"/> can be simplified. For in the first member
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="ch5-eq-11" number="yes">v_H\alpha_\rho\frac{\partial\rho}{\partial h}-\alpha_\rho\frac{\partial m_H}{\partial h}=-\rho\alpha_\rho\frac{\partial v_H}{\partial h}.</mrow>
+            </md>
+            And again for <m>\partial p/\partial h</m> we can put <m>-g\rho</m>.
+        </p>
+        <!-- page 118 (PDF 136) -->
+        <p>
+            Then <xref ref="ch5-eq-10"/> reduces to
+            <!-- Original: (12). The first line ends with "=" and the second begins with "=", as printed. -->
+            <md>
+                <mrow>\amp -\alpha_p\int_h^{h_0}g\left\{\frac{\partial m_H}{\partial h}+\frac{2m_H}{a}\right\}dh-\alpha_p\cdot g\cdot m_H-\alpha_\rho\rho\left(\frac{\partial v_H}{\partial h}+\frac{2v_H}{a}\right)=</mrow>
+                <mrow>\amp \quad =\alpha_p\int_h^{h_0}g\cdot\operatorname{div}_{EN}m\cdot dh+\alpha_\rho\cdot\operatorname{div}_{EN}m</mrow>
+                <mrow>\amp \qquad -v_E\left(\frac{\partial\sigma}{\partial e}-\alpha_\mu\frac{\partial\mu}{\partial e}\right)-v_N\left(\frac{\partial\sigma}{\partial n}-\alpha_\mu\frac{\partial\mu}{\partial n}\right)</mrow>
+                <mrow xml:id="ch5-eq-12" number="yes">\amp \qquad +\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            So far the equation is very free from assumptions, almost the only one being that the
+            pressures due to vertical acceleration are negligible in comparison with the pressure
+            due to gravity. In particular in deducing <xref ref="ch5-eq-12"/> we have not assumed
+            <m>g</m> to be independent of height.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 5/2. Simplification by approximation (PreTeXt numbers it 5.3) -->
+    <section xml:id="ch5-sec-2">
+        <title>Simplification by approximation</title>
+        <p>
+            As <xref ref="ch5-eq-12"/> is inconveniently complicated, let us simplify it by making
+            the following two
+            approximations which will probably not affect the accuracy by one per cent.
+            <!-- Original: (13). Words set on their own line with the equation number. -->
+            <md>
+                <mrow xml:id="ch5-eq-13" number="yes">g \text{ is independent of height,}</mrow>
+            </md>
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="ch5-eq-14" number="yes">\text{the terms in the reciprocal of the radius of the earth are negligible.}</mrow>
+            </md>
+            There is then a cancelling, in the first member of <xref ref="ch5-eq-12"/>, of
+            <md>
+                <mrow>-\alpha_p\int_h^{h_0}g\frac{\partial m_H}{\partial h}\,dh\quad\text{with}\quad-\alpha_p\cdot g\cdot m_H,</mrow>
+            </md>
+            so that the first member of <xref ref="ch5-eq-12"/> reduces to
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="ch5-eq-15" number="yes">-\alpha_\rho\cdot\rho\cdot\partial v_H/\partial h.</mrow>
+            </md>
+        </p>
+        <p>
+            Let us next divide through by <m>-\alpha_\rho\cdot\rho</m> so as to leave
+            <m>\partial v_H/\partial h</m> by itself. In so doing
+            let us express <m>\alpha_p</m> and <m>\alpha_\rho</m> in terms of the more familiar
+            quantities <m>\gamma_v</m> and <m>\gamma_p</m>, the thermal
+            capacities, in erg units, of unit mass at constant volume and pressure. By
+            Ch. 4/5/1 # 11, 12<!-- XREF: ch4, Ch. 4/5/1 # 11, 12 -->, for
+            clear<fn xml:id="ch5-fn-4">A temporary restriction for illustrative purposes. In
+            <xref ref="ch8" text="custom">Ch. 8</xref> the unrestricted <m>\alpha_\rho</m>,
+            <m>\alpha_p</m>, <m>\alpha_\mu</m> are used.</fn> air
+            <!-- Original: (16), (17): one line with two printed numbers; PreTeXt gives it one number -->
+            <md>
+                <mrow xml:id="ch5-eq-16-17" number="yes">\alpha_p=\frac{\gamma_v}{p};\quad\alpha_\rho=-\frac{\gamma_p}{\rho}.</mrow>
+            </md>
+            With these substitutions equation <xref ref="ch5-eq-12"/> reduces to
+            <!-- Original: (18) -->
+            <md>
+                <mrow>\frac{\partial v_H}{\partial h}\amp =\frac{\gamma_v}{\gamma_p\cdot p}\int_h^{h_0}g\cdot\operatorname{div}_{EN}m\cdot dh-\frac{1}{\rho}\operatorname{div}_{EN}m</mrow>
+                <mrow>\amp \quad -\frac{1}{\gamma_p}\left(v_E\frac{\partial\sigma}{\partial e}+v_N\frac{\partial\sigma}{\partial n}\right)+\frac{\alpha_\mu}{\gamma_p}\left(v_E\frac{\partial\mu}{\partial e}+v_N\frac{\partial\mu}{\partial n}\right)</mrow>
+                <mrow xml:id="ch5-eq-18" number="yes">\amp \quad +\frac{1}{\gamma_p}\left(\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}\right)</mrow>
+            </md>
+            in which <m>\operatorname{div}_{EN}m</m> is given by <xref ref="ch5-eq-4"/>.
+        </p>
+        <!-- page 119 (PDF 137) -->
+        <p>
+            It may be said that <xref ref="ch5-eq-18"/> would look neater if the integral were
+            removed by differentiation. But in so doing we should also remove the valuable
+            statement, which is
+            implied in the definiteness of the integral, namely that the pressure becomes negligible
+            at a great height. As a matter of fact the differential form was first derived directly from
+            <m>\partial p/\partial h=-g\rho</m> and was employed throughout the example of
+            <xref ref="ch9" text="custom">Ch. 9</xref>; but a constant of
+            integration kept on appearing inconveniently in places where it could not be
+            determined. This <q>hysterical manifestation</q> was eventually traced to the
+            suppression of
+            the limits of integration which are now explicit in equation <xref ref="ch5-eq-18"/>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 5/3. Method of solving the equation (PreTeXt numbers it 5.4) -->
+    <section xml:id="ch5-sec-3">
+        <title>Method of solving the equation</title>
+        <p>
+            The approximate solution may be obtained by arithmetical steps. The explicit
+            integral in <xref ref="ch5-eq-18"/> is begun at the top, where it vanishes, and is
+            carried downwards to
+            each conventional level in turn. The equation is then integrated for <m>v_H</m>
+            beginning at the bottom and working upwards, because at the ground <m>v_H</m> is known
+            from the horizontal winds and the slope of the surface according to the equation
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="ch5-eq-19" number="yes">(v_H)_G=\left(v_E\frac{dh}{de}+v_N\frac{dh}{dn}\right)_G,</mrow>
+            </md>
+            which Prof. V. Bjerknes has used to prepare maps of the vertical velocity at the surface
+            (see his <pubtitle>Dynamical Meteorology and Hydrography</pubtitle>, Part II).
+        </p>
+        <p>
+            As equations <xref ref="ch5-eq-18"/> and <xref ref="ch5-eq-19"/> are linear in
+            <m>v_H</m> and <m>\partial v_H/\partial h</m>, the sum of any number of
+            solutions is itself the solution for the sum of the corresponding distributions of
+            <m>m_E</m>, <m>m_N</m>, <m>p</m>, <m>\sigma</m>, <m>\mu</m>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 5/4. Illustrative special cases (PreTeXt numbers it 5.5) -->
+    <section xml:id="ch5-sec-4">
+        <title>Illustrative special cases</title>
+
+        <!-- Original: run-in head "Case (i)." in bold sans serif; the statement in italic -->
+        <paragraphs xml:id="ch5-case-i">
+            <title>Case (i)</title>
+            <p>
+                <em>No horizontal velocity anywhere, no radiation, precipitation or stirring.</em>
+            </p>
+            <p>
+                Then <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> reduces to
+                <m>\partial v_H/\partial h=0</m>.
+            </p>
+            <p>
+                But we may derive this result independently. For the pressure on any definite
+                portion of moving air, being simply the weight of air in a column of unit cross-section
+                above it, remains constant. Therefore, as the motion is adiabatic, the density is
+                constant for a moving portion. Thus the atmosphere rises or falls like a rigid body,
+                so that <m>\partial v_H/\partial h=0</m>. If we bring in also the boundary condition
+                <xref ref="ch5-eq-19"/> we see that <m>v_H</m> is
+                zero everywhere.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-case-ii">
+            <title>Case (ii)</title>
+            <p>
+                <em>No horizontal velocity, no precipitation or stirring, but radiation in
+                progress.</em>
+            </p>
+            <p>
+                Then <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> reduces to
+                <!-- Original: (1) of Ch. 5/4, case (ii) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-ii-1" number="yes">\frac{\partial v_H}{\partial h}=\frac{1}{\gamma_p}\frac{D\sigma}{Dt}.</mrow>
+                </md>
+                The change in entropy <m>D\sigma</m> occurs under the constant pressure due to the
+                air above. Therefore <m>D\sigma=\frac{1}{\theta}\gamma^p D\theta</m><!-- As printed: the p of gamma is set as a superscript (PDF 137) --> and
+                <xref ref="ch5-eq-18"/> implies that
+                <!-- Original: (2) of Ch. 5/4, case (ii). As printed: the denominator is "D" alone, without t (PDF 137) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-ii-2" number="yes">\frac{\partial v_H}{\partial h}=\frac{1}{\theta}\frac{D\theta}{D}.</mrow>
+                </md>
+            </p>
+            <!-- page 120 (PDF 138) -->
+            <p>
+                But we may deduce this independently. For consider a portion <m>\delta h</m> of a
+                vertical column.
+                If it changes in temperature by <m>D\theta</m> while the pressure is kept constant,
+                then it will expand by a fraction <m>D\theta/\theta</m> of its original length
+                <m>\delta h</m>. The displacement of the upper
+                end of the short column relative to the lower is therefore
+                <m>\delta h\cdot D\theta/\theta</m>. If the displacement
+                takes place in a time <m>Dt</m>, the velocity of the upper end of <m>\delta h</m>
+                relative to its lower end is
+                <md>
+                    <mrow>\delta h\cdot\frac{1}{\theta}\frac{D\theta}{Dt}.</mrow>
+                </md>
+                But this relative velocity is <m>\delta v_H</m>. Equating and dividing by
+                <m>\delta h</m> we get
+                <md>
+                    <mrow>\frac{\delta v_H}{\delta h}=\frac{1}{\theta}\frac{D\theta}{Dt},</mrow>
+                </md>
+                which agrees with <xref ref="ch5-eq-4-ii-2"/>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-case-iii">
+            <title>Case (iii)</title>
+            <p>
+                <em>Horizontal winds exist, but are such as to cause no divergence of horizontal
+                momentum per volume, that is to say</em> <m>\operatorname{div}_{EN}m=0</m> <em>at all
+                levels. The air is dry and there is no stirring or radiation.</em>
+            </p>
+            <p>
+                Then <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> reduces to
+                <md>
+                    <mrow>\frac{\partial v_H}{\partial h}=-\frac{1}{\gamma_p}\left(v_E\frac{\partial\sigma}{\partial e}+v_N\frac{\partial\sigma}{\partial n}\right).</mrow>
+                </md>
+                Suppose that the wind is coming from a region where the entropy-per-mass is greater
+                towards one where it is less. Then the quantity in the bracket will be negative, as is
+                easily seen by considering the special case <m>v_N=0</m> and remembering that,
+                contrary to
+                sailors' usage, <m>v_E</m> is positive when the wind blows to the east. In the case
+                imagined <m>\partial v_H/\partial h</m> will be positive. The arrival of air of greater
+                entropy-per-mass causes an increase
+                of upward velocity with height. If the motion happens to be at constant pressure
+                then we may say: the arrival of warmer air causes a swelling. An independent check
+                is lacking.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-case-iv">
+            <title>Case (iv)</title>
+            <p>
+                <em>At a level</em> <m>h_i</m> <em>air is being abstracted from the column. Moisture
+                is absent. The entropy-per-mass has no horizontal variation and does not change with
+                time following the motion.</em>
+            </p>
+            <p>
+                The general equation <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> then
+                reduces to
+                <!-- Original: (1) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-1" number="yes">\frac{\partial v_H}{\partial h}=\frac{\gamma_v}{\gamma_p\cdot p}\int_h^{h_0}g\cdot\operatorname{div}_{EN}m\cdot dh-\frac{1}{\rho}\operatorname{div}_{EN}m.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: run-in head "Case (ivA)." in bold sans serif -->
+        <paragraphs xml:id="ch5-case-ivA">
+            <title>Case (ivA)</title>
+            <p>
+                Let us suppose, for mathematical simplicity, that <m>\operatorname{div}_{EN}m</m>
+                <em>is zero everywhere except in a very short range</em> lying between
+                <m>h_i-\delta h</m>, and <m>h_i+\delta h</m>, and let us represent
+                the total rate of abstraction of mass from a column of unit cross-section by
+                <m>A</m>, where
+                <!-- Original: (2) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-2" number="yes">A=\int_{h_i-\delta h}^{h_i+\delta h}\operatorname{div}_{EN}m\cdot dh.</mrow>
+                </md>
+                Then below the level of abstraction the integral in <xref ref="ch5-eq-4-iv-1"/>
+                includes the range in <xref ref="ch5-eq-4-iv-2"/> so that
+                <!-- Original: (3) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-3" number="yes">\frac{\partial v_H}{\partial h}=\frac{\gamma_v}{\gamma_p}\cdot\frac{gA}{p}.</mrow>
+                </md>
+                <!-- page 121 (PDF 139) -->
+                Above the level of abstraction the integral in <xref ref="ch5-eq-4-iv-1"/> does not
+                include that in <xref ref="ch5-eq-4-iv-2"/> and so
+                <!-- Original: (4) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-4" number="yes">\frac{\partial v_H}{\partial h}=0.</mrow>
+                </md>
+            </p>
+            <p>
+                Let the ground be flat and at a height <m>h_G</m>. Then
+                <!-- Original: (5) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-5" number="yes">v_H=0\quad\text{at}\quad h=h_G.</mrow>
+                </md>
+            </p>
+            <p>
+                Now integrating <xref ref="ch5-eq-4-iv-3"/> upwards from the ground it follows
+                that, below the level of abstraction <m>h_i</m>
+                <!-- Original: (6) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-6" number="yes">\frac{v_H}{A}=\int_{h_G}^{h}\frac{\gamma_v}{\gamma_p}g\frac{dh}{p}.</mrow>
+                </md>
+            </p>
+            <p>
+                Next, when this second integration is carried upwards across the level <m>h_i</m>,
+                there is an abrupt change in <m>v_H</m> arising from the last term in
+                <xref ref="ch5-eq-4-iv-1"/>, thus
+                <!-- Original: (7) of Ch. 5/4, case (iv). As printed: no dh after the integrand (PDF 139) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-7" number="yes">-\int_{h_i-\delta h}^{h_i+\delta h}\frac{1}{\rho}\operatorname{div}_{EN}m=-\frac{A}{\rho_i}.</mrow>
+                </md>
+                So from <xref ref="ch5-eq-4-iv-6"/> and <xref ref="ch5-eq-4-iv-7"/> it follows that,
+                just above the level of abstraction,
+                <!-- Original: (8) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-8" number="yes">\frac{v_H}{A}=\int_{h_G}^{h_i}\frac{\gamma_v}{\gamma_p}g\frac{dh}{p}-\frac{1}{\rho_i}.</mrow>
+                </md>
+                And <xref ref="ch5-eq-4-iv-4"/> shows us that the vertical velocity remains constant
+                for all greater heights.
+            </p>
+            <p>
+                The integral in <xref ref="ch5-eq-4-iv-6"/> and <xref ref="ch5-eq-4-iv-8"/> has been
+                computed from the observed<fn xml:id="ch5-fn-5">W. H. Dines,
+                <articletitle>Characteristics of the Free Atmosphere,</articletitle> Meteor. Office,
+                London, <pubtitle>Geophys. Mem.</pubtitle> No. 13, Table X.</fn> mean pressures
+                over Europe, with the following results:
+            </p>
+            <!-- Original: unnumbered, untitled table; boxed, with a double rule between its two halves -->
+            <!-- FLAG: raised decimal point (conventions.md, not settled): every height in this table (20·5 ... 0·5, [0·0) is printed with a raised point and kept as · -->
+            <tabular top="minor" bottom="minor" left="minor" halign="center">
+                <col right="minor"/>
+                <col right="major"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <row header="yes" bottom="minor">
+                    <cell><line>Height above</line><line>M.S.L.</line><line>kilometres</line></cell>
+                    <cell><line><m>\frac{\gamma_v}{\gamma_p}g\int_0^h\frac{dh}{p}</m></line><line>cm<m>^3</m> grm<m>^{-1}</m></line></cell>
+                    <cell><line>Height above</line><line>M.S.L.</line><line>kilometres</line></cell>
+                    <cell><line><m>\frac{\gamma_v}{\gamma_p}g\int_0^h\frac{dh}{p}</m></line><line>cm<m>^3</m> grm<m>^{-1}</m></line></cell>
+                </row>
+                <row><cell>20·5</cell><cell>8540</cell><cell>9·5</cell><cell>1293</cell></row>
+                <row><cell>19·5</cell><cell>7220</cell><cell>8·5</cell><cell>1064</cell></row>
+                <row><cell>18·5</cell><cell>6180</cell><cell>7·5</cell><cell>866</cell></row>
+                <row><cell>17·5</cell><cell>5240</cell><cell>6·5</cell><cell>694</cell></row>
+                <row><cell>16·5</cell><cell>4430</cell><cell>5·5</cell><cell>545</cell></row>
+                <row><cell>15·5</cell><cell>3750</cell><cell>4·5</cell><cell>415</cell></row>
+                <row><cell>14·5</cell><cell>3170</cell><cell>3·5</cell><cell>301</cell></row>
+                <row><cell>13·5</cell><cell>2670</cell><cell>2·5</cell><cell>201</cell></row>
+                <row><cell>12·5</cell><cell>2240</cell><cell>1·5</cell><cell>112</cell></row>
+                <row><cell>11·5</cell><cell>1870</cell><cell>0·5</cell><cell>35</cell></row>
+                <row><cell>10·5</cell><cell>1560</cell><cell>[0·0</cell><cell>0]</cell></row>
+            </tabular>
+            <!-- Original: note in small type, centred under the table -->
+            <p>
+                Note <m>g</m> has here been taken as 980 and <m>\gamma_v/\gamma_p</m> as 1/1·405.<!-- FLAG: raised decimal point (conventions.md, not settled), kept as printed -->
+                The latter is of doubtful validity in a moisture-containing atmosphere.
+            </p>
+            <!-- page 122 (PDF 140) -->
+            <p>
+                The curves in the adjoining figure have been drawn by using this table in equations
+                <xref ref="ch5-eq-4-iv-6"/> and <xref ref="ch5-eq-4-iv-8"/>.
+            </p>
+            <!-- Original: unnumbered figure, with its caption below -->
+            <figure xml:id="ch5-figure-1">
+                <caption>Four distributions of vertical velocity produced by the horizontal removal
+                of mass at equal speeds but at different heights, namely at 2, 5, 8 and 11 km.</caption>
+                <image source="ch5-figure-1" width="80%">
+                    <description>
+                        <p>Four step-shaped graphs side by side on a common grid. The vertical axis,
+                        <q>Height in kilometres</q>, runs from 0 to 14. The horizontal axis, labelled
+                        <q>1/A <times/> (vertical velocity), where A is defined by (2)</q>, is divided into
+                        four panels, each marked 1000 down, 0, up, ending in 1000 up. In each panel a
+                        curve rises from 0 at the ground, sloping to the up side, as far as the level of
+                        abstraction (2, 5, 8 and 11 km in turn); there it jumps horizontally to a
+                        constant downward velocity, and runs straight up to 14 km.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Since <m>\operatorname{div}_{EN}m</m> and <m>v_H</m> enter equation
+                <xref ref="ch5-eq-4-iv-1"/> linearly, we may add together any
+                fixed multiples of the abscissae of any of these curves in order to obtain a new
+                distribution satisfying <xref ref="ch5-eq-4-iv-1"/>. For example if we multiply the
+                velocities of the third
+                curve by <m>-1</m> and add them to those of the fourth curve we obtain the distribution
+                due to the insertion of mass at 8 km and its withdrawal at an equal speed at 11 km.
+                Below 8 km there is no vertical motion; between 8 km and 11 km there is an upward
+                velocity increasing with height; above 11 km there is a small downward velocity. The
+                latter is at first sight surprising, but it must be remembered that we are not discussing
+                a steady state, but a sudden disturbance of the actual mean distribution, and that
+                the air in the neighbourhood of 10 km would be in the course of replacement by colder
+                air, on account of the difference between the actual and the adiabatic lapse-rates.
+            </p>
+            <p>
+                The integral in <xref ref="ch5-eq-4-iv-6"/> may be put into a variety of equivalent
+                forms which are sometimes useful. Thus by using the hydrostatic and characteristic
+                equations
+                <!-- Original: (9) of Ch. 5/4, case (iv). As printed: the second line's first integral has limits rho_G, rho and integrand d(1/rho) alone (PDF 140) -->
+                <md>
+                    <mrow>\frac{\gamma_v}{\gamma_p}g\int_{h_G}^{h}\frac{dh}{p}\amp =-\frac{\gamma_v}{\gamma_p}\int_{p_G}^{p}\frac{d\log p}{\rho}=\frac{\gamma_v}{\gamma_p}b\int_{p_G}^{p}\theta\,d\left(\frac{1}{p}\right)</mrow>
+                    <mrow xml:id="ch5-eq-4-iv-9" number="yes">\amp =\int_{\rho_G}^{\rho}d\left(\frac{1}{\rho}\right)+\int_{h_G}^{h}\frac{g}{\gamma_p}\left(\frac{\partial\sigma}{\partial p}\right)_{\text{vertically}}dh.</mrow>
+                </md>
+            </p>
+            <!-- page 123 (PDF 141) -->
+            <p>
+                By way of these it may be shown that the vertical velocity above a level of
+                abstraction is downwards, unless the atmosphere has a degree of instability far
+                exceeding anything that is observed. To illustrate this exception we may take the
+                hypothetical case in which the density is the same at all heights. Then the second
+                form in <xref ref="ch5-eq-4-iv-9"/> integrates, and when inserted in
+                <xref ref="ch5-eq-4-iv-8"/> gives for the vertical velocity above
+                the level of abstraction
+                <!-- Original: (10) of Ch. 5/4, case (iv) -->
+                <md>
+                    <mrow xml:id="ch5-eq-4-iv-10" number="yes">\frac{v_H}{\rho A}=\frac{\gamma_v}{\gamma_p}\log\frac{p_G}{p}-1,</mrow>
+                </md>
+                which is positive if <m>p</m> is small enough. Thus in such an atmosphere the removal
+                of mass at a sufficiently high level would cause the lower part to raise the part
+                which is above the level of abstraction.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Ch. 5/5. Further varieties of the simplified general equation (PreTeXt numbers it 5.6) -->
+    <section xml:id="ch5-sec-5">
+        <title>Further varieties of the simplified general equation</title>
+        <p>
+            In some applications it is desirable to replace <m>\operatorname{div}_{EN}m</m> by an
+            expression in velocity. Now
+            <!-- Original: (1) of Ch. 5/5; "Now" is set at the left margin on the line of the display -->
+            <md>
+                <mrow xml:id="ch5-eq-5-1" number="yes">\operatorname{div}_{EN}m=\rho\left\{\frac{\partial v_E}{\partial e}+\frac{\partial v_N}{\partial n}-\frac{\tan\phi}{a}v_N\right\}+v_E\frac{\partial\rho}{\partial e}+v_N\frac{\partial\rho}{\partial n}.</mrow>
+            </md>
+        </p>
+        <p>
+            If this be substituted in <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> then
+            because, when different samples of air
+            are compared<fn xml:id="ch5-fn-6">See Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->. Clear
+            air is here assumed for illustration, but in <xref ref="ch8" text="custom">Ch. 8</xref>
+            we revert to the more general form in <m>\alpha_p</m>, <m>\alpha_\rho</m>.</fn>,
+            <!-- Original: (2) of Ch. 5/5 -->
+            <md>
+                <mrow xml:id="ch5-eq-5-2" number="yes">d\sigma=\frac{\gamma_v}{p}dp-\frac{\gamma_p}{\rho}d\rho+\alpha_\mu d\mu</mrow>
+            </md>
+            it follows that a term in <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref>
+            derived from <m>-\frac{1}{\rho}\operatorname{div}_{EN}m</m> combines with the
+            two terms following it giving us
+            <!-- Original: (3) of Ch. 5/5 -->
+            <md>
+                <mrow xml:id="ch5-eq-5-3" number="yes">-\frac{d\sigma}{\gamma_p}-\frac{d\rho}{\rho}+\frac{\alpha_\mu}{\gamma_p}d\mu=-\frac{\gamma_v}{\gamma_p}\cdot\frac{dp}{p}.</mrow>
+            </md>
+            And <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> becomes
+            <!-- Original: (4) of Ch. 5/5 -->
+            <md>
+                <mrow>\frac{\partial v_H}{\partial h}\amp =\frac{\gamma_v}{\gamma_p\cdot p}\int_h^{h_0}g\left\{\rho\operatorname{div}_{EN}v+v_E\frac{\partial\rho}{\partial e}+v_N\frac{\partial\rho}{\partial n}\right\}dh-\operatorname{div}_{EN}v</mrow>
+                <mrow xml:id="ch5-eq-5-4" number="yes">\amp \quad -\frac{\gamma_v}{\gamma_p\cdot p}\left(v_E\frac{\partial p}{\partial e}+v_N\frac{\partial p}{\partial n}\right)+\frac{1}{\gamma_p}\left(\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}\right).</mrow>
+            </md>
+            But, by the rule for differentiating a product
+            <!-- Original: (5) of Ch. 5/5 -->
+            <md>
+                <mrow xml:id="ch5-eq-5-5" number="yes">-\frac{\partial}{\partial h}\left(v_E\frac{\partial p}{\partial e}\right)=-\frac{\partial v_E}{\partial h}\cdot\frac{\partial p}{\partial e}+v_E\cdot g\cdot\frac{\partial\rho}{\partial e},</mrow>
+            </md>
+            and there is a similar expression in the northward coordinate and component. If in
+            the integral in <xref ref="ch5-eq-5-4"/> we substitute for
+            <m>g\,v_E\frac{\partial\rho}{\partial e}</m> the value given by
+            <xref ref="ch5-eq-5-5"/> we obtain a term
+            <m>\int_h^{h_0}-\frac{\partial}{\partial h}\left(v_E\frac{\partial p}{\partial e}\right)dh</m>
+            which transforms simply, because at the upper limit <m>p</m> vanishes
+            everywhere, so that
+            <!-- Original: (6) of Ch. 5/5 -->
+            <md>
+                <mrow xml:id="ch5-eq-5-6" number="yes">\left(v_E\cdot\frac{\partial p}{\partial e}\right)_{h_0}=0.</mrow>
+            </md>
+            <!-- page 124 (PDF 142) -->
+            The value of the same integral at its lower limit cancels another term in
+            <xref ref="ch5-eq-5-4"/>. Thus we arrive at
+            <!-- Original: (7) of Ch. 5/5 -->
+            <md>
+                <mrow>\frac{\partial v_H}{\partial h}\amp =\frac{\gamma_v}{\gamma_p\cdot p}\int_h^{h_0}\left\{g\rho\cdot\operatorname{div}_{EN}v+\frac{\partial v_E}{\partial h}\cdot\frac{\partial p}{\partial e}+\frac{\partial v_N}{\partial h}\cdot\frac{\partial p}{\partial n}\right\}dh</mrow>
+                <mrow xml:id="ch5-eq-5-7" number="yes">\amp \qquad -\operatorname{div}_{EN}v+\frac{1}{\gamma_p}\left(\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}\right),</mrow>
+            </md>
+            where
+            <!-- Original: (8) of Ch. 5/5; "where" is set at the left margin on the line of the display -->
+            <md>
+                <mrow xml:id="ch5-eq-5-8" number="yes">\operatorname{div}_{EN}v=\frac{\partial v_E}{\partial e}+\frac{\partial v_N}{\partial n}-v_N\frac{\tan\phi}{a}.</mrow>
+            </md>
+        </p>
+        <p>
+            The above has been found to be the most convenient form of the equation when
+            we have to do with the stratosphere, as in Ch. 6/6<!-- XREF: ch6, Ch. 6/6 -->.
+        </p>
+        <p>
+            In places where we measure height by means of pressure it is convenient to take
+            <m>p</m> as the independent in <xref ref="ch5-eq-5-7"/> in place of <m>h</m>. In these
+            differentiations with respect to <m>p</m>,
+            it is implied that latitude and longitude are constant, whereas in
+            <m>\alpha_p=\partial\sigma/\partial p</m> it is <m>\rho</m> and
+            <m>\mu</m> which are constant. Where there is any risk of confusion the symbols of the
+            quantities which are constant during the differentiation are added as suffixes to the
+            differential coefficient. Then <xref ref="ch5-eq-5-7"/> transforms into
+            <!-- Original: (9) of Ch. 5/5 -->
+            <md>
+                <mrow>\frac{\partial v_H}{\partial h}\amp =\frac{\gamma_v}{\gamma_p\cdot p}\int_{p_0}^{p}\left\{\operatorname{div}_{EN}v-\left(\frac{\partial v_E}{\partial p}\right)_{\lambda,\phi}\times\left(\frac{\partial p}{\partial e}\right)_{h,\phi}-\left(\frac{\partial v_N}{\partial p}\right)_{\lambda,\phi}\times\left(\frac{\partial p}{\partial n}\right)_{h,\lambda}\right\}dp</mrow>
+                <mrow xml:id="ch5-eq-5-9" number="yes">\amp \qquad -\operatorname{div}_{EN}v+\frac{1}{\gamma_p}\left(\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}\right).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Ch. 5/6. The influence of eddies (PreTeXt numbers it 5.7) -->
+    <section xml:id="ch5-sec-6">
+        <title>The influence of eddies</title>
+
+        <!-- Original: run-in head in bold sans serif -->
+        <paragraphs xml:id="ch5-smoothing">
+            <title>Smoothing the equation for vertical velocity</title>
+            <p>
+                This equation is linear in the
+                three velocity components. So if the other variables <m>\rho</m>, <m>p</m>,
+                <m>\alpha_\rho</m>, <m>\alpha_p</m>, <m>\alpha_\mu</m>, <m>\sigma</m>, <m>\mu</m> are
+                not heterogeneous, the process of smoothing, carried out as in
+                Ch. 4/10<!-- XREF: ch4, Ch. 4/10 -->, merely puts a bar
+                over all the velocity components and over the capital <m>D</m>, which now denotes a
+                differentiation following the mean motion.
+            </p>
+            <p>
+                If the other quantities are also diversified great complications will arise. But as
+                became evident in Ch. 4/10<!-- XREF: ch4, Ch. 4/10 -->, the percentage variations in
+                velocity are usually so much
+                greater than the percentage variations of the other quantities that for many purposes
+                the latter are negligible.
+            </p>
+        </paragraphs>
+
+        <!-- Original: run-in head in bold sans serif -->
+        <paragraphs xml:id="ch5-eddy-motion">
+            <title>Vertical velocity connected with eddy-motion</title>
+            <p>
+                Wherever light warm air is displaced and pushed up by heavy cold air, the joint
+                centre of mass falls, for gravity
+                supplies <m>g/\gamma_p</m> of the kinetic energy of the
+                motion<fn xml:id="ch5-fn-7">W. H. Dines' theorem, <pubtitle>Q. J. R. Met.
+                Soc.</pubtitle> 1913, July, p. 188, see also <pubtitle>Roy. Soc. Proc.</pubtitle> A,
+                Vol. 97, 1920.</fn>. Again wherever a thermally
+                stable atmosphere is stirred by eddies derived from the wind, there heat is carried
+                down and the centre of mass rises. These motions of the centre of mass imply a small,
+                but highly significant, mean vertical velocity.
+            </p>
+            <p>
+                In view of what has been said about smoothing, it follows that the equations
+                already given in <xref ref="ch5-case-ii" text="custom">case (ii)</xref> in
+                <xref ref="ch5-sec-4" text="custom">Ch. 5/4</xref> for the vertical velocity due to
+                radiation, will also
+                apply to that due to eddy motion, if we place a bar over <m>v_H</m> and over
+                <m>D</m>. That is true
+                provided <m>\rho</m>, <m>p</m>, <m>\alpha_\rho</m>, <m>\alpha_p</m>,
+                <m>\alpha_\mu</m>, <m>\sigma</m>, <m>\mu</m> are not diversified.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
