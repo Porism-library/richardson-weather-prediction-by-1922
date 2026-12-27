@@ -19,14 +19,14 @@
         If we smooth out these whirls we shall have to make amends by introducing
         suitable eddy-diffusivities. So far meteorologists do not appear to have attended to
         eddy-diffusivities of this kind. We shall refer to them again in
-        Ch. 11/4<!-- XREF: ch11, 11/4 -->.
+        <xref ref="ch11" text="custom">Ch. 11</xref>/4.
     </p>
     <p>
         The evidence for the existence of such eddies includes the following:
         <ol marker="(i)">
             <li>
                 The impossible rate of accumulation of air deduced in
-                Ch. 9/3<!-- XREF: ch9, 9/3 --> from observations at three stations.
+                <xref ref="ch9" text="custom">Ch. 9</xref>/3 from observations at three stations.
             </li>
             <li>
                 The irregular wind-arrows shown on the unusually detailed wind-maps
