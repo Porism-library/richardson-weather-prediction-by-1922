@@ -713,7 +713,7 @@
         be to add to the initial distribution the changes in the first interval of time, so as to
         obtain a complete new distribution; and then to find its rate of change. If the
         non-linear terms had been included in the dynamical equations, that would probably have
-        been the best way. But here, as equations <xref ref="ch2-eq-1" text="global"/>,
+        been the best way. But here, as equatious<!-- Misprint kept as printed: "equatious" for "equations". --> <xref ref="ch2-eq-1" text="global"/>,
         <xref ref="ch2-eq-2" text="global"/>, <xref ref="ch2-eq-3" text="global"/> are linear in
         <m>M_E</m>, <m>M_N</m>, <m>p_G</m> we can simplify the process, because the second
         time-rates <m>\partial^2M_E/\partial t^2</m>, <m>\partial^2M_N/\partial t^2</m>,
