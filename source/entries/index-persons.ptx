@@ -1,7 +1,238 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="index-persons" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index of persons</title>
+    <!-- page 230 (PDF 248) -->
+    <!-- The index is printed in two columns, its letter groups separated by a blank line;
+         here each letter group is one unmarked list. The page numbers are the printed
+         pages of the original (kept in the page comments of the other entries), left as
+         plain text. Where the original leaves a blank for an unknown initial
+         ("Beaufort,   ., 223"), the blank and the full stop are kept as printed. -->
     <p>
-        Not yet transcribed (printed pages 230-231).
+        <em>The numbers refer to the pages</em>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Abbe, C., 36, 40, 41, 42, 92, 93, 162</li>
+            <li>Abbot, C. G., 46, 57, 58, 60, 63, 64</li>
+            <li>Åkerblom, F., 65, 72, 82, 93</li>
+            <li>Aldrich, L. B., 46, 58, 60, 64</li>
+            <li>d'Alembert, J. le R., 99</li>
+            <li>Angot, A., 82, 87, 90</li>
+            <li>Ångström, A., 46, 48, 49, 51, 52, 54, 55, 56, 57, 64, 76, 89, 93, 114, 134, 135</li>
+            <li>Aschkinass, E., 46, 47</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>von Bahr, E., 47</li>
+            <li>Barkow, E., 94, 101</li>
+            <li>Bauer, L. A., 40</li>
+            <li>Beaufort,   ., 223</li>
+            <li>van Bemmelen, W., 84</li>
+            <li>Bennett, G. T., 212</li>
+            <li>Berek, M., 115</li>
+            <li>Bergeron, T., vi, 43</li>
+            <li>Bernard, H., 93</li>
+            <li>von Bezold, W., 40, 41, 42, 162, 163</li>
+            <li>Bigelow, F. H., 31, 41</li>
+            <li>Bjerknes, J., vi, 43</li>
+            <!-- The 2 of "24" is worn on the page; read as 24. -->
+            <li>Bjerknes, V., vi, 2, 17, 24, 43, 119, 128, 140, 141, 181, 182</li>
+            <li>Boussinesq, J., 107</li>
+            <li>Boutaric, A., 57, 64</li>
+            <li>Briggs,   ., 107</li>
+            <li>Brown, H. T., 112, 113, 167</li>
+            <li>Brunt, D., 94</li>
+            <li>Bryan, G. H., 65, 71, 158</li>
+            <li>Byerly, W. E., 215</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Callendar, H. L., 110</li>
+            <li>Cave, C. J. P., 73</li>
+            <li>Chapman, E. H., 10, 113</li>
+            <li>Chapman, S., 125, 126</li>
+            <li>Clark, J. E., 131</li>
+            <li>Couturat, L., 223</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Dalton, J., 103</li>
+            <li>Davis, W. M., 41</li>
+            <li>Dines, J. S., 115</li>
+            <li>Dines, L. H. G., 84</li>
+            <li>Dines, W. H., vi, vii, 4, 15, 16, 17, 24, 33, 40, 46, 56, 57, 64, 87, 93, 115, 121, 124, 128, 141, 146, 148, 187, 220</li>
+            <li>Dobson, G. M. B., 72, 74, 82, 84, 131, 187, 214</li>
+            <li>Douglas, C. K. M., 44, 66, 93</li>
+            <li>Durward, J., 214</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Ebermayer, E., 184</li>
+            <li>Egnell,   ., 27</li>
+            <li>Einstein, A., 220</li>
+            <li>Ekman, W. V., 83, 93</li>
+            <li>Emden, R., 134</li>
+            <li>Escombe, F., 112, 113, 167</li>
+            <li>Exner, F. M., 43, 81, 93, 166</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Forsyth, A. R., 6</li>
+            <li>Fourier, J. B. J., 1</li>
+            <!-- A speck before "48" on the page; not a mark of the text. -->
+            <li>Fowle, F. E., 46, 47, 48, 57, 58, 60, 62, 64</li>
+            <li>Franklin, T. B., 171, 174, 176</li>
+            <li>Fream, W., 176</li>
+            <li>Fresnel, A. J., 57</li>
+            <li>Friedmann, A., 22, 24, 134</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Georgii, W., 85</li>
+            <li>Giblett, M. A., vii</li>
+            <li>Gold, E., v, 5, 16, 27, 46, 54, 57, 84, 128, 134</li>
+            <li>Gouy, G., 126</li>
+            <li>Greaves, C., 107</li>
+            <li>Guldberg, C. M., 92</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>von Hann, J., 26, 27, 41, 44, 48, 89, 105, 110, 170, 186</li>
+            <li>Heinrich,   ., 113</li>
+            <li>Helland-Hansen, B., 105, 106</li>
+            <li>Hellmann, G., 72</li>
+            <li>Helmert, F. R., 32, 188</li>
+            <li>von Helmholtz, H. L. F., 40</li>
+            <li>Hergesell, H., 134, 145, 182</li>
+            <li>Hertz, H., 23, 40, 41, 159, 160, 161, 162, 165, 198</li>
+            <li>Hesselberg, T., 22, 24, 65, 72, 82, 93</li>
+            <li>Holtsmark, J., 93</li>
+            <li>Homén, T., 89</li>
+            <li>Humphreys, W. J., 134</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Jansson, M., 114</li>
+            <li>Jeans, J. H., 36, 37, 38, 65, 102, 125, 160</li>
+            <li>Jeffreys, H., 10, 94</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Kaye, G. W. C., 71</li>
+            <li>Kelvin, Lord, 58, 92</li>
+            <li>King, F. H., 107</li>
+            <li>King, L. V., 46, 58, 59, 60, 64</li>
+            <li>Kirchhoff, G., 46, 50, 57</li>
+            <li>Koref,   ., 160</li>
+            <li>Krümmel, O., 106</li>
+            <li>Kurlbaum, F., 50</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Laby, T. H., 71</li>
+            <li>Ladenburg,   ., 47</li>
+            <li>Lagrange, J. L., 30, 31, 32</li>
+            <li>Lamb, H., 4, 5, 30, 31, 38, 92, 95, 221</li>
+            <li>Laplace, P. S., 4, 30</li>
+            <li>Lehman,   ., 47</li>
+            <li>Lempfert, R. G. K., 212</li>
+            <li>Lindemann, F. A., 160</li>
+            <!-- page 231 (PDF 249) -->
+            <li>Lindholm, F., 64</li>
+            <li>Loughridge, R. H., 107</li>
+            <li>Love, A. E. H., 220</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Maclaurin, C., 6, 12, 151, 152, 153</li>
+            <li>Margules, M., 36, 93</li>
+            <li>Maxwell, J. C., 38</li>
+            <li>Meyerhoffer, L. B., 32</li>
+            <li>Milne, A. E., 125, 126</li>
+            <li>Mitchell, A. C., vi</li>
+            <li>Mohn, H., 92</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Nansen, F., 33, 105</li>
+            <li>Nernst, W., 160</li>
+            <li>Neuhoff, O., 40, 41, 42, 160, 161</li>
+            <li>Newton, Sir I., 175</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Paschen, F., 46</li>
+            <li>Pennick, J. M. K., 107</li>
+            <li>Pernter, J. M., 44</li>
+            <li>Petrie, F., 227</li>
+            <li>Planck, M., 46, 49, 50</li>
+            <li>Pott, E., 110</li>
+            <li>Pring, J. N., 135</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Rambaut, A. A., 104, 110</li>
+            <li>Rayleigh, Lord, 58, 92</li>
+            <!-- As printed: "Regers" (perhaps for Rogers). -->
+            <li>Regers, J., 87</li>
+            <li>Reynolds, O., 65, 83, 92, 95, 98, 100, 101</li>
+            <li>Richardson, G. H., 223</li>
+            <li>Rubens, H., 46, 47</li>
+            <li>Russell, E. J., 113</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Sandström, J. W., 93</li>
+            <li>Schereschewsky, Ph., 218</li>
+            <li>Schmidt, W., 67, 72, 74, 75, 76, 87, 89, 91, 93, 94, 112, 162, 220, 227</li>
+            <li>Schuster, Sir A., 58</li>
+            <li>Scott, J., 127, 131</li>
+            <li>Shaw, Sir N., vi, 9, 10, 23, 33, 43, 64, 127, 131, 141, 146, 183, 212, 229</li>
+            <!-- A speck after "Sheppard," on the page; not a mark of the text. -->
+            <li>Sheppard, W. F., 3, 149</li>
+            <li>Silberstein, L., 30, 99</li>
+            <li>Simpson, G. C., vii, 114</li>
+            <li>Solberg,   ., vi, 43</li>
+            <li>Stefan, J., 172, 174, 227</li>
+            <li>Stevenson,   ., 72</li>
+            <li>Stoermer, C., 125</li>
+            <li>Stokes, Sir G. G., 44</li>
+            <li>Sverdrup, H. U., 72, 78, 82, 93, 106</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Tait, P. G., 92</li>
+            <li>Taylor, Brook, 175</li>
+            <li>Taylor, G. I., 65, 67, 72, 75, 76, 77, 82, 83, 84, 87, 91, 93, 106, 112, 170, 220</li>
+            <li>Thomson, Sir J. J., 45</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Warington, R., 107, 108, 110, 113</li>
+            <li>Webster, A. G., 38</li>
+            <li>Wenger, R., 128</li>
+            <li>Whipple, F. J. W., 94</li>
+            <li>Whipple, R. S., 64</li>
+            <li>Wigand, A., 74</li>
+            <li>Wilson, W. E., 112, 167</li>
+            <li>Winkelmann, A. A., 47, 106, 108, 109, 222</li>
+        </ul>
     </p>
 </appendix>
