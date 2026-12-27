@@ -2,7 +2,167 @@
 <!-- Original: I. Summary -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Summary</title>
+    <!-- page 1 (PDF 19) -->
     <p>
-        Not yet transcribed (printed pages 1-3).
+        Finite arithmetical differences have proved remarkably successful in dealing with
+        differential equations; for instance, approximate particular solutions of the equation
+        for the diffusion of heat <m>\partial^2\theta/\partial x^2=\partial\theta/\partial t</m>
+        can be obtained quite simply and without any need to bring in Fourier analysis.
+        An example is worked out in a paper published in <pubtitle>Phil. Trans.</pubtitle> A,
+        Vol. 210<fn xml:id="ch1-fn-1">pp. 312, 313.</fn>.
+        In this book it is shown that similar methods can be extended
+        to the very complicated system of differential equations, which expresses the changes
+        in the weather. The fundamental idea is that atmospheric pressures, velocities, etc.
+        should be expressed as numbers, and should be tabulated at certain latitudes, longitudes
+        and heights, so as to give a general account of the state of the atmosphere at any
+        instant, over an extended region, up to a height of say 20 kilometres. The numbers in
+        this table are supposed to be given, at a certain initial instant, by means of observations.
+    </p>
+    <p>
+        It is shown that there is an arithmetical method of operating upon these tabulated
+        numbers, so as to obtain a new table representing approximately the subsequent state
+        of the atmosphere after a brief interval of time, <m>\delta t</m> say. The process can
+        be repeated so as to yield the state of the atmosphere after <m>2\delta t</m>,
+        <m>3\delta t</m> and so on. There is a limit
+        however to the possible number of repetitions, because each table is found to be smaller
+        than its predecessor, in longitude and latitude, having lost a strip round its edge. Only
+        if the table included the whole globe could the repetitions be endless. Also the errors
+        increase with the number of steps.
+    </p>
+    <p>
+        In <xref ref="ch2" text="custom">Ch. 2</xref> the working of the method is shown by
+        its application to a specially simplified case.
+        In <xref ref="ch3" text="custom">Ch. 3</xref> the coordinate differences are considered
+        in relation to the average size of European cyclones, and the following differences are
+        provisionally selected: in time 6 hours, in longitude the distances between 128 equally
+        spaced meridians, in latitude 200 kilometres of the earth's circumference, and in height
+        the intervals between fixed heights nearly corresponding to the normal pressures of 8, 6, 4,
+        2 decibars. Thus small-scale phenomena, such as local thunderstorms, have to be
+        smoothed out.
+    </p>
+    <p>
+        In <xref ref="ch4" text="custom">Ch. 4</xref> the fundamental equations are collected
+        from various sources, set in order and completed where necessary. Those for the
+        atmosphere are then integrated with respect to height so as to make them apply to the
+        mean values of the pressure, density, velocity, etc., in the several conventional strata.
+        Incidentally certain constants relating to friction and to radiation are collected from
+        observational data. It is found to be necessary to eliminate the vertical velocity from
+        all the equations, and in <xref ref="ch5" text="custom">Ch. 5</xref> it is shown how
+        this can be done. Special difficulties arise in connection with the
+        uppermost stratum on account of its great thickness and the enormous ratio of density
+        <!-- page 2 (PDF 20) -->
+        between its upper and lower surfaces. These difficulties are removed in
+        <xref ref="ch6" text="custom">Ch. 6</xref>, as far as high latitudes are concerned.
+        In particular it is shown how the total mass transport
+        above any level may be deduced from a pilot balloon observation which extends well
+        into the stratosphere.
+    </p>
+    <p>
+        In <xref ref="ch7" text="custom">Ch. 7</xref> the arrangement of the tabular numbers
+        in space and time is discussed with a view to securing the best representation of
+        differential coefficients by difference ratios.
+    </p>
+    <p>
+        In <xref ref="ch8" text="custom">Ch. 8</xref> the whole system of arithmetical
+        operations is reviewed in order. With regard to the horizontal differential coefficients
+        the general method may be briefly described in the following four sentences: Take the
+        differential equations and replace everywhere the infinitesimal operator <m>\partial</m>
+        by the finite difference operator <m>\delta</m>. Use arithmetic instead of symbols.
+        Attend carefully to the centering of the differences. Leave
+        the errors due to the finiteness of the differences over for consideration at the end of
+        the process. With regard to the vertical differential coefficients, on the contrary, it is
+        often possible to effect an exact transformation to differences, by means of a vertical
+        integration. In arranging the computing, it has constantly to be borne in mind that the
+        rate of change with time of every one of the discrete values of the dependent variables
+        must be calculable from their instantaneous distribution in time and space, excepting
+        only those values near the edge of the horizontal area represented in the table. We
+        may refer to this necessary property by saying, for brevity, that the system must be
+        <q>lattice-reproducing.</q>
+    </p>
+    <p>
+        In <xref ref="ch9" text="custom">Ch. 9</xref> will be found an arithmetical table
+        showing the state of the atmosphere observed over middle Europe at 1910 May 20 d. 7 h.
+        G.M.T. This region and instant
+        were chosen because the observations form the most complete set known to me at the
+        time of writing, and also because V. Bjerknes has published large scale charts of the
+        isobaric surfaces, together with collated data for wind, cloud and precipitation. Starting
+        from the table of the initially observed state of the atmosphere at this instant, the
+        method described in the preceding paragraphs is applied, and so the rates of change of
+        the pressures, winds, temperatures, etc. are obtained. Unfortunately this <q>forecast</q> is
+        spoilt by errors in the initial data for winds. These errors appear to arise mainly from
+        the irregular distribution of pilot balloon stations, and from their too small number.
+    </p>
+    <p>
+        In <xref ref="ch10" text="custom">Ch. 10</xref> the smoothing of initial observations
+        is discussed.
+    </p>
+    <p>
+        In <xref ref="ch11" text="custom">Ch. 11</xref> is a collection of problems still
+        waiting to be solved, with some suggestions for their treatment.
+    </p>
+    <p>
+        <xref ref="ch12" text="custom">Ch. 12</xref> is a list of Notation.
+    </p>
+    <p>
+        Pressures fictitiously <q>reduced to sea-level</q> are not used in the present method.
+        Instead, the varying height of the land is dealt with by the variation of the lower
+        limit of an integral with respect to height. See Ch. 4/2<!-- XREF: ch4, 4/2 -->,
+        Ch. 4/4<!-- XREF: ch4, 4/4 -->.
+    </p>
+    <p>
+        The problem of weather prediction is of the <q>marching</q> variety. To explain
+        this statement it should be pointed out that the ease or difficulty with which
+        physical problems involving differential equations can be solved, depends on very
+        different things according to whether symbolic methods or arithmetical differences are
+        to be employed. In the former case the main facts in the situation are the <q>order</q>
+        <!-- page 3 (PDF 21) -->
+        and <q>degree</q> of the equations and whether they are ordinary or partial. In the latter
+        case what usually matters most is the relation of the <q>body equation</q> to the boundary
+        conditions. By <q>body equation</q> is here meant the differential equation which holds
+        throughout the region of space and the interval of time with which we have to deal.
+        The <q>boundary</q> must be understood to be the limits of either this time or this space.
+        According to the relation between the body equation and the boundary conditions,
+        problems are divided into:
+        <ol marker="(i)">
+            <li xml:id="ch1-jury">
+                <q>Jury</q> problems in which the integral must be determined with reference to
+                the boundary as a whole: for instance the problem of a stone thrown from a given
+                point to hit another given point; or that of the stresses inside a loaded dam. Cases
+                like these frequently require troublesome successive approximations, before a statement
+                is obtained with which the <q>jurymen,</q> seated round the boundary, will all agree.
+            </li>
+            <li xml:id="ch1-marching">
+                <q>Marching</q> problems in which the integral can be stepped out from a part of the
+                boundary: for instance the problem of a stone thrown with given initial vector-velocity,
+                or that of the cooling of a body with given initial and superficial temperatures. Other
+                things being equal, these problems are much more easily solved than those in
+                division <xref ref="ch1-jury" text="custom">(i)</xref>
+                above. Weather prediction falls into the <q>marching</q> category.
+            </li>
+        </ol>
+    </p>
+    <p>
+        Whilst dealing with the general subject of finite differences it may be well to
+        mention two important properties brought to notice by Mr W. F. Sheppard.
+        <ol marker="(a)">
+            <li>
+                The great gain in accuracy, in the representation of a differential coefficient,
+                when the differences are centered instead of progressive; a gain secured by a slight
+                increase of work.
+            </li>
+            <li>
+                That the errors due to centered differences, when small enough, are proportional
+                to the square of the coordinate difference. This fact provides a universal means of
+                checking and correcting the errors.
+            </li>
+        </ol>
+    </p>
+    <p>
+        For further information about centered differences the reader is referred to
+        <articletitle>Central-Difference Formulae,</articletitle> by W. F. Sheppard,
+        <pubtitle>Proc. Lond. Math. Soc.</pubtitle> Vol. XXXI. (1899)
+        and to <articletitle>The Approximate Arithmetical Solution by Finite Differences of
+        Physical Problems,</articletitle> by L. F. Richardson, <pubtitle>Phil. Trans.</pubtitle>
+        A, Vol. 210, p. 307 (1910).
     </p>
 </chapter>
