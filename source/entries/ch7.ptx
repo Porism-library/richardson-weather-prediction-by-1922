@@ -2,7 +2,439 @@
 <!-- Original: VII. The arrangement of points and instants -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The arrangement of points and instants</title>
-    <p>
-        Not yet transcribed (printed pages 149-155).
-    </p>
+
+    <!-- page 149 (PDF 167) -->
+    <!-- Original: Ch. 7/0. General (PreTeXt numbers it 7.1) -->
+    <section xml:id="ch7-sec-0">
+        <title>General</title>
+        <p>
+            It will be convenient to have a brief distinctive name for the arrangement here to be
+            discussed. For this purpose we may borrow from crystallography the term <q>lattice.</q>
+        </p>
+        <p>
+            The approximate representation of a differential coefficient by a ratio of finite
+            differences is notably more exact when the differences are centered<!-- Original: footnote * (PDF 167) --><fn xml:id="ch7-fn-sheppard"><em>Vide</em> W. F. Sheppard, <pubtitle>Proc. Lond. Math. Soc.</pubtitle> 1899 Dec.</fn>.
+            If <m>A</m>, <m>B</m> and <m>u</m> be any three variables, the ideal arrangement
+            would be such that:
+        </p>
+        <p xml:id="ch7-cond-i">
+            (i) Wherever <m>B</m> has to be equated to <m>\dfrac{\delta A}{\delta u}</m>, then
+            <m>B</m> should be tabulated at points on the <m>u</m>-scale half-way between the
+            points where <m>A</m> is tabulated.
+        </p>
+        <p xml:id="ch7-cond-ii">
+            (ii) Wherever two variables have to combine in an expression, not involving their
+            differential coefficients, they should be tabulated at the same points and instants.
+        </p>
+        <p xml:id="ch7-cond-iii">
+            (iii) When <m>A</m> is a function of <m>\dfrac{\delta A}{\delta u}</m>, special
+            difficulties arise. See below under the arrangement of instants,
+            <xref ref="ch7-sec-2" text="custom">Ch. 7/2</xref>.
+        </p>
+        <p>
+            Unfortunately it is not possible to satisfy conditions
+            <xref ref="ch7-cond-i" text="custom">(i)</xref> and
+            <xref ref="ch7-cond-ii" text="custom">(ii)</xref>, in their entirety, for the given
+            differential equations. The best we can do is to satisfy
+            <xref ref="ch7-cond-i" text="custom">(i)</xref> and
+            <xref ref="ch7-cond-ii" text="custom">(ii)</xref> for the largest terms, and to leave
+            the rest to be centered by interpolation.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 7/1. The simplest arrangement of points (PreTeXt numbers it 7.2) -->
+    <section xml:id="ch7-sec-1">
+        <title>The simplest arrangement of points</title>
+        <p xml:id="ch7-sec-1-a">
+            (<em>a</em>) To fit with <m>\dfrac{\partial p}{\partial h} = -g\rho</m> it is
+            convenient to tabulate <m>p</m> at the heights where strata meet, so that, for
+            example, <m>p_8 - p_6 = gR_{88}</m>, where <m>R_{86}</m> is the mass per horizontal
+            area of the stratum bounded by <m>h_8</m> and <m>h_8</m>.
+            <!-- h_8 and h_8: as printed (PDF 167); misprint for h_8 and h_6, the stratum of R_{86}. -->
+            <!-- gR_{88}: as printed (PDF 167, read at 600 dpi); the same page then says R_{86}, and PDF 168 prints gR_{86} = p_8 - p_6. -->
+        </p>
+        <p xml:id="ch7-sec-1-b">
+            (<em>b</em>) To fit with the equation of continuity of mass, <m>R</m> should be
+            tabulated at points intermediate between <m>M_E</m> and <m>M_N</m>, when seen in
+            plan; thus:
+            <md>
+                \begin{array}{ccl}
+                 \amp \text{to} \uparrow \text{north} \amp \\
+                 \amp M_N \amp \\
+                M_E \amp R \amp M_E \longrightarrow \text{to east} \\
+                 \amp M_N \amp
+                \end{array}
+            </md>
+        </p>
+        <!-- page 150 (PDF 168) -->
+        <p xml:id="ch7-sec-1-c">
+            (<em>c</em>) To fit with the two horizontal dynamical equations, when all terms are
+            neglected except:
+            <md>
+                <mrow>-\frac{\partial M_E}{\partial t} \amp = \frac{\partial P}{\partial e} - 2\omega \sin\phi M_N</mrow>
+                <mrow>-\frac{\partial M_N}{\partial t} \amp = \frac{\partial P}{\partial n} + 2\omega \sin\phi M_E</mrow>
+            </md>
+            <m>M_E</m> and <m>M_N</m> should be tabulated at points intermediate between
+            <m>P</m> when seen in plan, thus:
+            <md>
+                \begin{array}{ccc}
+                 \amp P \amp \\
+                P \amp M_E \amp P \\
+                 \amp P \amp
+                \end{array}
+                \qquad\qquad\qquad\qquad
+                \begin{array}{ccc}
+                 \amp P \amp \\
+                P \amp M_N \amp P \\
+                 \amp P \amp
+                \end{array}
+            </md>
+        </p>
+        <p>
+            (<em>d</em>) Fortunately condition <xref ref="ch7-sec-1-c" text="custom">(<em>c</em>)</xref>
+            is consistent with both <xref ref="ch7-sec-1-b" text="custom">(<em>b</em>)</xref> and
+            <xref ref="ch7-sec-1-a" text="custom">(<em>a</em>)</xref>. The
+            <xref ref="frontispiece" text="custom">frontispiece</xref> shows the arrangement
+            adopted. It satisfies <xref ref="ch7-sec-1-a" text="custom">(<em>a</em>)</xref>,
+            <xref ref="ch7-sec-1-b" text="custom">(<em>b</em>)</xref>,
+            <xref ref="ch7-sec-1-c" text="custom">(<em>c</em>)</xref>. The points at which
+            pressure and momenta are to be tabulated are indicated respectively by <m>P</m> and
+            <m>M</m>. The coordinate differences are 200 kilometres of arc in a north-south
+            direction, and in longitude the intervals between 128 equally spaced meridians.
+        </p>
+        <p>
+            (<em>e</em>) To fit with the characteristic equation of moist air, and with the
+            expression for the entropy, it is convenient to have <m>W</m> the mass of water per
+            unit area of a conventional stratum, <m>\bar{\sigma}</m> the mean entropy-per-mass of
+            the stratum, and <m>\theta</m> the temperature, all tabulated at the same points as
+            <m>R</m> the mass per horizontal area of the stratum.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 7/2. The arrangement of instants (PreTeXt numbers it 7.3) -->
+    <section xml:id="ch7-sec-2">
+        <title>The arrangement of instants</title>
+        <p>
+            To fit with <m>gR_{86} = p_8 - p_6</m> it would be best to tabulate <m>R</m> at the
+            same instant as <m>p</m>. To fit with
+            <md>
+                \frac{\partial R}{\partial t} = \frac{\partial M_E}{\partial e} + \frac{\partial M_N}{\partial n} + \text{etc.}
+            </md>
+            <m>R</m> should be tabulated at instants intermediate between those at which
+            <m>M_E</m>, <m>M_N</m> are tabulated. But there is no arrangement in time which will
+            fit neatly with the above and with
+            <md>
+                <mrow>-\frac{\partial M_E}{\partial t} \amp = \frac{\partial P}{\partial e} - 2\omega \sin\phi M_N</mrow>
+                <mrow>-\frac{\partial M_N}{\partial t} \amp = \frac{\partial P}{\partial n} + 2\omega \sin\phi M_E</mrow>
+            </md>
+            without interpolations. For this reason it has seemed best to <em>tabulate all
+            quantities at the same set of instants</em>. Then progress in time is made by what
+            may be called the <q>step-over</q> method, in which, in order to secure proper
+            centering, we multiply <m>\partial/\partial t</m> of any quantity at the instant
+            <m>t</m>, by twice <m>\delta t</m>, and add this product to the value of the quantity
+            at <m>t - \delta t</m>, in order to find the new value at <m>t + \delta t</m>.
+        </p>
+        <p>
+            It is seen that this <q>step-over</q> method requires <em>two</em> initial
+            distributions separated by an interval <m>\delta t</m>. Various ways of obtaining the
+            second of these will now be described.
+        </p>
+        <!-- page 151 (PDF 169) -->
+        <p>
+            (i) The first step may be made by the inaccurate <q>advancing differences</q> and
+            then we may return to the centered step-over progress. But the errors of the first
+            step will persist.
+        </p>
+        <p xml:id="ch7-sec-2-ii">
+            (ii) Perhaps the best plan would be to make the first few steps with smaller but
+            progressively increasing time-differences, of which only the first step would be
+            uncentered. For instance from the distribution at <m>0^{\text{h}}</m> we calculate,
+            by an uncentered but short step, the distribution at
+            <m>{1\tfrac{1}{2}}^{\text{h}}</m>. From the time rates deduced from the distribution
+            at <m>{1\tfrac{1}{2}}^{\text{h}}</m> we make a centered step of 3 hours from
+            <m>0^{\text{h}}</m> to <m>3^{\text{h}}</m>. Next, from the time rates at
+            <m>3^{\text{h}}</m> we make a centered step of 6 hours from <m>0^{\text{h}}</m> to
+            <m>6^{\text{h}}</m>. Then we begin the normal process, using the time rates at
+            <m>6^{\text{h}}</m> to step from <m>0^{\text{h}}</m> to <m>12^{\text{h}}</m>.
+        </p>
+        <p>
+            (iii) Two initial distributions a few hours apart might be obtained by observation.
+            But the errors of observation would be magnified in the difference. However, two
+            sets of observations would form a valuable check on any purely deductive way of
+            beginning, such as that described above.
+        </p>
+        <p>
+            (iv) There is another way of commencing, which is convenient and fairly exact when
+            we are dealing with simple equations such as
+            <m>\partial\theta/\partial t = \partial^2\theta/\partial z^2</m>, but which is
+            probably unworkable in the present case, on account of the complexity of the system
+            of equations. Still it may be worth mentioning here. We have, let us suppose,
+            arithmetical values of all the dependent variables at <m>0^{\text{h}}</m>, given by
+            observation. We assign algebraic symbols to values of these variables at
+            <m>6^{\text{h}}</m>. The mean between the arithmetical value at <m>0^{\text{h}}</m>
+            and the symbol at <m>6^{\text{h}}</m> is taken as the value at <m>3^{\text{h}}</m>,
+            and this binomial expression is substituted for the variable in question wherever
+            it occurs in the differential equations, except where it is differentiated with
+            respect to the time. The differential equations then yield the rates of increase of
+            all the dependent variables at <m>3^{\text{h}}</m>. The rate of increase of any
+            variable at <m>3^{\text{h}}</m> when multiplied by the time-step is put equal to the
+            difference between its algebraic value at <m>6^{\text{h}}</m> and its numerical
+            value at <m>0^{\text{h}}</m>. Thus we obtain a set of algebraic simultaneous
+            equations, which when solved yield the required arithmetical values at
+            <m>6^{\text{h}}</m>. In the case of the weather the algebraic equations would be
+            quadratic, because the differential equations contain some quadratic terms.
+        </p>
+        <p>
+            (v) There is another process which may be said to have a sort of inherent
+            stability, because it allows the first step to be made in the simplest way possible,
+            and yet gives high accuracy later on. If
+            <m>\theta_0, \theta_1, \theta_2, \ldots \theta_n</m> be successive values of
+            <m>\theta</m> at equal intervals <m>\delta t</m>, the process is equivalent to using
+            as many terms of the Maclaurin expansion as are available at each step, so that we
+            put
+            <!-- Original: (1), on the last line -->
+            <md>
+                <mrow>\theta_1 \amp = \theta_0 + \delta t\,.\,\frac{\partial\theta_0}{\partial t} \text{ to two terms,}</mrow>
+                <mrow>\theta_2 \amp = \theta_0 + 2\delta t\,.\,\frac{\partial\theta_0}{\partial t} + \frac{(2\delta t)^2}{2\,!}\,\frac{\partial^2\theta_0}{\partial t^2} \text{ to three terms,}</mrow>
+                <mrow>\amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow xml:id="ch7-eq-1" number="yes">\theta_n \amp = \theta_0 + n\delta t\,.\,\frac{\partial\theta_0}{\partial t} + \frac{(n\delta t)^2}{2\,!}\,\frac{\partial^2\theta_0}{\partial t^2} + \ldots \text{ up to } \frac{(n\delta t)^n}{n\,!}\,\frac{\partial^n\theta_0}{\partial t^n}\text{, that is } (n+1) \text{ terms.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now what the differential equation gives us is not these successive differential
+            coefficients of the initial value <m>\theta_0</m>, but instead the first differential
+            coefficients of
+            <!-- page 152 (PDF 170) -->
+            the successive values <m>\theta_0, \theta_1, \theta_2, \ldots \theta_n</m>. However
+            we can find the former from the latter, because, by differentiating
+            <xref ref="ch7-eq-1"/>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch7-eq-2" number="yes">\frac{\partial}{\partial t}\,\theta_n = \frac{\partial}{\partial t}\,\theta_0 + n\delta t\,.\,\frac{\partial^2\theta_0}{\partial t^2} + \frac{(n\delta t)^2}{2\,!}\,\frac{\partial^3\theta_0}{\partial t^3} + \text{as far as } \frac{(n\delta t)^n}{n\,!}\,\frac{\partial^{n+1}\theta_0}{\partial t^{n+1}},</mrow>
+            </md>
+            and all the differential coefficients in the second member of this equation, except
+            the highest one, can be expressed in terms of
+            <m>\theta_n, \theta_{n-1}, \ldots \theta_2, \theta_1, \theta_0</m>. On making the
+            substitutions it is found that the series begin thus:
+            <md>
+                <mrow>\theta_1 \amp = \theta_0 + \delta t\,.\,\frac{\partial\theta_0}{\partial t} \qquad \text{an uncentered first step.}</mrow>
+                <mrow>\theta_2 \amp = \theta_0 + 2\delta t\,.\,\frac{\partial\theta_1}{\partial t} \qquad \text{a simple step-over.}</mrow>
+                <mrow>\theta_3 \amp = \tfrac{1}{4}\theta_0 + \tfrac{3}{4}\theta_1 + 2\tfrac{1}{4}\delta t\,.\,\frac{\partial\theta_2}{\partial t} \qquad \text{a step-over from an interpolated value } 2\tfrac{1}{4}\delta t \text{ previous.}</mrow>
+                <mrow>\theta_4 \amp = -\tfrac{5}{27}\theta_0 + \tfrac{20}{27}\theta_1 + \tfrac{12}{27}\theta_2 + \tfrac{64}{27}\delta t\,.\,\frac{\partial\theta_3}{\partial t}.</mrow>
+                <mrow>\theta_5 \amp = \frac{1}{6912}\left\{-1823\,\theta_0 + 1785\,\theta_1 + 4950\,\theta_2 + 2000\,\theta_3 + 16875\,\delta t\,.\,\frac{\partial\theta_4}{\partial t}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            These hold true quite independently of the nature of the differential equation
+            which is to be solved.
+        </p>
+        <p>
+            These various methods will now be illustrated in a very simple case. Suppose that
+            the differential equation is <m>\partial\theta/\partial t = -\theta</m> and that the
+            initial condition is that <m>\theta = 1</m> when <m>t = 0</m> so that the exact
+            solution is <m>\theta = e^{-t}</m>. Let the normal interval between the tabulated
+            values of <m>\theta</m> be taken as <m>\delta t = 0{\cdot}2</m>.
+        </p>
+        <!-- Original: unnumbered, uncaptioned table (PDF 170). The page sets "t time" and "Exact" over three header rows, the "advancing" and "Maclaurin" heads over two; PreTeXt has no row spans, so those heads stand in the first row and the cells below them are empty. -->
+        <tabular top="minor" bottom="minor">
+            <col halign="left" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <row header="yes">
+                <cell halign="center"><m>t</m> time</cell>
+                <cell>Exact <m>\theta = e^{-t}</m></cell>
+                <cell><m>\theta</m> by advancing time-steps of 0·2 throughout</cell>
+                <cell colspan="4" bottom="minor"><m>\theta</m> by centered time-steps of 0·4, stepping over intermediate values, except at the beginning, where the following methods are employed</cell>
+                <cell><m>\theta</m> by Maclaurin as far as available</cell>
+            </row>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell>First step of 0·2 uncentered</cell>
+                <cell>Small initial steps; only first uncentered</cell>
+                <cell>Double initial data</cell>
+                <cell>Algebraic first step</cell>
+                <cell/>
+            </row>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell/>
+                <cell colspan="6">Excess of approximate over exact</cell>
+            </row>
+            <row>
+                <cell>0</cell><cell>1·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell>
+            </row>
+            <row>
+                <cell>0·025</cell><cell>·9753</cell><cell/><cell/><cell>−·0003</cell><cell/><cell/><cell/>
+            </row>
+            <row>
+                <cell>0·05</cell><cell>·9512</cell><cell/><cell/><cell>·0000</cell><cell/><cell/><cell/>
+            </row>
+            <row>
+                <cell>0·1</cell><cell>·9048</cell><cell/><cell/><cell>·0001</cell><cell/><cell/><cell/>
+            </row>
+            <row>
+                <cell>0·2</cell><cell>·8187</cell><cell>−·0187</cell><cell>−·0187</cell><cell>·0003</cell><cell>·0000</cell><cell>−·0005</cell><cell>−·0187</cell>
+            </row>
+            <row>
+                <cell>0·4</cell><cell>·6703</cell><cell>−·0303</cell><cell>·0097</cell><cell>·0021</cell><cell>·0022</cell><cell>·0024</cell><cell>·0097</cell>
+            </row>
+            <row>
+                <cell>0·6</cell><cell>·5488</cell><cell>−·0368</cell><cell>−·0208</cell><cell>·0012</cell><cell>·0009</cell><cell>·0003</cell><cell>−·0048</cell>
+            </row>
+            <row>
+                <cell>0·8</cell><cell>·4493</cell><cell>−·0397</cell><cell>·0195</cell><cell>·0031</cell><cell>·0033</cell><cell>·0038</cell><cell>·0024</cell>
+            </row>
+            <row>
+                <cell>1·0</cell><cell>·3679</cell><cell>−·0402</cell><cell>−·0274</cell><cell>·0011</cell><cell>·0008</cell><cell>·0000</cell><cell>−·0012</cell>
+            </row>
+        </tabular>
+        <!-- page 153 (PDF 171) -->
+        <p>
+            On examining the last two rows of the above table it is seen that advancing
+            time-steps have produced errors of about 10 per cent., while the errors of the four
+            methods on the right are only about 0·5 per cent. There is a curious oscillation in
+            time about the errors of the step-over method, the amplitude increasing as it goes.
+            <q>Maclaurin as far as available</q> has also produced an oscillating error, but its
+            amplitude decreases with time. If we consider not merely accuracy but also ease of
+            performance, the most satisfactory process in this case must be judged to be the one
+            which begins with a very small uncentered step and doubles the length of the
+            step-over several times, in the manner described in
+            <xref ref="ch7-sec-2-ii" text="custom">(ii)</xref> above.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 7/3. Statistical boundaries to uninhabited regions (PreTeXt numbers it 7.4) -->
+    <section xml:id="ch7-sec-3">
+        <title>Statistical boundaries to uninhabited regions</title>
+        <p>
+            On parts of the oceans, near the poles, and within the desert tracts of land there
+            are no people to provide observations or to appreciate forecasts. For lack of
+            observations some assumption has to be made about<!-- A speck stands between "made" and "about" (PDF 171); not a full stop. --> the behaviour of the atmosphere in those regions. This
+            difficulty is not peculiar to finite-difference methods, but is common to all
+            systems of forecasting. The favourite assumption is that the climatological values
+            of the elements<mdash/>say monthly means based on statistics of former
+            years<mdash/>are a sufficient representation. This assumption is very easily
+            translated into our numerical process by writing the monthly means around the edge
+            of the table of principal variables. The edge is thus maintained in being, and by
+            contrast with the example of <xref ref="ch2" text="custom">Ch. 2</xref> the wasteful
+            shrinkage of the table at each successive time-step no longer occurs. But of course
+            errors are introduced if the monthly means at the edge do not represent what
+            actually happens there.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 7/4. Joints in the lattice at the borders of sparsely inhabited regions (PreTeXt numbers it 7.5) -->
+    <section xml:id="ch7-sec-4">
+        <title>Joints in the lattice at the borders of sparsely inhabited regions</title>
+        <p xml:id="ch7-sec-4-joints">
+            Again there are other portions of the globe, especially seas, where some rough sort
+            of forecast might be possible and desirable if it could be carried out with a much
+            opener network than that in use where population is dense. But the two networks
+            must be united on the computing forms in such a way that air, represented by
+            numbers, can flow across the joint. The figures
+            <xref ref="ch7-fig-A" text="custom">(A)</xref> and
+            <xref ref="ch7-fig-B" text="custom">(B)</xref><!-- Original: footnote * (PDF 171) --><fn xml:id="ch7-fn-p154"><xref ref="ch7-fig-A" text="custom">p. 154</xref>.</fn>
+            show two kinds of joints between chessboard patterns. In
+            <xref ref="ch7-fig-A" text="custom">Fig. A</xref> the number of stations per area on
+            the map is reduced fourfold, in <xref ref="ch7-fig-B" text="custom">Fig. B</xref> the
+            reduction is ninefold. An attempt has been made, in accordance with
+            <xref ref="ch7-sec-1" text="custom">Ch. 7/1</xref>, to surround each <m>M</m> point
+            by four equally spaced <m>P</m> points, and conversely. This has not succeeded in
+            the case of the points marked by letters in parentheses <m>(P)</m>, <m>(M)</m>,
+            <m>(P, M)</m>. The quantities thus indicated are required in making the prediction at
+            other points, but they cannot be directly predicted by the scheme of
+            <xref ref="ch7-sec-1" text="custom">Ch. 7/1</xref> themselves. Instead they must be
+            filled in by interpolation between their neighbours. Such interpolation is always
+            possible. It is seen that the ninefold reduction gives a neater joint than the
+            fourfold, in the sense that the latter involves more interpolations.
+        </p>
+
+        <!-- page 154 (PDF 172) -->
+        <!-- Original: Fig. A. (PreTeXt numbers it Figure 7.1) -->
+        <figure xml:id="ch7-fig-A">
+            <caption>Joint reducing the density of stations in ratio 4 : 1.</caption>
+            <image source="ch7-figure-A" width="90%">
+                <description>
+                    <p>
+                        A lattice of italic letters P and M set in a chessboard pattern. In the
+                        upper left, marked Wilderness, the letters stand twice as far apart in
+                        both directions; in the lower part and on the right, marked Cultivated,
+                        they stand close together. Along the joint between the two densities some
+                        points are written in parentheses, (P), (M) and (P, M), to show values
+                        that must be filled in by interpolation.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. B. (PreTeXt numbers it Figure 7.2) -->
+        <figure xml:id="ch7-fig-B">
+            <caption>Joint reducing the density of stations in ratio 9 : 1. See <xref ref="ch7-sec-4-joints" text="custom">p. 153</xref>.</caption>
+            <image source="ch7-figure-B" width="90%">
+                <description>
+                    <p>
+                        A lattice of italic letters P and M set in a chessboard pattern. In the
+                        upper left, marked Ocean, the letters stand three times as far apart in
+                        both directions; in the lower part and on the right, marked Land, they
+                        stand close together. Along the joint some points are written in
+                        parentheses, (P) and (M), to show values that must be filled in by
+                        interpolation.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 155 (PDF 173) -->
+    <!-- Original: Ch. 7/5. The polar caps (PreTeXt numbers it 7.6) -->
+    <section xml:id="ch7-sec-5">
+        <title>The polar caps</title>
+        <p>
+            At the poles the terms in <m>\tan\phi</m> become infinite and are balanced by an
+            infinity of opposite sign in the terms in
+            <m>\dfrac{\partial}{\cos\phi\,\partial\lambda}</m>. These infinities are artificial
+            in the sense that they are not present in the weather, but arise solely from the
+            polar co-ordinates by which we measure it.
+        </p>
+        <p>
+            If we had to deal only with local polar meteorology the most satisfactory plan
+            would probably be to neglect the curvature of the earth and to arrange pressure and
+            momentum points on a <q>chessboard</q> formed by straight lines intersecting at right
+            angles. But there does not seem to be any way of making a smooth joint between the
+            rectilinear chequers which suit the poles, and the chequers formed by meridians and
+            parallels of latitude which suit the rest of the globe.
+        </p>
+        <p>
+            The crowding of meridians as the pole is approached has already been discussed in
+            <xref ref="ch3-section-square-chequer" text="custom">Ch. 3/5</xref>,
+            <xref ref="ch3-section-summary" text="custom">Ch. 3/6</xref>, where it has been
+            proposed to begin at the equator with 128 meridians, to omit alternate ones in
+            latitude 63<degree/> or thereabouts, and again to halve the number at successive stages
+            until only four are left close to the pole. The joint near latitude 63<degree/> could be
+            made like <xref ref="ch7-fig-A" text="custom">Fig. A</xref> on
+            <xref ref="ch7-fig-A" text="custom">p. 154</xref>. On drawing the scheme out it is
+            found that in higher latitudes the joints follow one another so closely that their
+            interpolations overlap. In other words, for latitudes between 70<degree/> and 90<degree/>, a special
+            pattern needs to be devised together with a corresponding special transformation,
+            from infinitesimals to finite differences. This pattern, when it has been made, may
+            have some influence on the number of meridians chosen for lower latitudes. The
+            number 256 has been suggested as being a power of 2 and so making possible a series
+            of joints like <xref ref="ch7-fig-A" text="custom">Fig. A</xref>. Alternatively a
+            power of 3 such as <m>243 = 3^5</m> would fit with a series of joints like
+            <xref ref="ch7-fig-B" text="custom">Fig. B</xref>. Or we might have a product of a
+            power of 2 into a power of 3 corresponding to some joints like
+            <xref ref="ch7-fig-A" text="custom">Fig. A</xref>, some like
+            <xref ref="ch7-fig-B" text="custom">Fig. B</xref>. But joints in which the number of
+            meridians was reduced in a ratio as large as 1 : 5 would mark a violent change in
+            the lattice, so that the number of meridians on the equator could not suitably
+            contain 5 as a factor, still less 7 or any higher prime-number.
+        </p>
+    </section>
 </chapter>
