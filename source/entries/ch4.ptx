@@ -422,8 +422,9 @@
                 wind. Write <m>\displaystyle\int_G^8 wdh=W</m> so that <m>W</m> is the total mass of water-substance, whether
                 liquid, solid or gaseous, per unit horizontal area of the stratum. Then <xref ref="ch4-eq-3-7"/> becomes
                 <!-- Original: (8) of Ch. 4/3; the equation runs on in words, and the number follows the words -->
+                <!-- Misprint kept as printed: the tan(phi)/a term has M_H W/R on the page; M_N W/R is meant -->
                 <md>
-                    <mrow>\frac{\partial W}{\partial t}+\frac{\partial}{\partial e}\left(\frac{M_E W}{R}\right)+\frac{\partial}{\partial n}\left(\frac{M_N W}{R}\right)-\frac{\tan\phi}{a}\left(\frac{M_N W}{R}\right)+\frac{2}{a}v_H W+[wv_H]_8</mrow>
+                    <mrow>\frac{\partial W}{\partial t}+\frac{\partial}{\partial e}\left(\frac{M_E W}{R}\right)+\frac{\partial}{\partial n}\left(\frac{M_N W}{R}\right)-\frac{\tan\phi}{a}\left(\frac{M_H W}{R}\right)+\frac{2}{a}v_H W+[wv_H]_8</mrow>
                     <mrow>=\text{rate of increase of water per unit horizontal area of the stratum, by convection and}</mrow>
                     <mrow xml:id="ch4-eq-3-8" number="yes">\text{precipitation}=R\frac{D\mu}{Dt}.</mrow>
                 </md>

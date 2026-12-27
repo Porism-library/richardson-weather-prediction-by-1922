@@ -1,0 +1,92 @@
+entry: ch4
+decisions:
+  - pdf_page: 45
+    where: "Ch. 4/3, display (8), first line, the tan(phi)/a term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page clearly prints M_H W/R in the tan(phi)/a term. The transcription had quietly corrected it to M_N. Restored M_H as printed, with a comment saying it is a misprint for M_N."
+  - pdf_page: 45
+    where: "Ch. 4/3, display (13), numerator subscripts"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi: the first subscript has the closed 8 shape, the same as p_8 below it, and the second has the open 6. B = (log mu_8 - log mu_6)/(log p_8 - log p_6) is also the only reading that makes (12) work. The transcription matches the page."
+  - pdf_page: 45
+    where: "Ch. 4/3, display (14), first pressure subscripts"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The first p subscripts in the numerator and denominator have the same shape as the 8 in (13). With p_6 in both places the denominator would be zero. Solving mu = C p^B gives (log p_8 log mu_6 - log p_6 log mu_8)/(log p_8 - log p_6), which is what the file has."
+  - pdf_page: 50
+    where: "Ch. 4/4, first unnumbered display, 'in equation (3)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The words are inside an mrow as \\text{...}. PreTeXt allows no xref inside mathematics, so the printed words stay."
+  - pdf_page: 67
+    where: "the word 'hands'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'in the hands of the builders', which is a real phrase and not OCR damage."
+  - pdf_page: 102
+    where: "table heading 'Latitnde'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the misprint (a turned u). The upside-down OCR of the sideways table shows the same n. The file already keeps it as printed, with a comment."
+  - pdf_page: 111
+    where: "the word 'bas' in Åkerblom's title"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French: 'Sur les Courants les plus bas de l'atmosphère', as printed."
+  - pdf_page: 39
+    where: "whole entry: raised decimal points"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "conventions.md leaves the raised decimal point unsettled. The entry uses the suggested form throughout (8{\\cdot}41 in math, 8·41 in text). A person must settle the rule for the whole book. Photograph: PDF 39 has no decimal number on it (it opens the chapter). On PDF 68 (zoom q68-stefan-decimal2) and PDF 107 (q107-partition-b) the photograph shows the point plainly raised to mid-height of the figures (7·68, 0·0037), so the transcription keeps what is printed. Whether to keep it or modernise it is a book-wide choice, not a reading, and the photograph cannot settle that."
+  - pdf_page: 68
+    where: "Ch. 4/7/1-4/7/2: absorptivity per density, Stefan's constant, scatterivity per density (PDF 68-74, 79, 81)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    pdf_pages: [68, 69, 70, 71, 72, 73, 74, 79, 81]
+    note: "These are invented signs that conventions.md leaves unsettled. The entry uses \\absorptivity, \\stefan and \\scatterivity, so the rendering can be changed in one place. A person must choose the forms for the whole book. Photograph (PDF 68): Stefan's constant is a plain reversed C, the same in the text and in the equation (zooms q68-stefan-decimal2, q68-stefan-b). Absorptivity per density is a small-capital Lambda with two strokes and no crossbar, set lower and smaller than a capital, in the text and in display (5) (q68-absorptivity2, q68-absorptivity-display5). Scatterivity is not on PDF 68. The signs are as the conventions describe them and the entry has the right one in each place. What is left is the choice of LaTeX forms, which the photograph cannot make."
+  - pdf_page: 107
+    where: "Ch. 4/8/4, 4/8/6: partition coefficient and Coptic mi (PDF 106-110)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    pdf_pages: [106, 107, 108, 109, 110]
+    note: "conventions.md leaves both unsettled. The entry uses the macros \\partitioncoef and \\copticmi. A person must settle the forms for the whole book. Photograph (PDF 107; zooms q107-partition-b, q107-mi-and-partition, q107-mi-a): the partition coefficient is three short stacked wavy lines, fine and light (≋), and mi is a heavy bold sign of two loops joined on the baseline, close to an old form of Coptic ⲙ. The two are never confused and the entry has the right macro at each place. What is left is the choice of forms, which the photograph cannot make."
+  - pdf_page: 125
+    where: "Ch. 4/10/2: Psi (curled), Coptic shai, Coptic janja, hooked-F vapour density (PDF 125-129)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    pdf_pages: [125, 126, 127, 128, 129]
+    note: "conventions.md leaves all of these unsettled. The Psi/Upsilon pair must be checked at zoom against Ch. 6/6 before the rule is fixed. The entry uses \\Psi, \\copticshai, \\copticjanja and \\vapourdensity. A person must decide the rules for the whole book. Photograph (PDF 125; zooms q125-psi-a, q125-psi-tight2, q125-psi-b): each time the pressure sign has a straight central stem that rises between the two curled arms to their height. That is a Psi. In the list of symbols (PDF 245, zoom q125-cmp-list245-psi-upsilon, from the 150-dpi page) the Psi of 'pressure in water in soil' has the same stem, and the Upsilon of Ch. 6/6 has its arms meeting at a fork with no stem above. So the Psi/Upsilon part is settled from the shapes, not from the mathematics: \\Psi is right. Shai, janja and the hooked F are not on PDF 125 and were not seen in the photograph. Their forms, and whether to keep a curled-arm Psi, are still a book-wide choice."
+  - pdf_page: 130
+    where: "Ch. 4/10/3: leaf-evaporation sign (PDF 130-131)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    pdf_pages: [130, 131]
+    note: "An invented sign that conventions.md leaves unsettled. The entry uses the macro \\leafevaporation. A person must choose its form for the whole book. Photograph (PDF 130; zooms q130-leaf-text, q130-leaf-display1): the sign is an outline (unfilled) heart, point down, with a short stem slanting up to the right from its top notch, the same in the text and in display (1). The present \\text{♡} lacks the stem. The reading is not in doubt; only the form is, and the photograph cannot choose it."
+  - pdf_page: 68
+    where: "source/main.ptx macros used by the entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "main.ptx (read-only here) defines \\absorptivity, \\scatterivity and \\leafevaporation twice each, and has the duplicate pairs \\stefanconstant/\\stefan, \\schmidtpartition/\\partitioncoef and \\soilvapourdensity/\\vapourdensity. Someone who maintains main.ptx must keep one definition of each. ch4.ptx itself has no error here. This is about main.ptx, not the page, so the PDF 68 photograph has no bearing on it."
+summary: "One real error, fixed: display (8) of Ch. 4/3 had quietly corrected a misprint, and M_H is now restored as printed, with a comment. The doubtful subscripts in (13)-(14), the xref request and the three OCR checks were rejected after zooming. The flags on unsettled conventions and the duplicate macros in main.ptx are left as questions for whoever settles the rules for the whole book. The 400-dpi photographs of PDF 39, 68, 107, 125 and 130 confirm every sign the entry reads, including Psi (not Upsilon) on PDF 125. They cannot make the book-wide choices of form, so those questions stay."
