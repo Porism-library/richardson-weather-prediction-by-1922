@@ -1,0 +1,17 @@
+entry: ch6
+decisions:
+  - pdf_page: 145
+    where: "Ch. 6/3, display (1) (ch6-eq-3-1), third term of the right-hand side"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints v_N ∂v_N/∂n, a misprint for ∂v_E/∂n that the transcription had set right without saying so; the printed reading is now kept, with an 'as printed' comment"
+  - pdf_page: 156
+    where: "Ch. 6/6, display (17), second line, density in the last term"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints 1/ρ_3 (clearly unlike the ρ_2 earlier in the line), a misprint for ρ_2 that had been set right without saying so; ρ_3 is now kept, with an 'as printed' comment"
+summary: "Both findings were right: two misprints the transcription had quietly set right (∂v_N/∂n in Ch. 6/3 (1) and ρ_3 in Ch. 6/6 (17)). Both are now restored as printed, each with an 'as printed' comment."

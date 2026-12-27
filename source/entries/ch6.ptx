@@ -2,7 +2,1607 @@
 <!-- Original: VI. Special treatment for the stratosphere -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Special treatment for the stratosphere</title>
-    <p>
-        Not yet transcribed (printed pages 125-148).
-    </p>
+    <!-- page 125 (PDF 143) -->
+    <!-- Equations: the original numbers them (1), (2), ... afresh in each division; PreTeXt numbers them through the chapter. Each display keeps its printed label in an Original comment. -->
+
+    <!-- Original: Ch. 6/0. Introduction (PreTeXt numbers it 6.1) -->
+    <section xml:id="ch6-sec-0">
+        <title>Introduction</title>
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            The equations developed in <xref ref="ch4" text="custom">Ch. 4</xref>, between the
+            integrated quantities represented by the capital letters <m>P</m>, <m>R</m>,
+            <m>M_E</m>, <m>M_N</m>, hold good, with the approximations indicated, for any one of
+            the conventional strata. But in the stratum, which has its base at 11·8 km and
+            extends upwards to at least 40 km, the ratio of pressure is so great that the
+            aforesaid approximations are all open to criticism and must be reexamined. This
+            examination is one of the principal aims in <xref ref="ch6" text="custom">Ch. 6</xref>.
+            Another aim is to find a way of extrapolating observations made by balloons, which
+            seldom penetrate into the upper tenth of the mass of the atmosphere, so as to obtain
+            <m>P</m>, <m>R</m>, <m>M_E</m>, <m>M_N</m> which are integrals up to the top. The
+            final aim is to choose a set of quantities, either <m>P</m>, <m>R</m>, <m>M_E</m>,
+            <m>M_N</m> or some other equivalent ones, and to find a corresponding set of equations
+            so that, when the quantities are given at one instant, the equations will give their
+            time rates. This problem is for the most part carried over to
+            <xref ref="ch8" text="custom">Ch. 8</xref>. But its general features have already been
+            described in Ch. 4/0<!-- XREF: ch4, Ch. 4/0 -->.
+        </p>
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            The quantities <m>P</m>, <m>R</m>, <m>M_E</m> etc. are the definite integrals of
+            <m>p</m>, <m>\rho</m>, <m>m_E</m> etc. with respect to height, taken so as to include
+            the whole thickness of the stratum. In such integrals, values of quantities at the
+            lower limit will be denoted by the subscript 2, because the mean pressure there is 2
+            decibars; thus we have <m>p_2</m>, <m>h_2</m>, <m>m_{E2}</m> etc. Similarly the
+            subscript 0 will be used to denote the upper limit. But while <m>h_0</m> resembles
+            infinity in that it denotes a height so great that its exact value does not concern
+            us, it must be understood to lie somewhere between 50 and 100 kilometres above
+            sea-level, at a pressure between 1 millibar and 0·001 millibar. By this convention we
+            free ourselves from the necessity for entering into difficult questions concerning
+            that outer atmosphere<!-- Original: footnote * (PDF 143) --><fn xml:id="ch6-fn-empyrean">Stoermer, <pubtitle>Terrestrial Magnetism</pubtitle>, March 1915; Jeans, <pubtitle>Dynamical Theory of Gases</pubtitle>, §375; S. Chapman and A. E. Milne, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920, Oct. Would not the <q>empyrean</q> form a good name for this highly ionized atmosphere?</fn>
+            which is ionized, which may be escaping, and in which the variation of gravity, and
+            the term <m>\frac{2m_E}{a}</m> in the equation of continuity of mass, would cause
+            mathematical difficulties. By this convention also we assume that whatever the rare
+            gas above <m>h_0</m> may do, it has no influence on the surface weather.
+        </p>
+        <p>
+            The vertical variation of gravity has been neglected. It may however be mentioned
+            that the theory could be carried through with integrals with respect to
+            gravity-potential instead of with respect to height,
+            <m>\mathcal{M}_E = \int m_E\,d\psi</m><!-- Original: a script capital M; \mathcal is the nearest standard form -->
+            replacing <m>M_E = \int m_E\,dh</m> and so on; but it would then be necessary to
+            follow this less familiar system throughout the whole subject.
+        </p>
+        <!-- page 126 (PDF 144) -->
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            It has been assumed in this chapter that vertical isothermy extends right down to
+            11·8 km above M.S.L. Observations sometimes reveal disturbances at greater heights in
+            temperate latitudes, and in particular in the tropics the normal level of the
+            tropopause is about 16 km. These are arguments for raising the boundary of the
+            conventional stratum. There would be no difficulty about so doing, except the
+            increasing scarcity of observations.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 6/1. Integrals of pressure and density (PreTeXt numbers it 6.2) -->
+    <section xml:id="ch6-sec-1">
+        <title>Integrals of pressure and density</title>
+        <p>
+            It is here assumed that
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-1" number="yes">\frac{\partial\theta}{\partial h} = 0</mrow>
+            </md>
+            at all times and places within the stratum.
+        </p>
+        <p>
+            The air is dry, so that in
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-2" number="yes">p = b\rho\theta</mrow>
+            </md>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            <m>b</m> has the fixed<!-- Original: footnote * (PDF 144) --><fn xml:id="ch6-fn-gouy">M. G. Gouy concludes that there is no stratification of the different components by molecular weight where the pressure exceeds that of a Crookes' tube [that is about 0·01 millibar]. <pubtitle>Comptes Rendus</pubtitle>, clviii. p. 664 quoted in <pubtitle>Nature</pubtitle>, 1914, Apr. 23. According to Chapman and Milne (<pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920, Oct.) <m>b</m> might increase to <m>2{\cdot}92 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}\,\text{degree}^{-1}</m> at a height of 60 km where the pressure is 0·12 millibar.<!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) --></fn>
+            value <m>2{\cdot}87 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}</m> per degree
+            centigrade.
+        </p>
+        <p>
+            The hydrostatic equation,
+            <!-- Original: (3); a speck stands before the first fraction (PDF 144) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-3" number="yes">\frac{\partial p}{\partial h} = -g\rho = -g\,\frac{p}{b\theta},</mrow>
+            </md>
+            may be written
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-4" number="yes">\frac{\partial\log p}{\partial h} = -\frac{g}{b\theta},</mrow>
+            </md>
+            that is to say <q>the logarithm of the pressure is a linear function of height</q>; it
+            follows on integrating that
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-5" number="yes">p = \text{const} \times e^{-\frac{g}{b\theta}h}.</mrow>
+            </md>
+            So that
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-6" number="yes">\int p\,dh = -\frac{b\theta}{g}\,p + \text{arbitrary const.}</mrow>
+            </md>
+            And, putting in the limits of integration,
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-7" number="yes">P = +\frac{b\theta}{g}\,p_2.</mrow>
+            </md>
+            Again
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ch6-eq-1-8" number="yes">R = \int_{h_2}^{h_0} \rho\,dh = \frac{p_2}{g}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            Thus <m>P</m> and <m>R</m> have been expressed in terms of the pressure and temperature
+            at 11·8 kilometres, a height not infrequently reached by recording balloons.
+        </p>
+    </section>
+
+    <!-- page 127 (PDF 145) -->
+    <!-- Original: Ch. 6/2. The continuity of mass in the stratosphere (PreTeXt numbers it 6.3) -->
+    <section xml:id="ch6-sec-2">
+        <title>The continuity of mass in the stratosphere</title>
+        <p>
+            Since all the terms in the equation of continuity of mass are linear, the equation
+            transforms without approximation, and without any reference to the manner of
+            variation of wind with height. The transformation has already been effected in
+            Ch. 4/2<!-- XREF: ch4, Ch. 4/2 -->, and the result, when appropriate suffixes are
+            inserted, reads
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch6-eq-2-1" number="yes">-\frac{\partial R_{20}}{\partial t} = \frac{\partial M_{E20}}{\partial e} + \frac{\partial M_{N20}}{\partial n} - \frac{\tan\phi\,.\,M_{N20}}{a} - m_{H2} + \frac{2M_H}{a}.</mrow>
+            </md>
+        </p>
+        <p>
+            We assume here, as elsewhere, that there is no escape of air from the top of the
+            atmosphere, so that
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch6-eq-2-2" number="yes">m_{H0} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Now from <xref ref="ch6-eq-1-8" text="custom">Ch. 6/1 # 8</xref>
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch6-eq-2-3" number="yes">\frac{\partial R_{20}}{\partial t} = \frac{1}{g}\,\frac{\partial p_2}{\partial t},</mrow>
+            </md>
+            so that equation <xref ref="ch6-eq-2-1"/> gives us pressure-changes at the base of the
+            stratum. <m>M_E</m>, <m>M_N</m>, for insertion in <xref ref="ch6-eq-2-1"/>, are main
+            tabulated variables, while <m>m_{H2}</m> and <m>M_H</m> are given by the equation for
+            the vertical velocity to be discussed in
+            <xref ref="ch6-sec-6" text="custom">Ch. 6/6</xref> below.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 6/3. Extrapolating observations of wind (PreTeXt numbers it 6.4) -->
+    <section xml:id="ch6-sec-3">
+        <title>Extrapolating observations of wind</title>
+        <p>
+            For this purpose, in latitudes not too near the equator, we can use a theory developed
+            from <q>The Upper Air Calculus</q><!-- Original: footnote * (PDF 145) --><fn xml:id="ch6-fn-upper-air-calculus"><pubtitle>Nature</pubtitle>, 1913 Sept. 18, also <pubtitle>J. Scott. Met. Soc.</pubtitle> 1913.</fn>
+            of Sir Napier Shaw. The dynamical equations may be written
+            <md>
+                <!-- Original: (1). As printed (PDF 145): the third term reads v_N \partial v_N/\partial n, a misprint for v_N \partial v_E/\partial n -->
+                <mrow xml:id="ch6-eq-3-1" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial e} = -2\omega\sin\phi\,.\,v_N + v_E\,\frac{\partial v_E}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_E}{\partial t} + \text{etc.},</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch6-eq-3-2" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial n} = +2\omega\sin\phi\,.\,v_E + v_E\,\frac{\partial v_N}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_N}{\partial t} + \text{etc.}</mrow>
+            </md>
+            Now since <m>\theta</m> is independent of <m>h</m> and since <m>p = b\rho\theta</m>, it
+            follows that
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-3" number="yes">\frac{\partial}{\partial h}\left(\frac{1}{\rho}\,\frac{\partial p}{\partial e}\right) = \frac{\partial}{\partial h}\left(b\theta\,\frac{\partial\log p}{\partial e}\right) = b\theta\,\frac{\partial^2\log p}{\partial h\,\partial e}.</mrow>
+            </md>
+            But the hydrostatic equation may be written
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-4" number="yes">\frac{\partial\log p}{\partial h} = -\frac{g}{b\theta}.</mrow>
+            </md>
+            On inserting <xref ref="ch6-eq-3-4"/> in <xref ref="ch6-eq-3-3"/>
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-5" number="yes">\frac{\partial}{\partial h}\left(\frac{1}{\rho}\,\frac{\partial p}{\partial e}\right) = g\,\frac{\partial\log\theta}{\partial e},</mrow>
+            </md>
+            and in <xref ref="ch6-eq-3-5"/> <m>\partial n</m> might replace <m>\partial e</m>.
+        </p>
+        <p>
+            Therefore on differentiating again
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-6" number="yes">\frac{\partial^2}{\partial h^2}\left(\frac{1}{\rho}\,\frac{\partial p}{\partial e}\right) = 0 \text{ and similarly } \frac{\partial^2}{\partial h^2}\left(\frac{1}{\rho}\,\frac{\partial p}{\partial n}\right) = 0.</mrow>
+            </md>
+            Thus both sides of equations <xref ref="ch6-eq-3-1"/> and <xref ref="ch6-eq-3-2"/> are
+            linear functions of height.
+        </p>
+        <!-- page 128 (PDF 146) -->
+        <p>
+            Near the equator it will be difficult to interpret this general proposition in any
+            simple way, because neither the linear nor the quadratic terms are negligible on the
+            right-hand sides of <xref ref="ch6-eq-3-1"/> and <xref ref="ch6-eq-3-2"/>. But in
+            European latitudes it has been shown<!-- Original: footnote * (PDF 146) --><fn xml:id="ch6-fn-gold-barometric">E. Gold, <articletitle>Barometric Gradient and Wind Force,</articletitle> <pubtitle>Report</pubtitle> to the Director of the Meteorological Office.</fn>
+            that all terms except those in <m>\sin\phi</m> may, with tolerable approximation, be
+            neglected. In the stratosphere, as there is no vertical convection, there can be no
+            appreciable friction between horizontal layers, so that one of the causes which
+            disturb the <q>geostrophic wind</q> near the ground is here absent. Assuming then this
+            simple geostrophic wind, with neglect of curvature of path, there follows from
+            <xref ref="ch6-eq-3-5"/> and <xref ref="ch6-eq-3-1"/>
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-7" number="yes">\frac{\partial v_N}{\partial h} = +\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e},</mrow>
+            </md>
+            and similarly
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-8" number="yes">\frac{\partial v_E}{\partial h} = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial n}.</mrow>
+            </md>
+            And so
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="ch6-eq-3-9" number="yes">\frac{\partial^2 v_N}{\partial h^2} = 0;\quad \frac{\partial^2 v_E}{\partial h^2} = 0;</mrow>
+            </md>
+            thus in the <em>stratosphere in not too low latitudes the horizontal component
+            velocities are linear functions of the height</em><!-- Original: footnote † (PDF 146) --><fn xml:id="ch6-fn-first-published">First published in <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 January, p. 63.</fn>.
+        </p>
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            To test this theory I selected the two highest balloon flights included in V.
+            Bjerknes' Synoptic Charts, hefts 1, 2, 3. The ascents were at Zürich on 1910 Feb. 3
+            and May 19. One must resolve the velocities on rectangular axes, for
+            <xref ref="ch6-eq-3-9"/> does <em>not</em> imply that the resultant
+            <m>\sqrt{v_E^2 + v_N^2}</m> is a linear function of height. The figures on
+            <xref ref="ch6-figure-zurich" text="custom">p. 129</xref> show that, in the
+            stratosphere, the component velocities can be fairly well fitted to straight lines.
+            The fluctuations may be in part attributed to errors made in observing balloons. For
+            at a height of 16 km and at zenith distance 60<degree/>, a standard error of 0<degree/>·1 in the
+            measurement of the zenith distance produces a standard error of 2·6 metres/sec in the
+            radial velocity of a balloon, as deduced from successive differences of position
+            observed at intervals of 60 seconds of time when the heights are correct. On the other
+            hand, if the fluctuations are really gusts, we must suppose them to be due either to
+            stable waves or else to eddies turning about vertical axes; for if the axes were not
+            vertical then a fall of temperature with height would result.
+        </p>
+        <p>
+            From the slopes of the lines corresponding to <m>\frac{\partial v_E}{\partial h}</m>
+            and <m>\frac{\partial v_N}{\partial h}</m> on May 19th we may calculate the horizontal
+            temperature gradients by equations <xref ref="ch6-eq-3-7"/> and
+            <xref ref="ch6-eq-3-8"/>; it is thus found that
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            <md>
+                <mrow>\frac{\partial\theta}{\partial e} = -0{\cdot}48^\circ\,\text{C per 100 km};\quad \frac{\partial\theta}{\partial n} = +0^\circ{\cdot}11\,\text{C per 100 km}.</mrow>
+            </md>
+            Unfortunately the temperatures obtained by sounding balloons are not precise enough to
+            test these numbers, for according to Gold (<pubtitle>Geophys. Mem.</pubtitle> No. 5,
+            p. 66) they are to be suspected of errors of <m>\pm 2^\circ</m> C.
+            Wenger<!-- Original: footnote ‡ (PDF 146) --><fn xml:id="ch6-fn-wenger">R. Wenger, <articletitle>Ueber den Einfluss der Instrumentalfehler...</articletitle> <pubtitle>Geophys. Inst. Leipzig</pubtitle>, Specialarb. II. 1 (1913).</fn>
+            seems to be of much the same opinion. W. H. Dines finds a probable error of
+            <m>\lt 1^\circ</m>C for a single ascent at night, but more in sunlight.
+        </p>
+
+        <!-- page 129 (PDF 147) -->
+        <!-- Original: a full page of two graphs, set sideways, with one caption; no figure number is printed -->
+        <figure xml:id="ch6-figure-zurich">
+            <caption>Observed Wind-Components in the Stratosphere.</caption>
+            <image source="ch6-figure-1" width="70%">
+                <description><p>
+                    Two graphs printed sideways on the page. Each plots wind-components in
+                    metres per second (horizontal scale, from minus 20 or minus 10 to plus 20 or
+                    plus 30 m/s) against height in kilometres (0 to 25). Points marked with
+                    crosses joined by a dotted curve give the component to the east; points
+                    marked with small circles joined by a full curve give the component to the
+                    north. Straight lines are fitted to each component in the stratosphere. The
+                    first graph is labelled Zurich 1910 Feb. 3d 8h 30m to 10h 46m G.M.T.; the
+                    second is labelled Zurich 1910 May 19d 7h 30m to 9h 3m G.M.T.
+                </p></description>
+            </image>
+        </figure>
+
+        <!-- page 130 (PDF 148) -->
+        <!-- Original: a full page of two graphs, set sideways, with one caption; no figure number is printed -->
+        <figure xml:id="ch6-figure-uccle">
+            <caption>Observed Wind-Components in the Stratosphere.</caption>
+            <image source="ch6-figure-2" width="70%">
+                <description><p>
+                    Two graphs printed sideways on the page, in the same style: wind-components
+                    in metres per second against height in kilometres, crosses on a dotted curve
+                    for the component to the east, circles on a full curve for the component to
+                    the north, with straight lines fitted in the stratosphere. The first is
+                    labelled Uccle 1911 Sept. 13d 6h 50m to 8h 38m; the height scale runs from 5
+                    to 30 km, the base of the stratosphere is marked near 13 km, the fitted lines
+                    are labelled East and North, and a note reads (The lowest five kilometres have
+                    been omitted). The second is labelled Uccle 1912 April 13d 6h 58m to 8h 21m
+                    G.M.T.; its height scale runs from 0 to 25 km, and an inversion is marked near
+                    12 km.
+                </p></description>
+            </image>
+        </figure>
+
+        <!-- page 131 (PDF 149) -->
+        <p>
+            As a further test of equations <xref ref="ch6-eq-3-9"/> one figure on
+            <xref ref="ch6-figure-uccle" text="custom">p. 130</xref> shows the highest
+            theodolite-balloon record published in the international observations January to June
+            1912. It was made at Uccle 1912 Apr. 13. The remaining figure on
+            <xref ref="ch6-figure-uccle" text="custom">p. 130</xref> represents the highest ascent
+            recorded in G. M. B. Dobson's paper<!-- Original: footnote * (PDF 149) --><fn xml:id="ch6-fn-dobson"><pubtitle>Q. J. R. Met. Soc.</pubtitle> Jan. 1920.</fn>
+            on <articletitle>Winds and Temperature Gradients in the Stratosphere.</articletitle>
+            This ascent was made at Uccle on 1911 Sept. 13. The straight lines fit moderately
+            well. The selection of observations has been made by choosing the highest in order to
+            eliminate any personal bias in favour of the theory to be tested.
+        </p>
+        <p>
+            For average conditions over England, Shaw<!-- Original: footnote † (PDF 149) --><fn xml:id="ch6-fn-shaw-scott"><pubtitle>J. Scott. Met. Soc.</pubtitle> 1913, p. 170.</fn>
+            has calculated from a formula, with which <xref ref="ch6-eq-3-7"/> is really
+            identical, that the wind velocity at 12 kilometres falls off by 9 per cent of itself in
+            one kilometre. The formula however shows that the fall in each kilometre must be the
+            same in absolute amount, not in percentage of the wind at that height, and so it
+            follows that the velocity changes sign at about 23 kilometres and that at an infinite
+            height the velocity would be infinite, if we might press the logic so far. Of course
+            if the velocity became very great the square and product terms in the dynamical
+            equations would cease to be negligible and the hypothesis of the simple geostrophic
+            wind would be no longer tenable. That high velocities do sometimes occur at great
+            heights has been shown by the Krakatoa glow stratum (33 metres/sec at 35 km) and by
+            the bolide of 1909 Feb. 22<!-- Original: footnote ‡ (PDF 149) --><fn xml:id="ch6-fn-clark">J. E. Clark, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1913.</fn>
+            (70 metres/sec at 75 km). Even if the velocities <m>v_E</m>, <m>v_N</m> did become
+            infinite linearly, the total mass-transports <m>M_E</m>, <m>M_N</m> would remain
+            finite, because the density falls off exponentially.
+        </p>
+
+        <!-- Original: bold run-in heading (PDF 149); it runs to the end of Ch. 6/3 -->
+        <paragraphs xml:id="ch6-height-integral">
+            <title>Height-integral of density times a linear function of height</title>
+            <p>
+                The momenta per unit volume <m>m_E</m>, <m>m_N</m> are of the form
+                <m>\rho\,(A + Bh)</m>, where <m>A</m> and <m>B</m> are independent of height.
+                <m>M_E</m>, <m>M_N</m> are therefore of the form
+                <m>\int_{h_i}^{h_0} \rho\,(A + Bh)\,dh</m>. In what follows we shall frequently
+                require the corresponding indefinite integral. To evaluate it, put
+                <m>\rho = -\frac{1}{g}\,\frac{\partial p}{\partial h}</m>, integrate the
+                coefficient of <m>B</m> by parts and take <m>\int p\,dh</m> from
+                <xref ref="ch6-eq-1-6" text="custom">Ch. 6/1 # 6</xref>. There results
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch6-eq-3-10" number="yes">\int \rho\,(A + Bh)\,dh = -\frac{p}{g}\left[A + B\left(h + \frac{b\theta}{g}\right)\right] + \text{const.}</mrow>
+                </md>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Now <m>\frac{b\theta}{g}</m> is a length, and is equal to 6·45 kilometres when the
+                stratosphere has the temperature of 220<degree/> A.
+            </p>
+            <p>
+                If the upper limit of the integral be <m>h_0</m>, the pressure there is very small
+                and we have
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch6-eq-3-11" number="yes">\int_{h_i}^{h_0} \rho\,(A + Bh)\,dh = +\frac{p_i}{g}\left[A + B\left(h_i + \frac{b\theta}{g}\right)\right],</mrow>
+                </md>
+                where the subscript <m>i</m> refers to any height in the stratosphere. But
+                <!-- Original: (12) -->
+                <md>
+                    <mrow xml:id="ch6-eq-3-12" number="yes">\frac{p_i}{g} = \int_{h_i}^{h_0} \rho\,dh = \text{the whole mass above } h_i.</mrow>
+                </md>
+            </p>
+            <!-- page 132 (PDF 150) -->
+            <!-- Original: (13), a sentence of the text with its label after a dotted leader; the label is kept by hand -->
+            <p xml:id="ch6-statement-3-13">
+                And by taking the special case <m>A = 0</m>, <m>B = 1</m> we see that
+                <m>h_i + b\theta g^{-1}</m> is the level of the centre of mass of the atmosphere
+                above <m>h_i</m>. (13)
+            </p>
+            <!-- Original: (14), a statement of the text with its label after a dotted leader; the label is kept by hand -->
+            <p xml:id="ch6-statement-3-14">
+                Thus we may say: <q><em>With reference to a column in the stratosphere extending
+                from an arbitrary level to a region where pressure is negligible, the integral up
+                the column, of the product of the density into any linear function of height, is
+                equal to the pressure at the base of the column, multiplied by the value of the
+                linear function at a height <m>b\theta/g</m> above the base and divided by the
+                acceleration of gravity.</em></q> (14)
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                When applied to velocity, statement
+                <xref ref="ch6-statement-3-14" text="custom">(14)</xref> is equivalent to the
+                following: The total eastward momentum above a small horizontal surface, at any
+                level in the stratosphere in high latitudes, is equal to the total mass above that
+                surface, multiplied by the eastward velocity at a height about 6·4 kilometres
+                greater than the height of the surface.
+            </p>
+            <p>
+                An exactly similar statement holds for the northward momentum, but not, in general,
+                for the resultant momentum.
+            </p>
+            <p>
+                Thus the initial values of <m>M_E</m>, <m>M_N</m> can easily be computed from
+                balloon observations which extend into the stratosphere far enough to allow the
+                constant values of <m>\frac{\partial v_E}{\partial h}</m>,
+                <m>\frac{\partial v_N}{\partial h}</m> to be measured.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Ch. 6/4. The horizontal dynamical equations in the stratosphere (PreTeXt numbers it 6.5) -->
+    <section xml:id="ch6-sec-4">
+        <title>The horizontal dynamical equations in the stratosphere</title>
+        <p>
+            In extrapolating the initial observations we have neglected all the small terms, but
+            in tracing the course of the subsequent development it is both possible and desirable
+            to retain them.
+        </p>
+        <p>
+            In Ch. 4/4<!-- XREF: ch4, Ch. 4/4 -->, dealing with the dynamical equations, it is
+            shown that a term such as <m>\int m_E v_N\,dh</m> transforms approximately into
+            <m>M_E M_N/R</m>. In the uppermost stratum the ranges of velocity and density are so
+            great that one might expect the approximation to fail altogether. It will therefore be
+            examined in detail. The argument proceeds thus: If the small terms vanish, the
+            component velocities are linear functions of height. If the neglected terms are finite
+            but small, a linear relation of component velocities to height may still be expected
+            to hold approximately, as indeed the balloon-observations show that it does. This
+            relation may therefore be used in calculating, to a first approximation, averages with
+            respect to height.
+        </p>
+        <p>
+            Integrating by parts and using
+            <xref ref="ch6-eq-3-9" text="custom">Ch. 6/3 # 9</xref>
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch6-eq-4-1" number="yes">\int m_E v_N\,dh = v_N \int m_E\,dh - \frac{\partial v_N}{\partial h} \iint m_E\,dh^2 + \text{const.}</mrow>
+            </md>
+            Now putting <m>(A + Bh) = v_E</m> in
+            <xref ref="ch6-eq-3-11" text="custom">Ch. 6/3 # 11</xref> we get
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch6-eq-4-2" number="yes">\int^{h_0} m_E\,dh = -\frac{p}{g}\left[v_E + \frac{\partial v_E}{\partial h}\,\frac{b\theta}{g}\right].</mrow>
+            </md>
+            <!-- page 133 (PDF 151) -->
+            And therefore
+            <!-- Original: (3); one number for the two lines; a speck over the v of the first \partial v_E (PDF 151) is not transcribed -->
+            <md>
+                <mrow>\int^{h_0}\!\!\int^{h_0} m_E\,dh^2 \amp = -\frac{b\theta}{g}\int^{h_0} \rho v_E\,dh - \frac{b^2\theta^2}{g^2}\,\frac{\partial v_E}{\partial h}\int^{h_0} \rho\,dh</mrow>
+                <mrow xml:id="ch6-eq-4-3" number="yes">\amp = +\frac{b\theta}{g}\,.\,\frac{p}{g}\left[v_E + \frac{\partial v_E}{\partial h}\,\frac{b\theta}{g}\right] + \frac{p}{g}\,\frac{b^2\theta^2}{g^2}\,\frac{\partial v_E}{\partial h}.</mrow>
+            </md>
+            Collecting terms
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch6-eq-4-4" number="yes">\int m_E v_N\,dh = -\frac{p}{g}\left\{\left(v_E + \frac{b\theta}{g}\,\frac{\partial v_E}{\partial h}\right)\left(v_N + \frac{b\theta}{g}\,\frac{\partial v_N}{\partial h}\right) + \frac{b^2\theta^2}{g^2}\,\frac{\partial v_N}{\partial h}\,\frac{\partial v_E}{\partial h}\right\} + \text{const.}</mrow>
+            </md>
+            Taking this between the limits <m>p_0</m> and <m>p_2</m>
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch6-eq-4-5" number="yes">\int_{h_2}^{h_0} m_E v_N\,dh = \frac{M_E M_N}{R} + R\,\frac{b^2\theta^2}{g^2}\,\frac{\partial v_N}{\partial h}\,\frac{\partial v_E}{\partial h}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now <m>\frac{\partial v_N}{\partial h}</m>, <m>\frac{\partial v_E}{\partial h}</m> are
+            known initially, but not subsequently, as the stratosphere is represented by a single
+            conventional stratum. But we may replace <m>\frac{\partial v_N}{\partial h}</m>,
+            <m>\frac{\partial v_E}{\partial h}</m> by means of
+            <xref ref="ch6-eq-3-7" text="custom">Ch. 6/3 # 7</xref>,
+            <xref ref="ch6-eq-3-8" text="custom">8</xref> and thus obtain
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch6-eq-4-6" number="yes">\int_{h_2}^{h_0} m_E v_N\,dh = \frac{M_E M_N}{R} - \frac{Rb^2}{(2\omega\sin\phi)^2}\,\frac{\partial\theta}{\partial e}\,.\,\frac{\partial\theta}{\partial n}.</mrow>
+            </md>
+            The terms on the right are known both initially and subsequently and can be taken into
+            account when dealing with the dynamical equation in <m>P</m>, <m>R</m>, <m>M_E</m>,
+            <m>M_N</m>.
+        </p>
+        <p>
+            Inserting <xref ref="ch6-eq-4-6"/> in the dynamical equations of
+            Ch. 4/4<!-- XREF: ch4, Ch. 4/4 --> and making other corresponding transformations, we
+            obtain:
+        </p>
+        <!-- Original: equations (7) and (8) are set in small type, as the footnote explains -->
+        <p>
+            The dynamical equations for the uppermost conventional stratum<!-- Original: footnote * (PDF 151) --><fn xml:id="ch6-fn-small-print">These important equations are put in small print merely on account of their length.</fn>.
+            <!-- Original: (7); one number for the two lines -->
+            <md>
+                <mrow>-\frac{\partial M_E}{\partial t} \amp = \frac{\partial P}{\partial e} + \frac{\partial}{\partial e}\left(\frac{M_E^2}{R}\right) + \frac{\partial}{\partial n}\left(\frac{M_E M_N}{R}\right) - [m_E v_H]_2 - 2\omega\sin\phi M_N + 2\omega\cos\phi M_H</mrow>
+                <mrow>\amp \quad + \frac{3}{a}\int_2^0 m_E v_H\,dh - \frac{2\tan\phi}{a}\left(\frac{M_E M_N}{R}\right)</mrow>
+                <mrow xml:id="ch6-eq-4-7" number="yes">\amp \quad + \frac{Rb^2}{(2\omega\sin\phi)^2}\left\{\frac{\partial}{\partial e}\left(\frac{\partial\theta}{\partial n}\right)^2 - \frac{\partial}{\partial n}\left(\frac{\partial\theta}{\partial e}\,.\,\frac{\partial\theta}{\partial n}\right) + \frac{2\tan\phi}{a}\,\frac{\partial\theta}{\partial e}\,.\,\frac{\partial\theta}{\partial n}\right\}.</mrow>
+            </md>
+            Note that <m>\frac{\partial^2\theta}{\partial e\,\partial n}</m> is not equal to
+            <m>\frac{\partial^2\theta}{\partial n\,\partial e}</m>.
+            <!-- Original: (8); one number for the two lines -->
+            <md>
+                <mrow>-\frac{\partial M_N}{\partial t} \amp = -g_N R + \frac{\partial P}{\partial n} + \frac{\partial}{\partial e}\left(\frac{M_N M_E}{R}\right) + \frac{\partial}{\partial n}\left(\frac{M_N^2}{R}\right) - [m_N v_H]_2 + 2\omega\sin\phi M_E</mrow>
+                <mrow>\amp \quad + \frac{3}{a}\int_2^0 m_N v_H\,dh + \frac{\tan\phi}{a}\left(\frac{M_E^2 - M_N^2}{R}\right)</mrow>
+                <mrow xml:id="ch6-eq-4-8" number="yes">\amp \quad + \frac{Rb^2}{(2\omega\sin\phi)^2}\left\{-\frac{\partial}{\partial e}\left(\frac{\partial\theta}{\partial e}\,.\,\frac{\partial\theta}{\partial n}\right) + \frac{\partial}{\partial n}\left(\frac{\partial\theta}{\partial e}\right)^2 + \frac{\tan\phi}{a}\left[\left(\frac{\partial\theta}{\partial n}\right)^2 - \left(\frac{\partial\theta}{\partial e}\right)^2\right]\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            The terms in <m>v_H</m>, <m>m_H</m>, <m>M_H</m> cannot be completely evaluated until
+            the variation of <m>v_H</m> with height has been determined for the particular time and
+            place.
+        </p>
+    </section>
+
+    <!-- page 134 (PDF 152) -->
+    <!-- Original: Ch. 6/5. Radiation in the stratosphere (PreTeXt numbers it 6.6) -->
+    <section xml:id="ch6-sec-5">
+        <title>Radiation in the stratosphere</title>
+
+        <!-- Original: Ch. 6/5/1. The average condition (PreTeXt numbers it 6.6.1) -->
+        <subsection xml:id="ch6-sec-5-1">
+            <title>The average condition</title>
+            <p>
+                The independence of temperature on height was explained in 1909 by Gold and
+                Humphreys as being a state of radiation-equilibrium undisturbed by mixing. This
+                explanation has been further developed by Emden, by Friedmann and by
+                Hergesell<!-- Original: footnote * (PDF 152) --><fn xml:id="ch6-fn-gold-humphreys">E. Gold, <pubtitle>Roy. Soc. Lond. Proc.</pubtitle> A, Vol. 82, also Met. Office, London, <pubtitle>Geophys. Mem.</pubtitle> 5, p. 126; Humphreys, <pubtitle>Astrophysical Journal</pubtitle>, 1909; R. Emden, <pubtitle>Münch. Akad. Ber.</pubtitle> 1913, S. 55, said to be an important paper: I regret that I have not seen it; A. Friedmann, <pubtitle>Met. Zeit.</pubtitle> 1914 March; Hergesell (Lindenberg, XIII Bd.) reviewed in <pubtitle>Met. Zeit.</pubtitle> 1920 Aug.</fn>.
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                In applying the process and constants developed in
+                Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> to the example of
+                <xref ref="ch9" text="custom">Ch. 9</xref>, evidence is obtained that the lower
+                side of the stratosphere has the greater flux of long-wave radiation passing through
+                it. It is here the sum of the upward and downward fluxes which is meant. Accordingly
+                it is difficult to see why the temperature in the stratosphere should not decrease a
+                little upwards, unless the absorptivity for long waves is greater in the upper
+                regions. The ratio of the sum-of-the-two-fluxes is as 613 at 11·7 km to 397 at the
+                top. This is the same as the ratio of <m>(220)^4</m> to <m>(197)^4</m> so that
+                temperatures in radiation equilibrium might be as 220<degree/> A at 11·7 km to 197<degree/> A<!-- the second A is crossed by a speck (PDF 152); read as A -->
+                at the top if absorptivity were uniform in height and wave length and sunshine were
+                neglected. However that is not a large change. And a proper treatment of wave
+                lengths might show it to be different.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 6/5/2. Evanescence of local disturbances (PreTeXt numbers it 6.6.2) -->
+        <subsection xml:id="ch6-sec-5-2">
+            <title>Evanescence of local disturbances</title>
+            <!-- FLAG (this paragraph and the next): Stefan's constant printed as a reversed C (conventions: invented signs of Ch. 12/2, not settled); macro \stefanconstant -->
+            <p>
+                The data obtained also permit us to calculate the rate at which a small local
+                disturbance of temperature would die away on account of
+                radiation<!-- Original: footnote † (PDF 152) --><fn xml:id="ch6-fn-gold-surface">Compare E. Gold's analysis of surface observations, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1913 October.</fn>.
+                Suppose a thin horizontal layer of air <m>\delta p</m> millibars thick is somehow
+                raised <m>\delta\theta</m> degrees centigrade above the temperature required for
+                thermal equilibrium. A black surface at the temperature <m>\theta</m> radiates
+                <m>\stefanconstant\theta^4</m> in all directions to one side. The increased emission
+                due to the rise <m>\delta\theta</m> is <m>4\stefanconstant\theta^3\delta\theta</m>
+                which is equal to
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                <md>
+                    <mrow>4{\cdot}85\,\delta\theta \text{ calorie cm}^{-2}\,\text{day}^{-1} \text{ when } \theta = 220^\circ\,\text{A}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Now in Ch. 4/7/1 # 16<!-- XREF: ch4, Ch. 4/7/1 # 16 --> it is shown, from A.
+                Ångström's observations, that a layer <m>\delta p</m> millibars thick radiates by
+                <m>0{\cdot}00302\,\delta p</m> times the radiation for a black surface. This is for
+                radiation scattered in all directions in the actual manner to one side. Doubling the
+                figure, since the air radiates to both sides, we get for the loss
+                <md>
+                    <mrow>2 \times 0{\cdot}00302\,\delta p \times 4{\cdot}85\,\delta\theta = 0{\cdot}0293\,\delta p\,\delta\theta\,\frac{\text{calorie}}{\text{cm}^2\,\text{day}}.</mrow>
+                </md>
+                But the thermal capacity of the layer, at constant pressure, is
+                <md>
+                    <mrow>0{\cdot}242\,\delta p\,\frac{\text{calorie}}{\text{cm}^2\,\text{degree}}.</mrow>
+                </md>
+            </p>
+            <!-- page 135 (PDF 153) -->
+            <!-- Original: (1), a statement of the text with its label on a line of its own after a dotted leader; the label is kept by hand -->
+            <p xml:id="ch6-statement-5-2-1">
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Whence we conclude that <q><em>if a thin horizontal layer in the stratosphere has
+                its temperature slightly raised above that which would be in equilibrium with its
+                surroundings, the disturbance will be decreased to <m>e^{-1}</m> of itself, by
+                radiation, in 8·3 days.</em></q> (1)
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Now seeing that cyclones often sweep past a given place in a time short in
+                comparison with 8·3 days, it is difficult to see how the uniformity of temperature
+                with height in the stratosphere can be maintained by radiation alone.
+            </p>
+            <p>
+                One is led to the conclusion that the distribution of velocities must be such, that
+                the adiabatic changes of temperature are the same at all levels.
+            </p>
+            <p>
+                This conclusion might be avoided if the stratosphere contained a larger proportion
+                than the lower layers of some constituent which absorbs long wave radiation; for in
+                calculating the absorptivity in Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> it was
+                assumed that this quantity was the same at all heights provided the air were dry.
+                The percentage of ozone has been observed by Pring<!-- Original: footnote * (PDF 153) --><fn xml:id="ch6-fn-pring"><pubtitle>Roy. Soc. Proc.</pubtitle> A, 90, p. 218.</fn>.
+                He concludes that no very large increase in ozone content occurs between 5
+                kilometres and 20 kilometres. Also, according to A.
+                Ångström<!-- Original: footnote † (PDF 153) --><fn xml:id="ch6-fn-angstrom"><pubtitle>Smithsonian Miscell.</pubtitle> Vol. 65, p. 87.</fn>,
+                spectroscopic observations have shown that in summer there is not enough ozone to
+                have an appreciable effect. Is it possible that the presence of free ions increases
+                the conversion of long wave radiation into heat?
+            </p>
+            <p>
+                Again, the inconsistency between
+                <xref ref="ch6-statement-5-2-1" text="custom">(1)</xref> and a theory depending
+                simply on radiation may conceivably disappear when enough is known about the
+                selective absorption of dry air for certain wave lengths to enable calculations like
+                those of Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> to be carried out strictly.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Ch. 6/6. Vertical velocity in the stratosphere (PreTeXt numbers it 6.7) -->
+    <section xml:id="ch6-sec-6">
+        <title>Vertical velocity in the stratosphere</title>
+        <p>
+            This will now be investigated by means of the general equation
+            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. It is assumed that
+            <m>\partial\theta/\partial h = 0</m>, but only at an initial instant, not necessarily
+            subsequently. In other words
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-1" number="yes">\frac{\partial^2\theta}{\partial h\,\partial t} \text{ is arbitrary.}</mrow>
+            </md>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            As the air is dry the precipitation-term vanishes, the specific heats are strictly
+            constant and <m>\gamma_p/\gamma_v = 1{\cdot}405</m>.
+        </p>
+        <p>
+            The second member of the general equation for vertical velocity must be expressed in
+            terms of <m>\theta</m>, <m>p_2</m>, <m>M_{E20}</m>, <m>M_{N20}</m>, for these comprise
+            all the information that is provided by the general process of computing. The
+            discussion of what should be and what should not be provided involves a review of the
+            entire subject and is treated in <xref ref="ch8" text="custom">Ch. 8</xref>. I here
+            anticipate one of the conclusions. Further, although it would be possible to do without
+            <m>M_{E20}</m>, <m>M_{N20}</m> by expressing <m>v_E</m>, <m>v_N</m> and <m>\rho</m> at
+            all levels in terms of <m>\theta</m> and <m>p_2</m>, by an extensive use of the
+            hypothesis of the geostrophic wind; yet, remembering that this hypothesis is only an
+            approximation, it will be much better to use it only to
+            <!-- page 136 (PDF 154) -->
+            give the variation of wind with height, and to introduce, for the motion of the centre
+            of mass, <m>M_E</m> and <m>M_N</m> as given directly by observations, or by the general
+            process of computing. For the centre of mass of the uppermost conventional stratum is
+            at the level <m>h_2 + b\theta/g</m>, and at this level we have by
+            <xref ref="ch6-statement-3-14" text="custom">Ch. 6/3 # 14</xref> and
+            <xref ref="ch6-eq-1-8" text="custom">Ch. 6/1 # 8</xref>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-2" number="yes">v_E = M_{E20}/R_{20} = gM_{E20}/p_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Also, by the geostrophic-wind-theory, as expressed in
+            <xref ref="ch6-eq-3-8" text="custom">Ch. 6/3 # 8</xref>
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-3" number="yes">\frac{\partial v_E}{\partial h} = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial n}.</mrow>
+            </md>
+        </p>
+        <p>
+            Combining <xref ref="ch6-eq-6-2"/> with <xref ref="ch6-eq-6-3"/> we get <m>v_E</m> at
+            any level in the stratosphere, thus
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-4" number="yes">v_E = \frac{M_{E20}}{R_{20}} - \frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial n}\left(h - h_2 - \frac{b\theta}{g}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly from <xref ref="ch6-eq-3-7" text="custom">Ch. 6/3 # 7</xref>
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-5" number="yes">v_N = \frac{M_{N20}}{R_{20}} + \frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e}\left(h - h_2 - \frac{b\theta}{g}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            We have also from <xref ref="ch6-eq-1-5" text="custom">Ch. 6/1 # 5</xref>
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch6-eq-6-6" number="yes">p = p_2\,e^{-(h - h_2)\,g/b\theta},</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch6-eq-6-7" number="yes">\rho = \frac{p_2}{b\theta}\,e^{-(h - h_2)\,g/b\theta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let us now prepare to insert these expressions for the horizontal velocity, pressure and
+            density in the general equation for the vertical velocity
+            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. In so doing it is best to watch for any
+            groups of terms which are independent of, or proportional to, height, for these can be
+            integrated as in <xref ref="ch6-statement-3-14" text="custom">Ch. 6/3 # 14</xref>. In
+            the first place by Ch. 5/5 # 8<!-- XREF: ch5, Ch. 5/5 # 8 -->
+            <!-- Original: (8); one number for the four lines -->
+            <md>
+                <mrow>\text{div}_{EN}\, v \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \left(\frac{\partial}{\partial n} - \frac{\tan\phi}{a}\right)\left(\frac{M_{N20}}{R_{20}}\right)</mrow>
+                <mrow>\amp \quad + \frac{g}{2\omega\sin\phi}\left\{-\frac{\partial^2\log\theta}{\partial e\,\partial n} + \frac{\partial^2\log\theta}{\partial n\,\partial e}\right\}\left(h - h_2 - \frac{b\theta}{g}\right)</mrow>
+                <mrow>\amp \quad + \frac{\partial\log\theta}{\partial e}\left(h - h_2 - \frac{b\theta}{g}\right)\frac{g}{2\omega}\,\frac{\partial}{\partial n}\left(\frac{1}{\sin\phi}\right)</mrow>
+                <mrow xml:id="ch6-eq-6-8" number="yes">\amp \quad + \frac{g}{2\omega\sin\phi}\,\frac{b}{\theta}\left\{\frac{\partial\theta}{\partial e}\,.\,\frac{\partial\log\theta}{\partial n} - \frac{\partial\theta}{\partial n}\,.\,\frac{\partial\log\theta}{\partial e}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            This equation simplifies considerably. The last bracket vanishes, since
+            <m>d\log\theta = d\theta/\theta</m>. Again in the third term in the second member
+            <!-- Original: (9). As printed (PDF 154): the parenthesis opened before 1/sin phi in the middle member closes after -1/a; the Additional errata slip (PDF 17) gives a corrected form -->
+            <md>
+                <mrow xml:id="ch6-eq-6-9" number="yes">\frac{\partial}{\partial n}\left(\frac{1}{\sin\phi}\right) = \frac{\partial}{a\,\partial\phi}\left(\frac{1}{\sin\phi} = -\frac{1}{a}\right)\frac{\cot\phi}{\sin\phi}.</mrow>
+            </md>
+        </p>
+        <!-- page 137 (PDF 155) -->
+        <p>
+            The second term does not vanish because the differentials <m>\partial e</m>,
+            <m>\partial n</m>, which are so brief and expressive, are not independent of one
+            another. To evaluate the term we must bring in the original independents: longitude
+            <m>\lambda</m> and latitude <m>\phi</m>. Then
+            <!-- Original: (10); one number for the three lines; a small raised dot after the first \partial\lambda of the second line is read as a centred dot -->
+            <md>
+                <mrow>-\frac{\partial^2\log\theta}{\partial e\,\partial n} + \frac{\partial^2\log\theta}{\partial n\,\partial e} \amp = \frac{1}{a}\left\{-\frac{\partial^2\log\theta}{\cos\phi\,.\,\partial\lambda\,.\,\partial\phi} + \frac{\partial}{\partial\phi}\left(\frac{\partial\log\theta}{\cos\phi\,.\,\partial\lambda}\right)\right\}</mrow>
+                <mrow>\amp = \frac{1}{a}\,\frac{\partial\log\theta}{\partial\lambda}\cdot\frac{\partial}{\partial\phi}\left(\frac{1}{\cos\phi}\right)</mrow>
+                <mrow xml:id="ch6-eq-6-10" number="yes">\amp = -\frac{\partial\log\theta}{\partial e}\,.\,\tan\phi.</mrow>
+            </md>
+        </p>
+        <p>
+            Collecting terms in <xref ref="ch6-eq-6-8"/> we arrive at
+            <!-- Original: (11); one number for the two lines -->
+            <md>
+                <mrow>\text{div}_{EN}\, v \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \frac{\partial}{\partial n}\left(\frac{M_{N20}}{R_{20}}\right) - \frac{\tan\phi}{a}\left(\frac{M_{N20}}{R_{20}}\right)</mrow>
+                <mrow xml:id="ch6-eq-6-11" number="yes">\amp \quad - \frac{g}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\left(\frac{\tan\phi + \cot\phi}{a}\right)\left(h - h_2 - \frac{b\theta}{g}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>\text{div}_{EN}\, v</m> is a linear function of height. The part dependent on
+            height does not involve the northward gradient of temperature.
+        </p>
+        <p>
+            Again, in the general equation Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 --> for the
+            vertical velocity, there occurs an expression which transforms thus by the aid of
+            <xref ref="ch6-eq-6-4"/> and <xref ref="ch6-eq-6-5"/>
+            <!-- Original: (12); one number for the two lines -->
+            <md>
+                <mrow>\frac{\partial v_E}{\partial h}\cdot\frac{\partial p}{\partial e} + \frac{\partial v_N}{\partial h}\cdot\frac{\partial p}{\partial n} \amp = \frac{g}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{\partial p}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{\partial p}{\partial n}\right\}</mrow>
+                <mrow xml:id="ch6-eq-6-12" number="yes">\amp = \Gamma \text{ say, for short.}</mrow>
+            </md>
+        </p>
+        <p>
+            But by <xref ref="ch6-eq-3-5" text="custom">Ch. 6/3 # 5</xref>
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-13" number="yes">\frac{\partial}{\partial h}\left(\frac{1}{\rho}\,\frac{\partial p}{\partial e}\right) = g\,\frac{\partial\log\theta}{\partial e}, \text{ which is independent of } h.</mrow>
+            </md>
+        </p>
+        <p>
+            So that <m>\partial p/\partial e</m> is <m>\rho</m> times a linear function of height.
+            By a similar argument the same may be said of <m>\partial p/\partial n</m> and therefore
+            also of <m>\Gamma</m>. It follows that we can write <m>\Gamma/\rho</m> as the sum of its
+            value at any basal level, say at <m>h_2</m>, plus a quantity proportional to height
+            above <m>h_2</m>. This second term is obtained from <xref ref="ch6-eq-6-13"/> and from
+            the similar expression in <m>\partial n</m>.
+        </p>
+        <p>
+            Thus
+            <!-- Original: (14); one number for the two lines -->
+            <md>
+                <mrow>\frac{\Gamma}{\rho} \amp = \frac{g}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial n}\right\}</mrow>
+                <mrow xml:id="ch6-eq-6-14" number="yes">\amp \quad + (h - h_2)\cdot\frac{g}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\,g\,\frac{\partial\log\theta}{\partial e} + \frac{\partial\log\theta}{\partial e}\,g\,\frac{\partial\log\theta}{\partial n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            The part of <xref ref="ch6-eq-6-14"/> which depends on <m>h</m> is seen to vanish. That
+            vanishing may be traced back to its cause in the assumed connection with the
+            geostrophic wind.
+        </p>
+        <!-- page 138 (PDF 156) -->
+        <p>
+            The preceding expressions <xref ref="ch6-eq-6-11"/> and <xref ref="ch6-eq-6-14"/> have
+            been prepared for insertion in the general equation for the vertical velocity
+            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. Consider first the definite integral in
+            the latter. It is
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-15" number="yes">\int_h^{h_0}\left\{g\rho\,.\,\text{div}_{EN}\, v + \frac{\partial v_E}{\partial h}\cdot\frac{\partial p}{\partial e} + \frac{\partial v_N}{\partial h}\cdot\frac{\partial p}{\partial n}\right\}dh,</mrow>
+            </md>
+            which may be written
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-16" number="yes">\int_h^{h_0} \rho\,\{A_1 + B_1\,(h - h_2)\}\,dh,</mrow>
+            </md>
+            where <m>A_1</m> and <m>B_1</m> are independent of height and have the following
+            values given by <xref ref="ch6-eq-6-11"/> and <xref ref="ch6-eq-6-14"/>
+            <md>
+                <mrow>\frac{A_1}{g} \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \frac{\partial}{\partial n}\left(\frac{M_{N20}}{R_{20}}\right) - \frac{\tan\phi}{a}\left(\frac{M_{N20}}{R_{20}}\right) + \frac{b\theta}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\left(\frac{\tan\phi + \cot\phi}{a}\right)</mrow>
+                <!-- Original: (17); one number for the two lines. As printed (PDF 156): the last density is rho_3, a misprint for rho_2 -->
+                <mrow xml:id="ch6-eq-6-17" number="yes">\amp \quad + \frac{1}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_3}\,\frac{\partial p_2}{\partial n}\right\},</mrow>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch6-eq-6-18" number="yes">\frac{B_1}{g} \amp = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e}\left(\frac{\tan\phi + \cot\phi}{a}\right).</mrow>
+            </md>
+            <!-- A speck stands after the \theta of the last \partial\log\theta of the first line of (17) (PDF 156); not transcribed -->
+        </p>
+        <p>
+            The integral <xref ref="ch6-eq-6-15"/> can therefore be written down by the rule
+            <xref ref="ch6-statement-3-14" text="custom">Ch. 6/3 # 14</xref> in the form
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-19" number="yes">\frac{p}{g}\left\{A_1 + B_1\left(h + \frac{b\theta}{g} - h_2\right)\right\},</mrow>
+            </md>
+            so that the general equation for the vertical velocity,
+            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->, now runs
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-20" number="yes">\frac{\partial v_H}{\partial h} = \frac{\gamma_v}{\gamma_p\cdot g}\left\{A_1 + B_1\left(h + \frac{b\theta}{g} - h_2\right)\right\} - \text{div}_{EN}\, v + \frac{1}{\gamma_p}\,\frac{D\sigma}{Dt}.</mrow>
+            </md>
+            The terms in <xref ref="ch6-eq-6-20"/> can again be arranged so that
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-21" number="yes">\frac{\partial v_H}{\partial h} = -\frac{1}{g}\{\Upsilon + (h - h_2)\,\Phi\} + \frac{1}{\gamma_p}\,\frac{D\sigma}{Dt},</mrow>
+            </md>
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            where <m>\Upsilon</m> and <m>\Phi</m> are quantities independent of height, and have
+            the following values in terms of the known quantities <m>M_{E20}</m>, <m>M_{N20}</m>,
+            <m>p_2</m>, <m>\theta</m>:
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            <!-- Original: (22); one number for the two lines. In the second term of the round bracket the subscript 2 of p is faint and broken (PDF 156); read as p_2, as in the first term -->
+            <md>
+                <mrow>\frac{\Upsilon}{g} \amp = \left(1 - \frac{\gamma_v}{\gamma_p}\right)\left\{\frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \left(\frac{\partial}{\partial n} - \frac{\tan\phi}{a}\right)\left(\frac{M_{N20}}{R_{20}}\right)\right\}</mrow>
+                <mrow xml:id="ch6-eq-6-22" number="yes">\amp \quad + \frac{b\theta}{2\omega\sin\phi}\left[\frac{\gamma_v}{\gamma_p}\left(\frac{\partial\log\theta}{\partial n}\cdot\frac{\partial\log p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{\partial\log p_2}{\partial n}\right) + \frac{\partial\log\theta}{\partial e}\left(\frac{\tan\phi + \cot\phi}{a}\right)\right].</mrow>
+            </md>
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            The dimension of <m>\Upsilon/g</m> is the reciprocal of a time.
+        </p>
+        <p>
+            Also
+            <!-- Original: (23); a colon-like mark before the second fraction is read as a centred dot (PDF 156) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-23" number="yes">\frac{\Phi}{g} = -\left(1 - \frac{\gamma_v}{\gamma_p}\right)\frac{g}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\left(\frac{\tan\phi + \cot\phi}{a}\right),</mrow>
+            </md>
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            so that <m>\Phi/g</m> is of dimensions: <m>(\text{time})^{-1}\,(\text{length})^{-1}</m>.
+            These expressions <m>\Upsilon</m> and <m>\Phi</m> appear on the computing form. As the
+            air is dry
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-24" number="yes">1 - \frac{\gamma_v}{\gamma_p} = 1 - \frac{1}{1{\cdot}405} = 0{\cdot}288.</mrow>
+            </md>
+        </p>
+        <!-- page 139 (PDF 157) -->
+        <p>
+            We must next integrate <xref ref="ch6-eq-6-21"/> to find the vertical velocity. Before
+            we can do that we need the relation of <m>D\sigma/Dt</m> to height. As precipitation
+            and stirring are absent <m>D\sigma</m> arises wholly from radiation. The stratosphere is
+            obviously very transparent to solar radiation and, if the calculations of
+            Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> are reliable, the stratosphere only absorbs
+            about <m>\frac{2}{5}</m> of the diffuse long-wave radiation incident upon it. Under the
+            circumstances the rise of temperature and the gain <em>of</em> entropy-per-mass will be
+            roughly the same at all heights. Thus we assume that
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-25" number="yes">\frac{1}{\gamma_p}\,\frac{D\sigma}{Dt} \text{ is independent of height.}</mrow>
+            </md>
+        </p>
+        <p>
+            Then <xref ref="ch6-eq-6-21"/> integrates, yielding
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            <!-- Original: (26) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-26" number="yes">v_H = -\frac{h}{g}\{\Upsilon + (\tfrac{1}{2}h - h_2)\,\Phi\} + \frac{1}{\gamma_p}\,\frac{D\sigma}{Dt}\,h + F,</mrow>
+            </md>
+            where the arbitrary <q>constant</q> of integration <m>F</m> is a function of latitude
+            and longitude determinable by the value of <m>v_H</m> at <m>h_2</m>.
+        </p>
+        <p>
+            Thus eliminating <m>F</m> by the introduction of <m>v_{H2}</m> it follows that
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            <!-- Original: (27) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-27" number="yes">v_H - v_{H2} = (h - h_2)\left\{\frac{1}{\gamma_p}\,\frac{D\sigma}{Dt} - \frac{\Upsilon}{g}\right\} - \tfrac{1}{2}\,(h - h_2)^2\,\frac{\Phi}{g}.</mrow>
+            </md>
+        </p>
+        <p>
+            Equation <xref ref="ch6-eq-6-27"/> shows among other things that <em>the vertical
+            velocity in the stratosphere is a quadratic function of height.</em> It would become a
+            linear function if <m>\Phi</m> were zero, and <xref ref="ch6-eq-6-26"/> shows that
+            <m>\Phi</m> would be zero if the temperature had no east-west variation, or if the
+            earth could be regarded as flat. See the conclusion of
+            <xref ref="ch6-sec-7-2" text="custom">Ch. 6/7/2</xref>.
+        </p>
+        <!-- Original: the phrases in alert, and the second formula's phrase with it, are set in bold type (PDF 157) -->
+        <p>
+            We shall subsequently require <m>M_{H20}</m>, <alert>the total upward momentum of the
+            air above the level</alert> <m>h_2</m>. To find this multiply
+            <xref ref="ch6-eq-6-27"/> by <m>\rho</m> and integrate by parts. It follows that
+            <!-- FLAG: Upsilon printed with curled arms, the ϒ form (conventions: capital Greek of Ch. 12/2, not settled) -->
+            <!-- Original: (28) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-28" number="yes">M_{H20} = v_{H2}\,\frac{p_2}{g} + \frac{b\theta}{g}\cdot\frac{p_2}{g}\left\{\frac{1}{\gamma_p}\,\frac{D\sigma}{Dt} - \frac{\Upsilon}{g}\right\} - \left(\frac{b\theta}{g}\right)^2\cdot\frac{p_2}{g}\cdot\frac{\Phi}{g}.</mrow>
+            </md>
+        </p>
+        <p>
+            We are now in a position to evaluate <alert>the terms</alert>
+            <m>\frac{3}{a}\int_2^0 m_E v_H\,dh</m>, <m>\frac{3}{a}\int_2^0 m_N v_H\,dh</m>,
+            <alert>which are required for the dynamical equations.</alert> It will simplify the
+            analysis to reckon all heights from <m>h_2 + b\theta/g</m>, the level of the centre of
+            mass. Then, as <m>v_E</m> and <m>v_H</m> are respectively linear and quadratic
+            functions of height, we may put
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="ch6-eq-6-29" number="yes">v_E = A + A'\left(h - h_2 - \frac{b\theta}{g}\right),</mrow>
+                <!-- Original: (30) -->
+                <mrow xml:id="ch6-eq-6-30" number="yes">v_H = B + B'\left(h - h_2 - \frac{b\theta}{g}\right) + B''\left(h - h_2 - \frac{b\theta}{g}\right)^2,</mrow>
+            </md>
+            where <m>A</m>, <m>A'</m>, <m>B</m>, <m>B'</m>, <m>B''</m> are independent of height
+            and need not be further specified.
+        </p>
+        <p>
+            So
+            <!-- Original: (31); one number for the two lines -->
+            <md>
+                <mrow>v_E v_H \amp = AB + (A'B + AB')\left(h - h_2 - \frac{b\theta}{g}\right) + (A'B' + AB'')\left(h - h_2 - \frac{b\theta}{g}\right)^2</mrow>
+                <mrow xml:id="ch6-eq-6-31" number="yes">\amp \quad + A'B''\left(h - h_2 - \frac{b\theta}{g}\right)^3.</mrow>
+            </md>
+        </p>
+        <!-- page 140 (PDF 158) -->
+        <p>
+            Next multiply <xref ref="ch6-eq-6-31"/> by <m>\rho</m> and integrate the product
+            <q>by parts</q> four times, remembering that by
+            <xref ref="ch6-eq-6-7" text="custom">Ch. 6/6 # 7</xref>
+            <!-- Original: (32) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-32" number="yes">\int \rho\,dh + \text{const.} = -\frac{b\theta}{g}\,\rho = -\frac{p}{g}.</mrow>
+            </md>
+            Then, on putting in the limits, the linear term disappears, leaving
+            <!-- Original: (33) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-33" number="yes">\int_2^0 \rho v_E v_H\,dh = R_{20}\left\{AB + \left(\frac{b\theta}{g}\right)^2(A'B' + AB'') + \left(\frac{b\theta}{g}\right)^3 2A'B''\right\}.</mrow>
+            </md>
+            But, by similar integrations by parts,
+            <!-- Original: (34), (35), printed on one line with the two labels together; set here as two numbered lines -->
+            <md>
+                <mrow xml:id="ch6-eq-6-34" number="yes">\int_2^0 \rho v_E\,dh = R_{20}A = M_{E20};</mrow>
+                <mrow xml:id="ch6-eq-6-35" number="yes">\int_2^0 \rho v_H\,dh = R_{20}\left\{B + B''\left(\frac{b\theta}{g}\right)^2\right\} = M_{H20}.</mrow>
+            </md>
+            And on substituting these in the right-hand side of equation
+            <xref ref="ch6-eq-6-33"/>, it follows that
+            <!-- Original: (36) -->
+            <md>
+                <mrow xml:id="ch6-eq-6-36" number="yes">\frac{3}{a}\int_2^0 \rho v_E v_H\,dh = \frac{3}{a}\,\frac{M_{E20}\,.\,M_{H20}}{R_{20}} + \frac{3}{a}\,R_{20}\left(\frac{b\theta}{g}\right)^2\frac{\partial v_E}{\partial h}\left\{\frac{\partial v_H}{\partial h} \text{ at } \left(h_2 + \text{twice } \frac{b\theta}{g}\right)\right\},</mrow>
+            </md>
+            which is in suitable form for computing. As <m>v_H</m>, <m>M_H</m> are only found
+            directly over the points on the map where pressure is tabulated, the mean of four
+            surrounding values must be used here.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 6/7. Dynamical changes of temperature in the stratosphere (PreTeXt numbers it 6.8) -->
+    <section xml:id="ch6-sec-7">
+        <title>Dynamical changes of temperature in the stratosphere</title>
+
+        <!-- Original: Ch. 6/7/1. Mean horizontal temperature gradients (PreTeXt numbers it 6.8.1) -->
+        <subsection xml:id="ch6-sec-7-1">
+            <title>Mean horizontal temperature gradients</title>
+            <p>
+                Radiation-equilibrium does not explain why, when tropical are compared with polar
+                regions or anticyclones with cyclones, the stratosphere is found in each case to be
+                cooler where the air beneath it is warmer. Prof. V.
+                Bjerknes<!-- Original: footnote * (PDF 158) --><fn xml:id="ch6-fn-bjerknes">V. Bjerknes, <pubtitle>Comptes Rendus</pubtitle>, Paris, t. 170, p. 604 (1920).</fn>
+                has published a dynamical explanation. Taking the case of the pole and equator he
+                begins by assuming, as is more or less borne out by observation, that the lower
+                part of the atmosphere is spinning about the polar axis more rapidly than the earth,
+                while the upper part is spinning less rapidly than the lower part. From the
+                distribution of velocity he finds the form of the isobaric surfaces, assuming that
+                the motion is steady, and that it is uncomplicated by minor circulations. The
+                vertical separation of a pair of adjacent isobaric surfaces varies from place to
+                place proportionately to the volume-per-weight of the air between them. Bjerknes
+                takes the volume-per-weight to be proportional to the absolute temperature. This
+                last step is unconvincing as the weight depends not only on latitude but also on
+                the eastward velocity relative to the earth. However a closer examination confirms
+                Bjerknes' remarkable result, unless the variation of speed with latitude is
+                unnaturally large. In any case it relates only to a steady motion along the
+                parallels of latitude.
+            </p>
+            <p>
+                Bjerknes' theory of the temperature difference between cyclones and anticyclones is
+                similar to the above, except that the rotation considered, instead of being around
+                the polar axis, is around the vertical.
+            </p>
+            <!-- page 141 (PDF 159) -->
+            <p>
+                In the same publications Prof. Bjerknes explains the smaller height of the
+                tropopause in cyclones by the fact that the angular velocity of the troposphere
+                about a vertical axis is greater in cyclones than in anticyclones, while the angular
+                velocity of the stratosphere is in both cases small. This explanation agrees with
+                one given in other terms by Mr W. H.
+                Dines<!-- Original: footnote * (PDF 159) --><fn xml:id="ch6-fn-dines-phil">W. H. Dines, <pubtitle>Phil. Trans.</pubtitle> A, Vol. 211, p. 276.</fn>.
+                It may easily be illustrated by floating oil on water in a glass vessel and stirring
+                the lower layer.
+            </p>
+            <p>
+                But we must pass on; for in this book we are not concerned to explain mean
+                distributions, but to forecast.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 6/7/2. Dynamical influence on vertical isothermy (PreTeXt numbers it 6.8.2) -->
+        <subsection xml:id="ch6-sec-7-2">
+            <title>Dynamical influence on vertical isothermy</title>
+            <p>
+                It is indicated in <xref ref="ch6-sec-5" text="custom">Ch. 6/5</xref> that
+                radiation alone is probably insufficient to maintain the uniformity of temperature
+                in a column. Let us enquire whether the compressions and rarefactions are so
+                distributed as to produce the same adiabatic temperature changes at all heights.
+                Sir Napier Shaw<!-- Original: footnote † (PDF 159) --><fn xml:id="ch6-fn-shaw-perturbations"><articletitle>The Perturbations of the Stratosphere,</articletitle> <pubtitle>Meteor. Office London Publications</pubtitle>, No. 202, 1909.</fn>
+                has discussed this problem in a special case<mdash/>that of the initial motion of a
+                stratosphere disturbed from rest by the passage of a cyclone beneath it<mdash/>and
+                the conclusion is that the temperature change is the same at all points of a
+                vertical. Let us now rework the problem more generally.
+            </p>
+            <p>
+                Indeed it must be solved as part of the general process of forecasting for the
+                uppermost stratum. The case of the lower strata is different. In them we find
+                <m>\partial R/\partial t</m> from the equation of continuity of mass. Next by
+                summing <m>g\,.\,\partial R/\partial t</m> downwards from the top we get
+                <m>\partial p/\partial t</m> at the boundaries of the strata. Then by a process
+                equivalent to interpolation a change of pressure is found for a mean level in the
+                stratum so as to correspond to <m>\partial R/\partial t</m>, or to
+                <m>\partial\rho/\partial t</m> which follows from <m>\partial R/\partial t</m>.
+                Having thus obtained <m>\partial p</m> and <m>\partial\rho</m> at the same level, the
+                temperature change follows at once from <m>p = b\rho\theta</m>.
+            </p>
+            <p>
+                This process fails in the uppermost stratum for there <m>\partial R_{20}</m> gives
+                <m>\partial p_2</m>, and we have <m>\partial p_0 = 0</m>, but the range of pressure
+                is far too great to allow us to interpolate between <m>\partial p_2</m> and
+                <m>\partial p_0</m> a value for comparison with some mean density to be derived from
+                <m>\partial R_{20}</m>. The failure is thus not due to isothermal conditions but to
+                the application of finite differences to a quantity varying in an infinite ratio.
+            </p>
+            <p>
+                But we can proceed as follows. The equation for the conveyance of heat
+                Ch. 4/5/2 # 1<!-- XREF: ch4, Ch. 4/5/2 # 1 --> is
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-1" number="yes">\frac{\partial\sigma}{\partial t} + v_E\,\frac{\partial\sigma}{\partial e} + v_N\,\frac{\partial\sigma}{\partial n} + v_H\,\frac{\partial\sigma}{\partial h} = \frac{D\sigma}{Dt},</mrow>
+                </md>
+                where <m>D\sigma</m> is the change due to radiation which has been discussed in
+                <xref ref="ch6-sec-5" text="custom">Ch. 6/5</xref>. As the instantaneous
+                distribution of velocity components may be supposed, in view of the discussions in
+                <xref ref="ch6-sec-3" text="custom">Ch. 6/3</xref>,
+                <xref ref="ch6-sec-6" text="custom">Ch. 6/6</xref>, to be known at all heights, and
+                as the same applies to the entropy-per-mass, equation <xref ref="ch6-eq-7-2-1"/> may
+                be expected to give us temperature changes at all heights. In the following process
+                it is assumed that
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-2" number="yes">\partial\theta/\partial h = 0, \text{ all over the map at the instant considered,}</mrow>
+                </md>
+                <!-- page 142 (PDF 160) -->
+                but not necessarily at neighbouring times before or after so that
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-3" number="yes">\frac{\partial^2\theta}{\partial h\,\partial t} \text{ is arbitrary.}</mrow>
+                </md>
+            </p>
+            <p>
+                Begin with the expression for the entropy-per-mass
+                Ch. 4/5/1 # 8<!-- XREF: ch4, Ch. 4/5/1 # 8 --> which may be written
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-4" number="yes">d\sigma = -b\,.\,d\log p + \gamma_p\,.\,d\log\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                Then by <xref ref="ch6-eq-7-2-2"/>
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-5" number="yes">\frac{\partial\sigma}{\partial h} = -b\,\frac{\partial\log p}{\partial h}.</mrow>
+                </md>
+            </p>
+            <p>
+                But by the hydrostatic equation
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-6" number="yes">\frac{\partial\log p}{\partial h} = -\frac{g}{b\theta}.</mrow>
+                </md>
+            </p>
+            <p>
+                So from <xref ref="ch6-eq-7-2-5"/> and <xref ref="ch6-eq-7-2-6"/>
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-7" number="yes">\frac{\partial\sigma}{\partial h} = \frac{g}{\theta}.</mrow>
+                </md>
+            </p>
+            <p>
+                Thus <em>in the stratosphere the entropy-per-mass is a linear function of height
+                increasing by <m>g/\theta</m> per unit of height.</em> The statement applies to our
+                hypothetical initial instant or to any other instant at which
+                <m>\partial\theta/\partial h</m> is shown by observation to vanish everywhere. In
+                these circumstances <m>\partial\sigma/\partial e</m>,
+                <m>\partial\sigma/\partial n</m> are also linear functions of height although they
+                increase at a different rate thus
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-8" number="yes">\frac{\partial^2\sigma}{\partial h\,\partial e} = -\frac{g}{\theta^2}\,\frac{\partial\theta}{\partial e};\qquad \frac{\partial^2\sigma}{\partial h\,\partial n} = -\frac{g}{\theta^2}\,\frac{\partial\theta}{\partial n}.</mrow>
+                </md>
+            </p>
+            <p>
+                It appears from <xref ref="ch6-eq-7-2-7"/> that temperature can be found more
+                directly from <m>\partial\sigma/\partial h</m> than from <m>\sigma</m>. Accordingly
+                let us differentiate <xref ref="ch6-eq-7-2-1"/> with respect to height. The result
+                is
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-9" number="yes">\frac{\partial^2\sigma}{\partial h\,\partial t} + \frac{\partial v_E}{\partial h}\cdot\frac{\partial\sigma}{\partial e} + \frac{\partial v_N}{\partial h}\cdot\frac{\partial\sigma}{\partial n} + \frac{\partial v_H}{\partial h}\cdot\frac{\partial\sigma}{\partial h} + v_E\,\frac{\partial^2\sigma}{\partial e\,\partial h} + v_N\,\frac{\partial^2\sigma}{\partial n\,\partial h} + v_H\,\frac{\partial^2\sigma}{\partial h^2} = \frac{\partial}{\partial h}\left(\frac{D\sigma}{Dt}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Substitute in <xref ref="ch6-eq-7-2-9"/> expressions in <m>\theta</m> for derivatives
+                of <m>\sigma</m>, by making use of <xref ref="ch6-eq-7-2-4"/>,
+                <xref ref="ch6-eq-7-2-7"/>, and <xref ref="ch6-eq-7-2-8"/>. Then
+                <xref ref="ch6-eq-7-2-9"/> becomes
+                <!-- Original: (10); one number for the two lines -->
+                <md>
+                    <mrow>\amp \frac{\partial}{\partial t}\left(\frac{g}{\theta}\right) + \frac{\partial v_E}{\partial h}\left\{-\frac{b\,.\,d\log p}{\partial e} + \gamma_p\,\frac{\partial\log\theta}{\partial e}\right\} + \frac{\partial v_N}{\partial h}\left\{-\frac{b\,.\,d\log p}{\partial n} + \gamma_p\,\frac{\partial\log\theta}{\partial n}\right\}</mrow>
+                    <mrow xml:id="ch6-eq-7-2-10" number="yes">\amp \qquad + \frac{\partial v_H}{\partial h}\cdot\frac{g}{\theta} - \frac{g}{\theta^2}\left\{v_E\,\frac{\partial\theta}{\partial e} + v_N\,\frac{\partial\theta}{\partial n}\right\} = \frac{\partial}{\partial h}\left(\frac{D\sigma}{Dt}\right).</mrow>
+                </md>
+                <!-- As printed (PDF 160, and again in (12) on PDF 161): the numerators read b . d log p, with an italic d, over the round \partial e and \partial n -->
+            </p>
+            <p>
+                It will be found that the theory is simplified if we differentiate
+                <xref ref="ch6-eq-7-2-10"/> once more with respect to height, making use of
+                <xref ref="ch6-eq-7-2-2"/> and of the hydrostatic equation in the form
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-11" number="yes">\frac{\partial\log p}{\partial h} = -\frac{g}{b\theta}.</mrow>
+                </md>
+                <!-- page 143 (PDF 161) -->
+                Thus we obtain
+                <!-- Original: (12); one number for the two lines -->
+                <md>
+                    <mrow>\amp -\frac{g}{\theta^2}\,\frac{\partial^2\theta}{\partial h\,\partial t} + \frac{\partial^2 v_E}{\partial h^2}\left\{-\frac{b\,.\,d\log p}{\partial e} + \gamma_p\,\frac{\partial\log\theta}{\partial e}\right\} + \frac{\partial^2 v_N}{\partial h^2}\left\{-\frac{b\,.\,d\log p}{\partial n} + \gamma_p\,\frac{\partial\log\theta}{\partial n}\right\}</mrow>
+                    <mrow xml:id="ch6-eq-7-2-12" number="yes">\amp \qquad + \frac{g}{\theta}\,\frac{\partial^2 v_H}{\partial h^2} - 2\,\frac{g}{\theta^2}\left\{\frac{\partial v_E}{\partial h}\cdot\frac{\partial\theta}{\partial e} + \frac{\partial v_N}{\partial h}\cdot\frac{\partial\theta}{\partial n}\right\} = \frac{\partial^2}{\partial h^2}\left(\frac{D\sigma}{Dt}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                So far no assumption has been made which is not well-founded, with occasional
+                exceptions in respect to <xref ref="ch6-eq-7-2-2"/>, the isothermal state of the
+                column.
+            </p>
+            <p>
+                To simplify <xref ref="ch6-eq-7-2-12"/> we must bring in the relation of horizontal
+                velocity-components to height. We therefore now make the geostrophic assumption
+                about this height-variation which is accordingly expressed by
+                <xref ref="ch6-eq-3-7" text="custom">Ch. 6/3 # 7</xref>,
+                <xref ref="ch6-eq-3-8" text="custom">8</xref>, thus
+                <!-- Original: (13) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-13" number="yes">\frac{\partial v_N}{\partial h} = +\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e};\qquad \frac{\partial v_E}{\partial h} = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial n}.</mrow>
+                </md>
+            </p>
+            <p>
+                On introducing <xref ref="ch6-eq-7-2-13"/> the three terms of
+                <xref ref="ch6-eq-7-2-12"/> in curly brackets disappear, and there is left after
+                multiplication by <m>-\theta/g</m>
+                <!-- Original: (14) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-14" number="yes">\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = \frac{\partial^2 v_H}{\partial h^2} - \frac{\theta}{g}\,\frac{\partial^2}{\partial h^2}\left(\frac{D\sigma}{Dt}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                This relation between vertical velocity and temperature change is interesting. Now
+                the theory of vertical velocity in the stratosphere, already given in
+                <xref ref="ch6-sec-6" text="custom">Ch. 6/6</xref>, is based upon the use or
+                avoidance of exactly the same assumptions as those used or avoided here, and in
+                particular on <xref ref="ch6-eq-7-2-3"/>. Differentiating the formula for
+                <m>\partial v_H/\partial h</m>, namely
+                <xref ref="ch6-eq-6-21" text="custom">Ch. 6/6 # 21</xref>, it follows that
+                <!-- Original: (15) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-15" number="yes">\frac{\partial^2 v_H}{\partial h^2} = -\frac{\Phi}{g} + \frac{1}{\gamma_p}\,\frac{\partial}{\partial h}\left(\frac{D\sigma}{Dt}\right),</mrow>
+                </md>
+                where by <xref ref="ch6-eq-6-23" text="custom">Ch. 6/6 # 23</xref>
+                <!-- Original: (15 A) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-15a" number="yes">\frac{\Phi}{g} = -\left(1 - \frac{\gamma_v}{\gamma_p}\right)\frac{g}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\frac{(\tan\phi + \cot\phi)}{a},</mrow>
+                </md>
+                so that <m>\Phi</m> is independent of height. On eliminating
+                <m>\partial^2 v_H/\partial h^2</m> from <xref ref="ch6-eq-7-2-14"/> by means of
+                <xref ref="ch6-eq-7-2-15"/> the result is
+                <!-- Original: (16) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-16" number="yes">\frac{\partial}{\partial t}\left(\frac{\partial\log\theta}{\partial h}\right) = -\frac{\Phi}{g} + \left\{\frac{1}{\gamma_p}\,\frac{\partial}{\partial h} - \frac{\theta}{g}\,\frac{\partial^2}{\partial h^2}\right\}\left(\frac{D\sigma}{Dt}\right),</mrow>
+                </md>
+                since as <m>\partial\theta/\partial h = 0</m> it follows that
+                <!-- Original: (17) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-17" number="yes">\frac{\partial}{\partial t}\left(\frac{\partial\log\theta}{\partial h}\right) = \frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t}.</mrow>
+                </md>
+            </p>
+            <p>
+                <em>The condition that the vertical distribution should not be departing from
+                isothermy is that the second member of</em> <xref ref="ch6-eq-7-2-16"/> <em>should
+                vanish.</em> We may distinguish the terms in it calling <m>-\Phi/g</m> the adiabatic
+                term and the rest the radiation term. In the latter <m>D\sigma/Dt</m> has already
+                been discussed in <xref ref="ch6-sec-5" text="custom">Ch. 6/5</xref> and its
+                smallness suggested that the adiabatic term must also be small, for otherwise
+                <m>\partial^2\theta/(\partial h\,\partial t)</m> would be noticeable in the
+                observations.
+            </p>
+            <!-- page 144 (PDF 162) -->
+            <p>
+                For comparison with balloon records the adiabatic term may be put into a form which
+                avoids horizontal temperature gradients, which have large observational errors. For,
+                neglecting radiation, <xref ref="ch6-eq-7-2-13"/>, <xref ref="ch6-eq-7-2-14"/>,
+                <xref ref="ch6-eq-7-2-15"/>, <xref ref="ch6-eq-7-2-15a"/> yield
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                <!-- Original: (18) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-2-18" number="yes">\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = 0{\cdot}288\,.\,\frac{\partial v_N}{\partial h}\,\frac{(\tan\phi + \cot\phi)}{a}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Here 0·288 is the value of <m>1 - \gamma_v/\gamma_p</m> for dry air.
+            </p>
+            <p>
+                The presence of an infinite <m>\tan\phi</m> at the pole is of purely geometrical
+                origin. The term in <m>\cot\phi</m>, infinite at the equator, comes from
+                <m>\frac{\partial}{\partial n}\left(\frac{1}{\sin\phi}\right)</m> and so arises from
+                the known failure at the equator of the geostrophic approximation. But let us
+                consider middle latitudes.
+            </p>
+            <p>
+                Both <m>\partial\theta/\partial t</m> and <m>\partial\theta/\partial e</m> have their
+                ups and downs, so that on the average of many balloon ascents both sides of equation
+                <xref ref="ch6-eq-7-2-16"/>, apart from the radiation term, are likely to vanish,
+                without yielding any check on the theory. Individual sets of observations,
+                sufficiently comprehensive to test <xref ref="ch6-eq-7-2-18"/> are scarce, but I
+                have found a few. One relates to 1920 May 19, the day before that of the example of
+                <xref ref="ch9" text="custom">Ch. 9</xref>. Strassburg is 150 km NNW of Zürich and
+                for the present purposes, on account of shortage of observations, we must regard
+                them as one place. The theodolite observations yield the following up-grades of the
+                north component of wind
+            </p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            <!-- Original: the dot leaders between the second and third columns are left out; the third row begins with two ditto marks for "May 20d 8h" -->
+            <tabular>
+                <col/>
+                <col/>
+                <col halign="right"/>
+                <row>
+                    <cell/>
+                    <cell/>
+                    <cell><m>\partial v_N/\partial h</m></cell>
+                </row>
+                <row>
+                    <cell>May <m>19^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell>Zürich</cell>
+                    <cell><m>-2{\cdot}0 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
+                </row>
+                <row>
+                    <cell>May <m>20^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell>Strassburg</cell>
+                    <cell><m>-1{\cdot}9 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
+                </row>
+                <row>
+                    <cell>,, ,,</cell>
+                    <cell>Zürich</cell>
+                    <cell><m>-0{\cdot}6 \times 10^{-3}\,\text{sec}^{-1}</m>.</cell>
+                </row>
+            </tabular>
+            <p>
+                The first of these is read from the diagram on
+                <xref ref="ch6-figure-zurich" text="custom">p. 129</xref>. The last is very
+                doubtful, being obtained by rejecting the highest reading. There is however an
+                indication of persistent decrease of <m>v_N</m> with height during this 24 hours,
+                and we may put the mean at
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                <md>
+                    <mrow>\partial v_N/\partial h = -1{\cdot}5 \times 10^{-3}\,\text{sec}^{-1}.</mrow>
+                </md>
+                At this latitude
+                <md>
+                    <mrow>a^{-1}(\tan\phi + \cot\phi) = 3{\cdot}15 \times 10^{-9}\,\text{cm}^{-1}.</mrow>
+                </md>
+                It follows from <xref ref="ch6-eq-7-2-18"/> that
+                <!-- As printed (PDF 162): the exponent is -2, here and in the next paragraph -->
+                <md>
+                    <mrow>\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-2}\,\text{cm}^{-1}\,\text{sec}^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                The sign implies that the temperature would decrease more rapidly with time in the
+                higher levels. Let us find the difference in temperature-increases during one day at
+                two points separated vertically by one kilometre. The required quantity will,
+                according to <xref ref="ch6-eq-7-2-16"/>, be obtained by multiplying
+                <m>-1{\cdot}4 \times 10^{-2}\,\text{cm}^{-1}\,\text{sec}^{-1}</m> by the temperature,
+                by 86,400 seconds, and by <m>10^5</m> cms. It works out to
+                <md>
+                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -2{\cdot}7^\circ\,\text{C per km per day}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Now the balloon observations provide a check on this figure, for the record at
+                Strassburg reaches to 15·5 km at 8 o'clock on both days. The differences between the
+                <!-- page 145 (PDF 163) -->
+                two temperature curves are within the observational error. On both mornings the
+                lowest temperature is at about 12 km and there is a large recovery above that. It
+                may be said with some confidence that between 12 and 15·5 km the observations show
+                that <m>\frac{\partial^2\theta}{\partial h\,\partial t}</m> is less in absolute value
+                than 1<degree/> C per km per day.
+            </p>
+            <p>
+                The table summarizes this comparison and adds others given thus briefly. They all
+                are taken from the international balloon
+                ascents<!-- Original: footnote * (PDF 163) --><fn xml:id="ch6-fn-hergesell"><pubtitle>Beobachtungen mit bemannten, unbemannten Ballons,</pubtitle>......, 1910, herausgegeben von Prof. Dr H. Hergesell; Strassburg, Druck von M. du Mont Schauberg.</fn>
+                for the year 1910.
+            </p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            <!-- Original: an unnumbered, untitled ruled table. In each group the time of the observation of wind and the value of the fourth column stand on the upper line, and the interval of the temperature change with the values of the third and fifth columns on the lower line; these lines are kept as rows. Where the page joins two lines by a brace, the cell says so in a comment. -->
+            <tabular top="major" bottom="major" left="major" right="major">
+                <col right="minor"/>
+                <col right="minor" halign="center"/>
+                <col right="minor" halign="center"/>
+                <col right="minor" halign="center"/>
+                <col halign="center"/>
+                <row>
+                    <cell>Place</cell>
+                    <cell><line>Time</line><line>G.M.T.</line><line>Year 1910</line></cell>
+                    <cell><m>\frac{\partial\theta}{\partial h}</m></cell>
+                    <cell><m>0{\cdot}288\,\theta\,.\,\frac{\partial v_N}{\partial h}\,.\,\frac{(\tan\phi + \cot\phi)}{a}</m></cell>
+                    <cell><m>\frac{\partial^2\theta}{\partial h\,\partial t}</m></cell>
+                </row>
+                <row bottom="minor">
+                    <cell/>
+                    <cell/>
+                    <cell><m>\frac{{}^\circ\text{C}}{\text{km}}</m></cell>
+                    <cell><m>\frac{{}^\circ\text{C}}{\text{km}\,.\,\text{day}}</m></cell>
+                    <cell><m>\frac{{}^\circ\text{C}}{\text{km}\,.\,\text{day}}</m></cell>
+                </row>
+                <row>
+                    <cell>Zürich 12 to 14 k</cell>
+                    <cell>Feb. <m>3^{\text{d}}\,9^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>-2{\cdot}3</m></cell>
+                    <cell/>
+                </row>
+                <row bottom="minor">
+                    <cell>Strassburg 12 to 14 k</cell>
+                    <cell><m>2^{\text{d}}\,8^{\text{h}}</m> to <m>3^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell><m>0{\cdot}0</m></cell>
+                    <cell/>
+                    <cell><m>-4{\cdot}0</m></cell>
+                </row>
+                <row>
+                    <!-- Original: Zürich and Strassburg stacked, joined by a brace to "10 to 20 k" -->
+                    <cell><line>Zürich</line><line>Strassburg 10 to 20 k</line></cell>
+                    <!-- Original: "May" followed by a brace joining 19d 8h and 20d 8h -->
+                    <cell><line>May <m>19^{\text{d}}\,8^{\text{h}}</m></line><line><m>20^{\text{d}}\,8^{\text{h}}</m></line></cell>
+                    <cell/>
+                    <cell><m>-2{\cdot}7</m></cell>
+                    <cell/>
+                </row>
+                <row bottom="minor">
+                    <cell>Strassburg 12 to 15·5 k</cell>
+                    <cell><m>19^{\text{d}}\,8^{\text{h}}</m> to <m>20^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell><m>+1{\cdot}6</m></cell>
+                    <cell/>
+                    <cell><m>0{\cdot}0</m></cell>
+                </row>
+                <row>
+                    <!-- Original: "Lindenberg 14 to 17 k" stands between the two lines, joined to both by a brace -->
+                    <cell>Lindenberg 14 to 17 k</cell>
+                    <cell>May <m>19^{\text{d}}\,4^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>+0{\cdot}9</m></cell>
+                    <cell/>
+                </row>
+                <row bottom="minor">
+                    <cell/>
+                    <cell><m>18^{\text{d}}\,8^{\text{h}}</m> to <m>19^{\text{d}}\,4^{\text{h}}</m></cell>
+                    <cell><m>+0{\cdot}6</m></cell>
+                    <cell/>
+                    <cell><m>+1{\cdot}7</m></cell>
+                </row>
+                <row>
+                    <!-- Original: "Vienna 14 to 18 k" stands between the two lines, joined to both by a brace -->
+                    <cell>Vienna 14 to 18 k</cell>
+                    <cell>May <m>19^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>-0{\cdot}9</m></cell>
+                    <cell/>
+                </row>
+                <row>
+                    <cell/>
+                    <cell><m>19^{\text{d}}\,4^{\text{h}}</m> to <m>8^{\text{h}}</m></cell>
+                    <cell><m>+0{\cdot}6</m></cell>
+                    <cell/>
+                    <cell><m>-2{\cdot}6</m></cell>
+                </row>
+                <row bottom="minor">
+                    <cell colspan="5" halign="center"><line>The temperatures were taken from two thermometers of the same pattern,</line><line>those by a different pattern being rejected.</line></cell>
+                </row>
+                <row>
+                    <cell>Uccle 14 to 20 k</cell>
+                    <cell>Aug. <m>10^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>+0{\cdot}3</m></cell>
+                    <cell/>
+                </row>
+                <row bottom="minor">
+                    <cell>14 to 16·5 k</cell>
+                    <cell><m>9^{\text{d}}\,8^{\text{h}}</m> to <m>11^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell><m>+0{\cdot}3</m></cell>
+                    <cell/>
+                    <cell><m>-0{\cdot}2</m></cell>
+                </row>
+                <row>
+                    <!-- Original: "Hamburg 12 to 14 k" stands between the two lines, joined to both by a brace -->
+                    <cell>Hamburg 12 to 14 k</cell>
+                    <cell>Aug. <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>+0{\cdot}4</m></cell>
+                    <cell/>
+                </row>
+                <row bottom="minor">
+                    <cell/>
+                    <cell><m>8^{\text{d}}\,8^{\text{h}}</m> to <m>11^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell><m>0{\cdot}0</m></cell>
+                    <cell/>
+                    <cell><m>+0{\cdot}2</m></cell>
+                </row>
+                <row>
+                    <!-- Original: "Lindenberg 10 to 15 k" stands between the two lines, joined to both by a brace -->
+                    <cell>Lindenberg 10 to 15 k</cell>
+                    <cell>Aug. <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell/>
+                    <cell><m>+1{\cdot}4</m></cell>
+                    <cell/>
+                </row>
+                <row>
+                    <cell/>
+                    <cell><m>8^{\text{d}}\,8^{\text{h}}</m> to <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
+                    <cell><m>0{\cdot}1</m></cell>
+                    <cell/>
+                    <cell><m>0{\cdot}0</m></cell>
+                </row>
+            </tabular>
+            <p>
+                The numbers in the last two columns of the table should, according to equation
+                <xref ref="ch6-eq-7-2-18"/>, be equal in each row. Actually their standard
+                deviations are of the same order, and there is a suggestion of a positive
+                correlation between them. The observational errors are considerable. Before we can
+                draw any sure conclusion there is a need for discussing
+                <!-- page 146 (PDF 164) -->
+                observations, more in number, further removed from the disturbed layer at the base of
+                the stratosphere, and having the time-step correctly centred. But it looks as though
+                equation <xref ref="ch6-eq-7-2-18"/> would be found to be inaccurate. As I have
+                carefully checked its deduction, I suspect the error to reside in the hypotheses. It
+                might be in the neglect of radiation, especially in the long-wave part. Now Mr W. H.
+                Dines<!-- Original: footnote * (PDF 164) --><fn xml:id="ch6-fn-dines-radiation">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 April. In finding the temperature-change from the radiation he apparently ignores any vertical velocity produced by the radiation. See Ch. 5/4<!-- XREF: ch5, Ch. 5/4 -->, Case ii.</fn>
+                has calculated the warming or cooling at different levels by long-wave radiation in
+                various circumstances.
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+                Over England between 11·7 and 16·0 k on the average of his four diagrams
+                <md>
+                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -0{\cdot}2^\circ\,\text{C per km per day}.</mrow>
+                </md>
+            </p>
+            <p>
+                That is a small number compared with some of those in the table, and so probably
+                neglect of radiation is not the cause of the discrepancies, unless indeed the
+                absorptivity per mass for long or short waves varies remarkably with height. Instead
+                suspicion fastens on the hypothesis of geostrophic variation of wind with height,
+                because in <xref ref="ch2" text="custom">Ch. 2</xref> a completer use of the
+                geostrophic hypothesis was found to lead to pressure-changes having an unnatural
+                sign<!-- Original: footnote † (PDF 164) --><fn xml:id="ch6-fn-see-p10">See p. 10<!-- XREF: ch2, page 10 (PDF 28), probably the pressure-changes found from the geostrophic winds of the introductory example -->.</fn>.
+                In the stratosphere the correlation between observed and geostrophic is apparently
+                going to be at least positive. However that may be, yet for purposes not connected
+                with finding the divergence of wind, the geostrophic hypothesis appears to serve as
+                well in the stratosphere as elsewhere. Of this Sir Napier Shaw gives one good
+                example in his <pubtitle>Manual of Meteorology</pubtitle>, IV, p. 91, and the
+                diagrams in the present chapter illustrate the same thing in a different way.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 6/7/3. To find the time-rate of temperature (PreTeXt numbers it 6.8.3) -->
+        <subsection xml:id="ch6-sec-7-3">
+            <title>To find the time-rate of temperature</title>
+            <p>
+                It is not clear just at what stage of the proceedings the geostrophic wind ceases to
+                be a good approximation. For the immediate purpose of computing the temperature
+                changes in the stratosphere, it seems best to take the permanence of vertical
+                isothermy as an observed fact, and therefore to neglect <m>\Phi</m> wherever it
+                occurs, both in the equation for temperature change and in that for vertical
+                velocity. As <m>\partial\theta/\partial t</m> is taken as independent of height, we
+                can find it at any one height. The height of the centre of mass
+                <m>h_2 + b\theta/g</m> commends itself as being the one that would be chosen on
+                general principles, if there were no theory at all concerning variations with
+                height.
+            </p>
+            <p>
+                The locus of the centres of mass of all vertical-sided columns, having their bases
+                at a common level <m>h_2</m>, is not quite a level-surface, since <m>b\theta/g</m>
+                varies. However that does not appear to lead to any error in the following theory,
+                in which the east and north differentiations are made strictly on the horizontal.
+                Similarly time-changes must be taken at fixed heights.
+            </p>
+            <p>
+                Beginning again at the equation for the conveyance of heat
+                Ch. 4/5/2 # 1<!-- XREF: ch4, Ch. 4/5/2 # 1 --> and expanding <m>d\sigma</m> we have
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-1" number="yes">\gamma_p\left(\frac{\partial}{\partial t} + v_E\,\frac{\partial}{\partial e} + v_N\,\frac{\partial}{\partial n} + v_H\,\frac{\partial}{\partial h}\right)\log\theta - b\left(\frac{\partial}{\partial t} + v_E\,\frac{\partial}{\partial e} + v_N\,\frac{\partial}{\partial n} + v_H\,\frac{\partial}{\partial h}\right)\log p = \frac{D\sigma}{Dt}.</mrow>
+                </md>
+                <!-- page 147 (PDF 165) -->
+                One of the terms in <m>v_H</m> disappears. In the other put
+                <m>\partial\log p/\partial h = -g/b\theta</m>. Then take the equation to apply to the
+                height <m>h_2 + b\theta/g</m> so that by
+                <xref ref="ch6-statement-3-14" text="custom">Ch. 6/3 # 14</xref> and
+                <xref ref="ch6-eq-1-8" text="custom">Ch. 6/1 # 8</xref>
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-2" number="yes">v_E = M_{E20}/R_{20},\quad v_N = M_{N20}/R_{20}.</mrow>
+                </md>
+                Since we now neglect <m>\Phi</m> we thereby take the vertical velocity to be, like
+                the east and north velocities, a linear function of height and therefore
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-3" number="yes">v_H = M_{H20}/R_{20}.</mrow>
+                </md>
+            </p>
+            <p>
+                In simplifying the term in <xref ref="ch6-eq-7-3-1"/> which contains
+                <m>\log p</m> we must remember that the differentials of <m>\log p</m> in latitude,
+                longitude and time are to be taken at the <em>fixed</em> height
+                <m>h_2 + b\theta/g</m>, so that <m>\theta</m> in this expression alone must be
+                regarded as fixed at its instantaneous local value, which we may distinguish by a
+                dash. In all other connections <m>\theta</m> is variable and undashed. Thus
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-4" number="yes">\log p = \log p_2 + \frac{b\theta'}{g}\,.\,\frac{\partial\log p}{\partial h} = \log p_2 - \frac{\theta'}{\theta}.</mrow>
+                </md>
+                Whence
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-5" number="yes">\frac{\partial\log p}{\partial t} = \frac{\partial\log p_2}{\partial t} + \frac{\theta'}{\theta^2}\,\frac{\partial\theta}{\partial t} = \frac{\partial\log p_2}{\partial t} + \frac{\partial\log\theta}{\partial t}.</mrow>
+                </md>
+                And
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-6" number="yes">\frac{\partial\log p}{\partial e} = \frac{\partial\log p_2}{\partial e} - \frac{\theta'}{\theta^2}\,\frac{\partial\theta}{\partial e} = \frac{\partial\log p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}.</mrow>
+                </md>
+                <!-- As printed (PDF 165): the middle member of (6) has a minus sign where (5) has a plus; the e of its last denominator is worn and looks like c, read as e -->
+                And similarly for the northward differentiation. These terms in <m>\log\theta</m>
+                combine with those in <xref ref="ch6-eq-7-3-1"/> which explicitly contain
+                <m>\log\theta</m> in such a way as to change the thermal capacity at constant
+                pressure to one at constant volume, thus
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-7" number="yes">\gamma_p - b = \gamma_v.</mrow>
+                </md>
+                On inserting these relations in <xref ref="ch6-eq-7-3-1"/> and rearranging terms we
+                get what is required, thus
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch6-eq-7-3-8" number="yes">\frac{\partial\theta}{\partial t} = -\frac{M_{E20}}{R_{20}}\,\frac{\partial\theta}{\partial e} - \frac{M_{N20}}{R_{20}}\,\frac{\partial\theta}{\partial n} + \frac{b\theta}{\gamma_v p_2}\left\{\frac{\partial}{\partial t} + \frac{M_{E20}}{R_{20}}\,\frac{\partial}{\partial e} + \frac{M_{N20}}{R_{20}}\,\frac{\partial}{\partial n}\right\}p_2 - \frac{g}{\gamma_v}\,\frac{M_{H20}}{R_{20}} + \frac{\theta}{\gamma_v}\,\frac{D\sigma}{Dt}.</mrow>
+                </md>
+                This gives <m>\partial\theta/\partial t</m> in terms of known quantities for
+                <m>\partial p_2/\partial t</m> is found from the accumulation of mass by
+                <xref ref="ch6-eq-2-1" text="custom">Ch. 6/2 # 1</xref>,
+                <xref ref="ch6-eq-2-3" text="custom">3</xref>, and <m>M_{H20}</m> is found from
+                <xref ref="ch6-eq-6-28" text="custom">Ch. 6/6 # 28</xref> in which <m>\Phi</m> is
+                to be neglected.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Ch. 6/8. Summary (PreTeXt numbers it 6.9) -->
+    <section xml:id="ch6-sec-8">
+        <title>Summary</title>
+        <p>
+            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+            An effort has been made to treat all the air above 11·8 km as a single conventional
+            stratum in the sense that the momenta, pressures, and densities in a column should each
+            be represented by a single number. To do this, all quantities have to be integrated
+            with respect to height. The integrals of <m>p</m>, <m>\rho</m>, <m>\sigma</m> come out
+            simply because the temperature is independent of height. But integrals involving
+            velocity can only be obtained from the relation at any level of velocity to pressure.
+            The strict treatment of this relation by analysis is too difficult, and so the
+            geostrophic approximation has been
+            <!-- page 148 (PDF 166) -->
+            introduced. This is probably good enough for transforming the dynamical equation, but
+            when applied to finding the temperature change it yields results which are unlikely.
+        </p>
+        <p>
+            If on further consideration the single stratum has to be abandoned, another plan is
+            ready. Divide the stratosphere into several conventional strata. For all of these except
+            the uppermost the general processes of <xref ref="ch4" text="custom">Ch. 4</xref>,
+            <xref ref="ch5" text="custom">Ch. 5</xref> will apply. The mass of this one having been
+            made small, any errors committed in treating it will be of little consequence near the
+            earth where we live. Or again a conventional division may be made at a height of 20 km
+            in order to benefit by the observed steadiness of pressure at this level, a steadiness
+            to which Mr W. H. Dines has called
+            attention<!-- Original: footnote * (PDF 166) --><fn xml:id="ch6-fn-dines-characteristics"><articletitle>Characteristics of Free Atmosphere,</articletitle> p. 71, Meteor. Office, London, <pubtitle>Geophys. Mem.</pubtitle> No. 13.</fn>.
+        </p>
+    </section>
 </chapter>
