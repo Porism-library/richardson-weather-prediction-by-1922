@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="guiding-signs" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Guiding signs</title>
+    <!-- page x (PDF 14) -->
     <p>
-        Not yet transcribed (printed pages x).
+        For finding one's way about this book it is most helpful to realise that:<mdash/>
+        <ol marker="(i)">
+            <li xml:id="guiding-signs-item-i">
+                <p>
+                    A complete list of symbols and notation is given in Ch. <xref ref="ch12" text="custom">XII</xref> at the end of the book.
+                </p>
+            </li>
+            <li xml:id="guiding-signs-item-ii">
+                <p>
+                    <!-- "(Ch. 9/12/3)" and "Chapter IX" are an illustration of the notation, not a reference, so they are not linked. -->
+                    An impression such as (Ch. 9/12/3) is intended to refer the reader to the 3rd subdivision of the 12th division of Chapter IX.
+                </p>
+            </li>
+            <li xml:id="guiding-signs-item-iii">
+                <p>
+                    The mark # is used to refer to equations, expressions, or statements which have had numbers assigned to them in the right-hand margin.
+                    Thus (Ch. 9/12/3 # 16) means the equation, expression or statement numbered 16 in the aforesaid subdivision.
+                    The mark # is often omitted where the meaning is plain without it.
+                </p>
+            </li>
+            <li xml:id="guiding-signs-item-iv">
+                <p>
+                    The physical units are those of the centimetre-gram-second system, unless a different unit is expressly mentioned.
+                    Temperatures are in degrees centigrade absolute.
+                    Energy, whether by itself or as involved in entropy or specific heats, is expressed in ergs not in calories.
+                </p>
+            </li>
+        </ol>
     </p>
 </preface>
