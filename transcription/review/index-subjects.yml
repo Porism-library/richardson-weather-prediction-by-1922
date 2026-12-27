@@ -1,0 +1,17 @@
+entry: index-subjects
+decisions:
+  - pdf_page: 249
+    where: "letter A, last entry: \"Austausch\" of W. Schmidt, 67, 91"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the second letter has the arched top of an n, unlike the u in '-tausch', so the page prints 'Anstausch' (a turned u, like 'bouudary' on PDF 253). The transcription had quietly corrected it. Now kept as printed, with a comment."
+  - pdf_page: 249
+    pdf_pages: [249, 250, 251, 252, 253, 254]
+    where: "throughout the index: page locators such as 'Absorptivity-per-density ..., 50 et seq.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zooms q2-top, q2-lower on PDF 249) shows the locators clearly as plain roman numbers with italic 'et seq.' (e.g. 'Absorptivity-per-density of air, for long-wave radiation, 50 et seq.'), matching the transcription. The question is not about what is printed, so the photograph cannot settle it. The index's page numbers are locators into the whole book, not cross-references in running text. The file's opening comment keeps them as printed text, and conventions.md has no rule for index locators. Adding an XREF comment to each of several hundred numbers (or linking them) would be a book-wide decision, so the file is left unchanged. A person must decide whether index locators should become links, e.g. by a script that maps printed pages to entries."
+summary: "Two findings. Fixed: 'Austausch' on PDF 249 is printed 'Anstausch' (a turned u) and is now kept as printed with a comment. Left as a question: whether the index's page locators should get XREF markup, which is a book-wide decision that neither the conventions nor the file settle."

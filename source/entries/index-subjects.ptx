@@ -1,7 +1,639 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="index-subjects" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index of subsidiary subjects</title>
+    <!-- page 231 (PDF 249) -->
+    <!-- The subject index begins below the end of the Index of persons on this page. -->
+    <!-- Layout: the original sets each heading on a line of its own and each sub-heading on a
+         line below it, indented to stand under the word it qualifies; a dash (—) repeats a word
+         or phrase of the line above. Here each printed line is one list item: a heading line is
+         a top-level item, the lines that hang from it are items of a list inside it, and a line
+         that hangs from a sub-heading line (indented beyond it, its dashes repeating that line's
+         words) is an item of a list inside that sub-heading. The dashes are kept as printed.
+         Letter groups, separated by a blank line in the original, are separate lists.
+         The page numbers are the original's printed pages and are kept as printed text, not links. -->
     <p>
-        Not yet transcribed (printed pages 231-236).
+        (<em>For the main topics the reader is referred to the table of contents on p. xi.</em>)<!-- XREF: the table of contents, p. xi (PDF 15); not an entry of this book -->
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Absorptivity-per-density of air, for long-wave radiation, 50 <em>et seq.</em>
+                <ul marker="">
+                    <li><mdash/> <mdash/> in stratosphere, 134, 135</li>
+                    <li>for solar radiation, 60 <em>et seq.</em></li>
+                </ul></p>
+            </li>
+            <li>Accuracy, gain of, by centred differences, 3, 149</li>
+            <li><p>Adiabatic expansion, 35, 158 <em>et seq.</em>
+                <ul marker="">
+                    <li><mdash/> and clouds, 99</li>
+                    <li><mdash/> and mixing, 162, 163</li>
+                    <li><mdash/> in stratosphere, 135, 141 <em>et seq.</em></li>
+                    <li>law, independent of gravity and motion, 39</li>
+                </ul></p>
+            </li>
+            <li>Adsorption of water by soil, 108, 109</li>
+            <li>Advection (<em>see</em> Conveyance)</li>
+            <li>Aeroplanes, observations from, 44, 65, 66, 94, 218, 222</li>
+            <!-- "Anstausch": as printed (a u turned to n); the word is Schmidt's "Austausch". -->
+            <li><q>Anstausch</q> of W. Schmidt, 67, 91</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Balloons, free, and horizontal diffusion, 221
+                <ul marker="">
+                    <li>registering, precision of observations, 128</li>
+                </ul></p>
+            </li>
+            <li>Barley, evaporation from, 111, 113, 168</li>
+        </ul>
+    </p>
+    <!-- page 232 (PDF 250) -->
+    <p>
+        <ul marker="">
+            <li>Carbon-di-oxide, absorption of long-wave radiation by, 47, 49</li>
+            <li><p>Characteristic equation, 22, 23, 41
+                <ul marker="">
+                    <li>smoothing of, 97</li>
+                    <li>in stratosphere, 126</li>
+                </ul></p>
+            </li>
+            <li><p>Cloud, continuous, 44, 188
+                <ul marker="">
+                    <li>detached, 99, 190</li>
+                    <li><p>particles, size, 44, 45, 218
+                        <ul marker="">
+                            <li><mdash/> rate of fall, 44, 45, 225</li>
+                        </ul></p>
+                    </li>
+                    <li>and radiation, 57, 63, 167</li>
+                    <li>(<em>see also</em> Cumulus)</li>
+                </ul></p>
+            </li>
+            <li>Computing, cost of, 18, 219</li>
+            <li><p>Condensation, and entropy, 158
+                <ul marker="">
+                    <li>-nuclei, 45</li>
+                </ul></p>
+            </li>
+            <li><p>Conductance, of stomata of leaves for water, 112
+                <ul marker="">
+                    <li>of crops for water, 113, 168</li>
+                    <li>thermal, of surface strata, 173 <em>et seq.</em>, 196, 197</li>
+                </ul></p>
+            </li>
+            <li><p>Conductivity, of soil to soil water, 108, 109, 227
+                <ul marker="">
+                    <li>thermal, of snow, 114</li>
+                </ul></p>
+            </li>
+            <li><p>Continuity, of energy, equation of, 38
+                <ul marker="">
+                    <li><p>of mass, equation of, 23, 178, 200
+                        <ul marker="">
+                            <li><mdash/> <mdash/> allowance for precipitation, 45</li>
+                            <li><mdash/> <mdash/> smoothing of, 97</li>
+                            <li><mdash/> <mdash/> in stratosphere, 127</li>
+                        </ul></p>
+                    </li>
+                    <li><p>of mass of water substance, equation of, 25, 179, 204
+                        <ul marker="">
+                            <li><mdash/> <mdash/> <mdash/> <mdash/> allowance for eddy-flux, 80, 81</li>
+                            <li><mdash/> <mdash/> <mdash/> <mdash/> allowance for precipitation, 45</li>
+                            <li><mdash/> <mdash/> <mdash/> <mdash/> smoothing of, 97</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Convection, 65</li>
+            <li><p>Conventional strata, 1, 17, 19, 30, 34, 220, 228
+                <ul marker="">
+                    <li>in soil, 104, 105, 172, 184</li>
+                    <li>in stratosphere, 20, 125, 147, 148</li>
+                    <li>thick versus thin near ground, 20, 92, 156, 171, 174</li>
+                    <li>vegetation film, 113</li>
+                </ul></p>
+            </li>
+            <li><p>Conveyance of entropy-per-mass, 43, 180
+                <ul marker="">
+                    <li>of water (<em>see</em> Continuity)</li>
+                </ul></p>
+            </li>
+            <li>Cornfield, roughness of, 85</li>
+            <li><p>Correlation, between temperature and pressure in troposphere, 24, 220
+                <ul marker="">
+                    <li><mdash/> time-rate and east-gradient of pressure, 10</li>
+                </ul></p>
+            </li>
+            <li><p>Cost, of computing, 18, 217, 219
+                <ul marker="">
+                    <li>of observing stations, 18</li>
+                </ul></p>
+            </li>
+            <li>Criterion of turbulence, 77, 100, 190</li>
+            <li>Crops, evaporation from, 111, 113, 168</li>
+            <li><p>Crystallography, term borrowed, 149, 156
+                <ul marker="">
+                    <li>and eddy-stresses, analogy, 222</li>
+                </ul></p>
+            </li>
+            <li>Cumulus eddies, 65, 66, 73, 76, 99, 166</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><q>Definite</q> portion of turbulent fluid, 66, 98</li>
+            <li>Density of air, time-rate at fixed point, 24</li>
+            <li>Diffusion of atmospheric eddies, 77, 78, 79</li>
+            <li>Diffusivity, thermal, of soil, 110, 224</li>
+            <li>Distillation of water in soil, 109</li>
+            <li>Diversity (<em>see</em> Heterogeneity)</li>
+            <li>Dust, 21, 45, 59, 220</li>
+            <li><p>Dynamical equations, 30, 180, 209, 210
+                <ul marker="">
+                    <li>allowance for eddy-flux of momentum, 79, 80</li>
+                    <li>importance of small terms, 10, 132, 187</li>
+                    <li>smoothing of, 98</li>
+                    <li>in stratosphere, 132, 208</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Eddies, atmospheric, diffusion of, 77, 78, 79
+                <ul marker="">
+                    <li>energy of, 65, 71, 77, 100, 164</li>
+                </ul></p>
+            </li>
+            <li>Eddy-motion (<em>see</em> Turbulence)</li>
+            <!-- page 233 (PDF 251) -->
+            <li>Eddy-viscosity, lack of isotropy in, 222</li>
+            <li><p>Electrical analogy, to evaporation, 112, 168, 170
+                <ul marker="">
+                    <li>to thermal conditions at surface, 172, 173, 176</li>
+                </ul></p>
+            </li>
+            <li><p>Energy, atmospheric, 35
+                <ul marker="">
+                    <li>of eddies, 65, 71, 77, 100, 164</li>
+                    <li>-theory of stability, 77</li>
+                </ul></p>
+            </li>
+            <li><p>Entropy derivatives, 42, 117, 159 <em>et seq.</em>, 189; <em>see especially</em> 159 to 166
+                <ul marker="">
+                    <li><p>-per-mass, 35, 39, 40, 41, 42, 177, 198, 199
+                        <ul marker="">
+                            <li>behaviour in regard to turbulence, 40, 69, 162</li>
+                            <li>conveyance of, 43, 180</li>
+                            <li>when condensation occurs, 158</li>
+                            <li>linear function of height in stratosphere, 142</li>
+                            <li>versus potential temperature, 40, 69, 158, 187</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Erosion by Siberian rivers, 33</li>
+            <li><p>Errors, due to finite differences, 1, 3, 4, 7, 12, 13, 14, 18, 53, 141, 151, 153
+                <ul marker="">
+                    <li>in initial data, forecast spoilt by, 2, 212</li>
+                </ul></p>
+            </li>
+            <li><p>Evaporation, 90, 194
+                <ul marker="">
+                    <li>from sea, 167</li>
+                    <li><mdash/> soil, 107, 169</li>
+                    <li><mdash/> vegetation, 111, 112, 158, 159, 162, 167, 176, 227</li>
+                    <li><mdash/> crops, 111, 113, 168</li>
+                    <li>and surface temperature, 174</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Finite differences, analytical preparation, 22, 220
+                <ul marker="">
+                    <li>centering of, 3, 149 <em>et seq.</em>, 174</li>
+                    <li>errors due to, 1, 3, 4, 7, 12, 13, 14, 18, 53, 141, 151, 153</li>
+                    <li><q>step-over</q> method, 150</li>
+                </ul></p>
+            </li>
+            <li><p>Forecast, spoilt by errors in initial data, 2, 212
+                <ul marker="">
+                    <li>-factory, 219</li>
+                </ul></p>
+            </li>
+            <li><p>Forecasts, economic value of, 217
+                <ul marker="">
+                    <li>for sea, 104, 106, 153</li>
+                    <li>for soil, 104</li>
+                </ul></p>
+            </li>
+            <li>Free balloons and horizontal diffusion, 221</li>
+            <li><p>Friction, surface, 82, 179, 207
+                <ul marker="">
+                    <li>in stratosphere, 128</li>
+                    <li>in vegetation film, 113, 114</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Gas constant in stratosphere, 126</li>
+            <li><p>Geostrophic hypothesis, test of, 5, 145
+                <ul marker="">
+                    <li>inadequate, 9, 14, 146</li>
+                    <li>-approximation in stratosphere, 128, 131, 135, 143, 144, 146, 147</li>
+                </ul></p>
+            </li>
+            <li>Gradient, use of term, 229</li>
+            <li>Gravitational energy of gas, 35 <em>et seq.</em></li>
+            <li>Gravity-potential, 17, 19, 30, 36, 125, 226</li>
+            <li>Ground, account taken of height of, 2, 24, 34, 92, 181, 182, 187</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <!-- A dot printed above the 1 of "180" is a speck, not part of the text. -->
+            <li><p>Heat, conveyance of, by air, 43, 180
+                <ul marker="">
+                    <li>eddy-flux of, 70, 76, 177, 198</li>
+                    <li>transference of, by precipitation, 45</li>
+                    <li><p>motion of, in soil, 110, 179, 206
+                        <ul marker="">
+                            <li><mdash/> in snow, 114</li>
+                        </ul></p>
+                    </li>
+                    <li>flux of, at interface, 86, 170 <em>et seq.</em>, 195</li>
+                    <li>emissivity of leaves for, 112</li>
+                </ul></p>
+            </li>
+            <li><p>Height of ground, account taken of, 2, 24, 34, 92, 181, 182, 187
+                <ul marker="">
+                    <li>of tropopause, 16, 141</li>
+                </ul></p>
+            </li>
+            <li><p>Heterogeneity, 76, 94, 166, 190
+                <ul marker="">
+                    <li><q>pressure of,</q> 97</li>
+                </ul></p>
+            </li>
+            <li><q>Horizontal,</q> defined, 17</li>
+            <li>Horizontal diffusion, by large eddies, 214, 220</li>
+            <li><p>Hydrostatic equation, 81, 115, 117, 164
+                <ul marker="">
+                    <li>in stratosphere, 126</li>
+                </ul></p>
+            </li>
+            <li><q>Hygroscopic</q> water, in soils, 108</li>
+        </ul>
+    </p>
+    <!-- page 234 (PDF 252) -->
+    <p>
+        <ul marker="">
+            <li>International languages, 223</li>
+            <li>Intrinsic energy of gas, 36, 226</li>
+            <li>Ionisation of upper atmosphere, 125, 135</li>
+            <li>Ions and condensation, 45</li>
+            <li>Irreversible mixing, 162 <em>et seq.</em></li>
+            <li><p>Isobaric and level surfaces, 17
+                <ul marker="">
+                    <li>map, general equation of, 15</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><q>Jury</q> problems, 3, 215</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Kinetic energy of gas, 35 <em>et seq.</em>
+                <ul marker="">
+                    <li>of eddies, 65, 71, 77, 100, 164</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Lapse-rate, use of term, 229</li>
+            <li><p>Latent heat, 170
+                <ul marker="">
+                    <li>and entropy, 158 <em>et seq.</em></li>
+                    <li>and temperature in soil, 110</li>
+                    <li>and surface temperature, 174</li>
+                </ul></p>
+            </li>
+            <li><p>Lattice, term borrowed, 149, 156
+                <ul marker="">
+                    <li>-reproducing system, 2, 156, 168, 180</li>
+                </ul></p>
+            </li>
+            <li><p>Leaves, emissivity of, for heat, 112
+                <ul marker="">
+                    <li>turgescence of, 113</li>
+                    <li>(<em>see also</em> Vegetation)</li>
+                </ul></p>
+            </li>
+            <li>Level and isobaric surfaces, 17</li>
+            <li>Local showers, 99, 167</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Magnetic stresses, 99</li>
+            <li><q>Marching</q> problems, 3, 215</li>
+            <li><q>Mixing-rule</q> of W. Schmidt, 162</li>
+            <li><p>Momentum, behaviour in regard to turbulence, 69, 70
+                <ul marker="">
+                    <li>eddy-flux of, 79, 179, 207</li>
+                    <li>-per-volume versus velocity, 24, 97</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Nitrogen, absorption of long-wave radiation by, 47</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Observations, upper air, method of obtaining, 218
+                <ul marker="">
+                    <li>by registering balloons, precision of, 128</li>
+                    <li>from aeroplanes, 44, 65, 66, 94, 218, 222</li>
+                    <li>of wind, extrapolation in stratosphere, 127, 179, 182, 208</li>
+                </ul></p>
+            </li>
+            <li><p>Observing stations, cost of, 18
+                <ul marker="">
+                    <li>distribution of, 16, 183, 217</li>
+                </ul></p>
+            </li>
+            <li>Occlusion of water by soil, 108, 109</li>
+            <li>Oxygen, absorption of long-wave radiation by, 47</li>
+            <li><p>Ozone, absorption of long-wave radiation by, 48, 135
+                <ul marker="">
+                    <li>in stratosphere, 135</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><q>Parcel of Radiation,</q> 50, 225</li>
+            <li><p>Partition of heat at surface, 89
+                <ul marker="">
+                    <li>coefficient, 89, 175</li>
+                </ul></p>
+            </li>
+            <li><p>Percolation of water, through soil, 107
+                <ul marker="">
+                    <li>transference of heat by, 110</li>
+                </ul></p>
+            </li>
+            <li><p>Photometric measurements, of light transmitted by clouds, 63
+                <ul marker="">
+                    <li>of reflectivity of surface, from aeroplanes, 222</li>
+                    <li>of water in clouds, 44, 218</li>
+                </ul></p>
+            </li>
+            <li><q>Polar-front,</q> 43</li>
+            <li>Porosity of soil to water vapour, 109, 227</li>
+            <li><p>Potential-density, 40, 85
+                <ul marker="">
+                    <li><mdash/> in sea, 106</li>
+                    <li><p>-function, 220
+                        <ul marker="">
+                            <li><mdash/> smoothing by, 215</li>
+                        </ul></p>
+                    </li>
+                    <li><p>-temperature, defined, 40, 158
+                        <ul marker="">
+                            <li><mdash/> behaviour in regard to turbulence, 40, 67, 68, 70, 87, 88, 162</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <!-- page 235 (PDF 253) -->
+            <!-- The original begins this page by repeating the heading "Potential-temperature" from the foot of the page before. -->
+            <li><p>Potential-temperature, versus entropy-per-mass, 40, 69, 158, 187
+                <ul marker="">
+                    <li><mdash/> computation of, 81, 165, 188</li>
+                    <li><mdash/> diversity of, 101</li>
+                    <li><mdash/> peculiarity arising from choice of standard pressure, 163</li>
+                </ul></p>
+            </li>
+            <li><p>Precipitation, 44, 158, 188
+                <ul marker="">
+                    <li>and surface temperature, 174</li>
+                    <li>transference of heat by, 45</li>
+                </ul></p>
+            </li>
+            <li>Pressural energy of gas, 36 <em>et seq.</em></li>
+            <li><q>Pressure of heterogeneity,</q> 97</li>
+            <li><p>Pressure, not reduced to sea-level, 2, 181
+                <ul marker="">
+                    <li>and temperature in troposphere, correlation, 24, 220</li>
+                    <li>time-rate and east-gradient, correlation, 10</li>
+                    <!-- A faint stroke well to the right of this line is a mark on the page, not a dash. -->
+                    <li>in water in soil, 107, 108, 109, 227</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Radiation-equilibrium theory of stratosphere, 134, 140
+                <ul marker="">
+                    <li><q>parcel</q> of, 50, 225</li>
+                    <li>and surface temperature, 174</li>
+                    <li>vertical velocity, due to, 119</li>
+                    <li><p>long-wave, 46, 167, 193
+                        <ul marker="">
+                            <li><mdash/> and sea, 57, 106</li>
+                            <li><mdash/> and snow, 76, 114</li>
+                            <li><mdash/> in stratosphere, 134, 135, 139, 146</li>
+                        </ul></p>
+                    </li>
+                    <li><p>solar, 46, 57, 167, 191, 192
+                        <ul marker="">
+                            <li><mdash/> and sea, 106</li>
+                            <li><mdash/> and snow, 114</li>
+                            <li><mdash/> transparency of stratosphere, 139</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li><p>Rain, evaporation of, from vegetation, 111, 169
+                <ul marker="">
+                    <li>(<em>see also</em> Precipitation)</li>
+                </ul></p>
+            </li>
+            <li><p>Reflectivity of surface, 222
+                <ul marker="">
+                    <li>of sea, 57</li>
+                    <li>of snow, 114</li>
+                </ul></p>
+            </li>
+            <li>Registering-balloons, precision of observations, 128</li>
+            <li><q>Reststrahlen,</q> 46</li>
+            <li>Rivers, Siberian, erosion by, 33</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Salinity and turbulence in sea, 106</li>
+            <li>Saturation, test for, 23, 158</li>
+            <li><q>Scatterivity</q>-per-density, of air for solar radiation, 61, 227</li>
+            <li><p>Sea, 104, 153, 179
+                <ul marker="">
+                    <li>evaporation from, 167, 194</li>
+                    <!-- The page shows a small dot, set off by a space, after "106": a stray mark, not punctuation of the entry. -->
+                    <li>and radiation, 57, 106</li>
+                    <!-- "bouudary": as printed (an n turned to u); the same words under "Soil" print "boundary". -->
+                    <li>thermal bouudary condition, 105, 106, 170</li>
+                </ul></p>
+            </li>
+            <li><q>Secondary-cyclones,</q> and horizontal diffusion, 214, 222</li>
+            <li>Smoke-trails from cities, and horizontal diffusion, 220</li>
+            <li><p>Smoothing, operations, 95, 96
+                <ul marker="">
+                    <li>of fundamental equations, 97</li>
+                    <li>of vertical velocity equation, 124</li>
+                    <li>of initial data, 214</li>
+                </ul></p>
+            </li>
+            <li>Snow, 76, 114</li>
+            <li><p>Soil, 104, 107, 179, 184, 205, 206
+                <ul marker="">
+                    <li>evaporation from, 107, 169, 194</li>
+                    <li>thermal boundary condition, 171</li>
+                </ul></p>
+            </li>
+            <li>Solar constant, 58, 191, 192</li>
+            <li>Space-means, smoothing by, 214</li>
+            <li>Specific heat, at very low temperatures, 160</li>
+            <li><p>Stability, 65, 66, 71, 165, 190
+                <ul marker="">
+                    <li>and potential density, 40</li>
+                    <li><q>energy</q> theory of, 77</li>
+                </ul></p>
+            </li>
+            <li>Statistical facts, employment of, in numerical scheme, 27, 59, 82, 92, 104, 105, 153, 167, 171, 178, 179, 180, 182, 184, 190</li>
+            <li><q>Step-over</q> method of integration, 150</li>
+            <li>Stratosphere, 125, 179, 187, 201, 208, 209, 210</li>
+            <!-- page 236 (PDF 254) -->
+            <li>Stratosphere, horizontal temperature gradients, 128, 140, 183, 187</li>
+            <li><p>Stream-function, 22, 220
+                <ul marker="">
+                    <li>smoothing by, 215</li>
+                </ul></p>
+            </li>
+            <li><p>Surface-friction, 82, 179, 207
+                <ul marker="">
+                    <li>reflectivity of, 57, 114, 222</li>
+                    <li><p>-temperature, defined, 172
+                        <ul marker="">
+                            <li><mdash/> of land, 171</li>
+                            <li><mdash/> of sea, 105, 170, 179</li>
+                            <li><mdash/> determination of, 174, 175, 196, 197</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Temperature, diversity of, 94, 101, 103
+                <ul marker="">
+                    <li>and pressure in troposphere, correlation, 24, 220</li>
+                    <li>up-gradient in air near surface, 86, 87, 113, 172</li>
+                </ul></p>
+            </li>
+            <li><p>Thermal capacity, of soil, 104, 110
+                <ul marker="">
+                    <li><mdash/> of sea, 105</li>
+                    <li>conductivity, of snow, 114</li>
+                    <li>conductance, of surface strata, 173 <em>et seq.</em>, 196, 197</li>
+                    <li>diffusivity, of soil, 110, 224</li>
+                    <li>resistance, of moss, etc., 176</li>
+                </ul></p>
+            </li>
+            <li>Tidal theory, 4, 5, 30</li>
+            <li>Time-means, smoothing by, 214</li>
+            <li>Tropopause, height of, 16, 141</li>
+            <li><p>Turbulence, 65, 106, 162, 166, 190
+                <ul marker="">
+                    <li>in sea, 106</li>
+                    <li>criterion of, 77, 100, 190</li>
+                </ul></p>
+            </li>
+            <li><p>Turbulent fluid, <q>definite</q> portion of, 66, 98
+                <ul marker="">
+                    <li>differentiation following mean motion of, 67</li>
+                </ul></p>
+            </li>
+            <li>Turbulivity, defined, 68, 69</li>
+            <li>Turgescence of leaves, 113</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Vegetation, conventional film, 113
+                <ul marker="">
+                    <li>evaporation from, 111, 112, 158, 159, 162, 167, 176, 194, 227</li>
+                    <li>thermal boundary condition, 176, 195</li>
+                </ul></p>
+            </li>
+            <li>Velocity versus momentum-per-volume, 24, 97</li>
+            <li><p>Vertical velocity, 1, 22, 41, 43, 115, 178, 180, 202, 203
+                <ul marker="">
+                    <li>smoothing equation for, 124, 165</li>
+                    <li>in stratosphere, 124, 135, 177, 201</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Water content of clouds, 44, 218
+                <ul marker="">
+                    <li><p>-substance, behaviour in regard to turbulence, 67, 68, 70
+                        <ul marker="">
+                            <li><mdash/> eddy-flux of, 80, 176, 198 (<em>see also</em> Evaporation)</li>
+                            <li><mdash/> motion of, in soil, 107, 179, 205</li>
+                            <li><mdash/> diversity of, in atmosphere, 100, 102</li>
+                        </ul></p>
+                    </li>
+                    <li><p>-vapour, absorption of long-wave radiation by, 47
+                        <ul marker="">
+                            <li>-content of atmosphere, 43, 48</li>
+                            <li>porosity of soil to, 109, 227</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Wheat-field, roughness of, 85</li>
+            <li><p>Wind, extrapolations of observations in stratosphere, 127, 179, 182, 208
+                <ul marker="">
+                    <li>high velocities at great heights, 131</li>
+                    <li>increase of west-component with height, 33</li>
+                    <li>methods of observing, 218</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <!-- The printer's imprint, set in small capitals at the foot of the last page of the book.
+         The second initial reads "R." on the scan (its leg matches the R of "UNIVERSITY"; the B of "BY" is closed); kept as the page shows it. -->
+    <p>
+        Printed in England by J. R. Peace, M.A., at the Cambridge University Press
     </p>
 </appendix>
