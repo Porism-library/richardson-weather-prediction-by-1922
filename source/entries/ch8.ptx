@@ -2,7 +2,1811 @@
 <!-- Original: VIII. Review of operations in sequence -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Review of operations in sequence</title>
-    <p>
-        Not yet transcribed (printed pages 156-180).
-    </p>
+    <!-- page 156 (PDF 174) -->
+
+    <!-- Original: Ch. 8/0. General (PreTeXt numbers it 8.1) -->
+    <section xml:id="ch8-sec-0">
+        <title>General</title>
+        <p>
+            In writing the chapter on the fundamental equations the ideal was to obtain a
+            description of atmospheric phenomena which should be in the first place correct, and
+            which, secondly, might be used in prediction. Here in
+            <xref ref="ch8" text="custom">Chapter 8</xref> the order of emphasis
+            is reversed. The ideal is now to make a scheme first workable and secondly as exact
+            as circumstances permit. After a new machine has emerged from the experimental stage,
+            its workability is tested by the cost and the value of its product, by its satisfaction of
+            human needs. But the present scheme has not yet emerged. The questions still are: does
+            it conform to the nature of the external world? will the wheels go round at all? So the
+            essence of workability is here taken to be that, when we have made a step forward in
+            time, we should find ourselves provided with the data for making the next step. The
+            initial data are arranged in a pattern which, by borrowing a term from crystallography,
+            we may call a <q>space-lattice.</q> Wherever in the lattice a pressure was given, there
+            the numerical process must yield a pressure. And so for all the other meteorological
+            elements. Such a numerical process will be referred to as a
+            <q><term>lattice-reproducing process</term>.</q><!-- bold sans serif in the print -->
+            All other processes have been rejected. There is an exception, as we have
+            seen in <xref ref="ch2" text="custom">Chapter 2</xref>, at the edge of the map covered
+            by the lattice. In <xref ref="ch7" text="custom">Chapter 7</xref> two
+            ways of dealing with this exception have been discussed under the heads of
+            <q>statistical boundaries</q> and <q>joints in the lattice.</q>
+        </p>
+        <p>
+            A notation is needed for partial differences, for whereas a partial differential
+            coefficient such as <m>\delta p/\delta n</m> is usually sufficiently clear, yet when we
+            translate it into differences the <m>\delta p</m> often becomes detached from the
+            <m>\delta n</m> so that it is necessary to write <m>\delta_N p</m>, the suffix
+            indicating the coordinate which alone varies.
+        </p>
+        <p>
+            In Ch. 4/8/6<!-- XREF: ch4, Ch. 4/8/6 --> we noted the difficulties arising from having
+            a lowest stratum of air as thick as 2 km. In Ch. 4/10/3<!-- XREF: ch4, Ch. 4/10/3 -->
+            we came across the notion of a conventional film just
+            thick enough to contain the vegetation. On further examination this film proves to be
+            inconveniently thin, because its thermal capacity is in places negligibly small. If the
+            lowest stratum is to be divided into two, the division might suitably be taken at a
+            height of about 200 metres.
+        </p>
+        <p>
+            Those operations which have already been adequately described are in the present
+            chapter but briefly mentioned in their proper sequence. More space is taken up in
+            making good previous deficiencies, especially in regard to the entropy of moist air and
+            the earth-air interface. The procedure to be described is certainly very complicated,
+            but so are the atmospheric changes.
+        </p>
+    </section>
+
+    <!-- page 157 (PDF 175) -->
+    <!-- Original: Ch. 8/1. Initial data (PreTeXt numbers it 8.2) -->
+    <section xml:id="ch8-sec-1">
+        <title>Initial data</title>
+        <p>
+            Suppose that, at the initial instant, we have numerical values of the dependent
+            variables given by observation at points distributed in the following pattern with
+            reference to the map which appears as
+            <xref ref="frontispiece" text="custom">frontispiece</xref>. Above every point marked
+            <m>M</m> on the map, suppose that the momenta-per-area, <m>M_E</m> and <m>M_N</m>, are
+            given for each of the five conventional strata. Above every point marked <m>P</m> on the
+            map suppose that the pressure is given at the ground and at the heights of exactly 2·0,
+            4·2, 7·2 and 11·8 kilometres above sea-level, that is to say at the dividing surfaces
+            between the strata.<!-- FLAG: raised decimal point (conventions.md, not settled): 2·0, 4·2, 7·2, 11·8 kept as printed -->
+            Also, above the points marked <m>P</m>, suppose that the
+            mass-of-water-per-horizontal-area, <m>W</m>, is given for the four lower strata; and
+            that the temperature is given for the uppermost stratum only. Suppose further that,
+            where the points marked <m>P</m> fall on land, we are given the temperature and
+            water-content of the soil at the surface and at a series of depths below. Suppose,
+            lastly, that the sea temperature is given at the other points marked <m>P</m>. A sample
+            of the data described above will be found in the large table in
+            <xref ref="ch9" text="custom">Ch. 9</xref>, but the information for the soil is there
+            lacking.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 8/2. Operations centered in columns marked "P" on the map (PreTeXt numbers it 8.3) -->
+    <section xml:id="ch8-sec-2">
+        <title>Operations centered in columns marked <q><m>P</m></q> on the map</title>
+
+        <!-- Original: Ch. 8/2/1. The mass-per-area, R, of each stratum (PreTeXt numbers it 8.3.1) -->
+        <subsection xml:id="ch8-sec-2-1">
+            <title>The mass-per-area, <m>R</m>, of each stratum</title>
+            <p>
+                This is found from <m>p</m> at the upper and lower limits of the stratum. Thus, for
+                example,
+                <md>
+                    <mrow>R_{86}=\frac{p_8-p_6}{g_{86}},</mrow>
+                </md>
+                where <m>g_{86}</m> is the mean acceleration of gravity for the stratum. The result is
+                entered on Computing Form P I.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/2. The force-per-horizontal length (PreTeXt numbers it 8.3.2) -->
+        <subsection xml:id="ch8-sec-2-2">
+            <title>The force-per-horizontal length</title>
+            <p>
+                This is <m>P=\int p\,dh</m> and is found from the formula
+                (Ch. 4/4 # 9<!-- XREF: ch4, Ch. 4/4 # 9 -->), which for the stratum <m>h_8</m> to
+                <m>h_6</m> becomes
+                <md>
+                    <mrow>P_{86}=\frac{(h_6-h_8)(p_8-p_6)}{\log_e p_8-\log_e p_6}.</mrow>
+                </md>
+                For the uppermost stratum this formula is replaced by
+                <md>
+                    <mrow>P_{20}=\frac{2{\cdot}870\times10^6\theta_1}{g_{20}}\cdot p_2.</mrow>
+                </md>
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 2·870 kept as printed -->
+                See Ch. 6/1 # 7<!-- XREF: ch6, Ch. 6/1 # 7 -->. The result is entered on Computing
+                Form P I.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/3. Means across a stratum (PreTeXt numbers it 8.3.3) -->
+        <subsection xml:id="ch8-sec-2-3">
+            <title>Means across a stratum</title>
+            <p>
+                Where, in what follows, we require to know the mean values across the thickness
+                of any stratum of the quantities <m>p</m>, <m>\rho</m>, <m>w</m>, <m>m_E</m>,
+                <m>m_N</m>, they are usually taken respectively as <m>P/\delta h</m>,
+                <m>R/\delta h</m>, <m>W/\delta h</m>, <m>M_E/\delta h</m>, <m>M_N/\delta h</m>, where
+                <m>\delta h</m> is the thickness of the stratum. Similarly, mean values for a stratum
+                of <m>\mu</m>, <m>v_E</m>, <m>v_N</m> are usually taken respectively as <m>W/R</m>,
+                <m>M_E/R</m>, <m>M_N/R</m>. If some other process has to be employed in any case, it
+                will be mentioned specially.
+            </p>
+        </subsection>
+
+        <!-- page 158 (PDF 176) -->
+        <!-- Original: Ch. 8/2/4. Saturation (PreTeXt numbers it 8.3.4) -->
+        <subsection xml:id="ch8-sec-2-4">
+            <title>Saturation</title>
+            <p>
+                For each stratum, except the uppermost, we find whether the air is saturated
+                or not by means of Ch. 4/1 # 5<!-- XREF: ch4, Ch. 4/1 # 5 -->, employing for
+                <m>p</m>, <m>\rho</m>, <m>\mu</m> the mean values which have just been indicated. From
+                the appropriate characteristic equation (Ch. 4/1<!-- XREF: ch4, Ch. 4/1 -->) are next
+                found the mean temperature of the stratum and also if necessary <m>w_s</m>, the density
+                of aqueous vapour saturated at this temperature. We may note that when the air is
+                dry, the particular kind of mean temperature yielded by this process is
+                <md>
+                    <mrow>\int\theta\rho\,dh\div\int\rho\,dh.</mrow>
+                </md>
+                The temperature is entered on Computing Form P I.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/5. Uniform cloud and precipitation (PreTeXt numbers it 8.3.5) -->
+        <subsection xml:id="ch8-sec-2-5">
+            <title>Uniform cloud and precipitation</title>
+            <p>
+                We follow the scheme described in Ch. 4/6<!-- XREF: ch4, Ch. 4/6 -->. For each stratum,
+                in which the air is saturated, we multiply the density of saturated vapour <m>w_s</m>
+                by <m>\delta h</m> so as to obtain <m>W_s</m> the mass of vapour per horizontal area of
+                the stratum. Then <m>W-W_s</m> is the mass of condensed water per horizontal area. If
+                <m>W-W_s</m> exceeds 0·4 grm cm<m>^{-2}</m>, we deduct the
+                excess from the stratum and transfer it to the ground as precipitation.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·4 kept as printed -->
+                See Ch. 4/6<!-- XREF: ch4, Ch. 4/6 -->. The cloud is entered on Form P I, the
+                precipitation on Forms P I and P XVIII. Local cloud and precipitation due to
+                heterogeneity are treated separately, see
+                <xref ref="ch8-sec-2-8" text="custom">Ch. 8/2/8</xref> below.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/6. Shall we use entropy-per-mass σ, or potential temperature τ? (PreTeXt numbers it 8.3.6) -->
+        <subsection xml:id="ch8-sec-2-6">
+            <title>Shall we use entropy-per-mass <m>\sigma</m>, or potential temperature <m>\tau</m>?</title>
+            <p>
+                In the classical thermodynamics entropy occupies a central position, whereas
+                potential temperature is rarely mentioned. In meteorological theories these positions
+                are almost reversed.
+            </p>
+            <p>
+                Let us adopt the definition of entropy favoured by G. H. Bryan as being most
+                suitable in connection with irreversible internal processes such as the smoothing out
+                of heterogeneity:<mdash/><q>If from any cause whatever, the unavailable energy of a
+                system with reference to an auxiliary medium of temperature <m>\theta_i</m> undergoes
+                any (positive or negative) increase and if this increase be divided by the temperature
+                <m>\theta_i</m> the quotient is called the increase of the entropy of the
+                system.</q><!-- the footnote mark stands before the full stop inside the quotation marks --><fn xml:id="ch8-fn-bryan">Bryan, <pubtitle>Thermodynamics</pubtitle>, §71. B. G. Teubner, Leipzig, 1907.</fn>
+            </p>
+            <p>
+                It should be noted that the choice of <m>\theta_i</m> makes no difference whatever to
+                the numerical value of the entropy provided that <m>\theta_i</m> is lower than any
+                other of the temperatures concerned. If <m>\theta_i</m> is not lower, the
+                interpretation is unphysical.
+            </p>
+            <p>
+                Let us define <m>\tau</m> as <q>that temperature which the air would attain on being
+                brought to equilibrium at a standard pressure <m>p_i</m> without loss or gain of either
+                heat or moisture.</q> The numerical value of <m>\tau</m> then depends upon the
+                conventional <m>p_i</m>.
+            </p>
+
+            <paragraphs xml:id="ch8-par-2-6-condensation">
+                <title>The entropy when condensation occurs. Error in Ch. 4/5/1 # 13<!-- XREF: ch4, Ch. 4/5/1 # 13 --> and in the Hertz diagram</title>
+                <p>
+                    Even if the sky be cloudless, evaporation or condensation is usually in progress at
+                    the foliage. From general thermodynamics it is evident that a quantity
+                    <m>d\epsilon</m> of radiant
+                    <!-- page 159 (PDF 177) -->
+                    energy absorbed by a leaf at <m>\theta_A</m> and given out again to the air at
+                    almost the same temperature will increase the entropy of the atmosphere by
+                    <m>d\epsilon/\theta_A</m> irrespective of whether the energy goes in warming or in
+                    separating water molecules during the process of evaporation. Therefore when
+                    entropy is stirred upwards by eddies it may be considered as going as the sum of two
+                    fluxes, one depending on sensible heat, the other on the water-vapour, and the
+                    latter flux must involve the latent heat. But we have shown that the flux of
+                    entropy, except for a possible modification depending on irreversibility, is
+                    <md>
+                        <mrow>\frac{\xi}{g}\frac{\partial\sigma}{\partial p}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Therefore <m>d\sigma</m> must involve the latent heat <m>\coptiche</m>, even if the
+                    air is clear.<!-- FLAG: Coptic "he" (conventions.md, not settled), here and in every \coptiche below -->
+                    Now Hertz's well-known formula
+                    <!-- Original: (1) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-1" number="yes">d\sigma=\gamma_p\,d\log_e\theta-b\,d\log_e p</mrow>
+                    </md>
+                    for the entropy of clear moist air does not involve the latent heat
+                    <m>\coptiche</m> and is therefore inapplicable for finding the eddy-flux of entropy
+                    even in clear air. On examining the manner in which Hertz derives this formula it
+                    is seen that he considers the addition of heat but not the addition of moisture, so
+                    that the formula gives <m>d\sigma</m> correctly for two samples of clear air
+                    provided that both have the same <m>\mu</m>, but not otherwise. Now in the vertical
+                    <m>\mu</m> is usually variable, so that it is only exceptionally that
+                    <md>
+                        <mrow>d\sigma=\gamma_p\,d\log_e\theta-b\,d\log p.</mrow>
+                    </md>
+                    I did not understand this at the time when
+                    Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --> was printed off and so unfortunately the
+                    value of <m>\alpha_\mu</m> given by Ch. 4/5/1 # 13<!-- XREF: ch4, Ch. 4/5/1 # 13 -->
+                    depends only on the variations of <m>\gamma_p</m> and <m>b</m> with <m>\mu</m> and
+                    neglects the more important effect of the latent heat.
+                </p>
+                <p>
+                    To find the true difference of entropy we must trace in imagination some process
+                    of adding water-substance reversibly, and the question then arises: what energy and
+                    entropy are to be ascribed to unit mass of the incoming substance? As there is an
+                    arbitrary constant of integration in the entropy, we must ask what would be the
+                    effect of an increase in this constant for the incoming water. Approximations are
+                    not here permissible, for the constant might be made indefinitely large. Now it will
+                    be found, on examining the system of prediction, that all the calculations with
+                    <m>\sigma</m> and <m>\mu</m> lead up to finding <m>D\sigma/Dt</m> and
+                    <m>D\mu/Dt</m>, and that the sole use to which these are put is in the equation for
+                    the vertical velocity, which they enter together in the form
+                    <md>
+                        <mrow>D\sigma/Dt-\alpha_\mu D\mu/Dt.</mrow>
+                    </md>
+                    Now <m>\alpha_\mu</m> is here defined by the statement that
+                    <!-- Original: (2) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-2" number="yes">d\sigma=\alpha_p\cdot dp+\alpha_\rho\cdot d\rho+\alpha_\mu\cdot d\mu</mrow>
+                    </md>
+                    for any arbitrary variations of <m>p</m>, <m>\rho</m>, <m>\mu</m> so that
+                    <m>\alpha_\mu=\left(\frac{\partial\sigma}{\partial\mu}\right)_{p,\,\rho\text{ const.}}</m>.
+                    An increase in the arbitrary constant which occurs in the entropy of water would
+                    increase <m>\alpha_\mu</m> by the same amount everywhere and would therefore leave
+                    <m>(D\sigma/Dt-\alpha_\mu D\mu/Dt)</m> unchanged since this expression is equal to
+                    <m>(\alpha_p Dp/Dt+\alpha_\rho D\rho/Dt)</m> and the latter has nothing to do with
+                    the arbitrary constant in the entropy of water.
+                </p>
+                <!-- page 160 (PDF 178) -->
+                <p>
+                    However it is convenient for many purposes to take account of the entropy of
+                    water, for otherwise the latent heats would lack any material embodiment. And if we
+                    deal with the entropy at all, we must reckon its variations with temperature.
+                </p>
+                <p>
+                    The most natural way of reckoning the entropy of the water-substance would be
+                    to take it as zero at the absolute zero of temperature. It was formerly supposed that
+                    the presence of <m>\theta</m> in the denominator of the integral which gives the
+                    entropy would make the integral have an infinity where <m>\theta=0</m>; but the
+                    measurements of Nernst, Lindemann, Koref and
+                    others<fn xml:id="ch8-fn-jeans">Quoted by J. H. Jeans in his <articletitle>Report on
+                    Radiation and the Quantum Theory,</articletitle> published by the Physical Society,
+                    London, 1914.</fn> have shown that the specific heats tend to zero at
+                    <m>\theta=0</m> in such a way that the entropy remains finite there.
+                </p>
+                <p>
+                    However the most natural reckoning may not be the most expeditious, in view of
+                    the existence of the Hertz and Neuhoff diagrams of adiabatics of moist air.
+                </p>
+                <p>
+                    If the earth's atmosphere were so hot that water-vapour never condensed in it, we
+                    could entirely ignore the latent heat of evaporation of water even as we now ignore
+                    those of oxygen and nitrogen. This thought suggests that we must recognise any
+                    energy which can be extracted from water substance by cooling it to the lowest
+                    temperature occurring in the atmosphere, say to 180<degree/> A, but that with regard to any
+                    energy or entropy remaining at that temperature we may either ignore it altogether
+                    or else give to it an arbitrary fixed value per mass of ice.
+                </p>
+                <p>
+                    Now although Hertz's calculation of the entropy difference of two samples of air
+                    saturated with ice refers, as in the case of clear air, only to the putting in of
+                    heat and not of moisture, yet it may be used to compare samples having different
+                    quantities of moisture. For let all the samples be expanded adiabatically until
+                    their temperatures fall to 180<degree/> A. Then practically all the water will be condensed.
+                    Now we have seen that we may if we please ignore any energy remaining in ice at
+                    180<degree/> A. Therefore, at that temperature, the ice-content may be taken to have no
+                    effect on the entropy of the sample. That is to say the difference of entropy per
+                    mass of two samples of atmosphere, both at 180<degree/> A, is taken to be simply
+                    <!-- Original: (3) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-3" number="yes">d\sigma=-b\cdot d\log p,</mrow>
+                    </md>
+                    even if they contain different amounts of ice. And then, by the addition of heat
+                    according to Hertz's process we may compare any samples whatever in the snow stage.
+                    Hertz states that the isopleths for the snow stage satisfy the equation, in our
+                    notation
+                    <!-- Original: (4) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-4" number="yes">\sigma=\text{const.}=\gamma_p\log\theta-b\log p+\frac{(\coptiche+\coptiche_s)}{\theta}\mu,</mrow>
+                    </md>
+                    where <m>\coptiche_s</m> is the latent heat of fusion. At 180<degree/> A the water per mass
+                    <m>\mu</m> would be practically zero, so that <m>d\sigma</m> is simply
+                    <m>-b\cdot d\log p</m> as above. As the isopleths of <m>\sigma</m> are drawn at
+                    intervals of 0·0025 calorie/degree C, it follows that <m>d\sigma</m> at any
+                    temperature and pressure in the snow stage may be read off easily, without any need
+                    to trace the air down to 180<degree/> A, which lies beyond the limits of the diagram.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·0025 kept as printed -->
+                </p>
+                <p>
+                    When we wish to find the difference of entropy-per-mass of two samples of air,
+                    <!-- page 161 (PDF 179) -->
+                    in a form approximately valid under all meteorological conditions, we may therefore
+                    proceed as follows. By the aid of Hertz's diagram trace the expansion of each sample
+                    when no heat or water is lost. Its course will in general be broken by the jump
+                    peculiar to the hail stage. On arriving at the snow stage read off the entropy
+                    difference at the rate of 0·0025 (kg-calorie) (kg)<m>^{-1}</m>. (degree
+                    C)<m>^{-1}</m> per interval between consecutive adiabatic lines. In erg units the
+                    same interval is <m>0{\cdot}1045\times10^6</m> erg grm<m>^{-1}</m>
+                    degree<m>^{-1}</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·0025, 0·1045 kept as printed -->
+                </p>
+                <p>
+                    If instead we had read off <m>d\sigma</m> on the lines in the same diagram
+                    representing the behaviour of unsaturated air, we should have obtained a quite
+                    different result. These lines in fact appear to have the right slope, but, unless
+                    <m>\mu</m> is the same for all, a false spacing. They might with advantage have been
+                    made asymptotes, at a very low temperature, to the adiabatic lines of the snow stage.
+                </p>
+                <p>
+                    Only if the limits of the diagram be reached before the air is saturated is there
+                    a need for calculation. In that case it is best to use the value of
+                    <m>\alpha_\mu</m> given below to correct the entropy of saturated air to that of the
+                    given unsaturated air.
+                </p>
+                <p>
+                    In whatever way <m>d\sigma</m> be reckoned it is essential that <m>\alpha_\mu</m>,
+                    defined as <m>(\partial\sigma/\partial\mu)_{p,\,\rho\text{ const.}}</m>, should be
+                    reckoned correspondingly. So to find <m>\alpha_\mu</m> we should take a pair of points
+                    on the Hertz diagram corresponding to the same <m>p</m> and <m>\rho</m> but to
+                    slightly different <m>\mu</m>. Owing to an approximation which Hertz makes, these
+                    points coincide. In other words, Hertz's diagram makes
+                    <!-- Original: (5) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-5" number="yes">(\partial\sigma/\partial\mu)_{p,\,\rho}=(\partial\sigma/\partial\mu)_{p,\,\theta}.</mrow>
+                    </md>
+                    But on tracing the samples down the adiabatic, they become saturated at different
+                    pressures, and so arrive at the snow stage with different values of <m>\sigma</m>.
+                    In this way the following values of <m>\alpha_\mu</m> have been computed for
+                    <em>unsaturated air</em>:
+                    <!-- Original: (6) of Ch. 8/2/6, a small table closed by a brace and labelled (6) -->
+                    <!-- FLAG: raised decimal point (conventions.md, not settled): 1·5 in the table kept as printed -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-6" number="yes">\left.\begin{array}{cccl}\text{temperature} \amp \text{pressure} \amp \mu \amp \quad\alpha_\mu\\ {}^\circ\text{A} \amp \text{mb} \amp 10^{-3}\times \amp 10^6\text{ ergs/degree}\\ 300 \amp 1000 \amp 6 \amp \quad 96\\ 300 \amp 1000 \amp 18 \amp \quad 84\\ 280 \amp 700 \amp 5 \amp \quad 98\\ 272 \amp 600 \amp 3 \amp \quad 101\\ 263 \amp 450 \amp 3 \amp \quad 117\\ 253 \amp 500 \amp 1{\cdot}5 \amp \quad 120\text{ roughly}\end{array}\right\}</mrow>
+                    </md>
+                </p>
+                <p>
+                    For <em>air saturated with water</em> the effect of adding more water is, according
+                    to the Hertz diagram, merely to increase the hail stage, and on this account
+                    <!-- Original: (7) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-7" number="yes">\alpha_\mu=17\times10^6\text{ ergs/degree.}</mrow>
+                    </md>
+                </p>
+                <p>
+                    For <em>air saturated with ice</em> the addition of more ice is apparently to leave
+                    the entropy unchanged. That is because Hertz neglects the thermal capacity of the
+                    ice. Neuhoff's computations appear to be more accurate in this respect. But if great
+                    accuracy is to be attempted, it will no longer be possible to consider, as Hertz
+                    does, that <m>p</m> and <m>\theta</m> suffice to define the density, irrespective of
+                    <m>\mu</m>.
+                </p>
+                <p>
+                    In the actual troposphere the entropy-per-mass is so very nearly independent of
+                    height<mdash/>much more nearly so than would be supposed if we took the observed
+                    temperatures to apply to dry air<mdash/>that quite small changes in procedure are
+                    enough to change the sign of the computed <m>\partial_H\sigma</m>.
+                </p>
+                <!-- page 162 (PDF 180) -->
+                <p>
+                    In reckoning the entropy of water from 180<degree/> A, we include the latent heat of fusion
+                    of ice, divided by 273<degree/> A, so that the eddy flux of entropy in the form
+                    <m>\frac{\xi}{g}\frac{\partial\sigma}{\partial p}</m> would also include the same.
+                    Now a flux of entropy found in this way at the level <m>h_8</m> will often have to
+                    be compared with the flux at the foliage in order to find the accumulation in the
+                    air between 0 and 2 km. If we were to treat the latter flux as the radiant energy
+                    divided by the temperature of the foliage, the water substance leaving the foliage
+                    would be supposed to carry with it the latent heat of evaporation, but not that of
+                    fusion. The proper course is evidently to reckon the ground as supplying,
+                    <em>viâ</em> the plant stems, water having a certain entropy-per-mass which includes
+                    the effect of the latent heat of fusion. In general, wherever water-substance
+                    occurs, we must credit it with an entropy-per-mass reckoned from the same
+                    temperature, in this case ideally from 180<degree/> A, but with an approximation introduced
+                    by Hertz.
+                </p>
+            </paragraphs>
+
+            <paragraphs xml:id="ch8-par-2-6-turbulence">
+                <title>The behaviour of entropy-per-mass and of potential temperature in regard to turbulence</title>
+                <p>
+                    One of the chief questions is whether, when condensation occurs, either
+                    <m>\tau</m> or <m>\sigma</m> satisfies the three conditions
+                    Ch. 4/8/0 # 2, 3, 9<!-- XREF: ch4, Ch. 4/8/0 # 2, 3, 9 --> which any quantity
+                    <m>\chi</m> must satisfy if it is to diffuse according to the equation
+                    <!-- Original: (8) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-8" number="yes">\frac{\bar{D}\chi}{\bar{D}t}=\frac{1}{\rho}\frac{\partial}{\partial h}\left(c\frac{\partial\chi}{\partial h}\right).</mrow>
+                    </md>
+                    The <alert>first of these conditions</alert>,<!-- bold sans serif in the print -->
+                    Ch. 4/8/0 # 2<!-- XREF: ch4, Ch. 4/8/0 # 2 -->, is equivalent to, and perhaps finds
+                    a clearer expression in, the <q>mixing-rule</q> of W.
+                    Schmidt<fn xml:id="ch8-fn-schmidt">Wm Schmidt, <articletitle>Der
+                    Massenaustausch<ellipsis/>,</articletitle> <pubtitle>Sitzb. Akad. Wiss. Wien,
+                    Mathem.-n. Klasse</pubtitle>, Abt. IIa,<!-- "II" printed in small capitals --> 126
+                    Band, 6 Heft, §4. 1917.</fn>, which states that samples having masses <m>m_1</m>,
+                    <m>m_2</m> and <m>\chi_1</m>, <m>\chi_2</m> must give a mixture having
+                    <m>\chi_3</m> such that
+                    <!-- Original: (9)† of Ch. 8/2/6; the dagger is the mark of the footnote that follows the display -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-9" number="yes">\chi_3=\frac{\chi_1m_1+\chi_2m_2}{m_1+m_2}.</mrow>
+                    </md>
+                    <fn xml:id="ch8-fn-subscripts">By an exception to the convention holding in the
+                    rest of this book, subscripts in
+                    <xref ref="ch8-sec-2-6" text="custom">Ch. 8/2/6</xref> do not denote
+                    heights.</fn>
+                </p>
+                <p>
+                    The answer to this question becomes fairly clear if we adopt v.
+                    Bezold's<fn xml:id="ch8-fn-bezold"><pubtitle>Sitzber. Akad. Wiss.</pubtitle>
+                    Berlin, 1890, pp. 355<ndash/>390. English translation in Abbé's
+                    <pubtitle>Mechanics of the Earth's Atmosphere</pubtitle> (Smithsonian Institution,
+                    1891).</fn> view of the process of mixture. Let us consider only processes which
+                    occur without loss or gain of heat or moisture. Bezold replaces in imagination the
+                    natural process by two artificial ones in sequence. In the first artificial process
+                    there is supposed to be neither evaporation nor condensation. So that as the
+                    specific heat <m>\gamma_p</m> is nearly a constant, the temperature
+                    <m>\theta_3</m> of this mixture is given approximately by the mixing rule
+                    <xref ref="ch8-eq-2-6-9"/> above. And a similar rule will be followed, without
+                    approximation, for <m>\mu</m> the total water substance per mass of atmosphere and
+                    for <m>\nu</m> the mass of water-vapour per mass of atmosphere, so that
+                    <m>\mu-\nu</m> represents the liquid or solid. So that if subscripts 1 and 2 denote
+                    the component, and subscript 3 the mixture, the mixing rule
+                    <xref ref="ch8-eq-2-6-9"/> may be written
+                    <!-- Original: (10) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-10" number="yes">\frac{\mu_3-\mu_1}{\mu_2-\mu_3}=\frac{\nu_3-\nu_1}{\nu_2-\nu_3}=\frac{\theta_3-\theta_1}{\theta_2-\theta_3}=\frac{m_2}{m_1}.</mrow>
+                    </md>
+                </p>
+                <!-- page 163 (PDF 181) -->
+                <p>
+                    This first process is not reversible because the mixture cannot be separated by
+                    reversing the motions. Therefore although no heat enters from outside, the entropy
+                    must increase.
+                </p>
+                <p>
+                    The second artificial process is one of adiabatic condensation or evaporation of
+                    the intimate mixture of moist air and liquid or solid particles. During it
+                    <m>\mu</m> is fixed, but <m>\nu</m> and <m>\theta</m> change in such a way that
+                    <!-- Original: (11) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-11" number="yes">\gamma_p\,d\theta=-\coptiche\,d\nu,</mrow>
+                    </md>
+                    where <m>\coptiche</m> is the latent heat of evaporation or of sublimation. This
+                    change proceeds until either the air is saturated or <m>\mu-\nu</m> is reduced to
+                    zero. Bezold gives a pretty diagrammatic representation of it in the <m>\mu</m>,
+                    <m>\theta</m> plane, which however does not concern us here. Owing to the intimacy
+                    of the mixture this second process must be almost perfectly reversible, and
+                    therefore during it both entropy-per-mass and potential temperature are unchanged.
+                </p>
+                <p>
+                    The question arises whether in the natural adiabatic process of mixing, the
+                    changes in <m>\tau</m> and <m>\sigma</m> would be the sum of their changes in
+                    Bezold's two consecutive adiabatic processes. If we provisionally assume that this
+                    is so, then we can deduce the following important proposition. Take at one height a
+                    sample of cloud having properties <m>\tau_1</m>, <m>\sigma_1</m>, <m>\mu_1</m>,
+                    <m>\nu_1</m> and at another height a sample of clear air having properties
+                    <m>\tau_2</m>, <m>\sigma_2</m>, <m>\mu_2</m>, <m>\nu_2</m>. Let eddies move them
+                    adiabatically to the same level. In these journeys <m>\tau_1</m>, <m>\tau_2</m>,
+                    <m>\sigma_1</m>, <m>\sigma_2</m>, <m>\mu_1</m>, <m>\mu_2</m> are all unchanged but
+                    <m>\nu_1</m>, <m>\nu_2</m> probably alter. Now let the samples mix and come to
+                    equilibrium as regards evaporation. Then from what has been said it is evident that
+                    the mixing rule <xref ref="ch8-eq-2-6-9"/> applies to <m>\tau</m> and to <m>\mu</m>
+                    but not to <m>\sigma</m> nor to <m>\nu</m>.
+                </p>
+                <p>
+                    The <alert>second condition</alert><!-- bold sans serif in the print --> to be
+                    satisfied by <m>\chi</m>, if the diffusion equation (1)<!-- As printed: "(1)"; the diffusion equation of Ch. 8/2/6 is (8). Not linked, since (1) of this subsection is Hertz's formula. -->
+                    is to hold, is that <m>\chi</m> should not be changed by delay. See
+                    Ch. 4/8/0 # 3<!-- XREF: ch4, Ch. 4/8/0 # 3 -->. This applies obviously to
+                    <m>\sigma</m> or to <m>\tau</m> provided that the processes are really adiabatic or
+                    that we account separately for their non-adiabatic parts, as we do here in the case
+                    of radiation.
+                </p>
+                <p>
+                    The <alert>third condition</alert><!-- bold sans serif in the print --> to be
+                    satisfied by the diffusing quantity <m>\chi</m> is that the upward flux of
+                    <m>(\chi\times\text{mass})</m> should vanish when <m>\partial\chi/\partial h</m>
+                    vanishes.<!-- a dot leader runs from here to the reference at the right margin -->
+                    Ch. 4/8/0 # 9.<!-- XREF: ch4, Ch. 4/8/0 # 9 --> This is satisfied by either
+                    <m>\sigma</m>, <m>\tau</m> or <m>\mu</m> since they are not changed when a portion
+                    of air is raised or lowered without loss of heat or of moisture; and when these
+                    losses occur they are taken into account separately.
+                </p>
+                <p>
+                    As all three conditions are satisfied for <m>\tau</m>, the flux of
+                    <m>(\tau\times\text{mass})</m> is seen from
+                    Ch. 4/8/0 # 17<!-- XREF: ch4, Ch. 4/8/0 # 17 --> to be
+                    <m>-c\partial\tau/\partial h</m> or equivalently
+                    <m>\frac{\xi}{g}\frac{\partial\tau}{\partial p}</m>. But now we come to a
+                    peculiarity. Suppose that a portion of cloud and a portion of dry air are in contact
+                    at the same temperature and pressure. Then it is impossible to say which has the
+                    greater potential temperature until the standard pressure <m>p_i</m> has been fixed.
+                    For if <m>p_i</m> be larger than <m>p</m>, then in changing from <m>p</m> to
+                    <m>p_i</m> some cloud will evaporate and the dry air will have the higher
+                    <m>\tau</m>. Whereas if <m>p_i</m> be smaller than <m>p</m>, then in changing from
+                    <m>p</m> to <m>p_i</m> more water will condense in the cloud, so that the dry air
+                    will now have the lower <m>\tau</m>. Thus the flux of
+                    <m>(\tau\times\text{mass})</m> may be reversed in direction by a mere change in the
+                    conventional pressure <m>p_i</m>. But the fluxes of latent or of sensible heat are
+                    not thus fantastical,
+                    <!-- page 164 (PDF 182) -->
+                    and the explanation of the behaviour of <m>\tau</m> must be sought in its relation
+                    to heat. It is therefore evident that
+                    <m>\frac{\xi}{g}\frac{\partial\tau}{\partial p}</m> does not in general measure the
+                    flux of sensible as distinct from latent heat, as it does at least approximately in
+                    the special case of clear air. The difference of entropy-per-mass between the cloud
+                    and clear air is free from the kind of artificiality that complicates <m>d\tau</m>.
+                </p>
+                <p>
+                    Thus to sum up: if we use potential temperature we must attend to any local and
+                    temporal variations of <m>p_i</m>, and to the relation of the flux of heat to that of
+                    <m>(\tau\times\text{mass})</m>, but irreversible mixing does not matter. If we use
+                    entropy-per-mass we must add on the gains due to irreversibility, but the flux of
+                    entropy at a surface is simply the heat entering per area per time divided by the
+                    temperature, and to compute it we need not know the evaporation which the heat
+                    produces.
+                </p>
+            </paragraphs>
+
+            <!-- In the print only "Increases of entropy by irreversible internal processes" is in bold; the run-in head continues the sentence, so the whole sentence is the title here -->
+            <paragraphs xml:id="ch8-par-2-6-irreversible">
+                <title>Increases of entropy by irreversible internal processes such as the smoothing out of eddies or of patchiness by molecular diffusion</title>
+                <p>
+                    It has been noted on p. 40<!-- XREF: ch4, Ch. 4/5/0, page 40 (PDF 58), irreversible mixing of dry air: mean potential temperature unaltered, total entropy increased -->
+                    that irreversible mixing of cold and warm air increases the total entropy but not
+                    the mass-mean of potential-temperature if the air is dry. For this reason on
+                    p. 69<!-- XREF: ch4, Ch. 4/8/0, page 69 (PDF 87), diffusion equation for entropy derived from that for potential temperature -->
+                    the diffusion equation appears in a simpler form in potential temperature than in
+                    entropy. The latter equation Ch. 4/8/0 # 20<!-- XREF: ch4, Ch. 4/8/0 # 20 --> may,
+                    for clear air, be expanded to read
+                    <!-- Original: (12) of Ch. 8/2/6 (the first of two displays numbered (12) in this subsection) -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-12" number="yes">\frac{\bar{D}\sigma}{\bar{D}t}=\frac{\partial}{\partial p}\left(\xi\frac{\partial\sigma}{\partial p}\right)+\frac{\xi}{\gamma_p}\left(\frac{\partial\sigma}{\partial p}\right)^2.</mrow>
+                    </md>
+                    This equation is, for dry air, of the same form in <m>\sigma</m> as it would be in
+                    the potential temperature <m>\tau</m> except for the presence of the last term. Now
+                    in a paper on the <articletitle>Supply of energy to and from atmospheric
+                    eddies</articletitle><!-- the footnote mark stands inside the closing quotation mark --><fn xml:id="ch8-fn-supply"><pubtitle>Roy. Soc. Proc.</pubtitle> A, vol. 97,
+                    p. 366, equation (6·4).<!-- FLAG: raised decimal point (conventions.md, not settled): (6·4) kept as printed --> But note that in the second member
+                    <m>(\partial\sigma/\partial p)</m> should be squared.</fn> a term of just this
+                    form <m>\xi/\gamma_p\cdot(\partial\sigma/\partial p)^2</m> is found to correspond to
+                    the irreversible part of <m>\bar{D}\sigma/\bar{D}t</m>. The square seems appropriate
+                    as the irreversibility is not likely to depend on the sign of
+                    <m>\partial\sigma/\partial p</m>. However the argument so far is limited to the
+                    case of dry air, for in the paper on the <articletitle>Supply of
+                    energy<ellipsis/></articletitle> the coefficient <m>\alpha_\mu</m> is simply
+                    neglected in
+                    <md>
+                        <mrow>d\sigma=\alpha_p\cdot dp+\alpha_\rho\cdot d\rho+\alpha_\mu\cdot d\mu.</mrow>
+                    </md>
+                    In the general case the terms in <m>\bar{D}\sigma/\bar{D}t</m> which express
+                    irreversibility may perhaps be found in all cases to have even indices.
+                </p>
+                <p>
+                    It may be asked whether this irreversible increase of entropy has any importance.
+                    It is worth attending to if there is any practical difference between uniform air
+                    and thermally patchy air. Undoubtedly that is so, but we must take account of the
+                    difference consistently throughout our computations. For instance in using the
+                    hydrostatic equation to find the change of pressure with height in dry air, if the
+                    temperature of the air is specified by giving the mass-mean of its
+                    potential-temperature, that apparently would suffice, whereas if instead the
+                    temperature is specified by giving the total entropy, then we must also have given a
+                    measure of the heterogeneity.
+                </p>
+                <p>
+                    Another increase in entropy is due to the dissipation of eddying kinetic energy by
+                    molecular viscosity.
+                </p>
+                <!-- page 165 (PDF 183) -->
+                <p>
+                    From what has been said it is seen that there ought to be some correction to the
+                    vertical velocity equation because in it entropy is used as a measure of density by
+                    way of
+                    <md>
+                        <mrow>d\sigma=\alpha_\rho\cdot d\rho+\alpha_p\cdot dp+\alpha_\mu\cdot d\mu.</mrow>
+                    </md>
+                    The correction which would be applied to <m>\alpha_\rho</m> would depend on the
+                    thermal heterogeneity of the air and would vanish if the air were not patchy.
+                </p>
+                <p>
+                    All these matters connected with irreversibility are of rather secondary
+                    importance, and as they are still somewhat obscure I have thought it best to omit
+                    the irreversible terms until they can be fully investigated.
+                </p>
+            </paragraphs>
+
+            <paragraphs xml:id="ch8-par-2-6-plan">
+                <title>Plan Adopted</title>
+                <p>
+                    It appears to be more convenient to use entropy-per-mass for treating the eddy
+                    diffusion in the upper air. This is done on Computing Form P XI. On the contrary,
+                    for dealing with the thermal boundary condition at the earth's surface, the
+                    procedure is simpler if we use instead the potential temperature at the local and
+                    instantaneous surface pressure. Computing Forms P IX, P X are arranged accordingly.
+                    It remains an open question as to whether <m>\sigma</m> or <m>\tau</m> is the better
+                    when we discuss Stability. As an interim procedure I have used <m>\tau</m> for this
+                    purpose on Forms P I, P III taking the standard pressure as <m>p_G</m>. In order to
+                    explain these values of <m>\tau</m> the formula from which they were computed will
+                    now be deduced.
+                </p>
+            </paragraphs>
+
+            <paragraphs xml:id="ch8-par-2-6-compute">
+                <title>To compute the potential temperature of air which is clear and which will remain clear at the standard pressure <m>p_i</m></title>
+                <p>
+                    According to Hertz's well-known formula which is derived above in
+                    Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->,
+                    <!-- Original: (12) of Ch. 8/2/6 (the second display numbered (12) in this subsection; as printed) -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-12b" number="yes">\sigma=\gamma_p\log_e\theta-b\log_e p+\text{const.}</mrow>
+                    </md>
+                    and <m>\gamma_p</m> and <m>b</m> are functions of <m>\mu</m> only.
+                </p>
+                <p>
+                    Therefore if air at <m>\theta</m>, <m>p</m> changes to <m>\tau</m>, <m>p_i</m> while
+                    <m>\sigma</m> and <m>\mu</m> remain fixed, <m>\gamma_p</m> and <m>b</m> are also
+                    fixed and <m>\gamma_p\log\tau-b\log p_i=\gamma_p\log\theta-b\log p</m> so that,
+                    without approximation,
+                    <!-- Original: (13) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-13" number="yes">\tau=\theta\left(\frac{p_i}{p}\right)^{b/\gamma_p},</mrow>
+                    </md>
+                    and, as the moisture in the clear air increases, <m>b</m> and <m>\gamma_p</m>,
+                    though both increasing, do so in an almost constant ratio: thus
+                    <!-- Original: (14) of Ch. 8/2/6, two rows closed by a brace -->
+                    <!-- FLAG: raised decimal point (conventions.md, not settled): ·000, ·010, ·020, ·2893, ·2881, ·2870 kept as printed -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-14" number="yes">\left.\begin{array}{llll}\mu={\cdot}000 \amp \quad{\cdot}010 \amp \quad{\cdot}020\\ b/\gamma_p={\cdot}2893 \amp \quad{\cdot}2881 \amp \quad{\cdot}2870\end{array}\right\}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    A formula for <m>\tau</m> will now be derived, which is convenient in the present
+                    scheme because we have given <m>p</m> as a function of <m>h</m>. On combining the
+                    hydrostatic equation <m>\partial p/\partial h=-g\rho</m> with <m>p=b\rho\theta</m>
+                    there can be obtained
+                    <!-- Original: (15) of Ch. 8/2/6 -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-15" number="yes">\theta=-\frac{g}{b}\left(\frac{\partial h}{\partial\log p}\right)_{\text{vertically}},</mrow>
+                    </md>
+                    which is strictly correct provided <m>b</m> be given its value corresponding to the
+                    existing <m>\mu</m>. Now on multiplying <xref ref="ch8-eq-2-6-15"/> by
+                    <m>(p_i/p)^{b/\gamma_p}</m> and assuming that <m>b/\gamma_p</m> is independent of
+                    <!-- page 166 (PDF 184) -->
+                    height, while admitting arbitrary variations in <m>b</m> proportional to those in
+                    <m>\gamma_p</m>, there results
+                    <!-- Original: (16*) of Ch. 8/2/6; the asterisk is the mark of the footnote that follows the display -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-16" number="yes">\tau=-\frac{g}{\gamma_p}\,p_i^{b/\gamma_p}\left\{\frac{dh}{d\left(p^{b/\gamma_p}\right)}\right\}_{\text{vertically}}</mrow>
+                    </md>
+                    <fn xml:id="ch8-fn-exner">Compare Exner, <pubtitle>Dynamische
+                    Meteorologie</pubtitle> (Teubner), Art. 70.</fn>
+                    or approximately, with values of the constants corresponding to an ordinary value
+                    of <m>\mu</m>
+                    <!-- Original: (17) of Ch. 8/2/6 -->
+                    <!-- FLAG: raised decimal point (conventions.md, not settled): 0·983 and the exponents ·288 kept as printed -->
+                    <md>
+                        <mrow xml:id="ch8-eq-2-6-17" number="yes">\tau=-0{\cdot}983\times10^{-4}\cdot p_i^{{\cdot}288}\left(\frac{dh}{dp^{{\cdot}288}}\right)_{\text{vertically}}.</mrow>
+                    </md>
+                    Here <m>h</m> is the height in centimetres. The unit for <m>p</m> is arbitrary
+                    provided that the same is used for <m>p_i</m>.
+                </p>
+                <p>
+                    A table giving <m>p^{{\cdot}288}</m> as a function of <m>p</m> will be found in the
+                    <pubtitle>Quarterly Journal of the Royal Meteorological Society</pubtitle> for July
+                    1921.<!-- FLAG: raised decimal point (conventions.md, not settled): exponent ·288 kept as printed -->
+                </p>
+            </paragraphs>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/7. Arrangement of levels for the eddy-fluxes (PreTeXt numbers it 8.3.7) -->
+        <subsection xml:id="ch8-sec-2-7">
+            <title>Arrangement of levels for the eddy-fluxes</title>
+            <p>
+                The moisture is tabulated at the mean levels of the strata. Its rate of accumulation
+                is also required at these levels, and therefore the fluxes must be tabulated at the
+                intermediate levels where strata meet. At the ground the boundary is somewhat
+                blurred by the presence of vegetation; but if we imagine it as viewed from the
+                neighbouring boundary, 2 kilometres above, it would appear to be sufficiently
+                definite.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/8. Estimate of turbulence and heterogeneity (PreTeXt numbers it 8.3.8) -->
+        <subsection xml:id="ch8-sec-2-8">
+            <title>Estimate of turbulence and heterogeneity</title>
+            <p>
+                The estimate is intended to be based on the instantaneous distribution of entropy,
+                of velocity, and of water-substance. The time taken to establish or destroy a state of
+                turbulence or of patchiness is thus neglected. Common observation of the diurnal
+                variation of gustiness, or of the rising and dissipation of cumuli, show that this
+                time is of the order of an hour, and is therefore unimportant in comparison with the
+                time of passage of a cyclone, with which forecasts are usually concerned.
+            </p>
+            <!-- The next paragraph is printed in small type -->
+            <p>
+                An alternative plan, more correct and physically more interesting, but not attempted
+                here on account of its probable toilsomeness, would be to take suitable measures of
+                turbulence and of heterogeneity as main variables in addition to the seven chosen in
+                Ch. 4/0<!-- XREF: ch4, Ch. 4/0 -->, and to trace their time changes step by step. The
+                equations expressing their changes might include
+                Ch. 4/8/1 # 22<!-- XREF: ch4, Ch. 4/8/1 # 22 -->,
+                Ch. 4/9/7 # 6<!-- XREF: ch4, Ch. 4/9/7 # 6 -->,
+                Ch. 4/9/8 # 8<!-- XREF: ch4, Ch. 4/9/8 # 8 -->, but this system is not in itself
+                complete, and I do not know the equations required to complete it.
+            </p>
+            <p>
+                The coefficient <m>\bar{\xi}_{G8}</m> developed in
+                Ch. 4/8/5<!-- XREF: ch4, Ch. 4/8/5 --> for finding the amount of water moving up
+                through the thick stratum is estimated from the wind measurements set out in the
+                last column of the table on page 84<!-- XREF: ch4, Ch. 4/8/3, page 84 (PDF 102), table of observations of wind (last column) -->.
+                The coefficient <m>\copticmi</m>,<!-- FLAG: Coptic "mi" (conventions.md, not settled), here and in every \copticmi below --> introduced in
+                Ch. 4/8/4<!-- XREF: ch4, Ch. 4/8/4 --> for finding the upward flux of heat in the
+                thick stratum, is similar to <m>\bar{\xi}_{G8}</m> and is, provisionally, put equal
+                to it.
+            </p>
+            <p>
+                Observation and theory both suggest<mdash/>although they do not yet prove<mdash/>that
+                these two measures <m>\bar{\xi}_{G8}</m> and <m>\copticmi</m> of turbulence near the
+                ground could be expressed fairly well as functions of three variables, namely of the
+                locality, of <m>M_{G8}</m> the momentum per area of the lowest stratum, and of
+                <m>\bar{\tau}_{G8}-\tau_A</m>, where <m>\bar{\tau}_{G8}</m> is the mean potential
+                temperature of the stratum and <m>\tau_A</m> is the temperature of the interface where
+                radiation is converted to
+                <!-- page 167 (PDF 185) -->
+                heat. This functional relationship could probably be made more definite by lowering
+                the height denoted in these symbols by the suffix 8. But however much it is lowered
+                we should still require to base the estimate on the temperature actually at the
+                surface of the soil or vegetation. This temperature is computed below in
+                Ch. <xref ref="ch8-sec-2-15" text="custom">8/2/15</xref>,
+                <xref ref="ch8-sec-2-16" text="custom">16</xref> from an equation which is
+                non-linear, and which involves <m>\bar{\xi}_{G8}</m> and <m>\copticmi</m> in certain
+                terms. Thus the best way to disentangle these processes appears to be to make first a
+                trial estimate of <m>\tau_A</m>, on which to base corresponding values of
+                <m>\bar{\xi}_{G8}</m> and of <m>\copticmi</m>. These are then used, together with the
+                radiation, to find a corrected value of <m>\tau_A</m> and thence corrected values of
+                <m>\bar{\xi}_{G8}</m> and <m>\copticmi</m>.
+            </p>
+            <p>
+                On the other hand the radiation cannot be computed until the amount of detached
+                cloud has been estimated, and detached cloud, being an effect of heterogeneity, is
+                naturally grouped together with turbulence. Thus after estimating the amount of
+                detached cloud and of local showers by the aid of statistics (Form P III) we next
+                compute the radiation, and come back to the diffusion produced by turbulence at a
+                later stage (Ch. <xref ref="ch8-sec-2-17" text="custom">8/2/17</xref>,
+                <xref ref="ch8-sec-2-19" text="custom">19</xref>).
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/9. Radiation (PreTeXt numbers it 8.3.9) -->
+        <subsection xml:id="ch8-sec-2-9">
+            <title>Radiation</title>
+            <p>
+                From <xref ref="ch8-sec-2-5" text="custom">Ch. 8/2/5</xref> we know in each stratum
+                the density of any continuous cloud which there may be. In
+                <xref ref="ch8-sec-2-8" text="custom">Ch. 8/2/8</xref> we estimated the amount of
+                detached cloud. The radiation can therefore be traced downwards and upwards. For
+                long-wave radiation I have used the <q>approximate simplified process</q> of
+                Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 -->, for solar radiation the process and constants
+                of Ch. 4/7/2<!-- XREF: ch4, Ch. 4/7/2 -->. The processes have been so fully described
+                there, that it should suffice here to refer to the computing forms P IV, V, VI and to
+                note that the upward long-wave radiation from the interface, although to appear on
+                Form P VI, is not computed until the subsequent Form P X has been filled up according
+                to <xref ref="ch8-sec-2-15" text="custom">Ch. 8/2/15</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/10. The evaporation from the sea (PreTeXt numbers it 8.3.10) -->
+        <subsection xml:id="ch8-sec-2-10">
+            <title>The evaporation from the sea</title>
+            <p>
+                The rate of evaporation depends only on the up-grade of <m>\mu</m> and on the
+                distribution of eddy-motion in the air.
+            </p>
+            <p>
+                According to Ch. 4/8/5<!-- XREF: ch4, Ch. 4/8/5 --> the rate of evaporation is taken
+                as
+                <md>
+                    <mrow>\frac{\bar{\xi}_{G8}}{g}\,\frac{(\mu_G-\bar{\mu}_{G8})}{\frac{1}{2}(p_G-p_8)}=\Xi\text{ for brevity,}</mrow>
+                </md>
+                where <m>\mu_G</m> is the value of <m>\mu</m> which would be in equilibrium with the
+                water at the surface of the sea. It is assumed here that the air actually in contact
+                with the water is practically saturated. Observations made at the height of a ship's
+                deck are no proper test of this assumption.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/11. Evaporation from foliage (PreTeXt numbers it 8.3.11) -->
+        <subsection xml:id="ch8-sec-2-11">
+            <title>Evaporation from foliage</title>
+            <p>
+                At the mean level of the stratum <m>(G, 8)</m> we know by
+                <xref ref="ch8-sec-2-3" text="custom">Ch. 8/2/3</xref> a mean value
+                <m>\bar{\mu}_{G8}</m> or say <m>\mu_9</m> of the water per mass of the atmosphere. In
+                the intercellular spaces of the leaves <m>\mu</m> according to Brown, Escombe and
+                Wilson has, except in case of wilting, its saturated value at the temperature of the
+                leaf. The latter is not a main variable but has to be derived from the temperature of
+                the highest stratum of soil and that of the lowest stratum of air, taking into account
+                the radiation. It will be convenient
+                <!-- page 168 (PDF 186) -->
+                to defer this problem to <xref ref="ch8-sec-2-16" text="custom">Ch. 8/2/16</xref>.
+                There is not room for much water to accumulate in the air close to the leaves, so
+                that the rate at which water is coming through all the stomata, above say a hectare
+                of soil, may be put equal to the rate at which it is being carried aloft by eddies
+                across the upper boundary of the vegetation film. There is thus an analogy to the
+                electrical instrument known as the potentiometer in that there is a current through
+                two resistances in series; and <m>\mu</m> plays the part of the potential. The
+                transpiration equation Ch. 4/10/3 # 3<!-- XREF: ch4, Ch. 4/10/3 # 3 --> may be
+                written thus in terms of <m>\mu</m>
+                <!-- Original: (1) of Ch. 8/2/11 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-11-1" number="yes">\left\{\begin{array}{l}\text{Mass of water evaporating per time}\\ \text{from foliage above unit area of land}\end{array}\right\}=\kappa\rho\,\{\mu_{\text{leaves}}-\mu_{GL}\}=\Xi,</mrow>
+                </md>
+                where <m>\mu_{GL}</m> is the value of <m>\mu</m> for the air surrounding the leaves
+                and <m>\mu_{\text{leaves}}</m> is the value within the leaves.
+            </p>
+            <p>
+                For a field of growing barley <m>\kappa\rho</m> is of the order of
+                <!-- Original: (2) of Ch. 8/2/11 -->
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 0·25 kept as printed -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-11-2" number="yes">0{\cdot}25\times10^{-3}\text{ grm sec}^{-1}\text{ per horizontal cm}^2.</mrow>
+                </md>
+            </p>
+            <p>
+                But by Ch. 4/8/5<!-- XREF: ch4, Ch. 4/8/5 --> the upward flux of water between the
+                vegetation film and the middle of the stratum next above is
+                <!-- Original: (3) of Ch. 8/2/11 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-11-3" number="yes">\frac{\bar{\xi}_{L8}}{g}\,\frac{(\mu_{GL}-\bar{\mu}_{L8})}{\frac{1}{2}(p_G-p_8)},</mrow>
+                </md>
+                where <m>\bar{\xi}_{L8}</m> may be taken as the same as <m>\bar{\xi}_{G8}</m> given in
+                <xref ref="ch8-sec-2-8" text="custom">Ch. 8/2/8</xref> and where <m>\bar{\mu}_{L8}</m>
+                is practically the same as <m>\bar{\mu}_{G8}</m> since the vegetation cannot hold much
+                moisture.
+            </p>
+            <p>
+                Equating these two values of the same flux,
+                <!-- Original: (4) of Ch. 8/2/11 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-11-4" number="yes">\kappa\rho\,\{\mu_{\text{leaves}}-\mu_{GL}\}=\frac{\bar{\xi}_{G8}}{g}\,\frac{(\mu_{GL}-\bar{\mu}_{G8})}{\frac{1}{2}(p_G-p_8)}.</mrow>
+                </md>
+                By the analogy to the potentiometer or by solving these equations, we see that
+                <m>\frac{1}{\kappa\rho}</m> and <m>\frac{g(p_G-p_8)}{2\bar{\xi}_{G8}}</m> play the
+                part of resistances in series. Call them <m>A</m> and <m>B</m> respectively. Then the
+                common flux is
+                <!-- Original: (5) of Ch. 8/2/11 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-11-5" number="yes">\frac{\mu_{\text{leaves}}-\bar{\mu}_{G8}}{A+B}=\Xi,</mrow>
+                </md>
+                which is the formula used to determine it on Computing Form P VII. The water per
+                mass in the air surrounding the vegetation is not required if our only object be to
+                make a <q>lattice-producing</q> system. But this quantity may be of interest for its
+                own sake. It is determined by
+                <md>
+                    <mrow>\frac{B\cdot\mu_{\text{leaves}}+A\cdot\mu_{G8}}{A+B}=\mu_{LG}.</mrow>
+                </md>
+            </p>
+            <p>
+                A portion of rainfall is caught on vegetation and evaporates there without ever
+                reaching the ground. From what is known about eddy diffusion we should expect that
+                the amount evaporated would be proportional to <m>\mu_{A\,\text{sat.}}-\mu_9</m> the
+                difference between the saturated water-per-mass at the vegetation and the actual
+                water-per-mass at <m>h_9</m>, and also to be directly proportional to
+                <m>2\bar{\xi}_{G9}/\{g(p_G-p_8)\}</m> which is the eddy-conductance
+                <!-- page 169 (PDF 187) -->
+                between these two levels. It is for direct observation to show how it is related to
+                rainfall. Two raingauges were kept by the author, one in an open exposure, the other
+                a few hundred metres away in a beech forest. (Compiègne, 1916, Dec. 8 to 23.) The
+                ratio of the daily readings varied less than their difference. On this, admittedly
+                far too scanty evidence, it is suggested that the downcoming water should enter the
+                expression as a factor, thus
+                <md>
+                    <mrow>\begin{pmatrix}\text{rainfall}\\ \text{evaporated}\end{pmatrix}=\begin{pmatrix}\text{rainfall}\\ \text{received}\end{pmatrix}\times(\mu_{A\,\text{sat.}}-\mu_9)\times\frac{2\bar{\xi}_{G9}}{g(p_G-p_8)}\times n.</mrow>
+                </md>
+                In this case one-fifth of the whole was evaporated on the average, whence with
+                appropriate values of the other quantities in C.G.S. units
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 1·2 kept as printed -->
+                <md>
+                    <mrow>n=1{\cdot}2\times10^5\text{ for beech forest bare of leaves.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/12. Evaporation from bare soil (PreTeXt numbers it 8.3.12) -->
+        <subsection xml:id="ch8-sec-2-12">
+            <title>Evaporation from bare soil</title>
+            <!-- FLAG: Coptic "shai" (\copticshai) and "janja" (\copticjanja), the hooked F (\soilvapourdensity) and the curled-arm Psi (\Psi): conventions.md, not settled; every occurrence in this subsection -->
+            <p>
+                In the absence of precipitation this may be treated in much the same manner as
+                the evaporation from vegetation, except that there is a term added to the difference
+                of <m>\mu</m>. For, in the notation of Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --> the
+                upward flux of water in the soil is say <m>F</m>, where
+                <!-- Original: (1) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-1" number="yes">F=\copticshai\left\{\frac{d\Psi}{dz}-g\right\}+\copticjanja\frac{d\soilvapourdensity}{dz},</mrow>
+                </md>
+                which may be written
+                <!-- Original: (2) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-2" number="yes">F=\frac{d\mu}{dz}\left\{\copticshai\frac{d\Psi}{d\mu}+\copticjanja\frac{d\soilvapourdensity}{d\mu}\right\}-g\copticshai.</mrow>
+                </md>
+            </p>
+            <p>
+                The coefficient of <m>d\mu/dz</m> in this is a function of the humidity of the air in
+                the pores of the soil, since the density of this air is known. So for brevity we may
+                write
+                <!-- Original: (3) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-3" number="yes">\copticshai\frac{d\Psi}{d\mu}+\copticjanja\frac{d\soilvapourdensity}{d\mu}=f(\mu).</mrow>
+                </md>
+            </p>
+            <p>
+                Now changing to finite differences, make our usual approximation
+                <!-- Original: (4) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-4" number="yes">\frac{d\mu}{dz}=\frac{\mu_{11}-\mu_{10}}{z_{11}-0}.</mrow>
+                </md>
+                Then <xref ref="ch8-eq-2-12-2"/> becomes
+                <!-- Original: (5) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-5" number="yes">F=\frac{\mu_{11}-\mu_{10}}{z_{11}}\cdot f(\mu)-g\copticshai.</mrow>
+                </md>
+            </p>
+            <p>
+                But, neglecting accumulation, the flux in the air is the same, so that
+                <!-- Original: (6) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-6" number="yes">F=\frac{\mu_G-\bar{\mu}_{G8}}{B},</mrow>
+                </md>
+                where, as in <xref ref="ch8-sec-2-11" text="custom">Ch. 8/2/11</xref>,
+                <!-- Original: (7) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-7" number="yes">B=\frac{g(p_G-p_8)}{2\bar{\xi}_{G8}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Let us assume that at the interface <m>\mu</m> is continuous, that is to say
+                <!-- Original: (8) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-8" number="yes">\mu_{10}=\mu_G.</mrow>
+                </md>
+            </p>
+            <!-- page 170 (PDF 188) -->
+            <p>
+                On eliminating <m>\mu_{10}</m> and <m>\mu_G</m> from <xref ref="ch8-eq-2-12-5"/>,
+                <xref ref="ch8-eq-2-12-6"/>, <xref ref="ch8-eq-2-12-8"/> and solving the resulting
+                equations for <m>F</m>, we arrive at an expression for the flux which is suitable for
+                use in computing. Thus at the interface
+                <!-- Original: (9) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-9" number="yes">\Xi=F=\frac{\mu_{11}-\bar{\mu}_{G8}-\copticshai g\cdot z_{11}/f(\mu)}{z_{11}/f(\mu)+B}.</mrow>
+                </md>
+            </p>
+            <p>
+                In the electrical analogy <m>z_{11}/f(\mu)</m> is the resistance of half the soil
+                stratum, <m>B</m> is the resistance of half the air stratum and
+                <m>\copticshai g\cdot z_{11}/f(\mu)</m> corresponds to the potential difference due
+                to a battery in the circuit. An outside potential difference
+                <m>\mu_{11}-\bar{\mu}_{G8}</m> is also applied.
+            </p>
+            <p>
+                Provided the soil is not saturated, we do not require to know the temperature
+                <m>\theta_{10}</m> of the interface. The temperature <m>\theta_{11}</m> suffices.
+            </p>
+            <p>
+                If the soil is <alert>saturated</alert>,<!-- bold sans serif in the print --> as it
+                often is in winter, then <m>\mu</m> in the soil corresponds to the saturated vapour
+                density and scarcely changes with depth, whereas <m>\Psi</m> the <q>negative pressure
+                in the soil-water</q> varies. Thus <m>d\Psi/d\mu</m> is nearly infinite and so by
+                <xref ref="ch8-eq-2-12-3"/> is <m>f(\mu)</m> also. Thus
+                <xref ref="ch8-eq-2-12-9"/> reduces to
+                <!-- Original: (10) of Ch. 8/2/12 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-12-10" number="yes">\Xi=\frac{\mu_G-\bar{\mu}_{G8}}{B}</mrow>
+                </md>
+                just as for the sea.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/13. The heat rendered latent by evaporation (PreTeXt numbers it 8.3.13) -->
+        <subsection xml:id="ch8-sec-2-13">
+            <title>The heat rendered latent by evaporation</title>
+            <p>
+                This usually concerns the evaporation of liquid water. In that case the heat
+                absorbed is <m>597-0{\cdot}6\,(\theta-273^\circ)</m> calories
+                grm<m>^{-1}</m> <m>=3182-2{\cdot}51\,\theta\times10^7</m> ergs
+                grm<m>^{-1}</m>.<!-- As printed: no brackets round 3182 - 2·51 θ (compare (15) of Ch. 8/2/15). FLAG: raised decimal point (conventions.md, not settled): 0·6, 2·51 kept as printed -->
+                In <xref ref="ch8-sec-2-6" text="custom">Ch. 8/2/6</xref> we have found it
+                convenient to suppose that water carries its latent heat of fusion about with it. But
+                if so, that is supplied by the ground, and received again by the ground when an equal
+                quantity of water falls upon it as rain. Radiation is converted into latent heat of
+                fusion only when ice, snow or hoar frost are actually fused by radiation.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/14. The thermal boundary condition at the sea-surface (PreTeXt numbers it 8.3.14) -->
+        <subsection xml:id="ch8-sec-2-14">
+            <title>The thermal boundary condition at the sea-surface</title>
+            <p>
+                From Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 --> it appears evident that the upward flux
+                of entropy can only depend upon (i) the distribution of entropy-per-mass, (ii) the
+                distribution of eddy motion in the air.
+            </p>
+            <p>
+                Now it is observed<fn xml:id="ch8-fn-hann">Hann, <pubtitle>Lehrb. der
+                Meteorologie</pubtitle>, 3 Aufl. pp. 56<ndash/>70.</fn> that the temperature of the
+                air in contact with the ocean has a very small daily range<mdash/>1<degree/> C. or less, and
+                differs very slightly from the slowly changing temperature of the surface water. Thus
+                over the sea we are not so frequently confronted with the principal complication
+                which occurs in respect to the flux of heat on land, namely that the rapid changes of
+                surface temperature produce an upgrade of potential temperature next to the land
+                which has little connection with the mean upgrade in the first kilometre of height.
+                Nevertheless the same difficulty occurs at sea in a lesser degree as is shown by
+                G. I. Taylor's observations in the Report<fn xml:id="ch8-fn-unwin">Sold by T. Fisher
+                Unwin, London, W.C.</fn> on the work carried out by S.S. <q>Scotia</q> 1913.
+                Apparently the only thorough way out of this
+                <!-- page 171 (PDF 189) -->
+                difficulty is to take a thinner lowest stratum of air. To continue however with the
+                thick stratum, we represent the distribution of entropy per mass by
+                <!-- Original: (1) of Ch. 8/2/14 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p_8)},</mrow>
+                </md>
+                <!-- UNREADABLE: PDF page 189, eq. (1) of Ch. 8/2/14: the denominator prints "p" followed by an empty space where the subscript should stand; the subscript 8 is supplied from (2) and from the text ("as (p_G - p_8) does not vary much") -->
+                where <m>\sigma_G</m> is the potential temperature of air having the surface pressure
+                <m>p_G</m> and having the temperature of the sea water.
+            </p>
+            <p>
+                The liveliness of turbulence itself depends on <m>(\sigma_G-\bar{\sigma}_{G8})</m> and
+                on <m>M_{G8}</m> the momentum per area of the stratum. So that, as
+                <m>(p_G-p_8)</m> does not vary much, the flux of entropy might be taken as a function
+                of only two variables <m>(\sigma_G-\bar{\sigma}_{G8})</m> and <m>M_{G8}</m>.
+                Observations of the flux, when there are any, might suitably be expressed in this
+                form. However in the meantime let us express the flux as the product of two factors,
+                one <m>\copticmi</m> measuring the liveliness of turbulence and the other being the
+                expression <xref ref="ch8-eq-2-14-1"/> above. So that the entropy rising from unit
+                horizontal area per time is expressed as
+                <!-- Original: (2) of Ch. 8/2/14 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-14-2" number="yes">\copticmi\cdot\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p_8)}.</mrow>
+                </md>
+            </p>
+            <p>
+                Until better values become available, <m>\copticmi</m> may be taken as equal to the
+                mean turbulivity <m>\bar{\xi}_{G8}</m>, defined in
+                Ch. 4/8/5 # 9<!-- XREF: ch4, Ch. 4/8/5 # 9 -->, determined from wind observations,
+                and set out numerically in the last column of the table on
+                p. 84<!-- XREF: ch4, Ch. 4/8/3, page 84 (PDF 102), table of observations of wind (last column) -->.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/15. The thermal boundary conditions at the interface where bare soil and atmosphere meet (PreTeXt numbers it 8.3.15) -->
+        <subsection xml:id="ch8-sec-2-15">
+            <title>The thermal boundary conditions at the interface where bare soil and atmosphere meet</title>
+            <!-- FLAG: Coptic "mi", "he" and "dalda", Stefan's reversed C (\stefanconstant) and the emissivity sign (\interfaceemissivity): conventions.md, not settled; every occurrence in this subsection -->
+            <p>
+                The treatment in Ch. 4/8/4<!-- XREF: ch4, Ch. 4/8/4 --> will now be improved.
+            </p>
+            <p>
+                It would be convenient if we could believe that the temperature of the soil and of
+                the air were the same where they touch one another. The nearest approach to a test
+                of this question that I have seen was made by T. Bedford Franklin
+                (<pubtitle>Edinburgh Roy. Soc. Proc.</pubtitle> Vol. 39, Part 2, No. 10;
+                1918<ndash/>1919). A thermometer just above the soil was compared with one 1·3 cm
+                under the surface.<!-- FLAG: raised decimal point (conventions.md, not settled): 1·3 kept as printed -->
+                On clear nights the upper thermometer tended to have a minimum about 1<degree/> C colder than
+                the minimum of the other, if the soil was firm, or 2<degree/> C if the soil was raked loose.
+                But we can hardly regard a thermometer covered by soil as measuring the temperature
+                of the surface. A better test might possibly be made if the surface temperature could
+                be measured by the long-wave radiation which it emits, and the air temperature by a
+                special aspirated thermometer. However in the meantime it appears reasonable to
+                assume that soil and air share a common temperature at the interface. In other words,
+                on crossing the interface,
+                <!-- Original: (1) of Ch. 8/2/15, a clause of the sentence with an equation number -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-1" number="yes">\text{temperature changes continuously.}</mrow>
+                </md>
+            </p>
+            <p>
+                In contrast with the temperature,
+                <!-- Original: (2) of Ch. 8/2/15, a sentence with an equation number -->
+                <md>
+                    <mrow>\text{the flux of sensible heat, regarded as a function of height, increases}</mrow>
+                    <mrow>\text{discontinuously at the surface of the soil by a jump equal to the radiation}</mrow>
+                    <mrow>\text{absorbed, plus the heat carried down by precipitation, and minus the heat}</mrow>
+                    <mrow xml:id="ch8-eq-2-15-2" number="yes">\text{rendered latent by evaporation.}</mrow>
+                </md>
+            </p>
+            <p>
+                This relationship is a sort of equation of continuity.
+            </p>
+            <!-- page 172 (PDF 190) -->
+            <p>
+                The surface conditions are seen to be analogous to the conditions in a system of
+                electric conductors at a point where three wires meet. That is to say the ordinary
+                thermal conduction in the ground is analogous to the electric flow in one wire, the
+                eddy conduction in the air is analogous to the flow in the second wire, while the heat
+                brought in or out by radiation, precipitation and evaporation is represented by the
+                third current. On looking along any wire towards the junction, the other two wires
+                appear to be in series with it and in parallel with one another. The meteorological
+                phenomenon is more complicated than its electric analogue, because the
+                <q>conductances</q> depend upon the <q>potential</q> at the interface.
+            </p>
+            <p>
+                Now in order that the changes of a temperature may be determinable from the
+                accumulation of heat, it must be the temperature of some substantial body of matter
+                such as a stratum of soil or of air; it cannot be the temperature of a surface. For
+                this reason among others the temperature is not tabulated at the surface, but, just
+                as for moisture in <xref ref="ch8-sec-2-7" text="custom">Ch. 8/2/7</xref>, at certain
+                heights above and below. On the other hand, the
+                surface<fn xml:id="ch8-fn-surface">The phrase <q>surface temperature</q> is used by
+                some writers to denote the temperature in a radiation screen placed at head level.
+                This is such an obvious misuse of the word <q>surface</q> that it is not entitled to
+                the respect usually accorded to custom. In the present work <q>surface</q> is used in a
+                more geometrical sense.</fn> temperature is needed in order to give us the fluxes,
+                which are a necessary part of the scheme of prediction. The surface temperature is
+                also of immediate interest to agriculturalists.
+            </p>
+            <p>
+                It is not satisfactory to find the surface temperature by interpolation between air
+                temperature at some height above and soil temperature below, as may be seen by
+                considering such facts as the following:<mdash/>
+                <ol marker="(i)">
+                    <li>
+                        <p>
+                            The surface of dry sand in sunshine on a calm day is sometimes as much as
+                            30<degree/> C hotter than the air at head level.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The grass minimum on a still clear night is sometimes as much as 10<degree/> C
+                            below both the temperature of the soil at 30 cm depth and the temperature
+                            of the air at head level.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                On account of the 4th power in Stefan's law, these differences of temperature must
+                make notable differences in the outgoing radiation. The rate of evaporation from bare
+                soil depends on the surface temperature if the soil is wet. Again the turbulence
+                depends much upon the surface temperature when the temperature of the upper air
+                and its velocity are given. For all these reasons we must try to determine the
+                surface temperature exactly.
+            </p>
+            <p>
+                It will be convenient to have a suffix-notation for conventional strata which shall
+                run on without a break from air to soil. As <m>h_8=2</m> km above sea-level and
+                <m>h_9=</m> roughly halfway between the surface <m>h_G</m> and <m>h_8</m>, so let
+                <m>z_{10}</m> denote the surface also, let <m>z_{11}</m> be somewhere in the midst of
+                the top stratum of soil and let <m>z_{12}</m> be the lower surface of this top stratum.
+                The suffixes are then continuous in spite of the fact that <m>h</m> is height above
+                sea-level while <m>z</m> is depth below the surface of the soil. Let <m>f</m> stand
+                for the flux of sensible, as distinct from latent, heat. That is to say let <m>f</m> be
+                the number of ergs of sensible heat rising through one square centimetre per second.
+                Then the following
+                <!-- page 173 (PDF 191) -->
+                arrangement of temperatures and fluxes upon the height-scale fits with the schemes
+                proposed for the upper air and for the soil:
+                <!-- The scheme is printed as a diagram of three columns; the dot leaders between a height and its flux are written \cdots -->
+                <md>
+                    <mrow>\begin{array}{lcl}h_7 \amp \theta_7 \amp \\ h_8 \amp \cdots\cdots\cdots\cdots \amp f_8\\ h_9 \amp \theta_9 \amp \\ h_G=z_{10} \amp \cdots\cdots\cdots\cdots \amp \left\{\begin{array}{l}f_G\\ f_{10}\end{array}\right.\\ z_{11} \amp \theta_{11} \amp \\ z_{12} \amp \cdots\cdots\cdots\cdots \amp f_{12}\\ z_{13} \amp \theta_{13} \amp \end{array}</mrow>
+                </md>
+            </p>
+            <p>
+                Here <m>f_G</m> is intended for the value of <m>f</m> just above the surface, and
+                <m>f_{10}</m> for its value just below.
+            </p>
+            <p>
+                In the air we must work not with <m>\theta</m>, but with the potential temperature
+                <m>\tau</m>, which the air would have if brought adiabatically to some standard
+                pressure <m>p_i</m>. By choosing the surface pressure as the standard, the surface
+                temperature is made to enter in a simple manner into the equations for the fluxes in
+                both the air and the soil.
+            </p>
+            <p>
+                Similarly in the air, for the reasons explained in
+                Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 -->, it is desirable to attend to the flux of
+                (potential temperature <m>\times</m> mass) which is connected with the up-grade of
+                potential temperature, thus:
+                <md>
+                    <mrow>\text{Flux of (potential temperature}\times\text{mass)}=\frac{\xi}{g}\frac{\partial\tau}{\partial p}.</mrow>
+                </md>
+                <!-- In the print the reference stands at the right margin of the display line, after a dot leader, in place of an equation number -->
+                Ch. 4/8/0 # 17.<!-- XREF: ch4, Ch. 4/8/0 # 17 -->
+            </p>
+            <p>
+                By the above choice of surface pressure for the standard, the flux
+                <m>\xi/g\times\partial\tau/\partial p</m> becomes equal, at the surface only, to
+                <m>1/\gamma_p</m> times the flux of heat. So that
+                <!-- Original: (3) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-3" number="yes">\left(\frac{\xi}{g}\frac{\partial\tau}{\partial p}\right)_G=\frac{f_G}{\gamma_p}.</mrow>
+                </md>
+            </p>
+            <p>
+                As we have to replace the differential coefficient <m>\partial\tau/\partial p</m> by
+                the difference ratio <m>(\theta_G-\tau_9)/\frac{1}{2}(p_G-p_8)</m> it is necessary to
+                replace <m>\xi</m> by the compensated value which has been called <m>\copticmi</m> in
+                Ch. 4/8/4<!-- XREF: ch4, Ch. 4/8/4 --> and which is provisionally taken to be equal to
+                <m>\bar{\xi}_{G8}</m> of pp. 91<!-- XREF: ch4, Ch. 4/8/5, page 91 (PDF 109), the mean turbulivity of the thick lower stratum -->
+                and 84<!-- XREF: ch4, Ch. 4/8/3, page 84 (PDF 102), table of observations of wind (last column) -->.
+            </p>
+            <p>
+                Thus
+                <!-- Original: (4) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-4" number="yes">f_G=\gamma_p\frac{\copticmi}{g}\,\frac{(\theta_G-\tau_9)}{\frac{1}{2}(p_G-p_8)}.</mrow>
+                </md>
+            </p>
+            <p>
+                To simplify the subsequent algebra introduce <m>C_{G9}</m> defined as:
+                <!-- Original: (5) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-5" number="yes">C_{G9}=\gamma_p\frac{2\copticmi}{g(p_G-p_8)}.</mrow>
+                </md>
+                Then from <xref ref="ch8-eq-2-15-4"/>
+                <!-- Original: (6) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-6" number="yes">f_G=C_{G9}(\theta_G-\tau_9)</mrow>
+                </md>
+                and <m>C_{G9}</m> may be called a <q>conductance</q> from its analogy with electric
+                conductance.
+            </p>
+            <p>
+                Similarly if <m>C_{11,10}</m> is the ordinary thermal conductance of the soil between
+                <m>z_{11}</m> and <m>z_{10}</m> in a vertical column of unit cross-sectional area, we
+                have:
+                <!-- Original: (7) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-7" number="yes">\text{The flux of heat, }f_{10}=(\theta_{11}-\theta_{10})\,C_{11,10}.</mrow>
+                </md>
+            </p>
+            <!-- page 174 (PDF 192) -->
+            <p>
+                There is an error of centering in equations <xref ref="ch8-eq-2-15-6"/> and
+                <xref ref="ch8-eq-2-15-7"/> because the flux is at the surface while the temperature
+                difference is centred above or below. This error appears to be inevitable. It would be
+                reduced if the strata were thinner. But we must leave it and pass on.
+            </p>
+            <p>
+                In <xref ref="ch8-eq-2-15-7"/>
+                <!-- Original: (8) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-8" number="yes">C_{11,10}=\frac{(\text{thermal conductivity})}{z_{11}-z_{10}}.</mrow>
+                </md>
+            </p>
+            <p>
+                The thermal conductivity of soil has been repeatedly measured. For a loam rich in
+                humus, T. B. Franklin<fn xml:id="ch8-fn-franklin"><pubtitle>Edinburgh Roy. Soc.
+                Proc.</pubtitle> Vol. 39, Part 2, No. 10.</fn> gives for the conductivity 0·004
+                calories sec<m>^{-1}</m> cm<m>^{-1}</m> degree<m>^{-1}</m>, which is
+                <!-- Original: (9) of Ch. 8/2/15 -->
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 0·004, 1·67 kept as printed -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-9" number="yes">1{\cdot}67\times10^5\text{ ergs sec}^{-1}\text{ cm}^{-1}\text{ degree}^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Next let us consider the heat taken in and out by radiation, precipitation and
+                evaporation. As our first business will be to find the surface temperature, these
+                quantities should be classified according as they depend on the surface temperature
+                or not.
+                <!-- Original: (10) of Ch. 8/2/15, a sentence with an equation number -->
+                <md>
+                    <mrow>\text{Let }\Gamma\text{ be the radiation coming from the sun or the atmosphere}</mrow>
+                    <mrow xml:id="ch8-eq-2-15-10" number="yes">\text{and absorbed by the soil.}</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\Gamma</m> has been computed on Forms P IV, V, VI and is thus known. The long
+                wave radiation emitted by the interface may be expressed as
+                <!-- Original: (11) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-11" number="yes">\interfaceemissivity\,\stefanconstant\,\theta_{10}^4,</mrow>
+                </md>
+                where
+                <!-- Original: (12) of Ch. 8/2/15 -->
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 5·36 kept as printed -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-12" number="yes">\stefanconstant\text{ is Stefan's constant}=5{\cdot}36\times10^{-5}\text{ erg cm}^{-2}\text{ sec}^{-1}</mrow>
+                </md>
+                and
+                <!-- Original: (13) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-13" number="yes">\interfaceemissivity\text{ is the emissivity of the solid for long waves.}</mrow>
+                </md>
+            </p>
+            <p>
+                The effect of precipitation has been mentioned on
+                p. 46<!-- XREF: ch4, Ch. 4/6, page 46 (PDF 64), transference of heat by falling rain --> but
+                is not easy to systematize, and with this reference will be omitted for the present,
+                after giving to the ergs per second brought to a horizontal square centimetre by
+                precipitation the symbol <m>\varpi</m>.
+            </p>
+            <p>
+                <!-- Original: (14) of Ch. 8/2/15, a sentence with an equation number -->
+                <md>
+                    <mrow>\text{The rate of evaporation has been denoted by }\Xi\text{ gram sec}^{-1}\text{ per cm}^2</mrow>
+                    <mrow xml:id="ch8-eq-2-15-14" number="yes">\text{of a horizontal surface.}</mrow>
+                </md>
+            </p>
+            <p>
+                If the top layer of soil is wet, evaporation takes place there and increases rapidly
+                with the surface temperature. If the top layer of soil is dry, evaporation may still
+                go on underneath but then it is conditioned not by the so-far unknown
+                <m>\theta_{10}</m> but by <m>\theta_{11}</m> which is a main-variable, traced step by
+                step.
+            </p>
+            <p>
+                Let the latent heat of evaporation be denoted
+                by<fn xml:id="ch8-fn-he"><m>\coptiche</m> is a Coptic letter named <q>he.</q></fn>
+                <!-- Original: (15) of Ch. 8/2/15 -->
+                <!-- FLAG: raised decimal point (conventions.md, not settled): 2·51 kept as printed -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-15" number="yes">\coptiche=(3182-2{\cdot}51\,\theta)\times10^7\text{ erg grm}^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                The whole flux of heat arriving on a horizontal square centimetre per second by
+                radiation, precipitation and evaporation is therefore:
+                <!-- Original: (16) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-16" number="yes">\Gamma-\interfaceemissivity\,\stefanconstant\,\theta_{10}^4+\varpi-\coptiche\,\Xi.</mrow>
+                </md>
+            </p>
+            <p>
+                This, together with the inflow <m>f_{10}</m> coming up from the ground and the
+                inflow <m>-f_G</m> coming down by eddies in the air, must amount to zero, since no
+                heat can accumulate at a surface. But <m>f_G</m> and <m>f_{10}</m> are given by
+                <xref ref="ch8-eq-2-15-6"/> and <xref ref="ch8-eq-2-15-7"/>. Therefore
+                <!-- Original: (17) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-17" number="yes">0=C_{G9}(\tau_9-\theta_G)+C_{11,10}(\theta_{11}-\theta_{10})+\Gamma-\interfaceemissivity\,\stefanconstant\,\theta_{10}^4+\varpi-\coptiche\,\Xi.</mrow>
+                </md>
+            </p>
+            <p>
+                This is to be looked upon as an equation to determine the common temperature
+                <m>\theta_G</m> or <m>\theta_{10}</m> at the interface. The best way to solve it is
+                first to assume some trial value
+                <!-- page 175 (PDF 193) -->
+                <m>\theta'</m> for the surface temperature. The error of such a guess will seldom
+                exceed 5<degree/> C for this is one of the more familiar of meteorological elements. So that
+                if we write
+                <!-- Original: (18) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-18" number="yes">\theta_G=\theta'+\copticdalda,</mrow>
+                </md>
+                then <m>\copticdalda</m><fn xml:id="ch8-fn-dalda"><m>\copticdalda</m> is a Coptic
+                letter pronounced <q>dalda.</q></fn> is a correction to be determined and
+                <m>\copticdalda/\theta'</m> is small compared with unity.
+            </p>
+            <p>
+                So that if <m>\mathrm{F}(\theta_G)</m> denote the second member of
+                <xref ref="ch8-eq-2-15-17"/>, we have <m>\mathrm{F}(\theta'+\copticdalda)=0</m>, and
+                therefore by Newton's rule or Taylor's theorem
+                <!-- Original: (19) of Ch. 8/2/15 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-19" number="yes">-\copticdalda=\frac{\mathrm{F}(\theta')}{d\mathrm{F}(\theta')/d\theta'}\text{ approximately.}</mrow>
+                </md>
+            </p>
+            <p>
+                This written out in full, with dashes to denote values of the various quantities when
+                <m>\theta_G=\theta'</m>, reads
+                <!-- Original: (20) of Ch. 8/2/15; the number is printed on a line of its own below the display -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-15-20" number="yes">+\copticdalda=\frac{C'_{G9}(\tau_9-\theta')+C'_{11,10}(\theta_{11}-\theta')+\Gamma-\interfaceemissivity\,\stefanconstant\,\theta'^4+\varpi'-\coptiche'\Xi'}{+C'_{G9}+C'_{11,10}-\dfrac{\partial C'_{G9}}{\partial\theta'}(\tau_9-\theta')-\dfrac{\partial C'_{11,10}}{\partial\theta'}(\theta_{11}-\theta')+4\,\interfaceemissivity\,\stefanconstant\,\theta'^3-\dfrac{\partial(\varpi'-\coptiche'\Xi')}{\partial\theta'}}.</mrow>
+                </md>
+            </p>
+            <p>
+                This equation determines <m>\copticdalda</m> and so by <xref ref="ch8-eq-2-15-18"/>
+                the surface temperature <m>\theta_G</m>. Of course there are simpler less accurate
+                ways of arriving at <m>\theta_G</m>. One is to be content with the guess
+                <m>\theta'</m>, that is to say to neglect <m>\copticdalda</m> altogether. Another
+                simplification would be to neglect various portions of the long equation for
+                <m>\copticdalda</m>, but it seems best to draw up Computing Forms P IX, X for the full
+                equation, and to leave the relative importance of the various terms to be decided by
+                further experience<fn xml:id="ch8-fn-example">In the example in
+                <xref ref="ch9" text="custom">Ch. 9</xref> the terms <m>C'_{11,A}+C'_{A9}</m> in the
+                denominator are together ten times greater than the sum of the rest.</fn>.
+            </p>
+            <p>
+                Terms such as <m>\partial C'_{G9}/\partial\theta'</m> imply that we have a table,
+                based on observation, giving the conductance <m>C_{G9}</m>, which depends on
+                turbulence, as an empirical function of <m>M_{G8}</m>, the momentum per area of the
+                stratum, of <m>(\tau_9-\theta_G)</m>, and of the locality. Observation and theory both
+                indicate that such a functional relationship exists, at least approximately. Then
+                taking the fixed actual <m>M_{G8}</m> and locality, we pick out corresponding
+                variations of <m>C_{G9}</m>, and of <m>\theta_G</m> around a central value
+                <m>\theta'</m>, and we call the ratio of the variations
+                <m>\partial C'_{G9}/\partial\theta'</m>.
+            </p>
+            <p>
+                The best sequence of this portion of the computing-operations is thus seen to be the
+                following. Estimate the detached cloud (Form P III) and compute the solar radiation
+                and the descending radiation from the atmosphere (P IV, V, VI), make a guess
+                <m>\theta'</m> at the surface temperature, and put on Form P III the corresponding
+                measures of turbulence near the ground which we have denoted by
+                <m>\bar{\xi}_{G8}</m> and <m>\copticmi</m>. From these find the trial values of the
+                fluxes of evaporation and of heat at the interface. Find also the long-wave radiation
+                which would leave the earth if it had the temperature <m>\theta'</m>. Put all these
+                quantities into equation <xref ref="ch8-eq-2-15-20"/> and so determine the
+                temperature correction <m>\copticdalda</m>. This is done on Forms P IX, X. Then
+                correct the separate quantities to the true temperature of the surface, and proceed
+                to other parts of the computing.
+            </p>
+            <p>
+                The partition coefficient, which was discussed in
+                Ch. 4/8/4<!-- XREF: ch4, Ch. 4/8/4 -->, does not appear in this revised treatment.
+            </p>
+        </subsection>
+
+        <!-- page 176 (PDF 194) -->
+        <!-- Original: Ch. 8/2/16. The thermal boundary condition for vegetation (PreTeXt numbers it 8.3.16) -->
+        <subsection xml:id="ch8-sec-2-16">
+            <title>The thermal boundary condition for vegetation</title>
+            <p>
+                This may be discussed as a variation of the process described in
+                <xref ref="ch8-sec-2-15" text="custom">Ch. 8/2/15</xref> for bare soil.
+            </p>
+            <p>
+                We may neglect any accumulation of heat in the vegetation film itself. Thus, for
+                example, in a field of ripe wheat the mass<fn xml:id="ch8-fn-fream">Fream's
+                <pubtitle>Elements of Agriculture</pubtitle>, 10th edn. pp. 320<ndash/>321. An acre is
+                <m>4{\cdot}047\times10^7</m> cm<m>^2</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 4·047 kept as printed --></fn>
+                of the vegetation is about 2·4 tons per acre, that is 6 tons per hectare, which is
+                0·06 gram cm<m>^{-2}</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 2·4, 0·06 kept as printed -->
+                The mass of the vegetation is therefore of the same order as the mass of the layer of
+                air between the tops of the stalks and the soil; and the sum of the two masses is
+                negligible in comparison with that of the conventional stratum of air which extends
+                up to 2 km.
+            </p>
+            <p>
+                It is at the height where the foliage is densest that most of the radiation is
+                converted to heat, and most of the water is evaporated. A suffix is needed for this
+                height; let it be <m>A</m>. In place of the conductance <m>C_{11,10}</m> of
+                <xref ref="ch8-sec-2-15" text="custom">Ch. 8/2/15</xref> we have now two conductances
+                in series, one <m>C_{11,10}</m> as before, the other <m>C_{10,A}</m>, so that
+                <md>
+                    <mrow>C_{11,A}=\frac{1}{1/C_{11,10}+1/C_{10,A}}.</mrow>
+                </md>
+            </p>
+            <p>
+                T. Bedford Franklin (<pubtitle>Edinburgh Roy. Soc. Proc.</pubtitle> Vol. 39, Part 2,
+                No. 10) has called attention to the great resistance offered to heat-flow by moss, by
+                a carpet of dead leaves or by grass, instancing a primrose flowering with its roots and
+                flowers in temperatures differing by 10<degree/> C. This thermal resistance may come into
+                either <m>1/C_{11,10}</m> or <m>1/C_{10,A}</m> but not into both. Similarly we may
+                regard <m>1/C_{AL}</m> as in series with <m>1/C_{L9}</m>.
+            </p>
+            <p>
+                For the evaporation from the foliage we have, according to
+                <xref ref="ch8-eq-2-11-5" text="custom">Ch. 8/2/11 # 5</xref>, if <m>\mu(\theta)</m>
+                be a contraction for the <m>\mu</m> of air saturated at temperature <m>\theta</m> and
+                pressure <m>p_G</m>,
+                <md>
+                    <mrow>\Xi=\frac{\mu(\theta_A)-\mu_9}{A+B}=C_\mu\{\mu(\theta_A)-\mu_9\},</mrow>
+                </md>
+                where <m>C_\mu</m> is a contraction for <m>1/(A+B)</m> of
+                <xref ref="ch8-sec-2-11" text="custom">Ch. 8/2/11</xref>.
+            </p>
+            <p>
+                Otherwise the process is so similar to that for bare soil that it has been possible to
+                set them both out on the same computing forms P IX, X.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/17. The eddy-flux and accumulation of water-substance in the upper layers (PreTeXt numbers it 8.3.17) -->
+        <subsection xml:id="ch8-sec-2-17">
+            <title>The eddy-flux and accumulation of water-substance in the upper layers</title>
+            <p>
+                This is required at the height where strata meet, and may be typified by the
+                expression, applicable at the height <m>h_6</m>,
+                <md>
+                    <mrow>\frac{\xi_6}{g}\cdot\frac{\bar{\mu}_{86}-\bar{\mu}_{64}}{\frac{1}{2}(p_8-p_4)}=\frac{\xi_0}{g}\cdot\frac{\mu_7-\mu_5}{p_7-p_5},</mrow>
+                </md>
+                <!-- As printed: the second xi has the subscript 0 (read at 600 dpi), where xi_6 is meant -->
+                which is a mass of water per area and per time.
+            </p>
+            <p>
+                From the difference between the fluxes at adjacent levels there follows the rate of
+                accumulation of mass of water per area of each stratum. On dividing by the mass of
+                atmosphere per area of the stratum we get the rate of increase of <m>\mu</m>. But the
+                mass
+                <!-- page 177 (PDF 195) -->
+                of air is, for example, <m>(p_6-p_4)/g</m>. This <m>g</m> cancels with those in the
+                preceding expressions so that it is more convenient to omit <m>g</m> throughout. This
+                may also be seen from the fact that the diffusion equation for <m>\mu</m> is
+                <md>
+                    <mrow>\frac{\bar{D}\mu}{\bar{D}t}=\frac{\partial}{\partial p}\left(\xi\frac{\partial\mu}{\partial p}\right),</mrow>
+                </md>
+                which does not contain <m>g</m>. The computing form is denoted by P XI.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/18. The flux and accumulation of entropy by stirring (PreTeXt numbers it 8.3.18) -->
+        <subsection xml:id="ch8-sec-2-18">
+            <title>The flux and accumulation of entropy by stirring</title>
+            <p>
+                We have arrived at the flux of entropy-per-mass at the surface of sea, bare soil
+                and vegetation (<xref ref="ch8-sec-2-14" text="custom">Ch. 8/2/14</xref>,
+                <xref ref="ch8-sec-2-15" text="custom">Ch. 8/2/15</xref>,
+                <xref ref="ch8-sec-2-16" text="custom">Ch. 8/2/16</xref> respectively).
+            </p>
+            <p>
+                It now remains to continue the process in the upper layers. This is done in a
+                manner so similar to that already described for water in
+                <xref ref="ch8-sec-2-17" text="custom">Ch. 8/2/17</xref> that it is only necessary
+                here to say that, although the coefficient <m>\xi</m> is provisionally taken as the
+                same for both <m>\sigma</m> and <m>\mu</m>, yet we must expect a discrimination
+                between the two cases as more knowledge is gained.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/19. Collecting the various gains of entropy-per-mass (PreTeXt numbers it 8.3.19) -->
+        <subsection xml:id="ch8-sec-2-19">
+            <title>Collecting the various gains of entropy-per-mass</title>
+            <p>
+                Those due to eddy diffusion, to emission or absorption of radiation, to precipitation
+                and to molecular-dissipation are brought together on Form P XII and added. The
+                gain of entropy due to radiation is reckoned in the usual way as the gain of energy
+                divided by the temperature.
+            </p>
+            <p>
+                The entropy-change which would be produced by the change in water-content,
+                if pressure and density were unaltered, is required in connection with the vertical
+                velocity. This entropy-change is <m>\alpha_\mu\cdot D\mu/Dt</m>. These quantities are
+                also collected in Form P XII.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/20. The horizontal divergence of momentum per volume (PreTeXt numbers it 8.3.20) -->
+        <subsection xml:id="ch8-sec-2-20">
+            <title>The horizontal divergence of momentum per volume</title>
+            <p>
+                This, expressed in symbols, is
+                <m>\frac{\delta M_E}{\delta e}+\frac{\delta M_N}{\delta n}-M_N\frac{\tan\phi}{a}</m>
+                and is next computed for each stratum. This expression will be denoted by
+                <m>\operatorname{div}'_{EN}M</m>; the dash serving to distinguish it from the
+                corresponding expression with differential coefficients in place of difference
+                ratios. The arrangement of the computing has been shown on
+                p. 9<!-- XREF: ch2, page 9 (PDF 27), the computation of the pressure-changes on the chessboard pattern -->.
+                The computing form is P XIII.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/21. Pressure change at the ground (PreTeXt numbers it 8.3.21) -->
+        <subsection xml:id="ch8-sec-2-21">
+            <title>Pressure change at the ground</title>
+            <p>
+                Then <m>\operatorname{div}'_{EN}M</m> in each stratum is multiplied by the
+                corresponding value of <m>g</m> and <m>g\operatorname{div}'_{EN}M</m> is summed for
+                all strata. This sum is equal to the rate of decrease of surface pressure. The pressure
+                changes at higher levels cannot be determined until the vertical momentum has been
+                found, but it has been thought convenient to collect all pressure changes on the same
+                form P XIII.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/22. The up-grade of the vertical velocity in the stratosphere (PreTeXt numbers it 8.3.22) -->
+        <subsection xml:id="ch8-sec-2-22">
+            <title>The up-grade of the vertical velocity in the stratosphere</title>
+            <p>
+                This is found by Ch. 6/6 # 21<!-- XREF: ch6, Ch. 6/6 # 21 --> on computing form
+                P XIV. Closely connected with the vertical velocity in the stratosphere is the
+                temperature-change, which has therefore been placed on the same form. It is computed
+                from Ch. 6/7/3 # 8<!-- XREF: ch6, Ch. 6/7/3 # 8 -->.
+            </p>
+        </subsection>
+
+        <!-- page 178 (PDF 196) -->
+        <!-- Original: Ch. 8/2/23. The vertical velocity in the four lower strata (PreTeXt numbers it 8.3.23) -->
+        <subsection xml:id="ch8-sec-2-23">
+            <title>The vertical velocity in the four lower strata</title>
+            <p>
+                This is computed from an equation which is identical in effect with
+                <xref ref="ch5-eq-5-9" text="custom">Ch. 5/5 # 9</xref> if the air is clear, but which
+                is more general in so far as expressions in <m>\alpha_\rho</m>, <m>\alpha_p</m>,
+                <m>\alpha_\mu</m> which are defined with reference to air that is either cloudy or
+                clear, replace those in <m>\gamma_p</m>, <m>\gamma_v</m> which are correct only for
+                clear air. This equation is obtained directly from the general form
+                <xref ref="ch5-eq-12" text="custom">Ch. 5/1 # 12</xref> by using the permissible
+                approximations <xref ref="ch5-eq-13" text="custom">Ch. 5/2 # 13</xref>,
+                <xref ref="ch5-eq-14" text="custom">14</xref>. It is here employed in the
+                differentiated form as follows
+                <!-- Original: (1) of Ch. 8/2/23 -->
+                <md>
+                    <mrow>\frac{\partial}{\partial p}\left\{\frac{\alpha_\rho}{\alpha_p}g\rho^2\frac{\partial v_H}{\partial p}\right\}=\operatorname{div}_{EN}v+\frac{\partial}{\partial p}\left\{\frac{\alpha_\rho}{\alpha_p}\rho\cdot\operatorname{div}_{EN}v\right\}+\frac{\partial}{\partial p}\left\{\frac{1}{\alpha_p}\left(\frac{D\sigma}{Dt}-\alpha_\mu\frac{D\mu}{Dt}\right)\right\}</mrow>
+                    <mrow xml:id="ch8-eq-2-23-1" number="yes">\qquad-\left\{\left(\frac{\partial v_E}{\partial p}\right)_{\lambda,\phi}\times\left(\frac{\partial p}{\partial e}\right)_{h,\phi}+\left(\frac{\partial v_N}{\partial p}\right)_{\lambda,\phi}\times\left(\frac{\partial p}{\partial n}\right)_{h,\lambda}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Alternatively <xref ref="ch5-eq-18" text="custom">Ch. 5/2 # 18</xref> might have been
+                used, after reinsertion of <m>\alpha_\rho</m>, <m>\alpha_p</m>, <m>\alpha_\mu</m>, but
+                I doubt if the computations would have been any simpler, especially as the varying
+                thickness of the lowest stratum implies that
+                <md>
+                    <mrow>\int_{h_G}^{h_8}\operatorname{div}_{EN}m\cdot dh\qquad\text{is not equal to}\qquad\operatorname{div}_{EN}\int_{h_G}^{h_8}m\cdot dh.</mrow>
+                </md>
+            </p>
+            <p>
+                Whatever process is employed we require it to yield <m>v_H</m> at the heights where
+                strata meet, for those are the heights at which <m>v_H</m> has to be inserted in the
+                equation of continuity of mass. That being so, <m>\partial v_H/\partial p</m> must be
+                tabulated at the middle heights of the strata, and <m>\partial^2v_H/\partial p^2</m>,
+                or other second derivatives, at the same heights as <m>v_H</m>.
+            </p>
+            <p>
+                As explained in <xref ref="ch5-sec-3" text="custom">Ch. 5/3</xref> the first running
+                sum is made downwards, because <m>\partial v_H/\partial h</m> is known at the top from
+                <xref ref="ch8-sec-2-22" text="custom">Ch. 8/2/22</xref>; but the second running sum is
+                made upwards, because <m>v_H</m> is known at the ground in terms of the slope and
+                surface wind, thus
+                <!-- Original: (2) of Ch. 8/2/23 -->
+                <md>
+                    <mrow xml:id="ch8-eq-2-23-2" number="yes">(v_H)_G=\left(v_E\frac{\partial h}{\partial e}+v_N\frac{\partial h}{\partial n}\right)_G.</mrow>
+                </md>
+                The surface wind is not a main variable and has to be estimated specially, for
+                insertion in <xref ref="ch8-eq-2-23-2"/>, from statistics of its relation to
+                <m>M_{G8}</m>.
+            </p>
+            <p>
+                The vertical velocity equation might be called the keystone of the whole system,
+                as so many other equations remain incomplete until the vertical velocity has been
+                inserted.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/24. The pressure changes at all levels (PreTeXt numbers it 8.3.24) -->
+        <subsection xml:id="ch8-sec-2-24">
+            <title>The pressure changes at all levels</title>
+            <p>
+                These are found, by way of the equation of continuity of mass, which can now be
+                completed by the introduction of the vertical momentum. It gives first
+                <m>\partial R/\partial t</m> for each stratum. Then forming
+                <m>g\cdot\partial R/\partial t</m> and making a running sum from above downwards
+                we get <m>\partial p/\partial t</m> at the boundaries of the strata. Computing Form
+                P XIII.
+            </p>
+        </subsection>
+
+        <!-- page 179 (PDF 197) -->
+        <!-- Original: Ch. 8/2/25. The changes in the water-content (PreTeXt numbers it 8.3.25) -->
+        <subsection xml:id="ch8-sec-2-25">
+            <title>The changes in the water-content</title>
+            <p>
+                For each of the lower strata these are next calculated by means of the equation
+                Ch. 4/3/ # 8<!-- XREF: ch4, Ch. 4/3 # 8 (printed "Ch. 4/3/# 8") --> which brings
+                together the changes due to turbulence and to <q>advection.</q>
+            </p>
+            <p>
+                This equation spreads itself over four coordinate differences in both latitude and
+                longitude. Terms such as <m>\frac{\delta}{\delta e}\left(M_E\frac{W}{R}\right)</m>
+                involve horizontal interpolations, since <m>M_E</m> is not given above the same points
+                on the map as is <m>\mu=W/R</m>. Form P XVII.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/26. Changes in the soil (PreTeXt numbers it 8.3.26) -->
+        <subsection xml:id="ch8-sec-2-26">
+            <title>Changes in the soil</title>
+            <p>
+                The changes in the water-content of the soil can now be computed by means of
+                Ch. 4/10/2 # 5<!-- XREF: ch4, Ch. 4/10/2 # 5 --> and the change in its temperature by
+                means of Ch. 4/10/3 # 10<!-- XREF: ch4, Ch. 4/10/3 # 10 -->. Computing Forms P XVIII
+                and P XIX have been drawn up for this purpose.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/2/27. Changes in the sea (PreTeXt numbers it 8.3.27) -->
+        <subsection xml:id="ch8-sec-2-27">
+            <title>Changes in the sea</title>
+            <p>
+                The change of temperature of the surface of the sea during our time-step will
+                next need to be estimated. Its surface temperature may in many places be sufficiently
+                forecasted by mean values for the same date in previous years. If that does not
+                suffice, a more elaborate procedure has been sketched in
+                Ch. 4/10/1<!-- XREF: ch4, Ch. 4/10/1 -->.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Ch. 8/3. Operations centered in columns marked "M" on the chessboard map (PreTeXt numbers it 8.4). The heading carries a footnote mark; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of Ch. 8/3/1. -->
+    <section xml:id="ch8-sec-3">
+        <title>Operations centered in columns marked <q><m>M</m></q> on the chessboard map</title>
+
+        <!-- Original: Ch. 8/3/1. Eddy-shearing-stresses (PreTeXt numbers it 8.4.1) -->
+        <subsection xml:id="ch8-sec-3-1">
+            <title>Eddy-shearing-stresses</title>
+            <p>
+                The surface-shearing-stress<fn xml:id="ch8-fn-frontispiece">See the
+                <xref ref="frontispiece" text="custom">Frontispiece</xref>.</fn><!-- footnote moved here from the heading of Ch. 8/3 -->
+                is estimated from statistics with reference to the <q>roughness</q> of the surface and
+                to the strength of the wind, as represented by <m>M_E</m>, <m>M_N</m>. The angle by
+                which the vector <m>(M_E, M_N)</m> is veered from the surface-shearing-stress is also
+                estimated from statistics. The table on
+                p. 84<!-- XREF: ch4, Ch. 4/8/3, page 84 (PDF 102), table of observations of wind -->
+                was prepared for this purpose. Then the east and north components of the stress are
+                calculated by expressions Ch. 4/8/3 # 4, 5<!-- XREF: ch4, Ch. 4/8/3 # 4, 5 -->, or
+                more easily by a chart ruled with both polar and Cartesian coordinates.
+            </p>
+            <p>
+                The shearing stresses at the upper levels <m>h_8</m>, <m>h_6</m>, <m>h_4</m> are
+                computed by equations such as Ch. 4/8/2 # 2<!-- XREF: ch4, Ch. 4/8/2 # 2 -->,
+                equations which are derived from the diffusion equation
+                Ch. 4/8/0 # 15<!-- XREF: ch4, Ch. 4/8/0 # 15 -->. But the constant <m>\xi</m> is not
+                necessarily the same for velocity as for water or potential temperature. See the
+                observations on pp. 72 to 76<!-- XREF: ch4, Ch. 4/8/1, pages 72 to 76 (PDF 90-94), observed values of the eddy-viscosity -->.
+                The computing form is marked M I. The difference between the shearing stresses at the
+                bottom and at the top of each stratum is transferred to the appropriate dynamical
+                equation.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/3/2. Dynamics of the stratosphere (PreTeXt numbers it 8.4.2) -->
+        <subsection xml:id="ch8-sec-3-2">
+            <title>Dynamics of the stratosphere</title>
+            <p>
+                The stratosphere has some special terms in its dynamical equations, as set out in
+                Ch. 6/4 # 7, 8<!-- XREF: ch6, Ch. 6/4 # 7, 8 -->. These are computed on Form M II.
+                They spread over six times the smallest coordinate difference in use. We also require
+                <m>v_E</m>, <m>v_N</m> at the height <m>h_2</m>. To find these, an extrapolation is
+                made to <m>h_2</m> from above, using equations
+                Ch. 6/3 # 7, 8<!-- XREF: ch6, Ch. 6/3 # 7, 8 -->. A
+                <!-- page 180 (PDF 198) -->
+                second extrapolation is made to <m>h_2</m> from below, assuming that <m>m_E</m>,
+                <m>m_N</m> do not vary with height in the stratum <m>h_4</m> to <m>h_2</m>. The mean
+                of these two extrapolated values is used in the dynamical equations.
+            </p>
+        </subsection>
+
+        <!-- Original: Ch. 8/3/3. Dynamics of lower strata (PreTeXt numbers it 8.4.3) -->
+        <subsection xml:id="ch8-sec-3-3">
+            <title>Dynamics of lower strata</title>
+            <p>
+                Finally <m>\partial M_E/\partial t</m> and <m>\partial M_N/\partial t</m> are
+                determined from the dynamical equations
+                Ch. 4/4 # 11, 12<!-- XREF: ch4, Ch. 4/4 # 11, 12 -->. The terms such as
+                <m>\frac{\delta}{\delta n}\left(\frac{M_EM_N}{R}\right)</m> spread over four times the
+                least coordinate difference in use. They are best expanded in forms such as
+                <md>
+                    <mrow>\frac{\delta}{\delta n}\left(\frac{M_EM_N}{R}\right)=\frac{1}{R}\frac{\delta}{\delta n}(M_EM_N)+M_EM_N\frac{\delta}{\delta n}\left(\frac{1}{R}\right).</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Ch. 8/4. Concluding remarks (PreTeXt numbers it 8.5) -->
+    <section xml:id="ch8-sec-4">
+        <title>Concluding remarks</title>
+        <p>
+            The cycle is now complete, for it has been shown that the time-changes of each
+            one of the initially tabulated variables can be computed approximately by means of
+            the stated equations, without bringing in any outside information, except a few
+            statistical data. The system is thus <q>lattice reproducing.</q> The above applies to
+            points not too near the edge of the region on the map for which the initial values were
+            given. New values after <m>\delta t</m> can only be obtained for a smaller area. Ways of
+            avoiding this loss have been proposed in <xref ref="ch7" text="custom">Ch. 7</xref>.
+        </p>
+        <p>
+            It is curious that of the two very similar equations, one for the conveyance (or
+            <q>advection</q>) of water-per-mass, the other for the conveyance of entropy-per-mass,
+            given respectively in Ch. 4/3<!-- XREF: ch4, Ch. 4/3 --> and
+            Ch. 4/5/2<!-- XREF: ch4, Ch. 4/5/2 -->, only the one for water appears explicitly
+            in the calculations for the lower strata. The equation for the conveyance of
+            entropy-per-mass is used in finding the equation for the vertical velocity, and does
+            not arise again.
+        </p>
+    </section>
 </chapter>
