@@ -8,6 +8,18 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\copticdalda}{\text{ⲇ}}
+            \newcommand{\copticmi}{\text{ⲙ}}
+            \newcommand{\coptiche}{\text{ϩ}}
+            \newcommand{\copticshai}{\text{ϣ}}
+            \newcommand{\copticjanja}{\text{ϫ}}
+            \newcommand{\soilvapourdensity}{\mathcal{F}}
+            \newcommand{\leafevaporation}{\heartsuit}
+            \newcommand{\schmidtpartition}{\text{≋}}
+            \newcommand{\stefanconstant}{\text{Ↄ}}
+            \newcommand{\absorptivity}{\text{ᴧ}}
+            \newcommand{\scatterivity}{\text{ꞙ}}
+            \newcommand{\interfaceemissivity}{\text{ȣ}}
         </macros>
     </docinfo>
 
