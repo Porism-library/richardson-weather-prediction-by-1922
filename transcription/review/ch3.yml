@@ -1,0 +1,44 @@
+entry: ch3
+decisions:
+  - pdf_page: 34
+    where: "Ch. 3/2, first paragraph, '10·5 km'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Raised decimal point kept in the form conventions.md prescribes (8·41 in text, 8{\\cdot}41 in math); the book-wide keep-or-modernise choice is not for this entry."
+  - pdf_page: 35
+    where: "Ch. 3/2, first paragraph, alternative (1), and footnote ch3-fn-dines-mem"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "Space after the possessive apostrophe lost in three places: Bjerknes' charts, Bjerknes' system, Bjerknes' synoptic charts; restored as the page prints."
+  - pdf_page: 35
+    where: "Ch. 3/2, alternative (2), '2·0, 4·2, 7·2, 11·8 kilometres'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Raised decimal points kept in the form conventions.md prescribes."
+  - pdf_page: 37
+    where: "Ch. 3/5 display; Ch. 3/6, '313·09 km' and '2·0, 4·2, 7·2, 11·8 km'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Raised decimal points kept in the form conventions.md prescribes (text ·, math {\\cdot})."
+  - pdf_page: 38
+    where: "Postscript, '11·8 km'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Raised decimal point kept in the form conventions.md prescribes."
+  - pdf_page: 38
+    where: "Postscript (ch3-postscript)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The page sets the Postscript as a run-in paragraph at the end of Ch. 3/7, under the running head Ch. 3/7, with no division heading of its own; a titled paragraphs block at the end of that section renders it as printed. The comment records that its content looks back over the chapter."
+summary: "Three lost spaces after the possessive in Bjerknes' (PDF 35) restored. The raised-decimal flags are rejected because the conventions' prescribed form is already followed, and the Postscript stays where the page puts it."
