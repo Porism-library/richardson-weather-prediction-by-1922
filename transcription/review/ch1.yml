@@ -1,0 +1,10 @@
+entry: ch1
+decisions:
+  - pdf_page: 20
+    where: "paragraph 'In Ch. 8 ...', line 4: 'by the finite difference operator δ.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At zoom the sign is a δ in a different, more upright sort, with a short stroke across its top hook. It stands alone in the text, not next to t as on PDF 19. The sentence names it 'the finite difference operator', set against ∂, so it can only be δ, and the shape of the sort does not change the mathematics. <m>\\delta</m> is right and needs no comment."
+summary: "The single low-confidence finding (an oddly cut δ on PDF 20) is rejected: the scan shows δ in a different sort, and the transcription already reads it correctly. No changes to the entry or to conventions.md."
