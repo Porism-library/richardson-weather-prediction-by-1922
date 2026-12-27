@@ -79,6 +79,7 @@
                 <cell><m>e</m></cell>
                 <cell>Base of natural logarithms</cell>
                 <cell>Bazo di logaritmi naturala</cell>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <cell>2·71828</cell>
             </row>
             <row>
@@ -425,6 +426,7 @@
             <row>
                 <cell><m>\theta</m></cell>
                 <cell>Temperature, absolute</cell>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <cell>Temperaturo de <m>-273^\circ{\cdot}1</m> C.</cell>
                 <cell/>
             </row>
@@ -460,6 +462,7 @@
             </row>
             <row>
                 <cell><m>\pi</m></cell>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <cell>3·14159<ellipsis/></cell>
                 <cell/>
                 <cell/>
@@ -512,6 +515,7 @@
                 <cell><m>\omega</m></cell>
                 <cell>Angular velocity of earth</cell>
                 <cell>Angulala rapideso di la tero</cell>
+                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <cell><m>0{\cdot}729211\times 10^{-4}\,\text{sec}^{-1}</m></cell>
             </row>
         </tabular>
@@ -643,7 +647,7 @@
                 <cell>Ch. 4/10/2 # 3<!-- XREF: ch4, Ch. 4/10/2 # 3 --></cell>
             </row>
             <row>
-                <!-- FLAG: three stacked wavy lines (conventions: invented signs, not settled); macro \schmidtpartition -->
+                <!-- FLAG: two stacked wavy lines, as the page shows at zoom (conventions: invented signs, not settled, describe three); macro \schmidtpartition, now set as three-line ≋ in main.ptx -->
                 <cell><m>\schmidtpartition</m></cell>
                 <cell>Partition coefficient of W. Schmidt</cell>
                 <cell>Koeficiento di W. Schmidt pri divido</cell>
@@ -665,7 +669,7 @@
                 <cell>Ch. 4/7/2 # 5<!-- XREF: ch4, Ch. 4/7/2 # 5 --></cell>
             </row>
             <row>
-                <!-- FLAG: a script f struck through (conventions: invented signs, not settled); macro \scatterivity -->
+                <!-- FLAG: a sloping stem with an asterisk-like cluster at the top and a short cross-stroke near the foot (conventions: invented signs, not settled, call it a struck-through script f); macro \scatterivity -->
                 <cell><m>\scatterivity</m></cell>
                 <cell>Scatterivity * per density</cell>
                 <cell>Dissemiveso po denseso</cell>
@@ -757,6 +761,7 @@
             The actual heights selected are exactly as follows:
         </p>
         <!-- The dot leaders after the row heads are left out. -->
+        <!-- FLAG: raised decimal points in the heights 2·0, 4·2, 7·2, 11·8 (conventions: raised decimal point, not settled) -->
         <tabular>
             <col/>
             <col halign="right"/>
