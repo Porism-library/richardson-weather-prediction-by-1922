@@ -391,7 +391,7 @@
                 <cell>Coefficients relating to entropy</cell>
                 <cell>Koeficienti pri entropio*</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line><line>(Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->)</line></cell>
+                <cell><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line><line>(Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->)</line></cell>
             </row>
             <row>
                 <cell><m>\gamma_v, \gamma_p</m></cell>
@@ -478,14 +478,14 @@
                 <cell>Entropy per mass of atmosphere</cell>
                 <cell>Entropio* po maso di atmosfero</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line></cell>
+                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
             </row>
             <row>
                 <cell><m>\tau</m></cell>
                 <cell>Potential temperature</cell>
                 <cell>Temperaturo ye ula preso normala se nek kaloro nek aquo esas perdita</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line>Ch. 8/2/6<!-- XREF: ch8, Ch. 8/2/6 --></line></cell>
+                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
             </row>
             <row>
                 <cell><m>\upsilon</m></cell>
@@ -537,7 +537,7 @@
                 <cell>Radiant energy absorbed at interface per area and per time</cell>
                 <!-- The page shows "c" between "areo" and "po", the bar of the e worn away: read "e" (Ido "and"), as in the row for Ξ. -->
                 <cell>Radiada energio absorbata an interfaco po areo e po tempo</cell>
-                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+                <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/15</cell>
             </row>
             <row>
                 <cell><m>\Delta</m></cell>
@@ -567,7 +567,7 @@
                 <cell><m>\Xi</m></cell>
                 <cell>Mass of water evaporating from interface per horizontal area and per time</cell>
                 <cell>Maso di aquo vaporeskanta de interfaco po horizontala areo e po tempo</cell>
-                <cell>Ch. 8/2/11, 12<!-- XREF: ch8, Ch. 8/2/11, 12 --></cell>
+                <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/11, 12</cell>
             </row>
             <row>
                 <cell><m>\Sigma</m></cell>
@@ -588,7 +588,7 @@
                 <cell><line><m>\Phi</m></line><line><m>\Upsilon</m></line></cell>
                 <cell>Relate to vertical velocity in the stratosphere</cell>
                 <cell>Relatas vertikala rapideso en la supra strato</cell>
-                <cell><line>Ch. 6/6 # 23<!-- XREF: ch6, Ch. 6/6 # 23 --></line><line>Ch. 6/6 # 22<!-- XREF: ch6, Ch. 6/6 # 22 --></line></cell>
+                <cell><line><xref ref="ch6" text="custom">Ch. 6</xref>/6 # 23</line><line><xref ref="ch6" text="custom">Ch. 6</xref>/6 # 22</line></cell>
             </row>
             <row>
                 <cell><m>\Omega</m></cell>
@@ -616,7 +616,7 @@
                 <cell><m>\copticdalda</m> (dalda)<!-- Original: footnote † below the table --><tn>I am indebted to Prof. Flinders Petrie for the names of these Coptic letters.</tn></cell>
                 <cell>Correction to the estimate of surface temperature</cell>
                 <cell>Korektilo al konjekturo di temperaturo interfacala</cell>
-                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+                <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/15</cell>
             </row>
             <row>
                 <!-- FLAG: Coptic mi (conventions: Coptic letters, not settled); macro \copticmi -->
@@ -680,7 +680,7 @@
                 <cell><m>\interfaceemissivity</m></cell>
                 <cell>Emissivity of interface for long waves</cell>
                 <cell>Emisiveso di interfaco por ondi longa</cell>
-                <cell>Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 --></cell>
+                <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/15</cell>
             </row>
         </tabular>
     </section>
@@ -811,7 +811,7 @@
         </p>
         <p>
             To make the foregoing notation run on without a break from air to soil, the surface of the soil is denoted by <m>z_{10}</m> and successive depths by <m>z_{11}</m>, <m>z_{12}</m>, <m>z_{13}</m>, etc.
-            (See Ch. 8/2/15<!-- XREF: ch8, Ch. 8/2/15 -->.)
+            (See <xref ref="ch8" text="custom">Ch. 8</xref>/2/15.)
         </p>
         <p>
             The same subscripts are used to denote limits of integration with respect to height, thus

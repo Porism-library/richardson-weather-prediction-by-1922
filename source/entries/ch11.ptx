@@ -38,7 +38,7 @@
             <p>
                 When the observations are taken at stations scattered irregularly, an interpolation
                 has to be made to find the initial data at the centres of the chequers of our
-                chessboard. It has been mentioned in Ch. 9/1<!-- XREF: ch9, Ch. 9/1 --> that this
+                chessboard. It has been mentioned in <xref ref="ch9" text="custom">Ch. 9</xref>/1 that this
                 interpolation was found to be both troublesome and inaccurate, as may be evident
                 from the map on p. 184<!-- XREF: ch9, Ch. 9/1, page 184 (PDF 202), map of points for pressure (P) and momentum (M) -->.
             </p>
@@ -60,7 +60,7 @@
                 if observing stations for pressure and for velocity could be arranged alternately in
                 rectangular order in the pattern shown in the
                 <xref ref="frontispiece" text="custom">frontispiece</xref>, modified where necessary
-                by devices such as those proposed in Ch. 7/3<!-- XREF: ch7, Ch. 7/3 -->,
+                by devices such as those proposed in <xref ref="ch7" text="custom">Ch. 7</xref>/3,
                 7/4<!-- XREF: ch7, Ch. 7/4 -->, 7/5<!-- XREF: ch7, Ch. 7/5 -->.
             </p>
         </paragraphs>
