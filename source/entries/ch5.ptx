@@ -482,6 +482,7 @@
                 over Europe, with the following results:
             </p>
             <!-- Original: unnumbered, untitled table; boxed, with a double rule between its two halves -->
+            <!-- FLAG: raised decimal point (conventions.md, not settled): every height in this table (20·5 ... 0·5, [0·0) is printed with a raised point and kept as · -->
             <tabular top="minor" bottom="minor" left="minor" halign="center">
                 <col right="minor"/>
                 <col right="major"/>
@@ -507,7 +508,7 @@
             </tabular>
             <!-- Original: note in small type, centred under the table -->
             <p>
-                Note <m>g</m> has here been taken as 980 and <m>\gamma_v/\gamma_p</m> as 1/1·405.
+                Note <m>g</m> has here been taken as 980 and <m>\gamma_v/\gamma_p</m> as 1/1·405.<!-- FLAG: raised decimal point (conventions.md, not settled), kept as printed -->
                 The latter is of doubtful validity in a moisture-containing atmosphere.
             </p>
             <!-- page 122 (PDF 140) -->

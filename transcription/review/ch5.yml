@@ -1,0 +1,10 @@
+entry: ch5
+decisions:
+  - pdf_page: 139
+    where: "Ch. 5/4, case (ivA): table of the integral (height columns) and the note under it (1/1·405)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints raised decimal points (20·5 ... 0·5, [0·0, 1/1·405), and the transcription already has these readings right. conventions.md leaves the raised decimal point unsettled and says to flag each occurrence, so I added FLAG comments: one covering the table's height columns and one after 1/1·405 in the note. The text itself is unchanged. Whether to keep · or switch to . is still the book-wide decision named in conventions.md."
+summary: "Both reviewers made the same single finding, and it was confirmed on PDF 139. The raised decimal points in the case (ivA) table and its note were read correctly but had no flag comment, though the unsettled convention asks for one. I added the flags; nothing else in the entry was changed."
