@@ -2,7 +2,307 @@
 <!-- Original: III. The choice of coordinate differences -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The choice of coordinate differences</title>
-    <p>
-        Not yet transcribed (printed pages 16-20).
-    </p>
+
+    <!-- page 16 (PDF 34) -->
+    <introduction>
+        <p>
+            The choice would have to be guided by four considerations: (1) the scale of
+            variation of atmospheric disturbances, (2) the errors due to replacing
+            infinitesimals by finite differences, (3) the accuracy which is necessary in order
+            to satisfy public requirements, (4) the cost, which increases with the number of
+            points in space and time that have to be dealt with.
+        </p>
+    </introduction>
+
+    <!-- Original: Ch. 3/1 -->
+    <section xml:id="ch3-section-existing-practice">
+        <title>Existing practice</title>
+        <p>
+            In general the distance apart of telegraphic stations in the existing distribution
+            is the safest guide to the required scale of proceedings. In a <q>Map showing the
+            position of the Meteorological Stations, the observations from which are used in
+            the preparation of the daily weather report Jan.<ndash/>June 1918,</q> the mean
+            distance between a station and its immediate neighbours appears to be about 130
+            kilometres, if we confine attention to the British Isles, to which the map
+            principally relates. Or to put it another way: the number of stations marked on the
+            British Isles is 32, and the area of the polygon formed on the map by stretching a
+            string round the outermost stations is about <m>56 \times (100\text{ km})^2</m>. So
+            that if the stations were, in imagination, rearranged in rectangular order, there
+            would be enough of them to put one at the centre of each square of 132 kilometres in
+            the side.
+        </p>
+        <p>
+            From the open sea there are indeed valuable wireless reports of observations on
+            ships (see International Section of <pubtitle>Daily Weather Report of Meteor.
+            Office</pubtitle>). But, in comparison with reports coming from land stations, they
+            are scarce and irregular, and refer only to surface conditions.
+        </p>
+        <p>
+            With regard to time intervals, the existing practice of making observations for
+            telegraphic purposes every 12 hours, or sometimes every 6 hours, is again our safest
+            guide.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 3/2 -->
+    <section xml:id="ch3-section-horizontal-layers">
+        <title>The division into horizontal layers</title>
+        <p>
+            In making a conventional division of the atmosphere into horizontal layers the
+            following considerations have to be borne in mind. It is desirable to have one
+            conventional dividing surface at or near the natural boundary between the
+            stratosphere and troposphere, at an average height of 10·5 km<!-- Original: footnote * (PDF 34) --><fn xml:id="ch3-fn-gold-dines">E. Gold, <pubtitle>Geophys. Mem.</pubtitle> V.; W. H. Dines, <pubtitle>Geophys. Mem.</pubtitle> II.</fn>
+            over Europe. Secondly, that to represent the convergence of currents at the bottom
+            of a cyclone and the divergence at the top<!-- Original: footnote † (PDF 34) --><fn xml:id="ch3-fn-dines-qj">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 38, pp. 41<ndash/>50.</fn>,
+            the troposphere must be divided into at least two layers. Thirdly, that the lowest
+            kilometre is distinguished from all the others by the disturbance due to the
+            <!-- page 17 (PDF 35) -->
+            ground. Thus it appears desirable to divide the atmosphere into not less than 4
+            layers. If the layers are of equal or approximately equal mass the treatment of many
+            parts of the subject is greatly simplified, e.g. radiation, atmospheric mixing, etc.
+            To facilitate comparison with V. Bjerknes' charts and tables, I have chosen 5 strata
+            divided at approximately 2, 4, 6, and 8 decibars.
+        </p>
+        <p>
+            This being granted, there are various ways in which the divisions may be taken:
+        </p>
+        <p>
+            (1) Divisions at the instantaneous pressures of 2, 4, 6, 8 decibars. This is
+            Bjerknes' system, except that he takes 10 sheets, not 5. The heights of the isobaric
+            surfaces become the dependent variables in place of the pressures. This system
+            readily yields elegant approximations. But it entails the inconveniences of
+            deformable coordinates, for it is equivalent to taking <m>p</m> as an independent
+            variable in place of <m>h</m>. The corresponding alterations in the equations can be
+            carried out by means of the following set of substitutions.
+        </p>
+        <p>
+            Let <m>A</m> be any variable and let the suffixes denote the quantities which remain
+            constant during the differentiations.
+        </p>
+        <p>
+            Then when <m>\phi</m> and <m>t</m> are constant,
+            <md>
+                \left(\frac{\partial A}{\partial \lambda}\right)_h
+                = \left(\frac{\partial A}{\partial \lambda}\right)_p
+                - \left(\frac{\partial A}{\partial h}\right)_\lambda
+                \left(\frac{\partial h}{\partial \lambda}\right)_p .
+            </md>
+        </p>
+        <p>
+            There is a similar equation in <m>\partial\phi</m> when <m>\lambda</m> and
+            <m>t</m> are constant.
+        </p>
+        <p>
+            Also when <m>\lambda</m>, <m>\phi</m> and <m>t</m> are constant,
+            <md>
+                \frac{\partial A}{\partial h} = -g\rho\, \frac{\partial A}{\partial p} .
+            </md>
+        </p>
+        <p>
+            Also when <m>\lambda</m> and <m>\phi</m> are constant,
+            <md>
+                \left(\frac{\partial A}{\partial t}\right)_h
+                = \left(\frac{\partial A}{\partial t}\right)_p
+                - \left(\frac{\partial A}{\partial h}\right)_t
+                \left(\frac{\partial h}{\partial t}\right)_p .
+            </md>
+            <!-- A faint dot stands above and to the right of the closing full stop (PDF 35); read as a speck. -->
+        </p>
+        <p>
+            The result of these substitutions is to produce a large number of terms. The
+            additional terms are small, but they are not always negligible in comparison with
+            the errors of observations. As observations improve they are likely to become more
+            significant. On this account I have preferred to use instead the following system:
+        </p>
+        <p>
+            (2) The divisions between the five conventional strata are taken at fixed heights
+            above mean sea-level, so chosen as to correspond to the mean heights of the 2, 4, 6
+            and 8 decibar surfaces. These mean positions<!-- Original: footnote * (PDF 35) --><fn xml:id="ch3-fn-dines-mem">W. H. Dines, <pubtitle>Geophys. Mem.</pubtitle> 2. Also Bjerknes' synoptic charts.</fn>
+            are at about 2·0, 4·2, 7·2, 11·8 kilometres over Europe.
+        </p>
+        <p>
+            Gravity has a small north-south component parallel to a surface at a fixed height
+            above sea-level, which is taken into account. The <q>horizontal</q> components of
+            wind are taken parallel to the sea surface in the theory, which in this particular
+            is much too good for the observations.
+        </p>
+        <p>
+            (3) Another alternative, and a rather tempting one, would have been to have taken
+            the divisions between the strata at fixed values of the gravity potential
+            corresponding to mean pressures of 2, 4, 6, 8 decibars. This system would be
+            particularly
+            <!-- page 18 (PDF 36) -->
+            elegant in the stratosphere. The horizontal components of wind would be defined as
+            at right angles to the force of gravity. The variation of the thickness of a stratum
+            with latitude could be taken into account in the equation of continuity of mass.
+            Analytically <m>\psi</m> would be an independent variable in place of <m>h</m>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 3/3 -->
+    <section xml:id="ch3-section-size-of-differences">
+        <title>Effect of varying the size of the finite differences</title>
+        <p>
+            The reduction of the differences of latitude and longitude in the ratio <m>n</m>
+            would multiply by <m>n^2</m> the number of stations falling on any territory. The
+            cost of maintaining observing stations is but little affected by a change in the
+            number of points in a vertical line at which observations are required, and would
+            only be affected by a reduction of the interval of time, if this necessitated an
+            extra shift of observers, as for instance a night-shift. Together we may reckon the
+            effect of reducing both <m>\delta h</m> and <m>\delta t</m> in the ratio <m>n</m>,
+            as increasing the cost perhaps in the ratio <m>n</m> instead of <m>n^2</m>. We have
+            then
+            <md>
+                <mrow>\text{Cost of stations} \amp = An^3,</mrow>
+                <mrow>\text{Cost of computing} \amp = Bn^4,</mrow>
+            </md>
+            where <m>A</m> and <m>B</m> are constants.
+        </p>
+        <p>
+            Administrative expenses would contain an element <m>C</m> independent of <m>n</m>,
+            as well as other parts which may be debited to the stations and to the computing, by
+            changing the constants <m>A</m> and <m>B</m> to <m>A'</m> and <m>B'</m>. The whole
+            cost would then be of the form
+            <md>
+                A'n^3 + B'n^4 + C.
+            </md>
+        </p>
+        <p>
+            Next, as to the accuracy obtained: it has been shown<!-- Original: footnote * (PDF 36) --><fn xml:id="ch3-fn-richardson">L. F. Richardson, <pubtitle>Phil. Trans.</pubtitle> A, Vol. 210, 1910, p. 310.</fn>
+            that in the representation of a smooth continuous function by finite differences,
+            which are in any case sufficiently small, the finite size of the differences
+            produces errors proportional to <m>1/n^2</m>.
+        </p>
+        <p>
+            Thus as <m>n</m> varied, <em>the errors would be inversely as the square root of the
+            cost of computing alone.</em> The relation to the whole cost
+            <md>
+                A'n^3 + B'n^4 + C
+            </md>
+            cannot be simply expressed until we know the values of <m>A'</m>, <m>B'</m>,
+            <m>C</m>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 3/4 -->
+    <section xml:id="ch3-section-pattern-on-map">
+        <title>The pattern on the map</title>
+        <p>
+            As has already been illustrated in the introductory example, it is very desirable
+            to arrange pressure and momentum in a special pattern like that of a chessboard. The
+            consideration of this question is deferred to <xref ref="ch7" text="custom">Ch. 7</xref>
+            as it cannot be properly discussed until we have the full differential equations
+            before us. Suffice it to point out here, that the pattern is such that the least
+            difference in latitude or longitude between similar quantities, such as pressure and
+            pressure, or wind and wind, is twice the least difference between dissimilar
+            quantities, such as pressure and wind. To what then are we to compare the distance
+            of 130 km, which we have seen is the mean distance between existing British
+            telegraphic stations? If we take 130 km as more than one alternative and as less
+            than the other, we arrive at approximately 100 km between dissimilar and 200 km
+            between similar stations, for a densely populated area.
+        </p>
+    </section>
+
+    <!-- page 19 (PDF 37) -->
+    <!-- Original: Ch. 3/5 -->
+    <section xml:id="ch3-section-square-chequer">
+        <title>Devices for maintaining a nearly square chequer</title>
+        <p>
+            There is some advantage in a chequer which is nearly a square; for the degree of
+            detail with which it is desirable to study the weather, is roughly the same in all
+            directions at any fixed point. A square-shaped chequer might be maintained in all
+            latitudes by making <m>\delta n</m> decrease towards the poles in proportion to
+            <m>\cos\phi</m>. But then the treatment would be the more detailed in the high
+            uninhabited latitudes where detail matters less. A more economical plan would be to
+            maintain <m>\delta n</m> at the same value in all inhabited latitudes and to make it
+            increase in the uninhabited polar zones; and, when the chequers became too
+            elongated, on approaching<!-- PDF 37: a short low dash at the baseline between "on" and "approaching", read as a stray mark --> the poles, to omit alternate meridians. To make this
+            possible right up to the poles, it would be necessary that the number of meridians
+            used on the equator should be divisible by 2 many times over. For instance, instead
+            of 120 meridians 3<degree/> apart it would be better to have
+            <md>
+                2^7 = 128 \text{ meridians } 2^\circ\, 48'\, 45''{\cdot}0
+                = 0{\cdot}0490874 \text{ radian apart.}
+            </md>
+            Unfortunately this was not thought of, until after the 3<degree/> difference of longitude
+            had been used in the example of <xref ref="ch9" text="custom">Ch. 9</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Ch. 3/6 -->
+    <section xml:id="ch3-section-summary">
+        <title>Summary on coordinate differences</title>
+        <p>
+            The adopted size of chequer might be a compromise between that indicated by the
+            existing practices on land and on sea; for abundance of observations on the former
+            does not compensate for scarcity of observations on the latter.
+        </p>
+        <p>
+            A satisfactory arrangement would appear to be to divide the surface into chequers by
+            parallels of latitude separated by 200 km and by meridians spaced uniformly at the
+            rate of 128 to the whole equator. The chequer is then nearly a square of
+            <m>200 \times 200</m> km in latitude 50<degree/>. At the equator even, it is not too
+            elongated, as it measures there 313·09 km east <m>\times</m> 200 km north. In
+            latitude 63<degree/> the chequer is about 142 km from east to west. As
+            <m>\frac{142}{200} = \sqrt{1/2}</m> this would be the latitude for the first omission
+            of alternate meridians. The discussion of the polar caps is deferred to
+            <xref ref="ch7" text="custom">Ch. 7</xref>. In the example of
+            <xref ref="ch9" text="custom">Ch. 9</xref> the width of the chequers is taken as 3<degree/>
+            of longitude; but that must be considered as an inferior choice. The centres of the
+            chequers are supposed to be the points for observing and recording the
+            meteorological elements. If we imagine the chequers to be coloured alternately red
+            and white, so as to produce a pattern resembling a chessboard, then it will be shown
+            in <xref ref="ch7" text="custom">Ch. 7</xref> below, that the red chequers should
+            bear the pressure, temperature and humidity, and the white chequers should bear the
+            two components of momentum; or vice versa.
+        </p>
+        <p>
+            Horizontally the atmosphere may conveniently be divided into five conventional
+            strata at the fixed heights of 2·0, 4·2, 7·2, 11·8 km above mean sea-level, heights
+            which correspond to mean pressures of 8, 6, 4, and 2 decibars. Ten layers would give
+            four times the accuracy obtained with these five layers. A technically more perfect
+            division would be to take the separating surfaces at constant gravity potential
+            instead of, as in this book, at constant height.
+        </p>
+        <p>
+            The interval of time <m>\delta t</m> has usually been taken in what follows, as 6
+            hours.
+        </p>
+    </section>
+
+    <!-- page 20 (PDF 38) -->
+    <!-- Original: Ch. 3/7 -->
+    <section xml:id="ch3-section-origin-of-longitude">
+        <title>The origin of longitude</title>
+        <p>
+            This might be determined so as to get the greatest number of stations on land, or
+            on steamship routes. If the whole world were considered, the origin would be a
+            matter of indifference, as the coast lines are so irregular. For a small group of
+            islands like the British Isles, if they could be treated as independent (as they
+            certainly cannot), choice of origin would be important. Thus taking Greenwich as
+            origin and meridians spaced equally at the rate of 128 to the equator, we find two
+            stations about 50 kilometres west of the Irish coast, and three others at a like
+            distance west of the Hebrides, of the Isle of Man and of Cornwall. By shifting the
+            origin to longitude 2<degree/> W. of Greenwich these five stations come on land, or within
+            about 10 kilometres of it; while only one other, which moves from Flamborough Head
+            into the North Sea, is lost. The arrangement with the origin at 2<degree/> W. of Greenwich
+            is shown in the <xref ref="frontispiece" text="custom">frontispiece</xref>. The
+            stations are supposed to be at the centres of the chequers.
+        </p>
+
+        <!-- Original: unnumbered Postscript, bold run-in head "Postscript:", set off from Ch. 3/7 by a wide space (PDF 38); it concerns the whole chapter -->
+        <paragraphs xml:id="ch3-postscript">
+            <title>Postscript</title>
+            <p>
+                A study of turbulence, in Ch. 4/8<!-- XREF: ch4, Ch. 4/8 -->, has disclosed
+                several reasons for taking thinner strata near the ground. The divisions might
+                for example be at heights of 50, 200 and 800 metres. The dividing surfaces would
+                need to follow, more or less, the slope of the land.
+            </p>
+            <p>
+                Again difficulties connected with the stratosphere in the tropics may make it
+                necessary to divide the atmosphere above 11·8 km into two conventional layers.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
