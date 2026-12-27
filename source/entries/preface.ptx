@@ -1,7 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
-    <p>
-        Not yet transcribed (printed pages vii-ix).
+    <!-- page vii (PDF 11) -->
+    <!-- The pencil mark at the top left and the library's accession number "498245" stamped below the footnotes of p. vii are not the book's and are not transcribed. -->
+    <p xml:id="preface-p1">
+        The process of forecasting, which has been carried on in London for many years,
+        may be typified by one of its latest developments, namely Col. E. Gold's <pubtitle>Index
+        of Weather Maps</pubtitle><!-- Original: footnote * --><fn xml:id="preface-fn-memoir"><pubtitle>Meteor. Office Geophysical Memoir</pubtitle>, No. 16, deals mainly with types of pressure distribution but foreshadows a more general indexing.</fn>. It would be difficult to imagine anything more immediately
+        practical. The observing stations telegraph the elements of present weather. At the
+        head office these particulars are set in their places upon a large-scale map. The index
+        then enables the forecaster to find a number of previous maps which resemble the
+        present one. The forecast is based on the supposition that what the atmosphere did
+        then, it will do again now. There is no troublesome calculation, with its possibilities
+        of theoretical or arithmetical error. The past history of the atmosphere is used, so to
+        speak, as a full-scale working model of its present self.
+    </p>
+    <p xml:id="preface-p2">
+        But<mdash/>one may reflect<mdash/>the <pubtitle>Nautical Almanac</pubtitle>, that marvel of accurate forecasting,
+        is not based on the principle that astronomical history repeats itself in the aggregate.
+        It would be safe to say that a particular disposition of stars, planets and satellites
+        never occurs twice. Why then should we expect a present weather map to be exactly
+        represented in a catalogue of past weather? Obviously the approximate repetition
+        does not hold good for many days at a time, for at present three days ahead is about
+        the limit for forecasts in the British Isles. This alone is sufficient reason for presenting,
+        in this book, a scheme of weather prediction, which resembles the process by which
+        the <pubtitle>Nautical Almanac</pubtitle> is produced, in so far as it is founded upon the differential
+        equations, and not upon the partial recurrence of phenomena in their ensemble.
+    </p>
+    <p xml:id="preface-p3">
+        The scheme is complicated because the atmosphere is complicated. But it has been
+        reduced to a set of computing forms. These are ready<!-- Original: footnote † --><fn xml:id="preface-fn-forms">Printed blank forms may be obtained from the Cambridge University Press, Fetter Lane, E.C. 4.</fn> to assist anyone who wishes to
+        make partial experimental forecasts from such incomplete observational data as are
+        now available. In such a way it is thought that our knowledge of meteorology might
+        be tested and widened, and concurrently the set of forms might be revised and
+        simplified. Perhaps some day in the dim future it will be possible to advance the
+        computations faster than the weather advances and at a cost less than the saving to
+        mankind due to the information gained. But that is a dream.
+    </p>
+    <p xml:id="preface-p4">
+        The present distribution of meteorological stations on the map has been governed
+        by various considerations: the stations have been outgrowths of existing astronomical
+        or magnetic observatories; they have adjoined the residence of some independent
+        enthusiast, or of the only skilled observer available in the district; they have been set
+        out upon the confines of the British Isles so as to include between them as much
+        weather as possible; or they have been connected with aerodromes in order to
+        <!-- page viii (PDF 12) -->
+        exchange information with airmen. On the map the dots representing the positions of
+        the stations look as if they had fallen from a pepperpot. The nature of the atmosphere,
+        as summarized in its chief differential equations, appears to have been without
+        influence upon the distribution. We shall examine in <xref ref="ch7" text="custom">Ch. VII</xref> what would happen
+        if these differential equations were the sole consideration. The result is represented
+        in the <xref ref="frontispiece" text="custom">frontispiece</xref>.
+    </p>
+    <p xml:id="preface-p5">
+        The extensive researches of V. Bjerknes and his School are pervaded by the idea
+        of using the differential equations for all that they are worth. I read his volumes on
+        <pubtitle>Statics and Kinematics</pubtitle><!-- Original: footnote * --><fn xml:id="preface-fn-carnegie">Carnegie Institution, Washington, 1910, 1911.</fn> soon after beginning the present study, and they have
+        exercised a considerable influence throughout it; especially, for example, in the
+        adoption of conventional strata, in the preference for momentum-per-volume rather
+        than of velocity, in the statical treatment of the vertical column, and in the forced
+        vertical motion at the ground. But whereas Prof. Bjerknes mostly employs graphs,
+        I have thought it better to proceed by way of numerical tables. The reason for this
+        is that a previous comparison<!-- Original: footnote † --><fn xml:id="preface-fn-richardson">L. F. Richardson, <pubtitle>Phil. Mag.</pubtitle> Feb. 1908; <pubtitle>Proc. Roy. Soc. Dublin</pubtitle>, May 1908; <pubtitle>Phil. Trans.</pubtitle> A, Vol. 210, p. 307 (1910); <pubtitle>Proc. Phys. Soc. London</pubtitle>, Feb. 1911.</fn> of the two methods, in dealing with differential
+        equations, had convinced me that the arithmetical procedure is the more exact and
+        the more powerful in coping with otherwise awkward equations. Graphical methods
+        are sometimes elegant when the problem involves irregularly curved boundaries. But
+        the atmospheric boundary, at the earth, nearly coincides with one of the coordinate
+        surfaces, so that graphs would have no advantage over arithmetic in that respect.
+    </p>
+    <p xml:id="preface-p6">
+        It has been customary to regard line-squalls and other marked discontinuities as
+        curious exceptions to the otherwise smoothly gradated distribution of the atmosphere.
+        But in the last two years Prof. V. Bjerknes and his collaborators J. Bjerknes,
+        H. Solberg and T. Bergeron at Bergen have enunciated the view, based on detailed
+        observation, that discontinuities are the vital organs supplying the energy to cyclones<!-- Original: footnote ‡ --><fn xml:id="preface-fn-bergen"><pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 April, and <pubtitle>Nature</pubtitle>, 1920, June 24.</fn>.
+        The question then arises: how are we to deal with discontinuities by finite differences?
+        For such purposes graphs have a special facility which numerical tables lack. But it
+        is not to be expected that a knowledge of the position and motion of surfaces of
+        discontinuity will prove to be sufficient for forecasting, any more than <q>vital</q> organs
+        alone would suffice to keep an animal alive. So probably the most thorough treatment
+        will be reached by tabulating quantities numerically, where they vary continuously,
+        and by drawing a line on the table where there is a discontinuity. The line will be a
+        notification to the computer that one may interpolate up to it from either side, but not
+        across it.
+    </p>
+    <p xml:id="preface-p7">
+        This investigation grew out of a study of finite differences and first took shape in
+        1911 as the fantasy which is now relegated to <xref ref="ch11-sec-2" text="custom">Ch. 11/2</xref>. Serious attention to the
+        problem was begun in 1913 at Eskdalemuir Observatory with the permission and
+        encouragement of Sir Napier Shaw, then Director of the Meteorological Office, to
+        whom I am greatly indebted for facilities, information and ideas. I wish to thank
+        <!-- page ix (PDF 13) -->
+        Mr W. H. Dines, F.R.S., for his interest in some early arithmetical experiments, and
+        Dr A. Crichton Mitchell, F.R.S.E., for some criticisms of the first draft. The arithmetical
+        reduction of the balloon, and other observations, was done with much help
+        from my wife. In May 1916 the manuscript was communicated by Sir Napier Shaw
+        to the Royal Society, which generously voted £100 towards the cost of its publication.
+        The manuscript was revised and the detailed example of <xref ref="ch9" text="custom">Ch. IX</xref> was worked out
+        in France in the intervals of transporting wounded in 1916<mdash/>1918. During the battle
+        of Champagne in April 1917 the working copy was sent to the rear, where it became
+        lost, to be re-discovered some months later under a heap of coal. In 1919, as printing
+        was delayed by the legacy of the war, various excrescences were removed for separate
+        publication, and an introductory example was added. This was done at Benson, where
+        I had again the good fortune to be able to discuss the hypotheses with Mr W. H.
+        Dines. The whole work has been thoroughly revised in 1920, 1921. As the cost of
+        printing had by this time much increased, an application was made to Dr G. C. Simpson,
+        F.R.S., for a further grant in aid, and the sum of fifty pounds was provided by
+        the Meteorological Office. For the construction of the index we are indebted to
+        Mr M. A. Giblett, M.Sc. The discernment and accuracy with which the Cambridge
+        Press have set the type have been constant sources of satisfaction.
+    </p>
+    <!-- Original: the initials are set flush right; the place (in small capitals) and the date stand on two lines at the left below them. -->
+    <p xml:id="preface-signature">
+        L. F. R.
+    </p>
+    <p xml:id="preface-place">
+        London
+    </p>
+    <p xml:id="preface-date">
+        1921 <em>Oct.</em> 10<!-- Original: a speck before "1921" is not a mark of the text -->
     </p>
 </preface>
