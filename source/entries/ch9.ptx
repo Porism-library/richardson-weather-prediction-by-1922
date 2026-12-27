@@ -512,7 +512,7 @@
                         <line>of its column<!-- the c is damaged in the print and looks like "eolumn" -->, is then expressed in C.G.S.<!-- small capitals --></line>
                         <line>units. To save space the equality symbols</line>
                         <line>are omitted, thus <m>\overset{1000\times}{M_{E20}-65}</m> stands for</line>
-                        <line><m>M_{E20}=-65000</m> grm cm<m>^{-1}</m> sec<m>^{-1}</m>.</line>
+                        <line><m>M_{E20}=-65000</m> grm cm<m>^{-1}</m> sec<m>^{-1}</m>.<!-- the c's of "cm" and "sec" are damaged in the print and look like "em" and "see" --></line>
                     </cell>
                 </row>
             </tabular>
@@ -1252,7 +1252,7 @@
                     <cell><m>\dfrac{\delta_H\mu}{\delta_H p}</m></cell>
                     <cell><m>\xi</m> for <m>\mu</m></cell>
                     <cell><m>\delta t\,.\,\xi\,\dfrac{\delta_H\mu}{\delta_H p}</m></cell>
-                    <cell><line><m>\delta_H</m> (previous)</line><line><m>\div\delta_H p</m></line><line><m>=\dfrac{D\mu}{Dt}\,.\,\delta t</m></line></cell>
+                    <cell><line><m>\delta_H</m> (previons)<!-- so printed, for "previous" --></line><line><m>\div\delta_H p</m></line><line><m>=\dfrac{D\mu}{Dt}\,.\,\delta t</m></line></cell>
                     <cell><m>\delta_H\sigma</m></cell>
                     <cell><m>\xi</m> for <m>\sigma</m></cell>
                     <cell><m>\delta t\,.\,\xi\,\dfrac{\delta_H\sigma}{\delta_H p}</m></cell>
@@ -1731,7 +1731,7 @@
                     <cell><line>Down-</line><line>grade of</line><line>density</line><line><m>\dfrac{\delta\soilvapourdensity}{\delta z}</m></line></cell>
                     <cell><line>Porosity</line><line>to</line><line>vapour</line><line><m>\copticjanja(w)</m></line></cell>
                     <cell><line>Flux</line><line>of</line><line>vapour</line><line><m>\copticjanja\times\dfrac{\delta\soilvapourdensity}{\delta z}</m></line></cell>
-                    <cell><line><m>\dfrac{\delta\,(\text{flux})}{\delta z}</m></line><line><m>=-\dfrac{\partial w}{\partial t}</m></line><line>by evapo-</line><line>ration</line></cell>
+                    <cell><line><m>\dfrac{\delta\,(\text{flux})}{\delta z}</m></line><line><m>=\dfrac{\partial w}{\partial t}</m></line><line>by evapo-</line><line>ration</line></cell>
                     <cell><line><m>\dfrac{\partial w}{\partial t}</m></line><line>by</line><line>roots</line></cell>
                     <cell><line>Total</line><line><m>\dfrac{\partial w}{\partial t}</m></line></cell>
                     <cell><line>Total</line><line><m>\dfrac{\partial w}{\partial t}\,\delta t</m></line></cell>
