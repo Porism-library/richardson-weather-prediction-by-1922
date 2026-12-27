@@ -1,0 +1,24 @@
+entry: ch7
+decisions:
+  - pdf_page: 167
+    where: "Ch. 7/1 (a), 'the stratum bounded by h_8 and h_6'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At zoom the second h carries the same closed 8 as the first, unlike the open 6 of p_6 on the line above. The page prints 'h_8 and h_8', a misprint for h_6. It is now kept as printed with a comment, the same way as gR_88 next to it."
+  - pdf_page: 168
+    where: "Ch. 7/1 (d), '200 kilometres of arc'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'kilometres of arc' (degrees of arc), which is the right word. 'are' is the OCR's misreading."
+  - pdf_page: 170
+    pdf_pages: [170, 171]
+    where: "Ch. 7/2, δt = 0·2, the table, and '0·5 per cent.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "The raised decimal point is transcribed in the provisional form of conventions.md (0{\\cdot}2 in math, 0·2 in text). On PDF 170 the full-size photograph confirms the transcription (zooms p170-dt-point-line, p170-dt-point, p170-table-points). In 'δt = 0·2.' the point between 0 and 2 is a round dot at the middle height of the figures, and the full stop after the 2 sits on the baseline. The column head 'of 0·2' and the table entries 0·8, 1·0, ·4493 and −·0402 show the same raised dot. No PDF 171 photograph was fetched, so '0·5 per cent.' was checked only on the 150-dpi image, which shows the same form. The photograph settles what is printed, not the policy: whether to keep the raised point or modernise it to 0.2 is a book-wide decision still open in conventions.md, and a person must make it. Nothing was changed."
+summary: "One real error: on PDF 167 the misprint 'h_8 and h_8' had been quietly corrected to h_6. It is now kept as printed with a comment. The flagged word 'arc' is correct as transcribed. The raised decimal point waits on the book-wide decision in conventions.md."

@@ -49,7 +49,8 @@
             (<em>a</em>) To fit with <m>\dfrac{\partial p}{\partial h} = -g\rho</m> it is
             convenient to tabulate <m>p</m> at the heights where strata meet, so that, for
             example, <m>p_8 - p_6 = gR_{88}</m>, where <m>R_{86}</m> is the mass per horizontal
-            area of the stratum bounded by <m>h_8</m> and <m>h_6</m>.
+            area of the stratum bounded by <m>h_8</m> and <m>h_8</m>.
+            <!-- h_8 and h_8: as printed (PDF 167); misprint for h_8 and h_6, the stratum of R_{86}. -->
             <!-- gR_{88}: as printed (PDF 167, read at 600 dpi); the same page then says R_{86}, and PDF 168 prints gR_{86} = p_8 - p_6. -->
         </p>
         <p xml:id="ch7-sec-1-b">
