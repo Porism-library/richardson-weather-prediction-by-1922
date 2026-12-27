@@ -20,6 +20,9 @@
             \newcommand{\absorptivity}{\text{ᴧ}}
             \newcommand{\scatterivity}{\text{ꞙ}}
             \newcommand{\interfaceemissivity}{\text{ȣ}}
+            \newcommand{\stefan}{\text{Ↄ}}
+            \newcommand{\partitioncoef}{\text{≋}}
+            \newcommand{\vapourdensity}{\mathcal{F}}
         </macros>
     </docinfo>
 
