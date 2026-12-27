@@ -1,0 +1,11 @@
+entry: index-persons
+decisions:
+  - pdf_page: 248
+    pdf_pages: [248, 249]
+    where: "all page locators of the index, beginning with Abbe"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The locators are bare printed page numbers, not references to a labelled division of another entry. The XREF rule calls for a target entry id and its printed label (e.g. § 5·32), and there is no such label here. The file's header comment records that the numbers are kept as plain text, matching the page; the scan prints them exactly as transcribed. Whether the book's indexes should become links is a design matter for the whole book, not a transcription error in this entry."
+summary: "Both index pages agree with the scan name by name and number by number (checked again on the page images; Claude's reviewer found nothing). Codex's one finding, asking for xref markup or XREF comments on the page locators, is rejected: they are plain printed page numbers with no division label to point to. The transcription is unchanged."
