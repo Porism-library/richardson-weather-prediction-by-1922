@@ -643,7 +643,7 @@
         </p>
         <p>
             The above has been found to be the most convenient form of the equation when
-            we have to do with the stratosphere, as in Ch. 6/6<!-- XREF: ch6, Ch. 6/6 -->.
+            we have to do with the stratosphere, as in <xref ref="ch6" text="custom">Ch. 6</xref>/6.
         </p>
         <p>
             In places where we measure height by means of pressure it is convenient to take

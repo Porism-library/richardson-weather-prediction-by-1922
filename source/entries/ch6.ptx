@@ -617,7 +617,7 @@
         <title>Vertical velocity in the stratosphere</title>
         <p>
             This will now be investigated by means of the general equation
-            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. It is assumed that
+            <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 7. It is assumed that
             <m>\partial\theta/\partial h = 0</m>, but only at an initial instant, not necessarily
             subsequently. In other words
             <!-- Original: (1) -->
@@ -686,10 +686,10 @@
         <p>
             Let us now prepare to insert these expressions for the horizontal velocity, pressure and
             density in the general equation for the vertical velocity
-            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. In so doing it is best to watch for any
+            <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 7. In so doing it is best to watch for any
             groups of terms which are independent of, or proportional to, height, for these can be
             integrated as in <xref ref="ch6-statement-3-14" text="custom">Ch. 6/3 # 14</xref>. In
-            the first place by Ch. 5/5 # 8<!-- XREF: ch5, Ch. 5/5 # 8 -->
+            the first place by <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 8
             <!-- Original: (8); one number for the four lines -->
             <md>
                 <mrow>\text{div}_{EN}\, v \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \left(\frac{\partial}{\partial n} - \frac{\tan\phi}{a}\right)\left(\frac{M_{N20}}{R_{20}}\right)</mrow>
@@ -732,7 +732,7 @@
             height does not involve the northward gradient of temperature.
         </p>
         <p>
-            Again, in the general equation Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 --> for the
+            Again, in the general equation <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 7 for the
             vertical velocity, there occurs an expression which transforms thus by the aid of
             <xref ref="ch6-eq-6-4"/> and <xref ref="ch6-eq-6-5"/>
             <!-- Original: (12); one number for the two lines -->
@@ -773,7 +773,7 @@
         <p>
             The preceding expressions <xref ref="ch6-eq-6-11"/> and <xref ref="ch6-eq-6-14"/> have
             been prepared for insertion in the general equation for the vertical velocity
-            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->. Consider first the definite integral in
+            <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 7. Consider first the definite integral in
             the latter. It is
             <!-- Original: (15) -->
             <md>
@@ -803,7 +803,7 @@
                 <mrow xml:id="ch6-eq-6-19" number="yes">\frac{p}{g}\left\{A_1 + B_1\left(h + \frac{b\theta}{g} - h_2\right)\right\},</mrow>
             </md>
             so that the general equation for the vertical velocity,
-            Ch. 5/5 # 7<!-- XREF: ch5, Ch. 5/5 # 7 -->, now runs
+            <xref ref="ch5" text="custom">Ch. 5</xref>/5 # 7, now runs
             <!-- Original: (20) -->
             <md>
                 <mrow xml:id="ch6-eq-6-20" number="yes">\frac{\partial v_H}{\partial h} = \frac{\gamma_v}{\gamma_p\cdot g}\left\{A_1 + B_1\left(h + \frac{b\theta}{g} - h_2\right)\right\} - \text{div}_{EN}\, v + \frac{1}{\gamma_p}\,\frac{D\sigma}{Dt}.</mrow>
@@ -1458,7 +1458,7 @@
                 equation <xref ref="ch6-eq-7-2-18"/> would be found to be inaccurate. As I have
                 carefully checked its deduction, I suspect the error to reside in the hypotheses. It
                 might be in the neglect of radiation, especially in the long-wave part. Now Mr W. H.
-                Dines<!-- Original: footnote * (PDF 164) --><fn xml:id="ch6-fn-dines-radiation">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 April. In finding the temperature-change from the radiation he apparently ignores any vertical velocity produced by the radiation. See Ch. 5/4<!-- XREF: ch5, Ch. 5/4 -->, Case ii.</fn>
+                Dines<!-- Original: footnote * (PDF 164) --><fn xml:id="ch6-fn-dines-radiation">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 April. In finding the temperature-change from the radiation he apparently ignores any vertical velocity produced by the radiation. See <xref ref="ch5" text="custom">Ch. 5</xref>/4, Case ii.</fn>
                 has calculated the warming or cooling at different levels by long-wave radiation in
                 various circumstances.
                 <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->

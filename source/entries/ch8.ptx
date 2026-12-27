@@ -114,7 +114,7 @@
                     <mrow>P_{20}=\frac{2{\cdot}870\times10^6\theta_1}{g_{20}}\cdot p_2.</mrow>
                 </md>
                 <!-- FLAG: raised decimal point (conventions.md, not settled): 2·870 kept as printed -->
-                See Ch. 6/1 # 7<!-- XREF: ch6, Ch. 6/1 # 7 -->. The result is entered on Computing
+                See <xref ref="ch6" text="custom">Ch. 6</xref>/1 # 7. The result is entered on Computing
                 Form P I.
             </p>
         </subsection>
@@ -1603,10 +1603,10 @@
         <subsection xml:id="ch8-sec-2-22">
             <title>The up-grade of the vertical velocity in the stratosphere</title>
             <p>
-                This is found by Ch. 6/6 # 21<!-- XREF: ch6, Ch. 6/6 # 21 --> on computing form
+                This is found by <xref ref="ch6" text="custom">Ch. 6</xref>/6 # 21 on computing form
                 P XIV. Closely connected with the vertical velocity in the stratosphere is the
                 temperature-change, which has therefore been placed on the same form. It is computed
-                from Ch. 6/7/3 # 8<!-- XREF: ch6, Ch. 6/7/3 # 8 -->.
+                from <xref ref="ch6" text="custom">Ch. 6</xref>/7/3 # 8.
             </p>
         </subsection>
 
@@ -1759,11 +1759,11 @@
             <title>Dynamics of the stratosphere</title>
             <p>
                 The stratosphere has some special terms in its dynamical equations, as set out in
-                Ch. 6/4 # 7, 8<!-- XREF: ch6, Ch. 6/4 # 7, 8 -->. These are computed on Form M II.
+                <xref ref="ch6" text="custom">Ch. 6</xref>/4 # 7, 8. These are computed on Form M II.
                 They spread over six times the smallest coordinate difference in use. We also require
                 <m>v_E</m>, <m>v_N</m> at the height <m>h_2</m>. To find these, an extrapolation is
                 made to <m>h_2</m> from above, using equations
-                Ch. 6/3 # 7, 8<!-- XREF: ch6, Ch. 6/3 # 7, 8 -->. A
+                <xref ref="ch6" text="custom">Ch. 6</xref>/3 # 7, 8. A
                 <!-- page 180 (PDF 198) -->
                 second extrapolation is made to <m>h_2</m> from below, assuming that <m>m_E</m>,
                 <m>m_N</m> do not vary with height in the stratum <m>h_4</m> to <m>h_2</m>. The mean

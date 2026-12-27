@@ -120,7 +120,7 @@
         <p>
             To extrapolate the velocities upwards to <m>p=0</m>, <m>v_E</m> and <m>v_N</m> were
             plotted against height, and straight lines were fitted to the curves in the
-            stratosphere. In accordance with the theory of Ch. 6/3<!-- XREF: ch6, Ch. 6/3 --> the
+            stratosphere. In accordance with the theory of <xref ref="ch6" text="custom">Ch. 6</xref>/3 the
             mean velocities <m>M_{E20}/R_{20}</m> and <m>M_{N20}/R_{20}</m> were taken as the
             velocities on these straight lines at a height of
             <m>h_2+\dfrac{b\theta_1}{g}=11{\cdot}8+6{\cdot}3=18{\cdot}1</m> kilometres.<!-- a speck after the full stop; not transcribed -->
@@ -131,7 +131,7 @@
             assuming that <m>\dfrac{\partial v_E}{\partial h}</m>,
             <m>\dfrac{\partial v_N}{\partial h}</m> were the same at Lindenberg as at Hamburg.
             This appears probable from the horizontal distribution of temperature in the
-            stratosphere, taken in conjunction with equations Ch. 6/3 # 7<!-- XREF: ch6, Ch. 6/3 # 7 -->,
+            stratosphere, taken in conjunction with equations <xref ref="ch6" text="custom">Ch. 6</xref>/3 # 7,
             8<!-- XREF: ch6, Ch. 6/3 # 8 -->.
         </p>
         <p>
@@ -165,7 +165,7 @@
             1913.</fn> of mapping the temperature in the stratosphere
             is to use <m>\dfrac{\partial\theta}{\partial e}</m><!-- the numerator θ of this first fraction is badly broken in the print; read as ∂θ from its pair and from the next sentence -->,
             <m>\dfrac{\partial\theta}{\partial n}</m> obtained from the variation of wind with
-            height according to equations Ch. 6/3 # 7<!-- XREF: ch6, Ch. 6/3 # 7 -->,
+            height according to equations <xref ref="ch6" text="custom">Ch. 6</xref>/3 # 7,
             8<!-- XREF: ch6, Ch. 6/3 # 8 -->. The following table gives the temperature gradients
             <m>\dfrac{\partial\theta}{\partial e}</m>, <m>\dfrac{\partial\theta}{\partial n}</m>
             computed from the observations of wind. They have been used to smooth the distribution
@@ -682,7 +682,7 @@
                     <cell><em>Helmert</em></cell>
                     <cell>previous</cell>
                     <cell/>
-                    <cell>Ch. 8/2/2<!-- XREF: ch8, Ch. 8/2/2 --></cell>
+                    <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/2</cell>
                     <cell/>
                     <cell>p. 185</cell>
                     <cell/>
@@ -721,7 +721,7 @@
                     <cell><degree/> <m>A</m></cell>
                     <cell><m>10^{-6}\times</m></cell>
                     <cell/><cell/><cell/>
-                    <cell><line>By</line><line>Ch. 8/2/6 # 13<!-- XREF: ch8, Ch. 8/2/6 # 13 --></line></cell>
+                    <cell><line>By</line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6 # 13</line></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell>0</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell/><cell/><cell/><cell>975?<!-- printed so, with a question mark and no decimal point --></cell><cell>210·3</cell><cell/><cell>1278</cell><cell/><cell>zero</cell><cell>zero</cell><cell>212<!-- a speck before the number --></cell><cell/><cell/><cell/><cell/><cell/></row>
@@ -758,7 +758,7 @@
                     <cell/>
                     <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
                     <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
-                    <cell>Ch. 8/2/13<!-- XREF: ch8, Ch. 8/2/13 --></cell>
+                    <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/13</cell>
                     <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
                     <cell/>
                 </row>
@@ -1182,7 +1182,7 @@
                 <row bottom="minor"><cell><line><m>-\interfaceemissivity\stefanconstant\theta'^4</m> = minus the long wave radiation emitted, where</line><line><m>\stefanconstant=5{\cdot}36\times 10^{-5}</m> erg cm<m>^{-2}</m> sec<m>^{-1}</m> degree<m>^{-4}</m></line><line>and <m>\interfaceemissivity</m> = emissivity =<nbsp/> for forest, <em>1·0</em> for other crops, and<nbsp/> for bare soil<nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: the ȣ-like sign (conventions: invented signs, not settled); macro \interfaceemissivity --><!-- FLAG: Ↄ (conventions: invented signs, not settled); macro \stefanconstant --></cell><cell/><cell><m>-37{\cdot}9</m></cell><cell/><cell/></row>
                 <row bottom="minor"><cell><line><m>-\coptiche'\Xi'</m> = minus the heat rendered latent if <m>\theta_A=\theta'</m>, where</line><line><m>\coptiche'=(3182-2{\cdot}51\theta')\times 10^7</m> erg grm<m>^{-1}</m> provided no ice is being fused,</line><line>and where <m>\Xi'</m> is taken from Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell><m>-3{\cdot}8</m></cell><cell/><cell/></row>
                 <row bottom="minor"><cell>Heat brought to surface by precipitation <m>\varpi</m> erg cm<m>^{-2}</m> sec<m>^{-1}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0</cell><cell/><cell/></row>
-                <row><cell><line>Numerator of equation Ch. 8/2/15 # 20<!-- XREF: ch8, Ch. 8/2/15 # 20 --> is the sum of the preceding numbers</line><line>up to the thick line. (For denominator see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.)<nbsp/><nbsp/> <m>10^4\times</m></line></cell><cell/><cell><m>+41{\cdot}5</m></cell><cell/><cell/></row>
+                <row><cell><line>Numerator of equation <xref ref="ch8" text="custom">Ch. 8</xref>/2/15 # 20 is the sum of the preceding numbers</line><line>up to the thick line. (For denominator see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.)<nbsp/><nbsp/> <m>10^4\times</m></line></cell><cell/><cell><m>+41{\cdot}5</m></cell><cell/><cell/></row>
             </tabular>
         </table>
 
@@ -1212,7 +1212,7 @@
                 <row><cell><line>For Vegetation see Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>\dfrac{\partial C'_\mu}{\partial\theta'}=5\times 10^{-6}</m> (<em>guess</em>).<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial C'_\mu}{\partial\theta'}\,.\,\coptiche'\,.\,(\mu'-\mu_9)=10^4\times</m></line><!-- "For Vegetation see Form P VII" is printed once, joined by a brace to the three rows of this block --><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell>0·091</cell><cell/><cell><mdash/></cell></row>
                 <row><cell><m>\dfrac{\partial\coptiche'}{\partial\theta'}=-2{\cdot}51\times 10^7</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\coptiche'}{\partial\theta'}\,.\,C'_\mu\,.\,(\mu'-\mu_9)=10^4\times</m></cell><cell/><cell><m>-0{\cdot}004</m></cell><cell/><cell><mdash/></cell></row>
                 <row bottom="minor"><cell><m>\dfrac{\partial\mu'}{\partial\theta'}=0{\cdot}85\times 10^{-3}</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\mu'}{\partial\theta'}\,.\,C'_\mu\,.\,\coptiche'=10^4\times</m></cell><cell/><cell>0·463</cell><cell/><cell><mdash/></cell></row>
-                <row bottom="minor"><cell>For bare soil see Ch. 8/2/12<!-- XREF: ch8, Ch. 8/2/12 --><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell>For bare soil see <xref ref="ch8" text="custom">Ch. 8</xref>/2/12<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell/><cell/><cell/></row>
                 <row bottom="minor"><cell><m>-\partial\varpi/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell/><cell/><cell/></row>
                 <row bottom="minor"><cell>Denominator = algebraic sum of all numbers up to thick line<nbsp/><nbsp/> <m>=10^4\times</m></cell><cell/><cell>8·213</cell><cell/><cell/></row>
                 <row bottom="minor"><cell><m>\copticdalda</m> = <q>numerator</q> from Form <xref ref="ch9-form-P9" text="custom">P IX</xref> divided by denominator<nbsp/><nbsp/> <degree/>Abs<!-- FLAG: Coptic dalda (conventions: Coptic letters, not settled); macro \copticdalda --></cell><cell/><cell>5·0</cell><cell/><cell/></row>
@@ -1257,7 +1257,7 @@
                     <cell><m>\xi</m> for <m>\sigma</m></cell>
                     <cell><m>\delta t\,.\,\xi\,\dfrac{\delta_H\sigma}{\delta_H p}</m></cell>
                     <cell><line><m>\delta_H</m> (previous)</line><line><m>\div\delta_H p</m></line><line>= reversible</line><line><m>\dfrac{D\sigma}{Dt}\,.\,\delta t</m></line></cell>
-                    <cell><line>Irreversible</line><line>part of</line><line><m>\dfrac{D\sigma}{Dt}\,.\,\delta t</m></line><line>See Ch. 8/2/13<!-- XREF: ch8, Ch. 8/2/13 --></line></cell>
+                    <cell><line>Irreversible</line><line>part of</line><line><m>\dfrac{D\sigma}{Dt}\,.\,\delta t</m></line><line>See <xref ref="ch8" text="custom">Ch. 8</xref>/2/13</line></cell>
                 </row>
                 <row bottom="minor">
                     <cell/>
@@ -1288,7 +1288,7 @@
                 <row><cell colspan="14" halign="left">
                     <!-- printed as footnotes under the form -->
                     <line>* This quantity is <m>g</m> times the evaporation in gram cm<m>^{-2}</m> during <m>\delta t</m>. It is obtained from the last row of Form <xref ref="ch9-form-P7" text="custom">P VII</xref>.</line>
-                    <line>† <m>d\sigma=\gamma_p d_H\log_e\theta-b\,d_H\log_e p+\alpha_\mu d_\mu</m> (see Ch. 8/2/13<!-- XREF: ch8, Ch. 8/2/13 -->).<!-- the last term is printed so, with μ set low after d like a subscript --><nbsp/><nbsp/><nbsp/><nbsp/> ‡ By the <em>Hertz</em> diagram.</line>
+                    <line>† <m>d\sigma=\gamma_p d_H\log_e\theta-b\,d_H\log_e p+\alpha_\mu d_\mu</m> (see <xref ref="ch8" text="custom">Ch. 8</xref>/2/13).<!-- the last term is printed so, with μ set low after d like a subscript --><nbsp/><nbsp/><nbsp/><nbsp/> ‡ By the <em>Hertz</em> diagram.</line>
                     <line>§ From Forms <xref ref="ch9-form-P7" text="custom">P VII</xref>, <xref ref="ch9-form-P8" text="custom">P VIII</xref>. This figure is <m>g</m> times the entropy leaving 1 cm<m>^2</m> during <m>\delta t</m>. The water is reckoned as carrying both latent heats with it. But to fit with <em>Hertz</em> the specific heat of ice is <em>neglected</em>.</line>
                 </cell></row>
             </tabular>
@@ -1491,11 +1491,11 @@
                 </row>
                 <row bottom="minor">
                     <cell colspan="4"><m>-\dfrac{0{\cdot}289g}{2\omega\sin\phi}\left(\dfrac{\cot\phi+\tan\phi}{a}\right)\dfrac{1}{\theta}\,.\,\dfrac{\delta\theta}{\delta e}=</m> <em>zero</em> <m>=\dfrac{\Phi}{g}</m></cell>
-                    <cell colspan="3"><line>Temperature change</line><line>by Ch. 6/7/3 # 8<!-- XREF: ch6, Ch. 6/7/3 # 8 --><!-- the two lines joined by a brace to the next --><nbsp/><nbsp/> <m>\dfrac{\partial\theta}{\partial t}=\text{sum}=+0{\cdot}91\times 10^{-3}</m></line></cell>
+                    <cell colspan="3"><line>Temperature change</line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/7/3 # 8<!-- the two lines joined by a brace to the next --><nbsp/><nbsp/> <m>\dfrac{\partial\theta}{\partial t}=\text{sum}=+0{\cdot}91\times 10^{-3}</m></line></cell>
                 </row>
                 <row>
-                    <cell colspan="4"><line>Up-grade of vertical velocity =</line><line><m>\dfrac{\partial v_H}{\partial h}=-\dfrac{\Upsilon}{g}+\dfrac{D\sigma}{\gamma_p Dt}-\dfrac{\Phi}{g}(h-h_2)=+43{\cdot}3\times 10^{-7}+(h-h_2)\times 0</m></line><line>by Ch. 6/6 # 21<!-- XREF: ch6, Ch. 6/6 # 21 --></line></cell>
-                    <cell colspan="3"><line>Alternative, involving more assumptions,</line><line><m>\dfrac{\partial\theta}{\partial t}=\theta\,\dfrac{\partial v_H}{\partial h}=+0{\cdot}92\times 10^{-3}+(h-h_2)\times 0</m></line><line>See Ch. 6/7/2 # 14<!-- XREF: ch6, Ch. 6/7/2 # 14 --></line></cell>
+                    <cell colspan="4"><line>Up-grade of vertical velocity =</line><line><m>\dfrac{\partial v_H}{\partial h}=-\dfrac{\Upsilon}{g}+\dfrac{D\sigma}{\gamma_p Dt}-\dfrac{\Phi}{g}(h-h_2)=+43{\cdot}3\times 10^{-7}+(h-h_2)\times 0</m></line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/6 # 21</line></cell>
+                    <cell colspan="3"><line>Alternative, involving more assumptions,</line><line><m>\dfrac{\partial\theta}{\partial t}=\theta\,\dfrac{\partial v_H}{\partial h}=+0{\cdot}92\times 10^{-3}+(h-h_2)\times 0</m></line><line>See <xref ref="ch6" text="custom">Ch. 6</xref>/7/2 # 14</line></cell>
                 </row>
             </tabular>
         </table>
@@ -1571,7 +1571,7 @@
                 <col/>
                 <!-- The next line is printed between the title and the frame of the form. -->
                 <row>
-                    <cell colspan="17">The equation is Ch. 8/2/23 # 1<!-- XREF: ch8, Ch. 8/2/23 # 1 -->, which reads <m>\dfrac{\partial}{\partial p}\left\{\dfrac{\alpha_\rho}{\alpha_p}g\rho^2\dfrac{\partial v_H}{\partial p}\right\}=\operatorname{div}_{EN}v+\dfrac{\partial}{\partial p}\left\{\dfrac{\alpha_\rho}{\alpha_p}\rho\,.\operatorname{div}_{EN}v\right\}-\left\{\left(\dfrac{\partial v_E}{\partial p}\right)_{\lambda,\,\phi}\,.\left(\dfrac{\partial p}{\partial e}\right)_{h,\,\phi}+\left(\dfrac{\partial v_N}{\partial p}\right)_{\lambda,\,\phi}\,.\left(\dfrac{\partial p}{\partial n}\right)_{h,\,\lambda}\right\}+\dfrac{\partial}{\partial p}\left\{\dfrac{1}{\alpha_p}\left(\dfrac{D\sigma}{Dt}-\alpha_\mu\dfrac{D\mu}{Dt}\right)\right\}</m></cell>
+                    <cell colspan="17">The equation is <xref ref="ch8" text="custom">Ch. 8</xref>/2/23 # 1, which reads <m>\dfrac{\partial}{\partial p}\left\{\dfrac{\alpha_\rho}{\alpha_p}g\rho^2\dfrac{\partial v_H}{\partial p}\right\}=\operatorname{div}_{EN}v+\dfrac{\partial}{\partial p}\left\{\dfrac{\alpha_\rho}{\alpha_p}\rho\,.\operatorname{div}_{EN}v\right\}-\left\{\left(\dfrac{\partial v_E}{\partial p}\right)_{\lambda,\,\phi}\,.\left(\dfrac{\partial p}{\partial e}\right)_{h,\,\phi}+\left(\dfrac{\partial v_N}{\partial p}\right)_{\lambda,\,\phi}\,.\left(\dfrac{\partial p}{\partial n}\right)_{h,\,\lambda}\right\}+\dfrac{\partial}{\partial p}\left\{\dfrac{1}{\alpha_p}\left(\dfrac{D\sigma}{Dt}-\alpha_\mu\dfrac{D\mu}{Dt}\right)\right\}</m></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="17">Longitude 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5400 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em></cell>
@@ -1641,7 +1641,7 @@
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell>929</cell><cell><m>-82</m></cell><cell>0·11</cell><cell/><cell>13·0</cell><cell>860</cell><cell/><cell/><cell>1·420</cell><cell>975</cell><cell>1384</cell><cell/><cell><m>h_8</m></cell></row>
                 <row><cell/><cell>1666</cell><cell><m>-147</m></cell><cell>1813</cell><cell/><cell/><cell/><cell>894</cell><cell/><cell/><cell>1248</cell><cell>1·012</cell><cell/><cell/><cell/><cell>92</cell><cell/></row>
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-0{\cdot}200</m><nbsp/>‡</cell><cell>1143</cell><cell><m>-229</m></cell><cell/><cell><m>h_G</m></cell></row>
-                <row><cell colspan="17" halign="left">* From <m>\partial v_H/\partial p</m> in subsequent column.<nbsp/><nbsp/><nbsp/><nbsp/> † From foot of Form <xref ref="ch9-form-P14" text="custom">P XIV</xref>.<nbsp/><nbsp/><nbsp/><nbsp/> ‡ From slope of ground via Ch. 8/2/23 # 2<!-- XREF: ch8, Ch. 8/2/23 # 2 -->.<!-- printed as footnotes under the form --></cell></row>
+                <row><cell colspan="17" halign="left">* From <m>\partial v_H/\partial p</m> in subsequent column.<nbsp/><nbsp/><nbsp/><nbsp/> † From foot of Form <xref ref="ch9-form-P14" text="custom">P XIV</xref>.<nbsp/><nbsp/><nbsp/><nbsp/> ‡ From slope of ground via <xref ref="ch8" text="custom">Ch. 8</xref>/2/23 # 2.<!-- printed as footnotes under the form --></cell></row>
             </tabular>
         </table>
 
