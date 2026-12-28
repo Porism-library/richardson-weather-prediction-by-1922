@@ -61,4 +61,32 @@ decisions:
     severity: minor
     verdict: question
     note: "Photograph (zoom p193-dalda-photo): a bold sign like a Greek capital delta leaning to the right, with its left stroke running on past the apex. It is the same in the text and in (18). Ch. 12/2 names it dalda, which fits ⲇ, but the rendering is a book-wide choice the photograph cannot make. The file uses \\copticdalda = \\text{ⲇ}, as conventions.md provisionally writes. That entry is marked not settled. A person must confirm it book-wide. Only the macro would change."
+  - pdf_page: 181
+    where: 'p. 163'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'diffusion equation (1)'
+    corrected: 'diffusion equation (8)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 188
+    where: 'p. 170'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '=3182-2{\cdot}51\,\theta\times10^7'
+    corrected: '=(3182-2{\cdot}51\,\theta)\times10^7'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 189
+    where: 'p. 171, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(p_G-p\;)'
+    corrected: '(p_G-p_8)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one real error was on PDF 189: in (1) of Ch. 8/2/14 the page prints p with no subscript, and the transcription had put in p_8. It is now kept as printed with a comment. The other findings are not errors. They are the book-wide glyph and raised-decimal choices that conventions.md leaves unsettled. The archive's full-size photographs now show every one of those signs sharply, and each note says what they show. None of these questions is about what is printed, though. Each is a rendering choice (or, for Psi against Upsilon, a comparison with other chapters), so they stay open as minor questions for a person to rule on in conventions.md. The entry is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -170,10 +170,10 @@
         <p>
             For this purpose, in latitudes not too near the equator, we can use a theory developed
             from <q>The Upper Air Calculus</q><!-- Original: footnote * (PDF 145) --><fn xml:id="ch6-fn-upper-air-calculus"><pubtitle>Nature</pubtitle>, 1913 Sept. 18, also <pubtitle>J. Scott. Met. Soc.</pubtitle> 1913.</fn>
-            of Sir Napier Shaw. The dynamical equations may be written
+            of Sir Napier Shaw. The dynamical equations may be written<fn xml:id="ch6-corrected-1">The original prints <m>\frac{\partial v_N}{\partial n}</m>, an apparent misprint. It is the equation for the eastward velocity <m>v_E</m>.</fn>
             <md>
                 <!-- Original: (1). As printed (PDF 145): the third term reads v_N \partial v_N/\partial n, a misprint for v_N \partial v_E/\partial n -->
-                <mrow xml:id="ch6-eq-3-1" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial e} = -2\omega\sin\phi\,.\,v_N + v_E\,\frac{\partial v_E}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_E}{\partial t} + \text{etc.},</mrow>
+                <mrow xml:id="ch6-eq-3-1" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial e} = -2\omega\sin\phi\,.\,v_N + v_E\,\frac{\partial v_E}{\partial e} + v_N\,\frac{\partial v_E}{\partial n} + \frac{\partial v_E}{\partial t} + \text{etc.},</mrow>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch6-eq-3-2" number="yes">-\frac{1}{\rho}\,\frac{\partial p}{\partial n} = +2\omega\sin\phi\,.\,v_E + v_E\,\frac{\partial v_N}{\partial e} + v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_N}{\partial t} + \text{etc.}</mrow>
             </md>
@@ -789,7 +789,7 @@
             <md>
                 <mrow>\frac{A_1}{g} \amp = \frac{\partial}{\partial e}\left(\frac{M_{E20}}{R_{20}}\right) + \frac{\partial}{\partial n}\left(\frac{M_{N20}}{R_{20}}\right) - \frac{\tan\phi}{a}\left(\frac{M_{N20}}{R_{20}}\right) + \frac{b\theta}{2\omega\sin\phi}\cdot\frac{\partial\log\theta}{\partial e}\cdot\left(\frac{\tan\phi + \cot\phi}{a}\right)</mrow>
                 <!-- Original: (17); one number for the two lines. As printed (PDF 156): the last density is rho_3, a misprint for rho_2 -->
-                <mrow xml:id="ch6-eq-6-17" number="yes">\amp \quad + \frac{1}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_3}\,\frac{\partial p_2}{\partial n}\right\},</mrow>
+                <mrow xml:id="ch6-eq-6-17" number="yes">\amp \quad + \frac{1}{2\omega\sin\phi}\left\{-\frac{\partial\log\theta}{\partial n}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}\cdot\frac{1}{\rho_2}\,\frac{\partial p_2}{\partial n}\right\},</mrow>
                 <!-- Original: (18) -->
                 <mrow xml:id="ch6-eq-6-18" number="yes">\frac{B_1}{g} \amp = -\frac{g}{2\omega\sin\phi}\,\frac{\partial\log\theta}{\partial e}\left(\frac{\tan\phi + \cot\phi}{a}\right).</mrow>
             </md>
@@ -1281,10 +1281,9 @@
                 <md>
                     <mrow>a^{-1}(\tan\phi + \cot\phi) = 3{\cdot}15 \times 10^{-9}\,\text{cm}^{-1}.</mrow>
                 </md>
-                It follows from <xref ref="ch6-eq-7-2-18"/> that
-                <!-- As printed (PDF 162): the exponent is -2, here and in the next paragraph -->
+                It follows from <xref ref="ch6-eq-7-2-18"/> that<fn xml:id="ch6-corrected-2">The original prints <m>10^{-2}</m>, an apparent misprint. The numbers before give it, and so does the result in the next paragraph.</fn>
                 <md>
-                    <mrow>\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-2}\,\text{cm}^{-1}\,\text{sec}^{-1}.</mrow>
+                    <mrow>\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}.</mrow>
                 </md>
             </p>
             <p>
@@ -1293,7 +1292,7 @@
                 higher levels. Let us find the difference in temperature-increases during one day at
                 two points separated vertically by one kilometre. The required quantity will,
                 according to <xref ref="ch6-eq-7-2-16"/>, be obtained by multiplying
-                <m>-1{\cdot}4 \times 10^{-2}\,\text{cm}^{-1}\,\text{sec}^{-1}</m> by the temperature,
+                <m>-1{\cdot}4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}</m><fn xml:id="ch6-corrected-3">The original prints <m>10^{-2}</m>, an apparent misprint. The result that follows requires it.</fn> by the temperature,
                 by 86,400 seconds, and by <m>10^5</m> cms. It works out to
                 <md>
                     <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -2{\cdot}7^\circ\,\text{C per km per day}.</mrow>
@@ -1546,12 +1545,11 @@
                 <md>
                     <mrow xml:id="ch6-eq-7-3-5" number="yes">\frac{\partial\log p}{\partial t} = \frac{\partial\log p_2}{\partial t} + \frac{\theta'}{\theta^2}\,\frac{\partial\theta}{\partial t} = \frac{\partial\log p_2}{\partial t} + \frac{\partial\log\theta}{\partial t}.</mrow>
                 </md>
-                And
+                And<fn xml:id="ch6-corrected-4">The original prints a minus sign, an apparent typo. The last member and (5) have a plus sign.</fn>
                 <!-- Original: (6) -->
                 <md>
-                    <mrow xml:id="ch6-eq-7-3-6" number="yes">\frac{\partial\log p}{\partial e} = \frac{\partial\log p_2}{\partial e} - \frac{\theta'}{\theta^2}\,\frac{\partial\theta}{\partial e} = \frac{\partial\log p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}.</mrow>
+                    <mrow xml:id="ch6-eq-7-3-6" number="yes">\frac{\partial\log p}{\partial e} = \frac{\partial\log p_2}{\partial e} + \frac{\theta'}{\theta^2}\,\frac{\partial\theta}{\partial e} = \frac{\partial\log p_2}{\partial e} + \frac{\partial\log\theta}{\partial e}.</mrow>
                 </md>
-                <!-- As printed (PDF 165): the middle member of (6) has a minus sign where (5) has a plus; the e of its last denominator is worn and looks like c, read as e -->
                 And similarly for the northward differentiation. These terms in <m>\log\theta</m>
                 combine with those in <xref ref="ch6-eq-7-3-1"/> which explicitly contain
                 <m>\log\theta</m> in such a way as to change the thermal capacity at constant

@@ -89,4 +89,86 @@ decisions:
     severity: minor
     verdict: question
     note: "main.ptx (read-only here) defines \\absorptivity, \\scatterivity and \\leafevaporation twice each, and has the duplicate pairs \\stefanconstant/\\stefan, \\schmidtpartition/\\partitioncoef and \\soilvapourdensity/\\vapourdensity. Someone who maintains main.ptx must keep one definition of each. ch4.ptx itself has no error here. This is about main.ptx, not the page, so the PDF 68 photograph has no bearing on it."
+  - pdf_page: 45
+    where: 'p. 27, (8)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{M_H W}{R}\right)'
+    corrected: '\left(\frac{M_N W}{R}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 46
+    where: 'p. 28, (18)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B''e^{-Ah}={}'
+    corrected: 'B''e^{-Ah}dh={}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 53
+    where: 'p. 35'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'versifications'
+    corrected: 'verifications'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 74
+    where: 'p. 56'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{grm}^{-1}</m>, <m>\absorptivity</m>'
+    corrected: '\text{grm}^{-1}</m>, <m>\bar{\eta}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 79
+    where: 'p. 61, (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\absorptivity\times\scatterivity'
+    corrected: '\absorptivity+\scatterivity'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 94
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'asumes'
+    corrected: 'assumes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 91, (7)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{we get}\quad \amp \chi-\chi_G'
+    corrected: '\text{we get}\quad \amp \bar{\chi}-\chi_G'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 128
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Radliffe'
+    corrected: 'Radcliffe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 130
+    where: 'p. 112'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'annus'
+    corrected: 'annuus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error, fixed: display (8) of Ch. 4/3 had quietly corrected a misprint, and M_H is now restored as printed, with a comment. The doubtful subscripts in (13)-(14), the xref request and the three OCR checks were rejected after zooming. The flags on unsettled conventions and the duplicate macros in main.ptx are left as questions for whoever settles the rules for the whole book. The 400-dpi photographs of PDF 39, 68, 107, 125 and 130 confirm every sign the entry reads, including Psi (not Upsilon) on PDF 125. They cannot make the book-wide choices of form, so those questions stay."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

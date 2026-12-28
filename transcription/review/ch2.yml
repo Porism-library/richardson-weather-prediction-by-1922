@@ -35,4 +35,23 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page prints no caption, but a PreTeXt table needs a title. The supplied title repeats the location from the sentence before it, in the form of the printed captions on p. 14, and a source comment already says so."
+  - pdf_page: 24
+    where: 'p. 6, Fig. 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin l\cos\phi'
+    corrected: '\sin \lambda\cos\phi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 33
+    where: 'p. 15'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial}{\partial\phi} - \frac{1}{(\cos\phi)^2}'
+    corrected: '\frac{\partial}{\partial\phi} + \frac{1}{(\cos\phi)^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error fixed: the misprint 'equatious' on p. 12 (PDF 30), which had been silently corrected, is now kept as printed. The 'distribntion' finding was a misread: the caption really prints that misprint. The three supplied table titles stay, because PreTeXt tables need a title and each one already has a comment saying it was supplied."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

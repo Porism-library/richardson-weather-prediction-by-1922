@@ -26,3 +26,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Coptic 'he'**: Latent heat of evaporation per mass; a bold hooked sign like a small ɤ, named 'he' in the book. Its Unicode/Coptic identity is not certain (perhaps Coptic hori ϩ in an old form). Write: `?`. (see PDF 245) **Not settled: a reviewer decides; until then, flag each occurrence.**
 - **invented signs of Ch. 12/2**: Vapour density in soil: an F with curved hooks (script F); rate of evaporation from leaf: a small leaf/heart-shaped sign with a stem; partition coefficient of W. Schmidt: three stacked wavy lines (≋); Stefan's constant: a reversed C (Ↄ); absorptivity per density: a small-capital Λ; scatterivity per density: a struck-through script f; emissivity of the interface: a ȣ-like loop sign. LaTeX forms to be chosen by a reviewer (one macro per sign advised). Write: `undecided (macros)`. (see PDF 245) **Not settled: a reviewer decides; until then, flag each occurrence.**
 - **raised decimal point**: Numbers print with a raised decimal point (8·41). Decide once whether to keep it (8{\cdot}41 in math, 8·41 in text) or to modernise to 8.41. Write: `8{\cdot}41`. (see PDF 60) **Not settled: a reviewer decides; until then, flag each occurrence.**
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

@@ -420,11 +420,10 @@
             <p>
                 The quantity <m>\left(v_E\dfrac{\partial h}{\partial e}+v_N\dfrac{\partial h}{\partial n}-v_H\right)_G</m> vanishes, because the ground is impervious to
                 wind. Write <m>\displaystyle\int_G^8 wdh=W</m> so that <m>W</m> is the total mass of water-substance, whether
-                liquid, solid or gaseous, per unit horizontal area of the stratum. Then <xref ref="ch4-eq-3-7"/> becomes
+                liquid, solid or gaseous, per unit horizontal area of the stratum. Then <xref ref="ch4-eq-3-7"/> becomes<fn xml:id="ch4-corrected-1">The original prints <m>M_H W/R</m>, an apparent misprint. It is the term that comes from the convergence of the meridians.</fn>
                 <!-- Original: (8) of Ch. 4/3; the equation runs on in words, and the number follows the words -->
-                <!-- Misprint kept as printed: the tan(phi)/a term has M_H W/R on the page; M_N W/R is meant -->
                 <md>
-                    <mrow>\frac{\partial W}{\partial t}+\frac{\partial}{\partial e}\left(\frac{M_E W}{R}\right)+\frac{\partial}{\partial n}\left(\frac{M_N W}{R}\right)-\frac{\tan\phi}{a}\left(\frac{M_H W}{R}\right)+\frac{2}{a}v_H W+[wv_H]_8</mrow>
+                    <mrow>\frac{\partial W}{\partial t}+\frac{\partial}{\partial e}\left(\frac{M_E W}{R}\right)+\frac{\partial}{\partial n}\left(\frac{M_N W}{R}\right)-\frac{\tan\phi}{a}\left(\frac{M_N W}{R}\right)+\frac{2}{a}v_H W+[wv_H]_8</mrow>
                     <mrow>=\text{rate of increase of water per unit horizontal area of the stratum, by convection and}</mrow>
                     <mrow xml:id="ch4-eq-3-8" number="yes">\text{precipitation}=R\frac{D\mu}{Dt}.</mrow>
                 </md>
@@ -528,10 +527,10 @@
                 <md>
                     <mrow xml:id="ch4-eq-3-17" number="yes">-A=\frac{\log\mu_G-\log\mu_8}{h_G-h_8}.</mrow>
                 </md>
-                Then
+                Then<fn xml:id="ch4-corrected-2">The original prints the second integral without <m>dh</m>, an apparent misprint. The first integral has it.</fn>
                 <!-- Original: (18) of Ch. 4/3; no dh is printed in the second integral -->
                 <md>
-                    <mrow xml:id="ch4-eq-3-18" number="yes">\int_G^8\mu dh=\int_G^8 B'e^{-Ah}={}_G^8\!\left[\frac{\mu}{-A}\right]=\frac{(h_G-h_8)(\mu_8-\mu_G)}{(\log\mu_G-\log\mu_8)}=(h_G-h_8)\bar{\mu},</mrow>
+                    <mrow xml:id="ch4-eq-3-18" number="yes">\int_G^8\mu dh=\int_G^8 B'e^{-Ah}dh={}_G^8\!\left[\frac{\mu}{-A}\right]=\frac{(h_G-h_8)(\mu_8-\mu_G)}{(\log\mu_G-\log\mu_8)}=(h_G-h_8)\bar{\mu},</mrow>
                 </md>
                 where <m>\bar{\mu}</m> is an appropriate abbreviation for
                 <!-- Original: (19) of Ch. 4/3 -->
@@ -921,7 +920,7 @@
             <p>
                 But the theory of entropy is usually developed with reference to substances in the
                 cylinders of idealized engines, where the weight of the working substance and its
-                kinetic energy are both negligible. And such rigorous experimental versifications<!-- As printed (PDF 53, read at zoom) -->
+                kinetic energy are both negligible. And such rigorous experimental verifications<fn xml:id="ch4-corrected-3">The original prints <q>versifications</q>, an apparent typo.</fn>
                 of it, as have related to gases, have mostly either been carried out in closed vessels or
                 else have referred to wave-motion. When we have to apply such indoor results to the
                 free atmosphere, where observation is scarcely as yet able to provide a rigorous check,
@@ -1964,7 +1963,7 @@
                     the result is
                     <!-- Original: (10) of Ch. 4/7/1.  The left side prints as I with subscript 6, the same figure as in the I_6 inside the braces, distinct from the 8 of theta_8 (PDF 70, read at 1000 dpi); kept as printed. -->
                     <md>
-                        <mrow xml:id="ch4-eq-7-1-10" number="yes">I_6=e^{\frac{\absorptivity\sec\zeta(p_8-p_6)}{g}}\left\{I_6-\frac{\stefan}{\pi}\left(\theta_6^4+\frac{g}{\absorptivity\sec\zeta}\frac{d\theta^4}{dp}\right)\right\}+\frac{\stefan}{\pi}\left(\theta_8^4+\frac{g}{\absorptivity\sec\zeta}\frac{d\theta^4}{dp}\right).</mrow>
+                        <mrow xml:id="ch4-eq-7-1-10" number="yes">I_8=e^{\frac{\absorptivity\sec\zeta(p_8-p_6)}{g}}\left\{I_6-\frac{\stefan}{\pi}\left(\theta_6^4+\frac{g}{\absorptivity\sec\zeta}\frac{d\theta^4}{dp}\right)\right\}+\frac{\stefan}{\pi}\left(\theta_8^4+\frac{g}{\absorptivity\sec\zeta}\frac{d\theta^4}{dp}\right).</mrow>
                     </md>
                     This equation is suitable for reducing observations made simultaneously in
                     mountainous country at different levels. Ångström's excellent Californian observations
@@ -2332,7 +2331,7 @@
                 <p>
                     This simplified process will be illustrated in connection with the data for 20 May
                     1910, which will be discussed in <xref ref="ch9" text="custom">Ch. 9</xref>. There <m>\bar{\zeta}</m> is taken as <m>55^\circ</m> throughout, <m>\absorptivity</m> is taken
-                    as <m>1{\cdot}48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}</m>, <m>\absorptivity</m><!-- As printed (PDF 74, read at zoom): the sign is the same small-capital Lambda as before, where eta-bar is what (13) gives. --> is calculated by putting <m>\bar{\zeta}</m> in place of <m>\zeta</m> in <xref ref="ch4-eq-7-1-13"/>,
+                    as <m>1{\cdot}48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}</m>, <m>\bar{\eta}</m><fn xml:id="ch4-corrected-4">The original prints <m>\absorptivity</m>, an apparent misprint. Equation (13) gives <m>\eta</m>.</fn> is calculated by putting <m>\bar{\zeta}</m> in place of <m>\zeta</m> in <xref ref="ch4-eq-7-1-13"/>,
                     and <m>\Sigma E</m> is traced from stratum to stratum by means of <xref ref="ch4-eq-7-1-18"/>.
                 </p>
                 <p>
@@ -2645,10 +2644,9 @@
                     </md>
                     where <m>\absorptivity</m> is the absorptivity-per-density and where <m>\scatterivity</m>, which measures the scattering,
                     may be called the scatterivity-per-density. The integral is to be taken across the
-                    layer. If <m>\absorptivity</m> and <m>\scatterivity</m> are independent of height, <xref ref="ch4-eq-7-2-5"/> becomes:
-                    <!-- In (6) the page prints a multiplication sign between the two constants (PDF 79, read at zoom), where (5) has a plus. -->
+                    layer. If <m>\absorptivity</m> and <m>\scatterivity</m> are independent of height, <xref ref="ch4-eq-7-2-5"/> becomes:<fn xml:id="ch4-corrected-5">The original prints <m>\times</m>, an apparent misprint. The two effects add in the exponent, as in (5).</fn>
                     <md>
-                        <mrow xml:id="ch4-eq-7-2-6" number="yes">\frac{\text{radiation directly transmitted}}{\text{radiation incident}}=e^{-(\absorptivity\times\scatterivity)\sec\zeta\,.\,R},</mrow>
+                        <mrow xml:id="ch4-eq-7-2-6" number="yes">\frac{\text{radiation directly transmitted}}{\text{radiation incident}}=e^{-(\absorptivity+\scatterivity)\sec\zeta\,.\,R},</mrow>
                     </md>
                     where <m>R</m> is the mass per unit area of the layer.
                 </p>
@@ -3851,7 +3849,7 @@
             <!-- page 76 (PDF 94) -->
             <p>
                 <em>A. Ångström</em> (<xref ref="ch4-bib-eddy-27" text="custom">27</xref>) <em>by observing, during the polar night, the net radiation leaving
-                a surface of snow</em>, which he asumes<!-- As printed (PDF 94) --> to be a full radiator, and by observing also the
+                a surface of snow</em>, which he assumes<fn xml:id="ch4-corrected-6">The original prints <q>asumes</q>, an apparent typo.</fn> to be a full radiator, and by observing also the
                 temperature gradient in the first 0·6 metre of air above the surface, and by allowing
                 for the conduction through the snow, found an eddy flux of heat equal to
                 <md>
@@ -4176,7 +4174,7 @@
                     <!-- Original: (11) and (12) of Ch. 4/8/2, with "whence" at the left margin before (12).  In (12) the first exponent prints 0·280 (PDF 99, read at zoom), the second 0·289. -->
                     <md>
                         <mrow xml:id="ch4-eq-8-2-11" number="yes">\amp \frac{\partial p}{\partial h}=-g\rho=-\frac{gp}{b\theta}=-\frac{gp}{b\tau}\left(\frac{p'}{p}\right)^{0{\cdot}289},</mrow>
-                        <mrow xml:id="ch4-eq-8-2-12" number="yes">\text{whence}\quad \amp \tau=-0{\cdot}289\frac{g}{b}(p')^{0{\cdot}280}\,.\,\frac{dh}{d(p^{0{\cdot}289})}.</mrow>
+                        <mrow xml:id="ch4-eq-8-2-12" number="yes">\text{whence}\quad \amp \tau=-0{\cdot}289\frac{g}{b}(p')^{0{\cdot}289}\,.\,\frac{dh}{d(p^{0{\cdot}289})}.</mrow>
                     </md>
                 </p>
                 <!-- page 82 (PDF 100) -->
@@ -4331,7 +4329,7 @@
                     <col halign="center"/>
                     <row bottom="minor">
                         <cell>Place</cell>
-                        <cell>Latitnde</cell>
+                        <cell>Latitude</cell>
                         <cell><m>\bar{m}</m> <m>\frac{\text{grm}}{\text{cm}^2\,\text{sec}^2}</m></cell>
                         <cell>Resultant stress <m>\div\bar{m}^2</m> <m>\frac{\text{cm}^3}{\text{grm}}</m></cell>
                         <cell>Stress on ground is veered<!-- Original: footnote *, printed at the foot of the page; PreTeXt allows only a table note (tn) in a table --><tn>Veering here means turning in the sense of north to east, and this statement applies to both sides of the equator.</tn> from wind near surface</cell>
@@ -4832,11 +4830,11 @@
                 </md>
             </p>
             <p>
-                Integrating once more from <m>p_8</m> to <m>p_G</m> and dividing by <m>p_G-p_8</m> so as to obtain the mean
+                Integrating once more from <m>p_8</m> to <m>p_G</m> and dividing by <m>p_G-p_8</m> so as to obtain the mean<fn xml:id="ch4-corrected-7">The original prints <m>\chi</m> without a bar, an apparent misprint. The right-hand side is a mean over the stratum.</fn>
                 <!-- Original: (6) and (7) of Ch. 4/8/5, with "denoted by" and "we get" at the left margin.  The left side of (7) has no bar over the first chi (PDF 109, read at zoom). -->
                 <md>
                     <mrow xml:id="ch4-eq-8-5-6" number="yes">\text{denoted by}\quad \amp \bar{\chi}=\frac{1}{p_G-p_8}\int_8^G\chi dp,</mrow>
-                    <mrow xml:id="ch4-eq-8-5-7" number="yes">\text{we get}\quad \amp \chi-\chi_G=\frac{1}{p_G-p_8}\left(\xi\frac{\partial\chi}{\partial p}\right)_G\int_8^G\int_G^p\frac{dp^2}{\xi}.</mrow>
+                    <mrow xml:id="ch4-eq-8-5-7" number="yes">\text{we get}\quad \amp \bar{\chi}-\chi_G=\frac{1}{p_G-p_8}\left(\xi\frac{\partial\chi}{\partial p}\right)_G\int_8^G\int_G^p\frac{dp^2}{\xi}.</mrow>
                 </md>
             </p>
             <p>
@@ -6016,8 +6014,8 @@
                 <p>
                     Turning now to the temperature equation, numerous
                     researches<!-- Original: footnote * --><fn xml:id="ch4-fn-encyc-britt"><pubtitle>Encyc.
-                    Britt.</pubtitle> XI edn. Vol. 6, pp. 893 to 894; A. A. Rambaut, <pubtitle>Radliffe Observations</pubtitle>, Vol LI. Oxford;
-                    Hann, <pubtitle>Lehrbuch der Meteorologie</pubtitle>, 3rd edn. pp. 48 to 55.</fn> have shown that it is, at least approximately, of the form
+                    Britt.</pubtitle> XI edn. Vol. 6, pp. 893 to 894; A. A. Rambaut, <pubtitle>Radcliffe Observations</pubtitle>, Vol LI. Oxford;
+                    Hann, <pubtitle>Lehrbuch der Meteorologie</pubtitle>, 3rd edn. pp. 48 to 55.</fn><fn xml:id="ch4-corrected-8">The original prints <q>Radliffe</q>, an apparent typo.</fn> have shown that it is, at least approximately, of the form
                     <!-- Original: (6) of Ch. 4/10/2 -->
                     <md>
                         <mrow xml:id="ch4-eq-10-2-6" number="yes">\frac{\partial\theta}{\partial t}=s\frac{\partial^2\theta}{\partial z^2},</mrow>
@@ -6145,7 +6143,7 @@
                 range. The openings of the stomata are sensitive to sunlight. The careful
                 experiments set out on pages 106 to 109 of Brown and Escombe's paper show that a
                 reduction of sunshine to one-half of its intensity may increase the resistance by
-                perhaps 10% in the case of <em>Helianthus annus</em>. The initial sunshine averaged about
+                perhaps 10% in the case of <em>Helianthus annuus</em><fn xml:id="ch4-corrected-9">The original prints <q>annus</q>, an apparent typo.</fn>. The initial sunshine averaged about
                 0·4 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>.
             </p>
             <p>

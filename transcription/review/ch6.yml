@@ -14,4 +14,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 1/ρ_3 (clearly unlike the ρ_2 earlier in the line), a misprint for ρ_2 that had been set right without saying so; ρ_3 is now kept, with an 'as printed' comment"
+  - pdf_page: 145
+    where: 'p. 127, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ v_N\,\frac{\partial v_N}{\partial n} + \frac{\partial v_E}{\partial t}'
+    corrected: '+ v_N\,\frac{\partial v_E}{\partial n} + \frac{\partial v_E}{\partial t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 162
+    where: 'p. 144'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-2}\,'
+    corrected: '\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-12}\,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 162
+    where: 'p. 144'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>-1{\cdot}4 \times 10^{-2}\,'
+    corrected: '<m>-1{\cdot}4 \times 10^{-12}\,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 165
+    where: 'p. 147, (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial\log p_2}{\partial e} - \frac{\theta''}{\theta^2}'
+    corrected: '\frac{\partial\log p_2}{\partial e} + \frac{\theta''}{\theta^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were right: two misprints the transcription had quietly set right (∂v_N/∂n in Ch. 6/3 (1) and ρ_3 in Ch. 6/6 (17)). Both are now restored as printed, each with an 'as printed' comment."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
