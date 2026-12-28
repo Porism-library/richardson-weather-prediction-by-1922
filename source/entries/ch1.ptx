@@ -106,8 +106,8 @@
     <p>
         Pressures fictitiously <q>reduced to sea-level</q> are not used in the present method.
         Instead, the varying height of the land is dealt with by the variation of the lower
-        limit of an integral with respect to height. See Ch. 4/2<!-- XREF: ch4, 4/2 -->,
-        Ch. 4/4<!-- XREF: ch4, 4/4 -->.
+        limit of an integral with respect to height. See <xref ref="ch4" text="custom">Ch. 4</xref>/2,
+        <xref ref="ch4" text="custom">Ch. 4</xref>/4.
     </p>
     <p>
         The problem of weather prediction is of the <q>marching</q> variety. To explain

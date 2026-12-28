@@ -61,13 +61,13 @@
                 <cell><m>b</m></cell>
                 <cell>Gas constant</cell>
                 <cell>Gasala konstanto</cell>
-                <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
             </row>
             <row>
                 <cell><m>c</m></cell>
                 <cell>Eddy-viscosity</cell>
                 <cell>Viskozeso efektigata da vortici</cell>
-                <cell>Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/8/0</cell>
             </row>
             <row>
                 <cell><m>d, \partial</m></cell>
@@ -116,13 +116,13 @@
                 <cell><m>j</m></cell>
                 <cell>Special coordinate in soil</cell>
                 <cell>Specala mezuro di profundeso en la sulo</cell>
-                <cell>Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/0</cell>
             </row>
             <row>
                 <cell><m>k</m></cell>
                 <cell>Thermal conductivity</cell>
                 <cell>Konduktiveso kalorala</cell>
-                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2</cell>
             </row>
             <row>
                 <cell><m>l</m></cell>
@@ -176,7 +176,7 @@
                 <cell><m>s</m></cell>
                 <cell>Diffusivity of soil for temperature</cell>
                 <cell>Difuziveso di la sulo ye temperaturo</cell>
-                <cell>Ch. 4/10/2 # 6<!-- XREF: ch4, Ch. 4/10/2 # 6 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2 # 6</cell>
             </row>
             <row>
                 <cell><m>t</m></cell>
@@ -188,7 +188,7 @@
                 <cell><m>u</m></cell>
                 <cell>Thermal capacity per volume</cell>
                 <cell>Kalorala kapaceso po volumino</cell>
-                <cell>Ch. 4/10/2 # 7<!-- XREF: ch4, Ch. 4/10/2 # 7 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2 # 7</cell>
             </row>
             <row>
                 <cell><m>v</m></cell>
@@ -213,7 +213,7 @@
                 <cell><m>z</m></cell>
                 <cell>Depth in ground</cell>
                 <cell>Profundeso en la sulo</cell>
-                <cell>Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/0</cell>
             </row>
         </tabular>
 
@@ -295,7 +295,7 @@
                 <cell><m>M</m></cell>
                 <cell>Momentum per area of stratum</cell>
                 <cell>Denses-opla rapideso po areo stratala</cell>
-                <cell>Ch. 4/2 # 7<!-- XREF: ch4, Ch. 4/2 # 7 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/2 # 7</cell>
             </row>
             <row>
                 <cell><m>N</m></cell>
@@ -307,7 +307,7 @@
                 <cell><m>P</m></cell>
                 <cell><m>= \int p\,dh</m> across stratum</cell>
                 <cell><m>= \int p\,dh</m> tra strato</cell>
-                <cell>Ch. 4/4 # 9<!-- XREF: ch4, Ch. 4/4 # 9 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 9</cell>
             </row>
             <row>
                 <cell><m>Q</m></cell>
@@ -319,7 +319,7 @@
                 <cell><m>R</m></cell>
                 <cell>Mass per area of stratum</cell>
                 <cell>Maso po areo stratala</cell>
-                <cell>Ch. 4/2 # 6<!-- XREF: ch4, Ch. 4/2 # 6 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/2 # 6</cell>
             </row>
             <row>
                 <cell><m>S</m></cell>
@@ -344,7 +344,7 @@
                 <cell><m>\mathcal{V}</m></cell>
                 <cell>Velocity of cloud particles relative to air</cell>
                 <cell>Rapideso, relativa al aero, di nubala partikuli</cell>
-                <cell>Ch. 4/6<!-- XREF: ch4, Ch. 4/6 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/6</cell>
             </row>
             <row>
                 <cell><m>V</m></cell>
@@ -369,7 +369,7 @@
                 <cell><m>Z</m></cell>
                 <cell>In theory of stirring</cell>
                 <cell>Ye teorio pri vortici</cell>
-                <cell>Ch. 4/8/0<!-- XREF: ch4, Ch. 4/8/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/8/0</cell>
             </row>
         </tabular>
 
@@ -391,7 +391,7 @@
                 <cell>Coefficients relating to entropy</cell>
                 <cell>Koeficienti pri entropio*</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line><line>(Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 -->)</line></cell>
+                <cell><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line><line>(<xref ref="ch4" text="custom">Ch. 4</xref>/5/1)</line></cell>
             </row>
             <row>
                 <cell><m>\gamma_v, \gamma_p</m></cell>
@@ -409,7 +409,7 @@
                 <cell><m>\epsilon</m></cell>
                 <cell>Energy per mass</cell>
                 <cell>Energio po maso</cell>
-                <cell>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/0</cell>
             </row>
             <row>
                 <cell><m>\zeta</m></cell>
@@ -421,7 +421,7 @@
                 <cell><m>\eta</m></cell>
                 <cell>Absorptance of stratum</cell>
                 <cell>Fraciono di radiada energio absorbata da strato</cell>
-                <cell>Ch. 4/7/1 # 13<!-- XREF: ch4, Ch. 4/7/1 # 13 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/7/1 # 13</cell>
             </row>
             <row>
                 <cell><m>\theta</m></cell>
@@ -434,7 +434,7 @@
                 <cell><m>\kappa</m></cell>
                 <cell>Molecular diffusivity</cell>
                 <cell>Molekulala difuziveso</cell>
-                <cell>Ch. 4/9/8<!-- XREF: ch4, Ch. 4/9/8 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/9/8</cell>
             </row>
             <row>
                 <cell><m>\lambda</m></cell>
@@ -458,7 +458,7 @@
                 <cell><m>\xi</m></cell>
                 <cell>Turbulivity *</cell>
                 <cell>Specala mezuro di vorticado</cell>
-                <cell>Ch. 4/8/0 # 15<!-- XREF: ch4, Ch. 4/8/0 # 15 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/8/0 # 15</cell>
             </row>
             <row>
                 <cell><m>\pi</m></cell>
@@ -478,20 +478,20 @@
                 <cell>Entropy per mass of atmosphere</cell>
                 <cell>Entropio* po maso di atmosfero</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
+                <cell><line><xref ref="ch4" text="custom">Ch. 4</xref>/5/0</line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
             </row>
             <row>
                 <cell><m>\tau</m></cell>
                 <cell>Potential temperature</cell>
                 <cell>Temperaturo ye ula preso normala se nek kaloro nek aquo esas perdita</cell>
                 <!-- Original: the two references joined by a brace -->
-                <cell><line>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
+                <cell><line><xref ref="ch4" text="custom">Ch. 4</xref>/5/0</line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6</line></cell>
             </row>
             <row>
                 <cell><m>\upsilon</m></cell>
                 <cell>Internal energy per mass of atmosphere</cell>
                 <cell>Interna energio po maso di atmosfero</cell>
-                <cell>Ch. 4/5/0<!-- XREF: ch4, Ch. 4/5/0 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/0</cell>
             </row>
             <row>
                 <cell><m>\phi</m></cell>
@@ -503,7 +503,7 @@
                 <cell><m>\chi</m></cell>
                 <cell>In theory of stirring</cell>
                 <cell>Ye teorio pri vortici</cell>
-                <cell>Ch. 4/8/0 # 6<!-- XREF: ch4, Ch. 4/8/0 # 6 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/8/0 # 6</cell>
             </row>
             <row>
                 <cell><m>\psi</m></cell>
@@ -580,7 +580,7 @@
                 <cell><m>\Psi</m></cell>
                 <cell>Pressure in water in soil</cell>
                 <cell>Preso en aquo en sulo</cell>
-                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2</cell>
             </row>
             <row>
                 <!-- Original: Φ and Υ joined by a brace, in the English and Ido columns alike -->
@@ -601,14 +601,14 @@
                 <cell><m>\soilvapourdensity</m></cell>
                 <cell>Vapour density in soil</cell>
                 <cell>Denseso di vaporo en sulo</cell>
-                <cell>Ch. 4/10/2<!-- XREF: ch4, Ch. 4/10/2 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2</cell>
             </row>
             <row>
                 <!-- FLAG: a leaf-shaped sign, a heart outline point down with a stalk at the top right (conventions: invented signs, not settled); macro \leafevaporation -->
                 <cell><m>\leafevaporation</m></cell>
                 <cell>Rate of evaporation from leaf</cell>
                 <cell>Vaporeskala rapideso de folio</cell>
-                <cell>Ch. 4/10/3 # 1<!-- XREF: ch4, Ch. 4/10/3 # 1 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/3 # 1</cell>
             </row>
             <row>
                 <!-- FLAG: Coptic dalda (conventions: Coptic letters, not settled); macro \copticdalda -->
@@ -623,7 +623,7 @@
                 <cell><line><m>\copticmi</m></line><line>(mi)</line></cell>
                 <cell>See flux of heat at the interface</cell>
                 <cell>Pri fluado di kaloro ad o de l'interfaco</cell>
-                <cell>Ch. 4/8/4 # 7<!-- XREF: ch4, Ch. 4/8/4 # 7 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/8/4 # 7</cell>
             </row>
             <row>
                 <!-- FLAG: Coptic he, a bold horned sign (conventions: Coptic 'he', not settled); macro \coptiche -->
@@ -637,14 +637,14 @@
                 <cell><line><m>\copticshai</m></line><line>(shai)</line></cell>
                 <cell>Conductivity of soil to soil-water</cell>
                 <cell>Konduktiveso di sulo por aquo sulala</cell>
-                <cell>Ch. 4/10/2 # 1<!-- XREF: ch4, Ch. 4/10/2 # 1 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2 # 1</cell>
             </row>
             <row>
                 <!-- FLAG: Coptic janja (conventions: Coptic letters, not settled); macro \copticjanja -->
                 <cell><line><m>\copticjanja</m></line><line>(janja)</line></cell>
                 <cell>Porosity of soil to vapour</cell>
                 <cell>Porozeso di sulo por vaporo</cell>
-                <cell>Ch. 4/10/2 # 3<!-- XREF: ch4, Ch. 4/10/2 # 3 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/10/2 # 3</cell>
             </row>
             <row>
                 <!-- FLAG: two stacked wavy lines, as the page shows at zoom (conventions: invented signs, not settled, describe three); macro \schmidtpartition, now set as three-line ≋ in main.ptx -->
@@ -659,21 +659,21 @@
                 <cell>Stefan's radiation constant</cell>
                 <cell>Konstanto di Stefan pri radiado</cell>
                 <!-- As printed: no equation number after # -->
-                <cell>Ch. 4/7/1 #<!-- XREF: ch4, Ch. 4/7/1 (no equation number printed) --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/7/1 #</cell>
             </row>
             <row>
                 <!-- FLAG: a small-capital Λ (conventions: invented signs, not settled); macro \absorptivity -->
                 <cell><m>\absorptivity</m></cell>
                 <cell>Absorptivity per density</cell>
                 <cell>Absorbiveso po denseso</cell>
-                <cell>Ch. 4/7/2 # 5<!-- XREF: ch4, Ch. 4/7/2 # 5 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/7/2 # 5</cell>
             </row>
             <row>
                 <!-- FLAG: a sloping stem with an asterisk-like cluster at the top and a short cross-stroke near the foot (conventions: invented signs, not settled, call it a struck-through script f); macro \scatterivity -->
                 <cell><m>\scatterivity</m></cell>
                 <cell>Scatterivity * per density</cell>
                 <cell>Dissemiveso po denseso</cell>
-                <cell>Ch. 4/7/2 # 5<!-- XREF: ch4, Ch. 4/7/2 # 5 --></cell>
+                <cell><xref ref="ch4" text="custom">Ch. 4</xref>/7/2 # 5</cell>
             </row>
             <row>
                 <!-- FLAG: a ȣ-like loop sign (conventions: invented signs, not settled); macro \interfaceemissivity -->
