@@ -205,12 +205,12 @@
         <!-- page 184 (PDF 202) -->
         <p>
             <alert>The temperature of the soil</alert> is required at a series of depths. The
-            depths proposed in Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --> appear to be unnecessarily
+            depths proposed in <xref ref="ch4" text="custom">Ch. 4</xref>/10/0 appear to be unnecessarily
             thin when their thermal conductance is compared with that of the atmospheric strata,
             and so the alternate divisions are here omitted, leaving those at
             <m>z_{12}=6{\cdot}39</m>, <m>z_{14}=53{\cdot}6</m> cm etc. The temperature is required at
             intermediate depths which, by following the process of gradation proposed in
-            Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 -->, are taken to be <m>z_{11}=1{\cdot}72</m>,
+            <xref ref="ch4" text="custom">Ch. 4</xref>/10/0, are taken to be <m>z_{11}=1{\cdot}72</m>,
             <m>z_{13}=19{\cdot}1</m> cm.
         </p>
         <p>
@@ -653,7 +653,7 @@
             <m>\partial P/\partial n</m> are very large owing to the slope of the ground, and are for
             the greater part balanced by <m>p\,\dfrac{\partial h_G}{\partial e}</m>,
             <m>p\,\dfrac{\partial h_G}{\partial n}</m>. Special care has to be taken in computing
-            these, as described in Ch. 4/4 # 14<!-- XREF: ch4, Ch. 4/4 # 14 -->.
+            these, as described in <xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14.
         </p>
 
         <!-- The computing forms, PDF 206-228. Most are set sideways on the page; they are given here as tables
@@ -734,7 +734,7 @@
                 <row><cell><m>h_8=2{\cdot}0</m></cell><cell/><cell>7960</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell/><cell>1·6</cell><cell/><cell>980·6</cell><cell>169·9</cell><cell>1·061</cell><cell>*1402</cell><cell>8770</cell><cell>0·9</cell><cell>5·3</cell><cell>287·5</cell><cell>12·3</cell><cell>2·0</cell><cell>0·0</cell><cell>0·0</cell><cell>295·3</cell></row>
                 <row bottom="minor"><cell><m>h_G=0{\cdot}4</m></cell><cell/><cell>9626</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell colspan="16" halign="left">* But see Ch. 4/4 # 14<!-- XREF: ch4, Ch. 4/4 # 14 -->.<!-- printed as a footnote under the form, to the starred entry *1402 --></cell></row>
+                <row><cell colspan="16" halign="left">* But see <xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14.<!-- printed as a footnote under the form, to the starred entry *1402 --></cell></row>
             </tabular>
         </table>
 
@@ -752,14 +752,14 @@
                 </row>
                 <row bottom="minor">
                     <cell>Ref.:<mdash/></cell>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
                     <cell/>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
                     <cell><xref ref="ch8" text="custom">Ch. 8</xref>/2/13</cell>
-                    <cell>Ch. 4/5/1<!-- XREF: ch4, Ch. 4/5/1 --></cell>
+                    <cell><xref ref="ch4" text="custom">Ch. 4</xref>/5/1</cell>
                     <cell/>
                 </row>
                 <row>
@@ -1020,7 +1020,7 @@
                 <col right="minor"/><col/>
                 <!-- The next two lines are printed between the title and the frame of the form. -->
                 <row halign="left">
-                    <cell colspan="10"><line>The equations are typified by Ch. 4/7/1 # 18<!-- XREF: ch4, Ch. 4/7/1 # 18 -->, namely <m>\Sigma\mathcal{E}_8=(1-\bar{\eta})\,\Sigma\mathcal{E}_{\varpi 8}+\bar{\eta}\stefanconstant\theta^4</m> for descending radiation</line><line>The unit for radiation during the interval of time is throughout <m>10^7</m> ergs cm<m>^{-2}</m> = 1 joule cm<m>^{-2}</m></line></cell>
+                    <cell colspan="10"><line>The equations are typified by <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 # 18, namely <m>\Sigma\mathcal{E}_8=(1-\bar{\eta})\,\Sigma\mathcal{E}_{\varpi 8}+\bar{\eta}\stefanconstant\theta^4</m> for descending radiation</line><line>The unit for radiation during the interval of time is throughout <m>10^7</m> ergs cm<m>^{-2}</m> = 1 joule cm<m>^{-2}</m></line></cell>
                     <!-- FLAG: the letter after Σ is a script capital, read as a calligraphic E; its subscript before the 8 is read as ϖ (varpi), not settled at 900 dpi. -->
                     <!-- FLAG: Ↄ, the reversed C of Stefan's constant (conventions: invented signs of Ch. 12/2, not settled); macro \stefanconstant -->
                 </row>
@@ -1383,7 +1383,7 @@
                 <col/>
                 <!-- The next two lines are printed between the title and the frame of the form. -->
                 <row>
-                    <cell colspan="13"><line>The equation is typified by: <m>-\dfrac{\partial R_{86}}{\partial t}=\dfrac{\partial M_{E86}}{\partial e}+\dfrac{\partial M_{N86}}{\partial n}-M_{N86}\dfrac{\tan\phi}{a}+m_{H6}-m_{H8}{}^{*}+\dfrac{2}{a}M_{H86}</m>. (See Ch. 4/2 # 5<!-- XREF: ch4, Ch. 4/2 # 5 -->.)<!-- a speck after M_N86 in the second fraction --></line><line>* In the equation for the lowest stratum the corresponding term <m>-m_{G8}</m> does not appear<!-- the subscript is read as G8 at 800 dpi --></line></cell>
+                    <cell colspan="13"><line>The equation is typified by: <m>-\dfrac{\partial R_{86}}{\partial t}=\dfrac{\partial M_{E86}}{\partial e}+\dfrac{\partial M_{N86}}{\partial n}-M_{N86}\dfrac{\tan\phi}{a}+m_{H6}-m_{H8}{}^{*}+\dfrac{2}{a}M_{H86}</m>. (See <xref ref="ch4" text="custom">Ch. 4</xref>/2 # 5.)<!-- a speck after M_N86 in the second fraction --></line><line>* In the equation for the lowest stratum the corresponding term <m>-m_{G8}</m> does not appear<!-- the subscript is read as G8 at 800 dpi --></line></cell>
                 </row>
                 <row bottom="minor" halign="left">
                     <cell colspan="5"><line>Longitude 11<degree/> <em>East</em></line><line><m>\delta e=441\times 10^5</m></line></cell>
@@ -1655,7 +1655,7 @@
                 <col/><col/>
                 <!-- The next two lines are printed between the title and the frame of the form. -->
                 <row>
-                    <cell colspan="10"><line>The equations may be typified by the following, which is modelled on Ch. 4/3 # 8<!-- XREF: ch4, Ch. 4/3 # 8 --></line><line><m>+\dfrac{\partial W_{86}}{\partial t}=R_{86}\dfrac{D\mu_{86}}{Dt}-\dfrac{\partial}{\partial e}\left(M_E\mu\right)_{86}-\dfrac{\partial}{\partial n}\left(M_N\mu\right)_{86}+\left(M_N\mu\right)_{86}\dfrac{\tan\phi}{a}+\mu_8 m_{H8}{}^{*}-\mu_6 m_{H6}-\dfrac{2}{a}\mu_{86}\,.\,M_{H86}</m>.</line></cell>
+                    <cell colspan="10"><line>The equations may be typified by the following, which is modelled on <xref ref="ch4" text="custom">Ch. 4</xref>/3 # 8</line><line><m>+\dfrac{\partial W_{86}}{\partial t}=R_{86}\dfrac{D\mu_{86}}{Dt}-\dfrac{\partial}{\partial e}\left(M_E\mu\right)_{86}-\dfrac{\partial}{\partial n}\left(M_N\mu\right)_{86}+\left(M_N\mu\right)_{86}\dfrac{\tan\phi}{a}+\mu_8 m_{H8}{}^{*}-\mu_6 m_{H6}-\dfrac{2}{a}\mu_{86}\,.\,M_{H86}</m>.</line></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="10">Longitude 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5400 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>a^{-1}\tan\phi=1{\cdot}78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
@@ -1720,7 +1720,7 @@
                     <cell/><cell/><cell/>
                 </row>
                 <row bottom="minor" valign="middle">
-                    <cell colspan="2"><line>Depth</line><line><m>z</m> cms</line><line>For explanation</line><line>see Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></line></cell>
+                    <cell colspan="2"><line>Depth</line><line><m>z</m> cms</line><line>For explanation</line><line>see <xref ref="ch4" text="custom">Ch. 4</xref>/10/0</line></cell>
                     <cell><line>Mass of</line><line>water per</line><line>volume</line><line><m>w</m></line></cell>
                     <cell><line>Deficit of</line><line>pressure</line><line>from</line><line>atmo-</line><line>spheric</line><line><m>\Psi(w)</m></line></cell>
                     <cell><line>Effective</line><line>body</line><line>force</line><line><m>\dfrac{\delta\Psi}{\delta z}-g</m></line></cell>
@@ -1774,7 +1774,7 @@
                     <cell/><cell/><cell/><cell/><cell/>
                 </row>
                 <row bottom="minor" valign="middle">
-                    <cell colspan="2"><line>Depth</line><line><m>z</m> cms</line><line>For explanation</line><line>see Ch. 4/10/0<!-- XREF: ch4, Ch. 4/10/0 --></line></cell>
+                    <cell colspan="2"><line>Depth</line><line><m>z</m> cms</line><line>For explanation</line><line>see <xref ref="ch4" text="custom">Ch. 4</xref>/10/0</line></cell>
                     <cell><line>Tempera-</line><line>ture</line><line><m>\theta</m></line></cell>
                     <cell><line>Down-</line><line>grade of</line><line>tempera-</line><line>ture</line><line><m>\dfrac{\delta\theta}{\delta z}</m></line></cell>
                     <cell><line>Thermal</line><line>con-</line><line>ductivity</line><line><m>k</m></line></cell>
@@ -1812,7 +1812,7 @@
                 <col right="minor"/><col right="minor"/><col right="minor"/><col/>
                 <!-- The next two lines are printed between the title and the frame of the form. -->
                 <row>
-                    <cell colspan="12"><line>For the upper layers the equation is typified by <m>-\dfrac{\partial M_{E86}}{\partial t}=\dfrac{\xi_6}{g}\left(\dfrac{\partial v_E}{\partial p}\right)_6-\dfrac{\xi_8}{g}\left(\dfrac{\partial v_E}{\partial p}\right)_8</m>.</line><line>See Ch. 4/8/2<!-- XREF: ch4, Ch. 4/8/2 -->. The stress at the ground is found by a special process; see below.</line><!-- FLAG: the subscripts 6 and 8 of this equation are small and worn, and at 800 dpi the 6s are told from the 8s only by a faint hook; a reviewer should check M_E86, ξ_6 and the first ( )_6 --></cell>
+                    <cell colspan="12"><line>For the upper layers the equation is typified by <m>-\dfrac{\partial M_{E86}}{\partial t}=\dfrac{\xi_6}{g}\left(\dfrac{\partial v_E}{\partial p}\right)_6-\dfrac{\xi_8}{g}\left(\dfrac{\partial v_E}{\partial p}\right)_8</m>.</line><line>See <xref ref="ch4" text="custom">Ch. 4</xref>/8/2. The stress at the ground is found by a special process; see below.</line><!-- FLAG: the subscripts 6 and 8 of this equation are small and worn, and at 800 dpi the 6s are told from the 8s only by a faint hook; a reviewer should check M_E86, ξ_6 and the first ( )_6 --></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="12">Longitude = 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude = 5600 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em></cell>
@@ -1864,7 +1864,7 @@
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="12" halign="left">
                     <!-- printed below the form -->
-                    <line>To find, according to Ch. 4/8/3<!-- XREF: ch4, Ch. 4/8/3 -->, the stress at ground: <m>M_{EG8}=-110\times 10^3</m>; <m>M_{NG8}=+55\times 10^3</m>; <m>\mathbf{M}_{G8}=\sqrt{M_E^2+M_N^2}=123\times 10^3</m>; <m>\bar{\mathbf{m}}=\dfrac{\mathbf{M}_{G8}}{h_8-h_G}=0{\cdot}77</m>.</line>
+                    <line>To find, according to <xref ref="ch4" text="custom">Ch. 4</xref>/8/3, the stress at ground: <m>M_{EG8}=-110\times 10^3</m>; <m>M_{NG8}=+55\times 10^3</m>; <m>\mathbf{M}_{G8}=\sqrt{M_E^2+M_N^2}=123\times 10^3</m>; <m>\bar{\mathbf{m}}=\dfrac{\mathbf{M}_{G8}}{h_8-h_G}=0{\cdot}77</m>.</line>
                     <line>From roughness of the surface, and from thermal stability the resultant stress is 2 times <m>(\bar{m})^2</m>.</line>
                     <line>So resultant stress is 1·2 dynes cm<m>^{-2}</m>. Veer of <m>\bar{\mathbf{m}}</m> from surface-stress estimated to be 20<degree/>.</line>
                     <line>Component of stress with <m>\bar{\mathbf{m}}=-1{\cdot}13=A</m>, say. Component of stress to left of <m>\bar{\mathbf{m}}=-0{\cdot}41=B</m>, say.</line>
@@ -1989,7 +1989,7 @@
                     <cell>Ref.</cell><cell>Term</cell>
                     <cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell>
                 </row>
-                <row bottom="minor"><cell>Ch. 4/4 # 14<!-- XREF: ch4, Ch. 4/4 # 14 --><!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta e</m></cell><cell>31·3<!-- the point is lost in the print ("31 3") --></cell><cell/><cell>4·9</cell><cell/><cell>9·4</cell><cell/><cell>12·9</cell><cell/><cell/><cell>215·5</cell></row>
+                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta e</m></cell><cell>31·3<!-- the point is lost in the print ("31 3") --></cell><cell/><cell>4·9</cell><cell/><cell>9·4</cell><cell/><cell>12·9</cell><cell/><cell/><cell>215·5</cell></row>
                 <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta e]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell>230·3</cell><cell/></row>
                 <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_E^2/R\right)</m></cell><cell>0·5</cell><cell/><cell/><cell>3·4</cell><cell/><cell>2·7</cell><cell/><cell>0·5</cell><cell>2·6</cell><cell/></row>
                 <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_E M_N/R\right)</m></cell><cell>0·2</cell><cell/><cell/><cell>0·1</cell><cell>1·5</cell><cell/><cell>0·6</cell><cell/><cell/><cell>0·7</cell></row>
@@ -2036,8 +2036,8 @@
                     <cell>Ref.</cell><cell>Term</cell>
                     <cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell>
                 </row>
-                <row bottom="minor"><cell>Table in Ch. 4/4<!-- XREF: ch4, Ch. 4/4, table --></cell><cell><m>-g_N R</m></cell><cell>2·7</cell><cell/><cell>1·5</cell><cell/><cell>0·9</cell><cell/><cell>0·4</cell><cell/><cell>0·1</cell><cell/></row>
-                <row bottom="minor"><cell>Ch. 4/4 # 14<!-- XREF: ch4, Ch. 4/4 # 14 --><!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta n</m></cell><cell>24·1<!-- a speck over the 2 --></cell><cell/><cell/><cell>1·7<!-- the point is faint --></cell><cell>2·3</cell><cell/><cell>7·7</cell><cell/><cell>498·3</cell><cell/></row>
+                <row bottom="minor"><cell>Table in <xref ref="ch4" text="custom">Ch. 4</xref>/4</cell><cell><m>-g_N R</m></cell><cell>2·7</cell><cell/><cell>1·5</cell><cell/><cell>0·9</cell><cell/><cell>0·4</cell><cell/><cell>0·1</cell><cell/></row>
+                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta n</m></cell><cell>24·1<!-- a speck over the 2 --></cell><cell/><cell/><cell>1·7<!-- the point is faint --></cell><cell>2·3</cell><cell/><cell>7·7</cell><cell/><cell>498·3</cell><cell/></row>
                 <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta n]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell/><cell>487·8</cell></row>
                 <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_N M_E/R\right)</m></cell><cell/><cell>0·0</cell><cell>4·1</cell><cell/><cell>2·5</cell><cell/><cell>0·4</cell><cell/><cell/><cell>2·1</cell></row>
                 <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_N^2/R\right)</m></cell><cell/><cell>0·4</cell><cell>0·5</cell><cell/><cell/><cell>1·3</cell><cell/><cell>0·4</cell><cell>0·3</cell><cell/></row>

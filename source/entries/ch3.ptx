@@ -294,7 +294,7 @@
         <paragraphs xml:id="ch3-postscript">
             <title>Postscript</title>
             <p>
-                A study of turbulence, in Ch. 4/8<!-- XREF: ch4, Ch. 4/8 -->, has disclosed
+                A study of turbulence, in <xref ref="ch4" text="custom">Ch. 4</xref>/8, has disclosed
                 several reasons for taking thinner strata near the ground. The divisions might
                 for example be at heights of 50, 200 and 800 metres. The dividing surfaces would
                 need to follow, more or less, the slope of the land.

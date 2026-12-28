@@ -25,7 +25,7 @@
             so that, when the quantities are given at one instant, the equations will give their
             time rates. This problem is for the most part carried over to
             <xref ref="ch8" text="custom">Ch. 8</xref>. But its general features have already been
-            described in Ch. 4/0<!-- XREF: ch4, Ch. 4/0 -->.
+            described in <xref ref="ch4" text="custom">Ch. 4</xref>/0.
         </p>
         <p>
             <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
@@ -135,7 +135,7 @@
             Since all the terms in the equation of continuity of mass are linear, the equation
             transforms without approximation, and without any reference to the manner of
             variation of wind with height. The transformation has already been effected in
-            Ch. 4/2<!-- XREF: ch4, Ch. 4/2 -->, and the result, when appropriate suffixes are
+            <xref ref="ch4" text="custom">Ch. 4</xref>/2, and the result, when appropriate suffixes are
             inserted, reads
             <!-- Original: (1) -->
             <md>
@@ -417,7 +417,7 @@
             to retain them.
         </p>
         <p>
-            In Ch. 4/4<!-- XREF: ch4, Ch. 4/4 -->, dealing with the dynamical equations, it is
+            In <xref ref="ch4" text="custom">Ch. 4</xref>/4, dealing with the dynamical equations, it is
             shown that a term such as <m>\int m_E v_N\,dh</m> transforms approximately into
             <m>M_E M_N/R</m>. In the uppermost stratum the ranges of velocity and density are so
             great that one might expect the approximation to fail altogether. It will therefore be
@@ -476,7 +476,7 @@
         </p>
         <p>
             Inserting <xref ref="ch6-eq-4-6"/> in the dynamical equations of
-            Ch. 4/4<!-- XREF: ch4, Ch. 4/4 --> and making other corresponding transformations, we
+            <xref ref="ch4" text="custom">Ch. 4</xref>/4 and making other corresponding transformations, we
             obtain:
         </p>
         <!-- Original: equations (7) and (8) are set in small type, as the footnote explains -->
@@ -521,7 +521,7 @@
             <p>
                 <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 In applying the process and constants developed in
-                Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> to the example of
+                <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 to the example of
                 <xref ref="ch9" text="custom">Ch. 9</xref>, evidence is obtained that the lower
                 side of the stratosphere has the greater flux of long-wave radiation passing through
                 it. It is here the sum of the upward and downward fluxes which is meant. Accordingly
@@ -557,7 +557,7 @@
             </p>
             <p>
                 <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                Now in Ch. 4/7/1 # 16<!-- XREF: ch4, Ch. 4/7/1 # 16 --> it is shown, from A.
+                Now in <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 # 16 it is shown, from A.
                 Ångström's observations, that a layer <m>\delta p</m> millibars thick radiates by
                 <m>0{\cdot}00302\,\delta p</m> times the radiation for a black surface. This is for
                 radiation scattered in all directions in the actual manner to one side. Doubling the
@@ -592,7 +592,7 @@
             <p>
                 This conclusion might be avoided if the stratosphere contained a larger proportion
                 than the lower layers of some constituent which absorbs long wave radiation; for in
-                calculating the absorptivity in Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> it was
+                calculating the absorptivity in <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 it was
                 assumed that this quantity was the same at all heights provided the air were dry.
                 The percentage of ozone has been observed by Pring<!-- Original: footnote * (PDF 153) --><fn xml:id="ch6-fn-pring"><pubtitle>Roy. Soc. Proc.</pubtitle> A, 90, p. 218.</fn>.
                 He concludes that no very large increase in ozone content occurs between 5
@@ -607,7 +607,7 @@
                 <xref ref="ch6-statement-5-2-1" text="custom">(1)</xref> and a theory depending
                 simply on radiation may conceivably disappear when enough is known about the
                 selective absorption of dry air for certain wave lengths to enable calculations like
-                those of Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> to be carried out strictly.
+                those of <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 to be carried out strictly.
             </p>
         </subsection>
     </section>
@@ -849,7 +849,7 @@
             we can do that we need the relation of <m>D\sigma/Dt</m> to height. As precipitation
             and stirring are absent <m>D\sigma</m> arises wholly from radiation. The stratosphere is
             obviously very transparent to solar radiation and, if the calculations of
-            Ch. 4/7/1<!-- XREF: ch4, Ch. 4/7/1 --> are reliable, the stratosphere only absorbs
+            <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 are reliable, the stratosphere only absorbs
             about <m>\frac{2}{5}</m> of the diffuse long-wave radiation incident upon it. Under the
             circumstances the rise of temperature and the gain <em>of</em> entropy-per-mass will be
             roughly the same at all heights. Thus we assume that
@@ -1036,7 +1036,7 @@
             </p>
             <p>
                 But we can proceed as follows. The equation for the conveyance of heat
-                Ch. 4/5/2 # 1<!-- XREF: ch4, Ch. 4/5/2 # 1 --> is
+                <xref ref="ch4" text="custom">Ch. 4</xref>/5/2 # 1 is
                 <!-- Original: (1) -->
                 <md>
                     <mrow xml:id="ch6-eq-7-2-1" number="yes">\frac{\partial\sigma}{\partial t} + v_E\,\frac{\partial\sigma}{\partial e} + v_N\,\frac{\partial\sigma}{\partial n} + v_H\,\frac{\partial\sigma}{\partial h} = \frac{D\sigma}{Dt},</mrow>
@@ -1062,7 +1062,7 @@
             </p>
             <p>
                 Begin with the expression for the entropy-per-mass
-                Ch. 4/5/1 # 8<!-- XREF: ch4, Ch. 4/5/1 # 8 --> which may be written
+                <xref ref="ch4" text="custom">Ch. 4</xref>/5/1 # 8 which may be written
                 <!-- Original: (4) -->
                 <md>
                     <mrow xml:id="ch6-eq-7-2-4" number="yes">d\sigma = -b\,.\,d\log p + \gamma_p\,.\,d\log\theta.</mrow>
@@ -1507,7 +1507,7 @@
             </p>
             <p>
                 Beginning again at the equation for the conveyance of heat
-                Ch. 4/5/2 # 1<!-- XREF: ch4, Ch. 4/5/2 # 1 --> and expanding <m>d\sigma</m> we have
+                <xref ref="ch4" text="custom">Ch. 4</xref>/5/2 # 1 and expanding <m>d\sigma</m> we have
                 <!-- Original: (1) -->
                 <md>
                     <mrow xml:id="ch6-eq-7-3-1" number="yes">\gamma_p\left(\frac{\partial}{\partial t} + v_E\,\frac{\partial}{\partial e} + v_N\,\frac{\partial}{\partial n} + v_H\,\frac{\partial}{\partial h}\right)\log\theta - b\left(\frac{\partial}{\partial t} + v_E\,\frac{\partial}{\partial e} + v_N\,\frac{\partial}{\partial n} + v_H\,\frac{\partial}{\partial h}\right)\log p = \frac{D\sigma}{Dt}.</mrow>
