@@ -505,7 +505,7 @@
                 </p>
                 <p>
                     The <alert>second condition</alert><!-- bold sans serif in the print --> to be
-                    satisfied by <m>\chi</m>, if the diffusion equation (1)<!-- As printed: "(1)"; the diffusion equation of Ch. 8/2/6 is (8). Not linked, since (1) of this subsection is Hertz's formula. -->
+                    satisfied by <m>\chi</m>, if the diffusion equation (8)<fn xml:id="ch8-corrected-1">The original prints <q>(1)</q>, an apparent typo. The diffusion equation is (8), and (1) is Hertz's formula.</fn>
                     is to hold, is that <m>\chi</m> should not be changed by delay. See
                     <xref ref="ch4" text="custom">Ch. 4</xref>/8/0 # 3. This applies obviously to
                     <m>\sigma</m> or to <m>\tau</m> provided that the processes are really adiabatic or
@@ -1024,8 +1024,8 @@
             <p>
                 This usually concerns the evaporation of liquid water. In that case the heat
                 absorbed is <m>597-0{\cdot}6\,(\theta-273^\circ)</m> calories
-                grm<m>^{-1}</m> <m>=3182-2{\cdot}51\,\theta\times10^7</m> ergs
-                grm<m>^{-1}</m>.<!-- As printed: no brackets round 3182 - 2·51 θ (compare (15) of Ch. 8/2/15). FLAG: raised decimal point (conventions.md, not settled): 0·6, 2·51 kept as printed -->
+                grm<m>^{-1}</m> <m>=(3182-2{\cdot}51\,\theta)\times10^7</m><fn xml:id="ch8-corrected-2">The original prints the difference without brackets, an apparent typo. Both terms have the factor, as in (15) of Ch. 8/2/15.</fn> ergs
+                grm<m>^{-1}</m>.
                 In <xref ref="ch8-sec-2-6" text="custom">Ch. 8/2/6</xref> we have found it
                 convenient to suppose that water carries its latent heat of fusion about with it. But
                 if so, that is supplied by the ground, and received again by the ground when an equal
@@ -1057,12 +1057,11 @@
                 Apparently the only thorough way out of this
                 <!-- page 171 (PDF 189) -->
                 difficulty is to take a thinner lowest stratum of air. To continue however with the
-                thick stratum, we represent the distribution of entropy per mass by
+                thick stratum, we represent the distribution of entropy per mass by<fn xml:id="ch8-corrected-3">The original prints <m>p</m> without a subscript, an apparent misprint. The stratum is the one between <m>G</m> and 8.</fn>
                 <!-- Original: (1) of Ch. 8/2/14 -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p\;)},</mrow>
+                    <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p_8)},</mrow>
                 </md>
-                <!-- As printed: PDF page 189, eq. (1) of Ch. 8/2/14: the denominator prints "p" followed by an empty space and no subscript (a dropped sort); (2) and the text show that p_8 is meant -->
                 where <m>\sigma_G</m> is the potential temperature of air having the surface pressure
                 <m>p_G</m> and having the temperature of the sea water.
             </p>
@@ -1514,9 +1513,8 @@
                 This is required at the height where strata meet, and may be typified by the
                 expression, applicable at the height <m>h_6</m>,
                 <md>
-                    <mrow>\frac{\xi_6}{g}\cdot\frac{\bar{\mu}_{86}-\bar{\mu}_{64}}{\frac{1}{2}(p_8-p_4)}=\frac{\xi_0}{g}\cdot\frac{\mu_7-\mu_5}{p_7-p_5},</mrow>
+                    <mrow>\frac{\xi_6}{g}\cdot\frac{\bar{\mu}_{86}-\bar{\mu}_{64}}{\frac{1}{2}(p_8-p_4)}=\frac{\xi_6}{g}\cdot\frac{\mu_7-\mu_5}{p_7-p_5},</mrow>
                 </md>
-                <!-- As printed: the second xi has the subscript 0 (read at 600 dpi), where xi_6 is meant -->
                 which is a mass of water per area and per time.
             </p>
             <p>

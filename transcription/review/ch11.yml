@@ -32,4 +32,23 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The page prints 'cm sec⁻¹' with no exponent 2, although a diffusivity is in cm² sec⁻¹, as in the text above it. This is probably a misprint. It stays as printed, and I added an XML comment saying so, as the rule for misprints requires."
+  - pdf_page: 239
+    where: 'p. 221, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '10^{8}\,\text{cm}\,\text{sec}^{-1}'
+    corrected: '10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 221'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial v_X}{\partial h} + \left[\frac{\partial v_H}{\partial h}\right]'
+    corrected: '\frac{\partial v_X}{\partial h} + \left[\frac{\partial v_H}{\partial x}\right]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription matches the scan. 'hut' and the doubled dagger are correct as transcribed. The two raised decimal points are left as questions because the book-wide rule in conventions.md is still open. The only edit is a comment marking the probable misprint 'cm sec⁻¹' in footnote ‡ on PDF 239."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

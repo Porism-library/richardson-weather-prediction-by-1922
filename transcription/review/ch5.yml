@@ -7,4 +7,32 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page prints raised decimal points (20·5 ... 0·5, [0·0, 1/1·405), and the transcription already has these readings right. conventions.md leaves the raised decimal point unsettled and says to flag each occurrence, so I added FLAG comments: one covering the table's height columns and one after 1/1·405 in the note. The text itself is unchanged. Whether to keep · or switch to . is still the book-wide decision named in conventions.md."
+  - pdf_page: 137
+    where: 'p. 119'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{\theta}\gamma^p D\theta'
+    corrected: '\frac{1}{\theta}\gamma_p D\theta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 119, (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{\theta}\frac{D\theta}{D}.'
+    corrected: '\frac{1}{\theta}\frac{D\theta}{Dt}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 121, (7)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\operatorname{div}_{EN}m=-\frac{A}{\rho_i}'
+    corrected: '\operatorname{div}_{EN}m\cdot dh=-\frac{A}{\rho_i}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers made the same single finding, and it was confirmed on PDF 139. The raised decimal points in the case (ivA) table and its note were read correctly but had no flag comment, though the unsettled convention asks for one. I added the flags; nothing else in the entry was changed."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

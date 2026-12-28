@@ -1655,7 +1655,7 @@
                 <col/><col/>
                 <!-- The next two lines are printed between the title and the frame of the form. -->
                 <row>
-                    <cell colspan="10"><line>The equations may be typified by the following, which is modelled on <xref ref="ch4" text="custom">Ch. 4</xref>/3 # 8</line><line><m>+\dfrac{\partial W_{86}}{\partial t}=R_{86}\dfrac{D\mu_{86}}{Dt}-\dfrac{\partial}{\partial e}\left(M_E\mu\right)_{86}-\dfrac{\partial}{\partial n}\left(M_N\mu\right)_{86}+\left(M_N\mu\right)_{86}\dfrac{\tan\phi}{a}+\mu_8 m_{H8}{}^{*}-\mu_8 m_{H6}-\dfrac{2}{a}\mu_{86}\,.\,M_{H86}</m>.</line><!-- As printed: μ_8 in both vertical-flux terms (the second subscript is an 8 at 900 dpi) --></cell>
+                    <cell colspan="10"><line>The equations may be typified by the following, which is modelled on <xref ref="ch4" text="custom">Ch. 4</xref>/3 # 8</line><line><m>+\dfrac{\partial W_{86}}{\partial t}=R_{86}\dfrac{D\mu_{86}}{Dt}-\dfrac{\partial}{\partial e}\left(M_E\mu\right)_{86}-\dfrac{\partial}{\partial n}\left(M_N\mu\right)_{86}+\left(M_N\mu\right)_{86}\dfrac{\tan\phi}{a}+\mu_8 m_{H8}{}^{*}-\mu_6 m_{H6}-\dfrac{2}{a}\mu_{86}\,.\,M_{H86}</m>.</line></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="10">Longitude 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5400 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>a^{-1}\tan\phi=1{\cdot}78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>

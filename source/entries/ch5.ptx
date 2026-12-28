@@ -343,11 +343,11 @@
                     <mrow xml:id="ch5-eq-4-ii-1" number="yes">\frac{\partial v_H}{\partial h}=\frac{1}{\gamma_p}\frac{D\sigma}{Dt}.</mrow>
                 </md>
                 The change in entropy <m>D\sigma</m> occurs under the constant pressure due to the
-                air above. Therefore <m>D\sigma=\frac{1}{\theta}\gamma^p D\theta</m><!-- As printed: the p of gamma is set as a superscript (PDF 137) --> and
-                <xref ref="ch5-eq-18"/> implies that
+                air above. Therefore <m>D\sigma=\frac{1}{\theta}\gamma_p D\theta</m><fn xml:id="ch5-corrected-1">The original prints <m>\gamma^p</m>, an apparent misprint. It is the thermal capacity at constant pressure.</fn> and
+                <xref ref="ch5-eq-18"/> implies that<fn xml:id="ch5-corrected-2">The original prints <m>\frac{D\theta}{D}</m>, an apparent misprint. It is the rate of change that the text goes on to use.</fn>
                 <!-- Original: (2) of Ch. 5/4, case (ii). As printed: the denominator is "D" alone, without t (PDF 137) -->
                 <md>
-                    <mrow xml:id="ch5-eq-4-ii-2" number="yes">\frac{\partial v_H}{\partial h}=\frac{1}{\theta}\frac{D\theta}{D}.</mrow>
+                    <mrow xml:id="ch5-eq-4-ii-2" number="yes">\frac{\partial v_H}{\partial h}=\frac{1}{\theta}\frac{D\theta}{Dt}.</mrow>
                 </md>
             </p>
             <!-- page 120 (PDF 138) -->
@@ -460,10 +460,10 @@
             <p>
                 Next, when this second integration is carried upwards across the level <m>h_i</m>,
                 there is an abrupt change in <m>v_H</m> arising from the last term in
-                <xref ref="ch5-eq-4-iv-1"/>, thus
+                <xref ref="ch5-eq-4-iv-1"/>, thus<fn xml:id="ch5-corrected-3">The original prints the integral without <m>dh</m>, an apparent misprint. The integral is taken over the height.</fn>
                 <!-- Original: (7) of Ch. 5/4, case (iv). As printed: no dh after the integrand (PDF 139) -->
                 <md>
-                    <mrow xml:id="ch5-eq-4-iv-7" number="yes">-\int_{h_i-\delta h}^{h_i+\delta h}\frac{1}{\rho}\operatorname{div}_{EN}m=-\frac{A}{\rho_i}.</mrow>
+                    <mrow xml:id="ch5-eq-4-iv-7" number="yes">-\int_{h_i-\delta h}^{h_i+\delta h}\frac{1}{\rho}\operatorname{div}_{EN}m\cdot dh=-\frac{A}{\rho_i}.</mrow>
                 </md>
                 So from <xref ref="ch5-eq-4-iv-6"/> and <xref ref="ch5-eq-4-iv-7"/> it follows that,
                 just above the level of abstraction,
