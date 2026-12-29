@@ -1,7 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: Errata, printed below the second page of the contents (p. xii, PDF 16), followed by the
+     unnumbered slip "Additional errata" (PDF 17), photographed lying over p. 1.  Each erratum is a
+     line of its own on the page; each is a paragraph here. -->
 <preface xml:id="errata" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Errata</title>
-    <p>
-        Not yet transcribed (printed pages xii).
+    <!-- page xii (PDF 16) -->
+    <p xml:id="errata-1">
+        p. 5, l. 14<!-- XREF: ch2, page 5 (PDF 23), line 14, the word "longitude" -->. <em>For</em> longitude <em>read</em> latitude
     </p>
+    <p xml:id="errata-2">
+        p. 27, equation <xref ref="ch4-eq-3-8" text="custom">(8)</xref>. In the coefficient of <m>\tan\phi</m>, <em>for</em> <m>M_H</m> <em>read</em> <m>M_N</m>
+    </p>
+    <p xml:id="errata-3">
+        p. 44, l. 14<!-- XREF: ch4, page 44 (PDF 62), line 14, the name C. M. K. Douglas -->. <em>For</em> C. M. K. Douglas <em>read</em> C. K. M. Douglas
+    </p>
+    <p xml:id="errata-4">
+        p. 57, l. 25<!-- XREF: ch4, page 57 (PDF 75), line 25, the name M. A. Boutaric -->. <em>For</em> M. A. Boutaric <em>read</em> A. Boutaric
+    </p>
+    <p xml:id="errata-5">
+        p. 64, l. 30<!-- XREF: ch4, page 64 (PDF 82), line 30, the name M. A. Boutaric -->. <em>For</em> M. A. Boutaric <em>read</em> A. Boutaric
+    </p>
+    <p xml:id="errata-6">
+        p. 65, l. 8 from bottom<!-- XREF: ch4, page 65 (PDF 83), line 8 from the bottom, the word "conventional" -->. <em>For</em> conventional <em>read</em> convectional
+    </p>
+    <p xml:id="errata-7">
+        p. 87, l. 14<!-- XREF: ch4, page 87 (PDF 105), line 14, the name Regers -->. <em>For</em> Regers <em>read</em> Regers'
+    </p>
+    <p xml:id="errata-8">
+        p. 105, l. 10<!-- XREF: ch4, page 105 (PDF 123), line 10, the number 1·92 -->. <em>For</em> 1·92 <em>read</em> 1·72<!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+    </p>
+    <p xml:id="errata-9">
+        p. 107, l. 7<!-- XREF: ch4, page 107 (PDF 125), line 7, the name Rothamstead -->. <em>For</em> Rothamstead <em>read</em> Rothamsted
+    </p>
+    <p xml:id="errata-10">
+        p. 110, l. 9 and l. 4 from foot<!-- XREF: ch4, page 110 (PDF 128), line 9 and line 4 from the foot, the name Calendar -->. <em>For</em> Calendar <em>read</em> Callendar
+    </p>
+    <p xml:id="errata-11">
+        <xref ref="ch6-fn-gouy" text="custom">p. 126, footnote</xref>. <em>For</em> M. G. Gouy <em>read</em> G. Gouy
+    </p>
+
+    <!-- unnumbered slip, tipped in (PDF 17); the upper half of the photograph shows p. 1 of Chapter I beneath it -->
+    <paragraphs xml:id="errata-additional">
+        <title>Additional errata</title>
+        <p xml:id="errata-additional-1">
+            p. 9, equation <xref ref="ch2-eq-8" text="custom">8</xref>. <em>For</em> <m>\cot\phi</m> <em>read</em> <m>\dfrac{\cot\phi}{a}</m>.
+        </p>
+        <p xml:id="errata-additional-2">
+            <!-- The subscripted letter is read as alpha (open at the right, with an up-turned tail, no stem; zoomed at 900 dpi), the coefficient alpha_mu of Ch. 4/5/1 #13 -->
+            p. 42, equation <xref ref="ch4-eq-5-1-13" text="custom">13</xref>. The value of <m>\alpha_\mu</m> is wrong. Please refer to pp. 158 to 162<!-- XREF: ch8, pages 158 to 162 (PDF 176-180) -->, especially to p. 161<!-- XREF: ch8, page 161 (PDF 179) -->.
+        </p>
+        <p xml:id="errata-additional-3">
+            <!-- The first Theta is printed with a short vertical stroke through its bar (worn or broken type); read as Theta, as in the second -->
+            p. 77, equation <xref ref="ch4-eq-8-1-22" text="custom">22</xref>. <em>For</em> <m>-\dfrac{2\kappa\pi^2}{l^2}\Theta</m> <em>read</em> <m>+\dfrac{2\kappa\pi^2}{l^2}\Theta</m>.
+        </p>
+        <p xml:id="errata-additional-4">
+            <xref ref="ch4-fn-wrong-sign-362" text="custom">p. 77, footnote</xref>. After <q>a wrong sign</q> insert the words <q>before the second term of (5·2) and (5·3) and.</q><!-- FLAG: raised point in the equation labels (5·2), (5·3) (conventions: raised decimal point, not settled) -->
+        </p>
+        <p xml:id="errata-additional-5">
+            p. 89<!-- XREF: ch4, page 89 (PDF 107) -->. Please refer to Ch. <xref ref="ch8-sec-2-15" text="custom">8/2/15</xref> beginning on p. 171<!-- XREF: ch8, Ch. 8/2/15, page 171 (PDF 189) -->.
+        </p>
+        <p xml:id="errata-additional-6">
+            p. 136, equation <xref ref="ch6-eq-6-9" text="custom">9</xref>. The last form should read
+            <md>
+                <mrow>\frac{\partial}{a\,\partial\phi}\left(\frac{1}{\sin\phi}\right) = -\frac{1}{a}\,\frac{\cot\phi}{\sin\phi}.</mrow>
+            </md>
+        </p>
+        <p xml:id="errata-additional-7">
+            p. 136, equation <xref ref="ch6-eq-6-8" text="custom">8</xref>. Add to the second member the term
+            <md>
+                <mrow>-\frac{\tan\phi}{a}\,\frac{g}{2\omega\sin\phi}\,.\,\frac{\partial\log\theta}{\partial e}\left(h - h_2 - \frac{b\theta}{g}\right).</mrow>
+            </md>
+        </p>
+        <p xml:id="errata-additional-8">
+            p. 137, equation <xref ref="ch6-eq-6-10" text="custom">10</xref>. Change the sign of the last form of the second member.
+        </p>
+        <p xml:id="errata-additional-9">
+            The two foregoing corrections in Ch. <xref ref="ch6-sec-6" text="custom">6/6</xref> # <xref ref="ch6-eq-6-8" text="custom">8</xref> and <xref ref="ch6-eq-6-10" text="custom">10</xref> imply that the expression <m>\dfrac{\tan\phi + \cot\phi}{a}</m> wherever
+            it occurs in <xref ref="ch6" text="custom">Ch. 6</xref> should be replaced by <m>\dfrac{\cot\phi}{a}</m>. This change is necessary in Ch. <xref ref="ch6-sec-6" text="custom">6/6</xref> # <xref ref="ch6-eq-6-11" text="custom">11</xref>, <xref ref="ch6-eq-6-17" text="custom">17</xref>, <xref ref="ch6-eq-6-18" text="custom">18</xref>, <xref ref="ch6-eq-6-22" text="custom">22</xref>, <xref ref="ch6-eq-6-23" text="custom">23</xref>; in
+            Ch. <xref ref="ch6-sec-7-2" text="custom">6/7/2</xref> # <xref ref="ch6-eq-7-2-15a" text="custom">15A</xref>, <xref ref="ch6-eq-7-2-18" text="custom">18</xref> and again on the computing form <xref ref="ch9-form-P14" text="custom">P XIV on page 201</xref>.
+            <!-- Original: "15A" and "P XIV" with the A and the numeral in small capitals -->
+        </p>
+        <p xml:id="errata-additional-10">
+            p. 138, equation <xref ref="ch6-eq-6-22" text="custom">22</xref>. Change the sign in front of <m>\dfrac{\partial\log\theta}{\partial e}\,.\,\dfrac{\partial\log p_2}{\partial n}</m> <em>from</em> plus <em>to</em> minus.
+        </p>
+        <!-- Original: the slip's imprint, at its foot, in small type -->
+        <p xml:id="errata-additional-imprint">
+            L. F. Richardson. <pubtitle>Weather Prediction by Numerical Process.</pubtitle>
+        </p>
+    </paragraphs>
 </preface>
