@@ -9,11 +9,10 @@
     <section xml:id="ch6-sec-0">
         <title>Introduction</title>
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             The equations developed in <xref ref="ch4" text="custom">Ch. 4</xref>, between the
             integrated quantities represented by the capital letters <m>P</m>, <m>R</m>,
             <m>M_E</m>, <m>M_N</m>, hold good, with the approximations indicated, for any one of
-            the conventional strata. But in the stratum, which has its base at 11·8 km and
+            the conventional strata. But in the stratum, which has its base at 11.8 km and
             extends upwards to at least 40 km, the ratio of pressure is so great that the
             aforesaid approximations are all open to criticism and must be reexamined. This
             examination is one of the principal aims in <xref ref="ch6" text="custom">Ch. 6</xref>.
@@ -28,7 +27,6 @@
             described in <xref ref="ch4" text="custom">Ch. 4</xref>/0.
         </p>
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             The quantities <m>P</m>, <m>R</m>, <m>M_E</m> etc. are the definite integrals of
             <m>p</m>, <m>\rho</m>, <m>m_E</m> etc. with respect to height, taken so as to include
             the whole thickness of the stratum. In such integrals, values of quantities at the
@@ -37,7 +35,7 @@
             subscript 0 will be used to denote the upper limit. But while <m>h_0</m> resembles
             infinity in that it denotes a height so great that its exact value does not concern
             us, it must be understood to lie somewhere between 50 and 100 kilometres above
-            sea-level, at a pressure between 1 millibar and 0·001 millibar. By this convention we
+            sea-level, at a pressure between 1 millibar and 0.001 millibar. By this convention we
             free ourselves from the necessity for entering into difficult questions concerning
             that outer atmosphere<!-- Original: footnote * (PDF 143) --><fn xml:id="ch6-fn-empyrean">Stoermer, <pubtitle>Terrestrial Magnetism</pubtitle>, March 1915; Jeans, <pubtitle>Dynamical Theory of Gases</pubtitle>, §375; S. Chapman and A. E. Milne, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920, Oct. Would not the <q>empyrean</q> form a good name for this highly ionized atmosphere?</fn>
             which is ionized, which may be escaping, and in which the variation of gravity, and
@@ -55,9 +53,8 @@
         </p>
         <!-- page 126 (PDF 144) -->
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             It has been assumed in this chapter that vertical isothermy extends right down to
-            11·8 km above M.S.L. Observations sometimes reveal disturbances at greater heights in
+            11.8 km above M.S.L. Observations sometimes reveal disturbances at greater heights in
             temperate latitudes, and in particular in the tropics the normal level of the
             tropopause is about 16 km. These are arguments for raising the boundary of the
             conventional stratum. There would be no difficulty about so doing, except the
@@ -82,9 +79,8 @@
             <md>
                 <mrow xml:id="ch6-eq-1-2" number="yes">p = b\rho\theta</mrow>
             </md>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-            <m>b</m> has the fixed<!-- Original: footnote * (PDF 144) --><fn xml:id="ch6-fn-gouy">M. G. Gouy concludes that there is no stratification of the different components by molecular weight where the pressure exceeds that of a Crookes' tube [that is about 0·01 millibar]. <pubtitle>Comptes Rendus</pubtitle>, clviii. p. 664 quoted in <pubtitle>Nature</pubtitle>, 1914, Apr. 23. According to Chapman and Milne (<pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920, Oct.) <m>b</m> might increase to <m>2{\cdot}92 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}\,\text{degree}^{-1}</m> at a height of 60 km where the pressure is 0·12 millibar.<!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) --></fn>
-            value <m>2{\cdot}87 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}</m> per degree
+            <m>b</m> has the fixed<!-- Original: footnote * (PDF 144) --><fn xml:id="ch6-fn-gouy">M. G. Gouy concludes that there is no stratification of the different components by molecular weight where the pressure exceeds that of a Crookes' tube [that is about 0.01 millibar]. <pubtitle>Comptes Rendus</pubtitle>, clviii. p. 664 quoted in <pubtitle>Nature</pubtitle>, 1914, Apr. 23. According to Chapman and Milne (<pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920, Oct.) <m>b</m> might increase to <m>2.92 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}\,\text{degree}^{-1}</m> at a height of 60 km where the pressure is 0.12 millibar.</fn>
+            value <m>2.87 \times 10^6\,\text{cm}^2\,\text{sec}^{-2}</m> per degree
             centigrade.
         </p>
         <p>
@@ -121,9 +117,8 @@
             </md>
         </p>
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             Thus <m>P</m> and <m>R</m> have been expressed in terms of the pressure and temperature
-            at 11·8 kilometres, a height not infrequently reached by recording balloons.
+            at 11.8 kilometres, a height not infrequently reached by recording balloons.
         </p>
     </section>
 
@@ -234,7 +229,6 @@
             velocities are linear functions of the height</em><!-- Original: footnote † (PDF 146) --><fn xml:id="ch6-fn-first-published">First published in <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 January, p. 63.</fn>.
         </p>
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             To test this theory I selected the two highest balloon flights included in V.
             Bjerknes' Synoptic Charts, hefts 1, 2, 3. The ascents were at Zürich on 1910 Feb. 3
             and May 19. One must resolve the velocities on rectangular axes, for
@@ -243,8 +237,8 @@
             <xref ref="ch6-figure-zurich" text="custom">p. 129</xref> show that, in the
             stratosphere, the component velocities can be fairly well fitted to straight lines.
             The fluctuations may be in part attributed to errors made in observing balloons. For
-            at a height of 16 km and at zenith distance 60<degree/>, a standard error of 0<degree/>·1 in the
-            measurement of the zenith distance produces a standard error of 2·6 metres/sec in the
+            at a height of 16 km and at zenith distance 60<degree/>, a standard error of 0<degree/>.1 in the
+            measurement of the zenith distance produces a standard error of 2.6 metres/sec in the
             radial velocity of a balloon, as deduced from successive differences of position
             observed at intervals of 60 seconds of time when the heights are correct. On the other
             hand, if the fluctuations are really gusts, we must suppose them to be due either to
@@ -256,9 +250,8 @@
             and <m>\frac{\partial v_N}{\partial h}</m> on May 19th we may calculate the horizontal
             temperature gradients by equations <xref ref="ch6-eq-3-7"/> and
             <xref ref="ch6-eq-3-8"/>; it is thus found that
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             <md>
-                <mrow>\frac{\partial\theta}{\partial e} = -0{\cdot}48^\circ\,\text{C per 100 km};\quad \frac{\partial\theta}{\partial n} = +0^\circ{\cdot}11\,\text{C per 100 km}.</mrow>
+                <mrow>\frac{\partial\theta}{\partial e} = -0.48^\circ\,\text{C per 100 km};\quad \frac{\partial\theta}{\partial n} = +0^\circ.11\,\text{C per 100 km}.</mrow>
             </md>
             Unfortunately the temperatures obtained by sounding balloons are not precise enough to
             test these numbers, for according to Gold (<pubtitle>Geophys. Mem.</pubtitle> No. 5,
@@ -1034,8 +1027,7 @@
                 <md>
                     <mrow xml:id="ch6-eq-3-10" number="yes">\int \rho\,(A + Bh)\,dh = -\frac{p}{g}\left[A + B\left(h + \frac{b\theta}{g}\right)\right] + \text{const.}</mrow>
                 </md>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                Now <m>\frac{b\theta}{g}</m> is a length, and is equal to 6·45 kilometres when the
+                Now <m>\frac{b\theta}{g}</m> is a length, and is equal to 6.45 kilometres when the
                 stratosphere has the temperature of 220<degree/> A.
             </p>
             <p>
@@ -1068,12 +1060,11 @@
                 acceleration of gravity.</em></q> (14)
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 When applied to velocity, statement
                 <xref ref="ch6-statement-3-14" text="custom">(14)</xref> is equivalent to the
                 following: The total eastward momentum above a small horizontal surface, at any
                 level in the stratosphere in high latitudes, is equal to the total mass above that
-                surface, multiplied by the eastward velocity at a height about 6·4 kilometres
+                surface, multiplied by the eastward velocity at a height about 6.4 kilometres
                 greater than the height of the surface.
             </p>
             <p>
@@ -1200,7 +1191,6 @@
                 Hergesell<!-- Original: footnote * (PDF 152) --><fn xml:id="ch6-fn-gold-humphreys">E. Gold, <pubtitle>Roy. Soc. Lond. Proc.</pubtitle> A, Vol. 82, also Met. Office, London, <pubtitle>Geophys. Mem.</pubtitle> 5, p. 126; Humphreys, <pubtitle>Astrophysical Journal</pubtitle>, 1909; R. Emden, <pubtitle>Münch. Akad. Ber.</pubtitle> 1913, S. 55, said to be an important paper: I regret that I have not seen it; A. Friedmann, <pubtitle>Met. Zeit.</pubtitle> 1914 March; Hergesell (Lindenberg, XIII Bd.) reviewed in <pubtitle>Met. Zeit.</pubtitle> 1920 Aug.</fn>.
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 In applying the process and constants developed in
                 <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 to the example of
                 <xref ref="ch9" text="custom">Ch. 9</xref>, evidence is obtained that the lower
@@ -1208,9 +1198,9 @@
                 it. It is here the sum of the upward and downward fluxes which is meant. Accordingly
                 it is difficult to see why the temperature in the stratosphere should not decrease a
                 little upwards, unless the absorptivity for long waves is greater in the upper
-                regions. The ratio of the sum-of-the-two-fluxes is as 613 at 11·7 km to 397 at the
+                regions. The ratio of the sum-of-the-two-fluxes is as 613 at 11.7 km to 397 at the
                 top. This is the same as the ratio of <m>(220)^4</m> to <m>(197)^4</m> so that
-                temperatures in radiation equilibrium might be as 220<degree/> A at 11·7 km to 197<degree/> A<!-- the second A is crossed by a speck (PDF 152); read as A -->
+                temperatures in radiation equilibrium might be as 220<degree/> A at 11.7 km to 197<degree/> A<!-- the second A is crossed by a speck (PDF 152); read as A -->
                 at the top if absorptivity were uniform in height and wave length and sunshine were
                 neglected. However that is not a large change. And a proper treatment of wave
                 lengths might show it to be different.
@@ -1231,39 +1221,35 @@
                 <m>\stefanconstant\theta^4</m> in all directions to one side. The increased emission
                 due to the rise <m>\delta\theta</m> is <m>4\stefanconstant\theta^3\delta\theta</m>
                 which is equal to
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <md>
-                    <mrow>4{\cdot}85\,\delta\theta \text{ calorie cm}^{-2}\,\text{day}^{-1} \text{ when } \theta = 220^\circ\,\text{A}.</mrow>
+                    <mrow>4.85\,\delta\theta \text{ calorie cm}^{-2}\,\text{day}^{-1} \text{ when } \theta = 220^\circ\,\text{A}.</mrow>
                 </md>
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 Now in <xref ref="ch4" text="custom">Ch. 4</xref>/7/1 # 16 it is shown, from A.
                 Ångström's observations, that a layer <m>\delta p</m> millibars thick radiates by
-                <m>0{\cdot}00302\,\delta p</m> times the radiation for a black surface. This is for
+                <m>0.00302\,\delta p</m> times the radiation for a black surface. This is for
                 radiation scattered in all directions in the actual manner to one side. Doubling the
                 figure, since the air radiates to both sides, we get for the loss
                 <md>
-                    <mrow>2 \times 0{\cdot}00302\,\delta p \times 4{\cdot}85\,\delta\theta = 0{\cdot}0293\,\delta p\,\delta\theta\,\frac{\text{calorie}}{\text{cm}^2\,\text{day}}.</mrow>
+                    <mrow>2 \times 0.00302\,\delta p \times 4.85\,\delta\theta = 0.0293\,\delta p\,\delta\theta\,\frac{\text{calorie}}{\text{cm}^2\,\text{day}}.</mrow>
                 </md>
                 But the thermal capacity of the layer, at constant pressure, is
                 <md>
-                    <mrow>0{\cdot}242\,\delta p\,\frac{\text{calorie}}{\text{cm}^2\,\text{degree}}.</mrow>
+                    <mrow>0.242\,\delta p\,\frac{\text{calorie}}{\text{cm}^2\,\text{degree}}.</mrow>
                 </md>
             </p>
             <!-- page 135 (PDF 153) -->
             <!-- Original: (1), a statement of the text with its label on a line of its own after a dotted leader; the label is kept by hand -->
             <p xml:id="ch6-statement-5-2-1">
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 Whence we conclude that <q><em>if a thin horizontal layer in the stratosphere has
                 its temperature slightly raised above that which would be in equilibrium with its
                 surroundings, the disturbance will be decreased to <m>e^{-1}</m> of itself, by
-                radiation, in 8·3 days.</em></q> (1)
+                radiation, in 8.3 days.</em></q> (1)
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 Now seeing that cyclones often sweep past a given place in a time short in
-                comparison with 8·3 days, it is difficult to see how the uniformity of temperature
+                comparison with 8.3 days, it is difficult to see how the uniformity of temperature
                 with height in the stratosphere can be maintained by radiation alone.
             </p>
             <p>
@@ -1305,9 +1291,8 @@
             <md>
                 <mrow xml:id="ch6-eq-6-1" number="yes">\frac{\partial^2\theta}{\partial h\,\partial t} \text{ is arbitrary.}</mrow>
             </md>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             As the air is dry the precipitation-term vanishes, the specific heats are strictly
-            constant and <m>\gamma_p/\gamma_v = 1{\cdot}405</m>.
+            constant and <m>\gamma_p/\gamma_v = 1.405</m>.
         </p>
         <p>
             The second member of the general equation for vertical velocity must be expressed in
@@ -1518,10 +1503,9 @@
             so that <m>\Phi/g</m> is of dimensions: <m>(\text{time})^{-1}\,(\text{length})^{-1}</m>.
             These expressions <m>\Upsilon</m> and <m>\Phi</m> appear on the computing form. As the
             air is dry
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             <!-- Original: (24) -->
             <md>
-                <mrow xml:id="ch6-eq-6-24" number="yes">1 - \frac{\gamma_v}{\gamma_p} = 1 - \frac{1}{1{\cdot}405} = 0{\cdot}288.</mrow>
+                <mrow xml:id="ch6-eq-6-24" number="yes">1 - \frac{\gamma_v}{\gamma_p} = 1 - \frac{1}{1.405} = 0.288.</mrow>
             </md>
         </p>
         <!-- page 139 (PDF 157) -->
@@ -1892,15 +1876,13 @@
                 avoids horizontal temperature gradients, which have large observational errors. For,
                 neglecting radiation, <xref ref="ch6-eq-7-2-13"/>, <xref ref="ch6-eq-7-2-14"/>,
                 <xref ref="ch6-eq-7-2-15"/>, <xref ref="ch6-eq-7-2-15a"/> yield
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <!-- Original: (18) -->
                 <md>
-                    <mrow xml:id="ch6-eq-7-2-18" number="yes">\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = 0{\cdot}288\,.\,\frac{\partial v_N}{\partial h}\,\frac{(\tan\phi + \cot\phi)}{a}.</mrow>
+                    <mrow xml:id="ch6-eq-7-2-18" number="yes">\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = 0.288\,.\,\frac{\partial v_N}{\partial h}\,\frac{(\tan\phi + \cot\phi)}{a}.</mrow>
                 </md>
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                Here 0·288 is the value of <m>1 - \gamma_v/\gamma_p</m> for dry air.
+                Here 0.288 is the value of <m>1 - \gamma_v/\gamma_p</m> for dry air.
             </p>
             <p>
                 The presence of an infinite <m>\tan\phi</m> at the pole is of purely geometrical
@@ -1921,7 +1903,6 @@
                 them as one place. The theodolite observations yield the following up-grades of the
                 north component of wind
             </p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             <!-- Original: the dot leaders between the second and third columns are left out; the third row begins with two ditto marks for "May 20d 8h" -->
             <tabular>
                 <col/>
@@ -1935,17 +1916,17 @@
                 <row>
                     <cell>May <m>19^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell>Zürich</cell>
-                    <cell><m>-2{\cdot}0 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
+                    <cell><m>-2.0 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
                 </row>
                 <row>
                     <cell>May <m>20^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell>Strassburg</cell>
-                    <cell><m>-1{\cdot}9 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
+                    <cell><m>-1.9 \times 10^{-3}\,\text{sec}^{-1}</m></cell>
                 </row>
                 <row>
                     <cell>,, ,,</cell>
                     <cell>Zürich</cell>
-                    <cell><m>-0{\cdot}6 \times 10^{-3}\,\text{sec}^{-1}</m>.</cell>
+                    <cell><m>-0.6 \times 10^{-3}\,\text{sec}^{-1}</m>.</cell>
                 </row>
             </tabular>
             <p>
@@ -1954,39 +1935,36 @@
                 doubtful, being obtained by rejecting the highest reading. There is however an
                 indication of persistent decrease of <m>v_N</m> with height during this 24 hours,
                 and we may put the mean at
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 <md>
-                    <mrow>\partial v_N/\partial h = -1{\cdot}5 \times 10^{-3}\,\text{sec}^{-1}.</mrow>
+                    <mrow>\partial v_N/\partial h = -1.5 \times 10^{-3}\,\text{sec}^{-1}.</mrow>
                 </md>
                 At this latitude
                 <md>
-                    <mrow>a^{-1}(\tan\phi + \cot\phi) = 3{\cdot}15 \times 10^{-9}\,\text{cm}^{-1}.</mrow>
+                    <mrow>a^{-1}(\tan\phi + \cot\phi) = 3.15 \times 10^{-9}\,\text{cm}^{-1}.</mrow>
                 </md>
                 It follows from <xref ref="ch6-eq-7-2-18"/> that<fn xml:id="ch6-corrected-2">The original prints <m>10^{-2}</m>, an apparent misprint. The numbers before give it, and so does the result in the next paragraph.</fn>
                 <md>
-                    <mrow>\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = -1{\cdot}4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}.</mrow>
+                    <mrow>\frac{1}{\theta}\,\frac{\partial^2\theta}{\partial h\,\partial t} = -1.4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}.</mrow>
                 </md>
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 The sign implies that the temperature would decrease more rapidly with time in the
                 higher levels. Let us find the difference in temperature-increases during one day at
                 two points separated vertically by one kilometre. The required quantity will,
                 according to <xref ref="ch6-eq-7-2-16"/>, be obtained by multiplying
-                <m>-1{\cdot}4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}</m><fn xml:id="ch6-corrected-3">The original prints <m>10^{-2}</m>, an apparent misprint. The result that follows requires it.</fn> by the temperature,
+                <m>-1.4 \times 10^{-12}\,\text{cm}^{-1}\,\text{sec}^{-1}</m><fn xml:id="ch6-corrected-3">The original prints <m>10^{-2}</m>, an apparent misprint. The result that follows requires it.</fn> by the temperature,
                 by 86,400 seconds, and by <m>10^5</m> cms. It works out to
                 <md>
-                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -2{\cdot}7^\circ\,\text{C per km per day}.</mrow>
+                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -2.7^\circ\,\text{C per km per day}.</mrow>
                 </md>
             </p>
             <p>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
                 Now the balloon observations provide a check on this figure, for the record at
-                Strassburg reaches to 15·5 km at 8 o'clock on both days. The differences between the
+                Strassburg reaches to 15.5 km at 8 o'clock on both days. The differences between the
                 <!-- page 145 (PDF 163) -->
                 two temperature curves are within the observational error. On both mornings the
                 lowest temperature is at about 12 km and there is a large recovery above that. It
-                may be said with some confidence that between 12 and 15·5 km the observations show
+                may be said with some confidence that between 12 and 15.5 km the observations show
                 that <m>\frac{\partial^2\theta}{\partial h\,\partial t}</m> is less in absolute value
                 than 1<degree/> C per km per day.
             </p>
@@ -1996,7 +1974,6 @@
                 ascents<!-- Original: footnote * (PDF 163) --><fn xml:id="ch6-fn-hergesell"><pubtitle>Beobachtungen mit bemannten, unbemannten Ballons,</pubtitle>......, 1910, herausgegeben von Prof. Dr H. Hergesell; Strassburg, Druck von M. du Mont Schauberg.</fn>
                 for the year 1910.
             </p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
             <!-- Original: an unnumbered, untitled ruled table. In each group the time of the observation of wind and the value of the fourth column stand on the upper line, and the interval of the temperature change with the values of the third and fifth columns on the lower line; these lines are kept as rows. Where the page joins two lines by a brace, the cell says so in a comment. -->
             <tabular top="major" bottom="major" left="major" right="major">
                 <col right="minor"/>
@@ -2008,7 +1985,7 @@
                     <cell>Place</cell>
                     <cell><line>Time</line><line>G.M.T.</line><line>Year 1910</line></cell>
                     <cell><m>\frac{\partial\theta}{\partial h}</m></cell>
-                    <cell><m>0{\cdot}288\,\theta\,.\,\frac{\partial v_N}{\partial h}\,.\,\frac{(\tan\phi + \cot\phi)}{a}</m></cell>
+                    <cell><m>0.288\,\theta\,.\,\frac{\partial v_N}{\partial h}\,.\,\frac{(\tan\phi + \cot\phi)}{a}</m></cell>
                     <cell><m>\frac{\partial^2\theta}{\partial h\,\partial t}</m></cell>
                 </row>
                 <row bottom="minor">
@@ -2022,15 +1999,15 @@
                     <cell>Zürich 12 to 14 k</cell>
                     <cell>Feb. <m>3^{\text{d}}\,9^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>-2{\cdot}3</m></cell>
+                    <cell><m>-2.3</m></cell>
                     <cell/>
                 </row>
                 <row bottom="minor">
                     <cell>Strassburg 12 to 14 k</cell>
                     <cell><m>2^{\text{d}}\,8^{\text{h}}</m> to <m>3^{\text{d}}\,8^{\text{h}}</m></cell>
-                    <cell><m>0{\cdot}0</m></cell>
+                    <cell><m>0.0</m></cell>
                     <cell/>
-                    <cell><m>-4{\cdot}0</m></cell>
+                    <cell><m>-4.0</m></cell>
                 </row>
                 <row>
                     <!-- Original: Zürich and Strassburg stacked, joined by a brace to "10 to 20 k" -->
@@ -2038,45 +2015,45 @@
                     <!-- Original: "May" followed by a brace joining 19d 8h and 20d 8h -->
                     <cell><line>May <m>19^{\text{d}}\,8^{\text{h}}</m></line><line><m>20^{\text{d}}\,8^{\text{h}}</m></line></cell>
                     <cell/>
-                    <cell><m>-2{\cdot}7</m></cell>
+                    <cell><m>-2.7</m></cell>
                     <cell/>
                 </row>
                 <row bottom="minor">
-                    <cell>Strassburg 12 to 15·5 k</cell>
+                    <cell>Strassburg 12 to 15.5 k</cell>
                     <cell><m>19^{\text{d}}\,8^{\text{h}}</m> to <m>20^{\text{d}}\,8^{\text{h}}</m></cell>
-                    <cell><m>+1{\cdot}6</m></cell>
+                    <cell><m>+1.6</m></cell>
                     <cell/>
-                    <cell><m>0{\cdot}0</m></cell>
+                    <cell><m>0.0</m></cell>
                 </row>
                 <row>
                     <!-- Original: "Lindenberg 14 to 17 k" stands between the two lines, joined to both by a brace -->
                     <cell>Lindenberg 14 to 17 k</cell>
                     <cell>May <m>19^{\text{d}}\,4^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>+0{\cdot}9</m></cell>
+                    <cell><m>+0.9</m></cell>
                     <cell/>
                 </row>
                 <row bottom="minor">
                     <cell/>
                     <cell><m>18^{\text{d}}\,8^{\text{h}}</m> to <m>19^{\text{d}}\,4^{\text{h}}</m></cell>
-                    <cell><m>+0{\cdot}6</m></cell>
+                    <cell><m>+0.6</m></cell>
                     <cell/>
-                    <cell><m>+1{\cdot}7</m></cell>
+                    <cell><m>+1.7</m></cell>
                 </row>
                 <row>
                     <!-- Original: "Vienna 14 to 18 k" stands between the two lines, joined to both by a brace -->
                     <cell>Vienna 14 to 18 k</cell>
                     <cell>May <m>19^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>-0{\cdot}9</m></cell>
+                    <cell><m>-0.9</m></cell>
                     <cell/>
                 </row>
                 <row>
                     <cell/>
                     <cell><m>19^{\text{d}}\,4^{\text{h}}</m> to <m>8^{\text{h}}</m></cell>
-                    <cell><m>+0{\cdot}6</m></cell>
+                    <cell><m>+0.6</m></cell>
                     <cell/>
-                    <cell><m>-2{\cdot}6</m></cell>
+                    <cell><m>-2.6</m></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="5" halign="center"><line>The temperatures were taken from two thermometers of the same pattern,</line><line>those by a different pattern being rejected.</line></cell>
@@ -2085,45 +2062,45 @@
                     <cell>Uccle 14 to 20 k</cell>
                     <cell>Aug. <m>10^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>+0{\cdot}3</m></cell>
+                    <cell><m>+0.3</m></cell>
                     <cell/>
                 </row>
                 <row bottom="minor">
-                    <cell>14 to 16·5 k</cell>
+                    <cell>14 to 16.5 k</cell>
                     <cell><m>9^{\text{d}}\,8^{\text{h}}</m> to <m>11^{\text{d}}\,8^{\text{h}}</m></cell>
-                    <cell><m>+0{\cdot}3</m></cell>
+                    <cell><m>+0.3</m></cell>
                     <cell/>
-                    <cell><m>-0{\cdot}2</m></cell>
+                    <cell><m>-0.2</m></cell>
                 </row>
                 <row>
                     <!-- Original: "Hamburg 12 to 14 k" stands between the two lines, joined to both by a brace -->
                     <cell>Hamburg 12 to 14 k</cell>
                     <cell>Aug. <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>+0{\cdot}4</m></cell>
+                    <cell><m>+0.4</m></cell>
                     <cell/>
                 </row>
                 <row bottom="minor">
                     <cell/>
                     <cell><m>8^{\text{d}}\,8^{\text{h}}</m> to <m>11^{\text{d}}\,8^{\text{h}}</m></cell>
-                    <cell><m>0{\cdot}0</m></cell>
+                    <cell><m>0.0</m></cell>
                     <cell/>
-                    <cell><m>+0{\cdot}2</m></cell>
+                    <cell><m>+0.2</m></cell>
                 </row>
                 <row>
                     <!-- Original: "Lindenberg 10 to 15 k" stands between the two lines, joined to both by a brace -->
                     <cell>Lindenberg 10 to 15 k</cell>
                     <cell>Aug. <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
                     <cell/>
-                    <cell><m>+1{\cdot}4</m></cell>
+                    <cell><m>+1.4</m></cell>
                     <cell/>
                 </row>
                 <row>
                     <cell/>
                     <cell><m>8^{\text{d}}\,8^{\text{h}}</m> to <m>9^{\text{d}}\,8^{\text{h}}</m></cell>
-                    <cell><m>0{\cdot}1</m></cell>
+                    <cell><m>0.1</m></cell>
                     <cell/>
-                    <cell><m>0{\cdot}0</m></cell>
+                    <cell><m>0.0</m></cell>
                 </row>
             </tabular>
             <p>
@@ -2141,10 +2118,9 @@
                 Dines<!-- Original: footnote * (PDF 164) --><fn xml:id="ch6-fn-dines-radiation">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 1920 April. In finding the temperature-change from the radiation he apparently ignores any vertical velocity produced by the radiation. See <xref ref="ch5" text="custom">Ch. 5</xref>/4, Case ii.</fn>
                 has calculated the warming or cooling at different levels by long-wave radiation in
                 various circumstances.
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                Over England between 11·7 and 16·0 k on the average of his four diagrams
+                Over England between 11.7 and 16.0 k on the average of his four diagrams
                 <md>
-                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -0{\cdot}2^\circ\,\text{C per km per day}.</mrow>
+                    <mrow>\frac{\partial^2\theta}{\partial h\,\partial t} = -0.2^\circ\,\text{C per km per day}.</mrow>
                 </md>
             </p>
             <p>
@@ -2259,8 +2235,7 @@
     <section xml:id="ch6-sec-8">
         <title>Summary</title>
         <p>
-            <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-            An effort has been made to treat all the air above 11·8 km as a single conventional
+            An effort has been made to treat all the air above 11.8 km as a single conventional
             stratum in the sense that the momenta, pressures, and densities in a column should each
             be represented by a single number. To do this, all quantities have to be integrated
             with respect to height. The integrals of <m>p</m>, <m>\rho</m>, <m>\sigma</m> come out

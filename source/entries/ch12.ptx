@@ -79,8 +79,7 @@
                 <cell><m>e</m></cell>
                 <cell>Base of natural logarithms</cell>
                 <cell>Bazo di logaritmi naturala</cell>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                <cell>2·71828</cell>
+                <cell>2.71828</cell>
             </row>
             <row>
                 <cell><m>\partial e</m></cell>
@@ -426,8 +425,7 @@
             <row>
                 <cell><m>\theta</m></cell>
                 <cell>Temperature, absolute</cell>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                <cell>Temperaturo de <m>-273^\circ{\cdot}1</m> C.</cell>
+                <cell>Temperaturo de <m>-273^\circ.1</m> C.</cell>
                 <cell/>
             </row>
             <row>
@@ -462,8 +460,7 @@
             </row>
             <row>
                 <cell><m>\pi</m></cell>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                <cell>3·14159<ellipsis/></cell>
+                <cell>3.14159<ellipsis/></cell>
                 <cell/>
                 <cell/>
             </row>
@@ -515,8 +512,7 @@
                 <cell><m>\omega</m></cell>
                 <cell>Angular velocity of earth</cell>
                 <cell>Angulala rapideso di la tero</cell>
-                <!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
-                <cell><m>0{\cdot}729211\times 10^{-4}\,\text{sec}^{-1}</m></cell>
+                <cell><m>0.729211\times 10^{-4}\,\text{sec}^{-1}</m></cell>
             </row>
         </tabular>
 
@@ -761,7 +757,6 @@
             The actual heights selected are exactly as follows:
         </p>
         <!-- The dot leaders after the row heads are left out. -->
-        <!-- FLAG: raised decimal points in the heights 2·0, 4·2, 7·2, 11·8 (conventions: raised decimal point, not settled) -->
         <tabular>
             <col/>
             <col halign="right"/>
@@ -770,10 +765,10 @@
             <col halign="center"/>
             <row>
                 <cell>Height above M.S.L.</cell>
-                <cell>2·0 km</cell>
-                <cell>4·2</cell>
-                <cell>7·2</cell>
-                <cell>11·8</cell>
+                <cell>2.0 km</cell>
+                <cell>4.2</cell>
+                <cell>7.2</cell>
+                <cell>11.8</cell>
             </row>
             <row>
                 <cell>Subscripts</cell>

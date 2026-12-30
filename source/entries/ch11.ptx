@@ -69,7 +69,7 @@
         <paragraphs xml:id="ch11-wind">
             <title>Wind</title>
             <p>
-                Velocities given, as is customary, to 0·1 metre/sec, and at stations 400 km apart,
+                Velocities given, as is customary, to 0.1 metre/sec, and at stations 400 km apart,
                 have been found to be nearly but not quite sufficiently accurate (supposing the decimal
                 <!-- page 218 (PDF 236) -->
                 figure correct) to give reasonable values of <m>\partial p_G/\partial t</m> when they
@@ -294,7 +294,7 @@
             means of the above
             formula, that the horizontal eddy-diffusivity<!-- Original: footnote ‡ --><fn xml:id="ch11-fn-race-1921">The
             corresponding race of 1921 Sept. gives diffusivity
-            <m>= 3{\cdot}6 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>.</fn><fn xml:id="ch11-corrected-1">The original prints <m>\text{cm}\,\text{sec}^{-1}</m>, an apparent misprint. It is a diffusivity, as in the text.</fn> was of the order of
+            <m>= 3.6 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>.</fn><fn xml:id="ch11-corrected-1">The original prints <m>\text{cm}\,\text{sec}^{-1}</m>, an apparent misprint. It is a diffusivity, as in the text.</fn> was of the order of
             <m>2 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>. This
             figure is also the ratio of viscosity to density, and it lies between the observed values
             for shoemakers' wax and for pitch. The eddy-diffusivity when multiplied by the density
