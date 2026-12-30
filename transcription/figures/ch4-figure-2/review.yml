@@ -1,0 +1,9 @@
+figure: ch4-figure-2
+findings:
+  - kind: topology
+    severity: minor
+    where: "the column of four squares on the 90 degree rule, x about 1160-1238, y about 1145-1348"
+    scan_shows: "The four squares 6·0, 6·4, 7·0, 6·1 are stacked edge to edge. Each one touches the next: 6·0's bottom is at about y 1297 and 6·4's top at about 1296; 6·4's bottom and 7·0's top are both at about 1244; 7·0's bottom is at about 1203 and 6·1's top at about 1200. The column reads as one solid stack. The boxes are slightly taller than drawn (6·0 spans about 1297-1348)."
+    redraw_shows: "The boxes are slightly shrunk and separated by white gaps of about 6-11 units: 6·0 runs 1302-1345, 6·4 1251.5-1291, 7·0 1203.5-1240, 6·1 1148.5-1195.5. The 1 km rule shows through the gap between 6·4 and 7·0, while in the scan it meets 6·4 at that box's bottom edge. Enlarging 6·0 and 6·4 by about 3-5 units top and bottom (and 7·0 and 6·1 to match) would make them abut as printed."
+    confidence: high
+summary: "The redraw is faithful: every rule, tick, label, symbol, curve (including the dashed one) and legend entry is present and in place to within about a line's width, every crossing and contact matches, and the annotations are correct. The only difference is that the four squares in the 90 degree column are slightly separated in the redraw, where in the scan they touch."

@@ -223,7 +223,8 @@
         </p>
         <figure xml:id="ch9-figure-map">
             <caption>Map of points for pressure (<m>P</m>) and momentum (<m>M</m>) used in the example of <xref ref="ch9" text="custom">Ch. 9</xref>.</caption>
-            <image source="ch9-figure-1" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch9-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     A map of central Europe, from 2<degree/> E to 20<degree/> E and from 5000 to 6200 km north of the
                     equator, with coast-lines and the observing stations Copenhagen, Hamburg, Pyrton,
@@ -232,6 +233,296 @@
                     a chessboard of chequers 3<degree/> of longitude wide and 200 km high, each marked P (a point
                     where pressure is tabulated) or M (a point where momentum is tabulated), alternately.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch9-figure-1-diagram">
+                    <diagram dimensions="(1867,1708)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1867,1708)">
+
+                        <!-- frame and scale -->
+                        <polygon at="frame" points="((18,1679),(1831,1683),(1837,27),(25,28))" closed="yes" stroke="black" thickness="9"/>
+                        <group at="lat-ticks">
+                          <line endpoints="((23,1659),(154,1637))" thickness="5"/>
+                          <line endpoints="((27,1446),(152,1425))" thickness="5"/>
+                          <line endpoints="((27,1231),(158,1212))" thickness="5"/>
+                          <line endpoints="((26,591),(155,574))" thickness="5"/>
+                          <line endpoints="((26,372),(155,359))" thickness="5"/>
+                          <line endpoints="((26,168),(156,152))" thickness="5"/>
+                        </group>
+                        <group at="lon-ticks">
+                          <line endpoints="((44,105),(37,35))" thickness="5"/>
+                          <line endpoints="((298,103),(292,33))" thickness="5"/>
+                          <line endpoints="((556,102),(553,33))" thickness="5"/>
+                          <line endpoints="((1311,100),(1314,31))" thickness="5"/>
+                          <line endpoints="((1553,103),(1562,34))" thickness="5"/>
+                          <line endpoints="((1813,103),(1822,30))" thickness="5"/>
+                        </group>
+                        <label at="lab-6200" anchor="(274,1550)" alignment="c" scale="2.5"><m>\text{6200 Km. from Equator}</m></label>
+                        <label at="lab-6000" anchor="(78,1332)" alignment="c" scale="2.5"><m>6000</m></label>
+                        <label at="lab-5800" anchor="(78,1123)" alignment="c" scale="2.5"><m>5800</m></label>
+                        <label at="lab-5600" anchor="(83,906)" alignment="c" scale="2.5"><m>5600</m></label>
+                        <label at="lab-5400" anchor="(82,687)" alignment="c" scale="2.5"><m>5400</m></label>
+                        <label at="lab-5200" anchor="(85,477)" alignment="c" scale="2.5"><m>5200</m></label>
+                        <label at="lab-5000" anchor="(85,268)" alignment="c" scale="2.5"><m>5000</m></label>
+                        <label at="lab-2E" anchor="(169,63)" alignment="c" scale="2.6"><m>2^\circ E</m></label>
+                        <label at="lab-5E" anchor="(420,63)" alignment="c" scale="2.6"><m>5^\circ E</m></label>
+                        <label at="lab-8E" anchor="(685,64)" alignment="c" scale="2.6"><m>8^\circ E</m></label>
+                        <label at="lab-11E" anchor="(931,64)" alignment="c" scale="2.6"><m>11^\circ E</m></label>
+                        <label at="lab-14E" anchor="(1203,64)" alignment="c" scale="2.6"><m>14^\circ E</m></label>
+                        <label at="lab-17E" anchor="(1453,64)" alignment="c" scale="2.6"><m>17^\circ E</m></label>
+                        <label at="lab-20E" anchor="(1683,64)" alignment="c" scale="2.6"><m>20^\circ E</m></label>
+
+                        <!-- coast-lines -->
+                        <group at="coast-britain">
+                          <spline points="((89,1674),(68,1655),(46,1636),(27,1617))" stroke="black" thickness="6"/>
+                          <spline points="((32,1575),(38,1556),(57,1541),(74,1522),(84,1503),(91,1476),(91,1442),(87,1408),(89,1389),(103,1381),(122,1374),(131,1358),(144,1332),(156,1313),(163,1290),(169,1269),(160,1265),(146,1277),(152,1260),(167,1248),(177,1233),(186,1218),(182,1199),(175,1180),(180,1168),(186,1161),(194,1172),(201,1176),(213,1165),(232,1157),(251,1150),(266,1134),(272,1115),(266,1100),(250,1075),(225,1050),(212,1041),(200,1028),(184,1009),(172,1004))" stroke="black" thickness="6"/>
+                          <line endpoints="((160,1003),(234,995))" thickness="12"/>
+                          <spline points="((24,941),(47,942),(66,945),(75,939),(103,941),(131,933),(144,930),(156,933),(169,938),(183,944))" stroke="black" thickness="6"/>
+                        </group>
+                        <group at="coast-continent">
+                          <spline points="((373,966),(359,956),(312,947),(266,942),(241,937),(231,925),(223,906),(219,881),(212,862),(206,841),(194,825),(175,820),(147,819),(137,812),(131,800),(125,791),(116,784),(106,781),(94,778),(87,772),(84,766),(69,764),(47,769),(30,766))" stroke="black" thickness="6"/>
+                          <spline points="((378,976),(386,996),(409,1006),(425,1017),(431,1031),(428,1041),(436,1048),(451,1056),(464,1066),(470,1080),(474,1096),(480,1116),(485,1139),(488,1155),(492,1166),(495,1176),(498,1189),(506,1197),(519,1197),(521,1189),(513,1184),(506,1178),(503,1168),(509,1152),(506,1139),(503,1126),(516,1119),(524,1113),(516,1106),(506,1100))" stroke="black" thickness="6"/>
+                          <spline points="((498,1073),(507,1062),(531,1062),(539,1066),(547,1080),(550,1090),(563,1100),(566,1110),(561,1118),(547,1129),(540,1136),(542,1149),(547,1160),(555,1168),(560,1173),(576,1180),(592,1184),(610,1196),(621,1200),(632,1196),(640,1187),(649,1177),(659,1182),(662,1209),(677,1216),(704,1222),(722,1224),(737,1222),(752,1218),(767,1235),(777,1250),(771,1269),(771,1287),(779,1302),(771,1321),(760,1344),(764,1378),(760,1404),(745,1423),(737,1445),(741,1468),(745,1494),(739,1520),(743,1550),(737,1576),(741,1588),(754,1595),(752,1610),(771,1621),(797,1629),(817,1636),(831,1648),(837,1677))" stroke="black" thickness="6"/>
+                          <spline points="((899,1681),(894.5,1659),(893,1628),(877,1622),(869,1611),(874,1599),(883,1591),(879,1582),(869,1565),(869,1553),(883,1562),(894.5,1565),(909,1556),(914.5,1545),(906,1536),(894.5,1530.5),(879,1525),(872,1513),(872,1496),(861.5,1488),(857,1479),(860,1465),(859,1450),(843,1447.5),(834,1439),(830,1422),(828.6,1393),(830,1376),(831.5,1364.5),(840,1347),(845,1325),(854,1309),(881,1301),(902,1292.5),(921,1287),(906,1274.6),(898,1262),(895,1251),(898,1240),(906,1237.5),(917,1241.6),(928,1247),(939,1250),(950,1249),(964,1250),(977.5,1254),(991,1262),(1005,1274.6),(1016,1290),(1020,1298),(1026,1299.4),(1043,1296),(1058,1293),(1072,1284),(1086,1281.5),(1100,1279),(1116,1270),(1126,1257),(1135,1251),(1129,1240),(1142,1235),(1162,1224),(1157.5,1247.6),(1167,1251),(1183,1263.5),(1208,1273),(1230,1283),(1246,1292),(1272,1311),(1284,1327),(1316,1340),(1345,1352),(1367,1359),(1373,1365),(1399,1367),(1418,1365),(1430,1349),(1440,1330),(1453,1324),(1478,1319),(1494,1337),(1519,1359),(1535,1394),(1571,1430),(1595,1460),(1601,1490),(1583,1527),(1571,1575),(1577,1611),(1592,1678))" stroke="black" thickness="6"/>
+                        </group>
+                        <group at="coast-denmark">
+                          <spline points="((854,1379),(847,1393),(846,1422),(853,1433),(866,1442),(880,1436),(884,1422),(892,1425),(897,1430),(903,1425),(902,1413),(909,1405),(914.5,1399),(906,1390),(894.5,1382),(886,1376),(872,1376),(854,1379))" closed="yes" stroke="black" thickness="6"/>
+                          <spline points="((966,1377),(960,1395),(947,1396),(936,1409),(932,1422),(926,1436),(919,1445),(920,1456),(934.5,1462),(942,1470),(942,1485),(952,1489),(960,1482),(962,1468),(972,1465),(982,1469),(986,1479),(983,1490.5),(992,1495),(1006,1496),(1020,1502))" stroke="black" thickness="6"/>
+                          <spline points="((1020,1450),(1010,1422),(1000,1400),(986,1384.5),(975,1376))" stroke="black" thickness="6"/>
+                          <spline points="((892,1344.5),(903,1359),(920,1367),(926,1362),(914.5,1353),(903,1344.5),(892,1344.5))" closed="yes" stroke="black" thickness="6"/>
+                          <spline points="((934.5,1347),(943,1350),(949,1339),(960,1336),(969,1330),(963,1322),(952,1324),(943,1333),(936,1336),(934.5,1347))" closed="yes" stroke="black" thickness="6"/>
+                          <spline points="((976,1356),(997.5,1357),(996,1347),(987.5,1336),(979,1347),(976,1356))" closed="yes" stroke="black" thickness="6"/>
+                          <spline points="((1069,1321),(1094,1330),(1103.5,1311),(1113,1295),(1103.5,1292),(1081,1295),(1072,1305),(1069,1321))" closed="yes" stroke="black" thickness="6"/>
+                        </group>
+                        <group at="coast-sweden">
+                          <spline points="((987.5,1681),(989,1659),(995,1631),(1006,1613.5),(1015,1599),(1019,1585),(1023,1573.5),(1029,1568),(1040.5,1565),(1045,1556),(1038,1548),(1029,1542),(1040.5,1525),(1049,1502),(1053,1479),(1055,1456),(1059,1436),(1075,1433),(1088,1436.6),(1101,1430),(1113,1432),(1124,1425),(1135,1422),(1141,1428),(1146,1440),(1143,1449))" stroke="black" thickness="6"/>
+                          <spline points="((1154,1486),(1173,1502),(1189,1517.5),(1205,1525.5),(1218,1517.5),(1240,1524),(1256,1537),(1265,1556),(1269,1581),(1265,1606),(1272,1629),(1281,1660),(1284,1678))" stroke="black" thickness="6"/>
+                          <spline points="((1300,1678),(1291,1629),(1288,1581),(1291,1540),(1300,1575),(1310,1613),(1316,1678))" stroke="black" thickness="6"/>
+                          <polygon points="((1375,1678),(1388,1632),(1424,1682))" stroke="black" thickness="6"/>
+                        </group>
+                        <group at="coast-south">
+                          <spline points="((266,32),(292,51),(309,68.5),(327,74),(350,74),(374,63),(385,51),(409,45),(432,46),(455,31))" stroke="black" thickness="6"/>
+                          <spline points="((570,30),(618,53.5),(649,69),(685,94.5),(700,110),(721,130),(746.5,143),(767,140.6),(787.5,128),(808,115),(828.5,105),(849,84),(862,64),(869.5,43),(872,28))" stroke="black" thickness="6"/>
+                          <spline points="((1031,243),(1021,253),(1033.5,264),(1044,274),(1064,284),(1080,279),(1095,289),(1116,305),(1131,310),(1146,300),(1141,279),(1126,274),(1116,258.5),(1121,233),(1141,223),(1151,210),(1167,207),(1182,223),(1197.5,243),(1208,248),(1223,228),(1249,202),(1269,182),(1290,151),(1300,130),(1311,106),(1347,70),(1383,46),(1408,28))" stroke="black" thickness="6"/>
+                          <spline points="((1028,187),(1033.5,167),(1039,141),(1044,120),(1059,110),(1075,100),(1095,84),(1121,69),(1136,59),(1146,48),(1151,28))" stroke="black" thickness="6"/>
+                        </group>
+
+                        <!-- chequer lines -->
+                        <group at="meridians">
+                          <line endpoints="((156,948),(137,795))" thickness="6"/>
+                          <polygon points="((397,1183),(376,972),(359,766),(330,556))" stroke="black" thickness="6"/>
+                          <polygon points="((621,1379),(613,1171),(601,960),(587,750),(581,540),(569,328))" stroke="black" thickness="6"/>
+                          <polygon points="((823,1582),(820,1375),(822,1167),(814,949),(814,741),(811,531),(808,319),(806,222))" stroke="black" thickness="6"/>
+                          <polygon points="((806,174),(806,110),(806,28))" stroke="black" thickness="6"/>
+                          <polygon points="((1023,1582),(1025,1375),(1027,1231))" stroke="black" thickness="6"/>
+                          <polygon points="((1029,1167),(1032,956),(1038,744),(1040,531),(1045,321),(1044,256))" stroke="black" thickness="6"/>
+                          <polygon points="((1045,189),(1046,110),(1048,28))" stroke="black" thickness="6"/>
+                          <polygon points="((1230,1384),(1243,1173),(1257,962),(1266,753),(1280,540),(1290,327))" stroke="black" thickness="6"/>
+                          <polygon points="((1450,1189),(1468,977),(1489,768),(1513,557))" stroke="black" thickness="6"/>
+                          <line endpoints="((1686,1004),(1716,792))" thickness="6"/>
+                        </group>
+                        <group at="parallels">
+                          <line endpoints="((823,1582),(1023,1582))" thickness="6"/>
+                          <spline points="((621,1379),(820,1375),(1025,1375),(1230,1384))" stroke="black" thickness="6"/>
+                          <spline points="((397,1183),(613,1171),(822,1167),(1029,1167),(1243,1173),(1450,1189))" stroke="black" thickness="6"/>
+                          <spline points="((24,1017),(200,999),(376,973),(601,960),(814,949),(1032,956),(1257,962),(1468,977),(1686,1004))" stroke="black" thickness="6"/>
+                          <spline points="((28,805),(134,792),(359,766),(587,750),(814,741),(1038,744),(1266,753),(1489,768),(1716,792))" stroke="black" thickness="6"/>
+                          <spline points="((330,556),(581,540),(811,531),(1040,531),(1280,540),(1513,557))" stroke="black" thickness="6"/>
+                          <spline points="((569,328),(808,319),(1045,321),(1290,327))" stroke="black" thickness="6"/>
+                          <line endpoints="((806,110),(1046,110))" thickness="6"/>
+                        </group>
+
+                        <!-- chequer letters -->
+                        <label at="c6200-11" anchor="(934.5,1502)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c6000-08" anchor="(709,1285)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c6000-11" anchor="(944.5,1277)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c6000-14" anchor="(1159,1281)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5800-05" anchor="(484,1079)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5800-08" anchor="(712,1060)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5800-11" anchor="(927,1055)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5800-14" anchor="(1096,1058)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5800-17" anchor="(1365,1067)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5600-02" anchor="(275,881)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5600-05" anchor="(469,862)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5600-08" anchor="(708,847)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5600-11" anchor="(928,844)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5600-14" anchor="(1152,850)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5600-17" anchor="(1377,862)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5600-20" anchor="(1593,883)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5400-05" anchor="(464,658)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5400-08" anchor="(723,644)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5400-11" anchor="(934,640)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5400-14" anchor="(1159,646)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5400-17" anchor="(1392,658)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5200-08" anchor="(694,430)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5200-11" anchor="(930,424)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="c5200-14" anchor="(1167,427)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="c5000-11" anchor="(934,217)" alignment="c" scale="3"><m>P</m></label>
+
+                        <!-- stations: a ring with a cross in it -->
+                        <definition>Copenhagen=(1026,1466)</definition>
+                        <definition>Hamburg=(852,1204)</definition>
+                        <definition>Pyrton=(52,1052)</definition>
+                        <definition>Ditcham=(55,961)</definition>
+                        <definition>DeBilt=(516,1053)</definition>
+                        <definition>Lindenberg=(1153,1055)</definition>
+                        <definition>Uccle=(441,903)</definition>
+                        <definition>Aachen=(571,886)</definition>
+                        <definition>Trappes=(239,682)</definition>
+                        <definition>Strassburg=(674,626)</definition>
+                        <definition>Munchen=(971,578)</definition>
+                        <definition>Vienna=(1340,601)</definition>
+                        <definition>Zurich=(736,492)</definition>
+                        <definition>Friedrichshafen=(811,530)</definition>
+                        <definition>PuyDeDome=(274,331)</definition>
+                        <definition>Moncalieri=(657,228)</definition>
+                        <definition>Pavia=(782,241)</definition>
+                        <definition>Verona=(1005,261)</definition>
+                        <definition>Pola=(1164,202)</definition>
+
+                        <group at="st-copenhagen"><circle center="Copenhagen" radius="12" stroke="black" thickness="9"/><line endpoints="(Copenhagen+(-7,7),Copenhagen+(7,-7))" thickness="4"/><line endpoints="(Copenhagen+(-7,-7),Copenhagen+(7,7))" thickness="4"/></group>
+                        <group at="st-hamburg"><circle center="Hamburg" radius="12" stroke="black" thickness="9"/><line endpoints="(Hamburg+(-7,7),Hamburg+(7,-7))" thickness="4"/><line endpoints="(Hamburg+(-7,-7),Hamburg+(7,7))" thickness="4"/></group>
+                        <group at="st-pyrton"><circle center="Pyrton" radius="12" stroke="black" thickness="9"/><line endpoints="(Pyrton+(-7,7),Pyrton+(7,-7))" thickness="4"/><line endpoints="(Pyrton+(-7,-7),Pyrton+(7,7))" thickness="4"/></group>
+                        <group at="st-ditcham"><circle center="Ditcham" radius="12" stroke="black" thickness="9"/><line endpoints="(Ditcham+(-7,7),Ditcham+(7,-7))" thickness="4"/><line endpoints="(Ditcham+(-7,-7),Ditcham+(7,7))" thickness="4"/></group>
+                        <group at="st-debilt"><circle center="DeBilt" radius="12" stroke="black" thickness="9"/><line endpoints="(DeBilt+(-7,7),DeBilt+(7,-7))" thickness="4"/><line endpoints="(DeBilt+(-7,-7),DeBilt+(7,7))" thickness="4"/></group>
+                        <group at="st-lindenberg"><circle center="Lindenberg" radius="12" stroke="black" thickness="9"/><line endpoints="(Lindenberg+(-7,7),Lindenberg+(7,-7))" thickness="4"/><line endpoints="(Lindenberg+(-7,-7),Lindenberg+(7,7))" thickness="4"/></group>
+                        <group at="st-uccle"><circle center="Uccle" radius="12" stroke="black" thickness="9"/><line endpoints="(Uccle+(-7,7),Uccle+(7,-7))" thickness="4"/><line endpoints="(Uccle+(-7,-7),Uccle+(7,7))" thickness="4"/></group>
+                        <group at="st-aachen"><circle center="Aachen" radius="12" stroke="black" thickness="9"/><line endpoints="(Aachen+(-7,7),Aachen+(7,-7))" thickness="4"/><line endpoints="(Aachen+(-7,-7),Aachen+(7,7))" thickness="4"/></group>
+                        <group at="st-trappes"><circle center="Trappes" radius="12" stroke="black" thickness="9"/><line endpoints="(Trappes+(-7,7),Trappes+(7,-7))" thickness="4"/><line endpoints="(Trappes+(-7,-7),Trappes+(7,7))" thickness="4"/></group>
+                        <group at="st-strassburg"><circle center="Strassburg" radius="12" stroke="black" thickness="9"/><line endpoints="(Strassburg+(-7,7),Strassburg+(7,-7))" thickness="4"/><line endpoints="(Strassburg+(-7,-7),Strassburg+(7,7))" thickness="4"/></group>
+                        <group at="st-munchen"><circle center="Munchen" radius="12" stroke="black" thickness="9"/><line endpoints="(Munchen+(-7,7),Munchen+(7,-7))" thickness="4"/><line endpoints="(Munchen+(-7,-7),Munchen+(7,7))" thickness="4"/></group>
+                        <group at="st-vienna"><circle center="Vienna" radius="12" stroke="black" thickness="9"/><line endpoints="(Vienna+(-7,7),Vienna+(7,-7))" thickness="4"/><line endpoints="(Vienna+(-7,-7),Vienna+(7,7))" thickness="4"/></group>
+                        <group at="st-zurich"><circle center="Zurich" radius="12" stroke="black" thickness="9"/><line endpoints="(Zurich+(-7,7),Zurich+(7,-7))" thickness="4"/><line endpoints="(Zurich+(-7,-7),Zurich+(7,7))" thickness="4"/></group>
+                        <group at="st-friedrichshafen"><circle center="Friedrichshafen" radius="12" stroke="black" thickness="4"/></group>
+                        <group at="st-puy"><circle center="PuyDeDome" radius="13" stroke="black" fill="black" thickness="2"/></group>
+                        <group at="st-moncalieri"><circle center="Moncalieri" radius="12" stroke="black" thickness="9"/><line endpoints="(Moncalieri+(-7,7),Moncalieri+(7,-7))" thickness="4"/><line endpoints="(Moncalieri+(-7,-7),Moncalieri+(7,7))" thickness="4"/></group>
+                        <group at="st-pavia"><circle center="Pavia" radius="12" stroke="black" thickness="9"/><line endpoints="(Pavia+(-7,7),Pavia+(7,-7))" thickness="4"/><line endpoints="(Pavia+(-7,-7),Pavia+(7,7))" thickness="4"/></group>
+                        <group at="st-verona"><circle center="Verona" radius="12" stroke="black" thickness="9"/><line endpoints="(Verona+(-7,7),Verona+(7,-7))" thickness="4"/><line endpoints="(Verona+(-7,-7),Verona+(7,7))" thickness="4"/></group>
+                        <group at="st-pola"><circle center="Pola" radius="12" stroke="black" thickness="9"/><line endpoints="(Pola+(-7,7),Pola+(7,-7))" thickness="4"/><line endpoints="(Pola+(-7,-7),Pola+(7,7))" thickness="4"/></group>
+
+                        <label at="lab-copenhagen" anchor="(1181,1470)" alignment="c" scale="2.5"><m>\text{Copenhagen}</m></label>
+                        <label at="lab-hamburg" anchor="(963,1202)" alignment="c" scale="2.5"><m>\text{Hamburg}</m></label>
+                        <label at="lab-pyrton" anchor="(141,1050)" alignment="c" scale="2.5"><m>\text{Pyrton}</m></label>
+                        <label at="lab-ditcham" anchor="(156,966)" alignment="c" scale="2.5"><m>\text{Ditcham}</m></label>
+                        <label at="lab-debilt" anchor="(522,1005)" alignment="c" scale="2.5"><m>\text{De Bilt}</m></label>
+                        <label at="lab-lindenberg" anchor="(1166,1013)" alignment="c" scale="2.5"><m>\text{Lindenberg}</m></label>
+                        <label at="lab-uccle" anchor="(453,944)" alignment="c" scale="2.5"><m>\text{Uccle}</m></label>
+                        <label at="lab-aachen" anchor="(595,838)" alignment="c" scale="2.5"><m>\text{Aachen}</m></label>
+                        <label at="lab-trappes" anchor="(248,635)" alignment="c" scale="2.5"><m>\text{Trappes}</m></label>
+                        <label at="lab-strassburg" anchor="(695,579)" alignment="c" scale="2.5"><m>\text{Strassburg}</m></label>
+                        <label at="lab-munchen" anchor="(1084,563)" alignment="c" scale="2.5"><m>\text{Munchen}</m></label>
+                        <label at="lab-vienna" anchor="(1429,581)" alignment="c" scale="2.5"><m>\text{Vienna}</m></label>
+                        <label at="lab-zurich" anchor="(651,477)" alignment="c" scale="2.5"><m>\text{Zurich}</m></label>
+                        <label at="lab-friedrichshafen" anchor="(922,494)" alignment="c" scale="2.5"><m>\text{Fried'sh'n}</m></label>
+                        <label at="lab-puy" anchor="(330,273)" alignment="c" scale="2.5"><m>\text{Puy de Dome}</m></label>
+                        <label at="lab-moncalieri" anchor="(665,179)" alignment="c" scale="2.5"><m>\text{Moncalieri}</m></label>
+                        <label at="lab-pavia" anchor="(844,192)" alignment="c" scale="2.5"><m>\text{Pavia}</m></label>
+                        <label at="lab-verona" anchor="(1052,212)" alignment="c" scale="2.5"><m>\text{Verona}</m></label>
+                        <label at="lab-pola" anchor="(1190,161)" alignment="c" scale="2.5"><m>\text{Pola}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="A map of central Europe, from 2 degrees to 20 degrees east and from 5000 to 6200 kilometres north of the equator, with coast-lines and observing stations. Over it is a chessboard of chequers, each 3 degrees of longitude wide and 200 kilometres high, each lettered P or M, alternately. Five parts follow.">
+                          <annotation ref="scale" text="The frame and its scales.">
+                            <annotation ref="frame" text="The rectangular frame of the map."/>
+                            <annotation ref="lat-scale" text="On the left edge, distances north of the equator: 6200 kilometres at the top, then 6000, 5800, 5600, 5400, 5200 and 5000 going down, with short ticks between them.">
+                              <annotation ref="lab-6200"/>
+                              <annotation ref="lab-6000"/>
+                              <annotation ref="lab-5800"/>
+                              <annotation ref="lab-5600"/>
+                              <annotation ref="lab-5400"/>
+                              <annotation ref="lab-5200"/>
+                              <annotation ref="lab-5000"/>
+                              <annotation ref="lat-ticks" text="Short ticks on the left edge, at the boundaries between chequer rows."/>
+                            </annotation>
+                            <annotation ref="lon-scale" text="Along the bottom edge, longitudes 2, 5, 8, 11, 14, 17 and 20 degrees east, with short ticks between them.">
+                              <annotation ref="lab-2E"/>
+                              <annotation ref="lab-5E"/>
+                              <annotation ref="lab-8E"/>
+                              <annotation ref="lab-11E"/>
+                              <annotation ref="lab-14E"/>
+                              <annotation ref="lab-17E"/>
+                              <annotation ref="lab-20E"/>
+                              <annotation ref="lon-ticks" text="Short ticks on the bottom edge, at the boundaries between chequer columns."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="coasts" text="The coast-lines.">
+                            <annotation ref="coast-britain" text="The east and south-east coast of England, at the left, with the Thames estuary."/>
+                            <annotation ref="coast-continent" text="The coast of the continent from France past Belgium and Holland, with the Zuider Zee, to Germany and the west coast of Jutland, and along the Baltic from Kiel eastward."/>
+                            <annotation ref="coast-denmark" text="The Danish islands and the island of Rugen in the Baltic."/>
+                            <annotation ref="coast-sweden" text="The coast of southern Sweden, at the top, with a long narrow lake."/>
+                            <annotation ref="coast-south" text="At the bottom, the Gulf of Lyons, the Gulf of Genoa and the head of the Adriatic."/>
+                          </annotation>
+                          <annotation ref="chequers" text="The chessboard: lines along meridians, converging northward, and along curved parallels, dividing the region into chequers 3 degrees of longitude wide and 200 kilometres high. Rows are centred at 6200 down to 5000 kilometres from the equator; columns at 2, 5, 8, 11, 14, 17 and 20 degrees east.">
+                            <annotation ref="meridians" text="The meridian lines, at 0.5, 3.5, 6.5, 9.5, 12.5, 15.5 and 18.5 degrees east, and the east edge of the easternmost chequer. The lines at 9.5 and 12.5 degrees run from the top chequer to the bottom of the map."/>
+                            <annotation ref="parallels" text="The lines along the parallels, curved, at 6300, 6100, 5900, 5700, 5500, 5300, 5100 and 4900 kilometres from the equator."/>
+                            <annotation ref="row-6200" text="Row at 6200 kilometres: one chequer, at 11 degrees east, lettered P.">
+                              <annotation ref="c6200-11"/>
+                            </annotation>
+                            <annotation ref="row-6000" text="Row at 6000 kilometres: P at 8 degrees, M at 11, P at 14.">
+                              <annotation ref="c6000-08"/>
+                              <annotation ref="c6000-11"/>
+                              <annotation ref="c6000-14"/>
+                            </annotation>
+                            <annotation ref="row-5800" text="Row at 5800 kilometres: P at 5 degrees, M at 8, P at 11, M at 14, P at 17.">
+                              <annotation ref="c5800-05"/>
+                              <annotation ref="c5800-08"/>
+                              <annotation ref="c5800-11"/>
+                              <annotation ref="c5800-14"/>
+                              <annotation ref="c5800-17"/>
+                            </annotation>
+                            <annotation ref="row-5600" text="Row at 5600 kilometres, the longest: P at 2 degrees, M at 5, P at 8, M at 11, P at 14, M at 17, P at 20.">
+                              <annotation ref="c5600-02"/>
+                              <annotation ref="c5600-05"/>
+                              <annotation ref="c5600-08"/>
+                              <annotation ref="c5600-11"/>
+                              <annotation ref="c5600-14"/>
+                              <annotation ref="c5600-17"/>
+                              <annotation ref="c5600-20"/>
+                            </annotation>
+                            <annotation ref="row-5400" text="Row at 5400 kilometres: P at 5 degrees, M at 8, P at 11, M at 14, P at 17.">
+                              <annotation ref="c5400-05"/>
+                              <annotation ref="c5400-08"/>
+                              <annotation ref="c5400-11"/>
+                              <annotation ref="c5400-14"/>
+                              <annotation ref="c5400-17"/>
+                            </annotation>
+                            <annotation ref="row-5200" text="Row at 5200 kilometres: P at 8 degrees, M at 11, P at 14.">
+                              <annotation ref="c5200-08"/>
+                              <annotation ref="c5200-11"/>
+                              <annotation ref="c5200-14"/>
+                            </annotation>
+                            <annotation ref="row-5000" text="Row at 5000 kilometres: one chequer, at 11 degrees east, lettered P.">
+                              <annotation ref="c5000-11"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="stations-north" text="The observing stations in the north, each a small circle with a cross: Copenhagen, Hamburg, Pyrton, Ditcham, De Bilt and Lindenberg.">
+                            <annotation ref="st-copenhagen" text="Copenhagen, on the coast of Zealand, on the meridian line at 12.5 degrees, in the top chequer."><annotation ref="lab-copenhagen"/></annotation>
+                            <annotation ref="st-hamburg" text="Hamburg, in the M chequer at 6000 kilometres, 11 degrees east, near its south-west corner."><annotation ref="lab-hamburg"/></annotation>
+                            <annotation ref="st-pyrton" text="Pyrton, in England, near the left edge, outside the chequers."><annotation ref="lab-pyrton"/></annotation>
+                            <annotation ref="st-ditcham" text="Ditcham, in England, on the south coast near the left edge."><annotation ref="lab-ditcham"/></annotation>
+                            <annotation ref="st-debilt" text="De Bilt, in Holland, in the P chequer at 5800 kilometres, 5 degrees east, beside its letter P."><annotation ref="lab-debilt"/></annotation>
+                            <annotation ref="st-lindenberg" text="Lindenberg, in the M chequer at 5800 kilometres, 14 degrees east, beside its letter M."><annotation ref="lab-lindenberg"/></annotation>
+                          </annotation>
+                          <annotation ref="stations-middle" text="The stations in the middle: Uccle, Aachen, Trappes, Strassburg, Munchen, Vienna, Zurich and Friedrichshafen.">
+                            <annotation ref="st-uccle" text="Uccle, in the M chequer at 5600 kilometres, 5 degrees east."><annotation ref="lab-uccle"/></annotation>
+                            <annotation ref="st-aachen" text="Aachen, in the same M chequer, near its east side."><annotation ref="lab-aachen"/></annotation>
+                            <annotation ref="st-trappes" text="Trappes, in France, west of the chequers at 5400 kilometres."><annotation ref="lab-trappes"/></annotation>
+                            <annotation ref="st-strassburg" text="Strassburg, in the M chequer at 5400 kilometres, 8 degrees east, beside its letter M."><annotation ref="lab-strassburg"/></annotation>
+                            <annotation ref="st-munchen" text="Munchen, in the P chequer at 5400 kilometres, 11 degrees east, in Bavaria, near the bottom of the chequer."><annotation ref="lab-munchen"/></annotation>
+                            <annotation ref="st-vienna" text="Vienna, in the P chequer at 5400 kilometres, 17 degrees east."><annotation ref="lab-vienna"/></annotation>
+                            <annotation ref="st-zurich" text="Zurich, in the P chequer at 5200 kilometres, 8 degrees east."><annotation ref="lab-zurich"/></annotation>
+                            <annotation ref="st-friedrichshafen" text="Friedrichshafen, printed Fried'sh'n, an open circle at a corner of the chequers, where the meridian at 9.5 degrees meets the line at 5300 kilometres."><annotation ref="lab-friedrichshafen"/></annotation>
+                          </annotation>
+                          <annotation ref="stations-south" text="The stations in the south: Puy de Dome, Moncalieri, Pavia, Verona and Pola.">
+                            <annotation ref="st-puy" text="Puy de Dome, in France, a solid black dot, outside the chequers."><annotation ref="lab-puy"/></annotation>
+                            <annotation ref="st-moncalieri" text="Moncalieri, in Italy, below the chequers."><annotation ref="lab-moncalieri"/></annotation>
+                            <annotation ref="st-pavia" text="Pavia, in Italy, just west of the meridian at 9.5 degrees."><annotation ref="lab-pavia"/></annotation>
+                            <annotation ref="st-verona" text="Verona, in the P chequer at 5000 kilometres, 11 degrees east, near the head of the Adriatic."><annotation ref="lab-verona"/></annotation>
+                            <annotation ref="st-pola" text="Pola, on the coast of Istria."><annotation ref="lab-pola"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

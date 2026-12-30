@@ -520,7 +520,8 @@
             <figure xml:id="ch5-figure-1">
                 <caption>Four distributions of vertical velocity produced by the horizontal removal
                 of mass at equal speeds but at different heights, namely at 2, 5, 8 and 11 km.</caption>
-                <image source="ch5-figure-1" width="80%">
+                <image width="80%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>Four step-shaped graphs side by side on a common grid. The vertical axis,
                         <q>Height in kilometres</q>, runs from 0 to 14. The horizontal axis, labelled
@@ -530,6 +531,146 @@
                         abstraction (2, 5, 8 and 11 km in turn); there it jumps horizontally to a
                         constant downward velocity, and runs straight up to 14 km.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch5-figure-1-diagram">
+                        <diagram dimensions="(1583,1275)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1583,1275)">
+                            <!-- grid -->
+                            <rectangle at="frame" lower-left="(121,122.5)" dimensions="(1434,1113)" stroke="black" thickness="5"/>
+                            <group at="h-rulings">
+                              <line endpoints="((121,201.2),(1555,201.2))" thickness="4"/>
+                              <line endpoints="((121,281.5),(1555,281.5))" thickness="4"/>
+                              <line endpoints="((121,360.5),(1555,360.5))" thickness="4"/>
+                              <line endpoints="((121,440.5),(1555,440.5))" thickness="4"/>
+                              <line endpoints="((121,520.5),(1555,520.5))" thickness="4"/>
+                              <line endpoints="((121,600),(1555,600))" thickness="4"/>
+                              <line endpoints="((121,679),(1555,679))" thickness="4"/>
+                              <line endpoints="((121,760),(1555,760))" thickness="4"/>
+                              <line endpoints="((121,839),(1555,839))" thickness="4"/>
+                              <line endpoints="((121,919),(1555,919))" thickness="4"/>
+                              <line endpoints="((121,998),(1555,998))" thickness="4"/>
+                              <line endpoints="((121,1077),(1555,1077))" thickness="4"/>
+                              <line endpoints="((121,1156),(1555,1156))" thickness="4"/>
+                            </group>
+                            <line at="zero-1" endpoints="((278,122.5),(278,1235.5))" thickness="5"/>
+                            <line at="thou-1" endpoints="((438.5,122.5),(438.5,1235.5))" thickness="5"/>
+                            <line at="zero-2" endpoints="((597.2,122.5),(597.2,1235.5))" thickness="5"/>
+                            <line at="thou-2" endpoints="((757,122.5),(757,1235.5))" thickness="5"/>
+                            <line at="zero-3" endpoints="((916.8,122.5),(916.8,1235.5))" thickness="5"/>
+                            <line at="thou-3" endpoints="((1077.5,122.5),(1077.5,1235.5))" thickness="5"/>
+                            <line at="zero-4" endpoints="((1234,122.5),(1234,1235.5))" thickness="5"/>
+                            <line at="thou-4" endpoints="((1395,122.5),(1395,1235.5))" thickness="5"/>
+
+                            <!-- height scale -->
+                            <group at="height-numbers">
+                              <label anchor="(103,134)" alignment="c" scale="2.3"><m>0</m></label>
+                              <label anchor="(103,201.2)" alignment="c" scale="2.3"><m>1</m></label>
+                              <label anchor="(103,281.5)" alignment="c" scale="2.3"><m>2</m></label>
+                              <label anchor="(103,360.5)" alignment="c" scale="2.3"><m>3</m></label>
+                              <label anchor="(103,440.5)" alignment="c" scale="2.3"><m>4</m></label>
+                              <label anchor="(103,520.5)" alignment="c" scale="2.3"><m>5</m></label>
+                              <label anchor="(103,600)" alignment="c" scale="2.3"><m>6</m></label>
+                              <label anchor="(103,679)" alignment="c" scale="2.3"><m>7</m></label>
+                              <label anchor="(103,760)" alignment="c" scale="2.3"><m>8</m></label>
+                              <label anchor="(103,839)" alignment="c" scale="2.3"><m>9</m></label>
+                              <label anchor="(103,919)" alignment="c" scale="2.3"><m>10</m></label>
+                              <label anchor="(103,998)" alignment="c" scale="2.3"><m>11</m></label>
+                              <label anchor="(103,1077)" alignment="c" scale="2.3"><m>12</m></label>
+                              <label anchor="(103,1156)" alignment="c" scale="2.3"><m>13</m></label>
+                              <label anchor="(103,1235.5)" alignment="c" scale="2.3"><m>14</m></label>
+                            </group>
+                            <label at="lab-height" anchor="(60,680)" alignment="c" rotate="90" scale="2.1"><m>\text{Height in kilometres}</m></label>
+
+                            <!-- velocity scale -->
+                            <label at="lab-left-1000" anchor="(115,102)" alignment="c" scale="2.3"><m>1000</m></label>
+                            <label at="lab-down-1" anchor="(212,101)" alignment="c" scale="1.7"><m>\text{down}</m></label>
+                            <label at="lab-zero-1" anchor="(280,102)" alignment="c" scale="2.3"><m>0</m></label>
+                            <label at="lab-up-1" anchor="(348,100)" alignment="c" scale="1.7"><m>\text{up}</m></label>
+                            <label at="lab-thou-1" anchor="(440,102)" alignment="c" scale="2.3"><m>1000</m></label>
+                            <label at="lab-down-2" anchor="(530,101)" alignment="c" scale="1.7"><m>\text{down}</m></label>
+                            <label at="lab-zero-2" anchor="(597.5,102)" alignment="c" scale="2.3"><m>0</m></label>
+                            <label at="lab-up-2" anchor="(667.5,100)" alignment="c" scale="1.7"><m>\text{up}</m></label>
+                            <label at="lab-thou-2" anchor="(762,102)" alignment="c" scale="2.3"><m>1000</m></label>
+                            <label at="lab-down-3" anchor="(851,101)" alignment="c" scale="1.7"><m>\text{down}</m></label>
+                            <label at="lab-zero-3" anchor="(918,102)" alignment="c" scale="2.3"><m>0</m></label>
+                            <label at="lab-up-3" anchor="(986,100)" alignment="c" scale="1.7"><m>\text{up}</m></label>
+                            <label at="lab-thou-3" anchor="(1085,102)" alignment="c" scale="2.3"><m>1000</m></label>
+                            <label at="lab-down-4" anchor="(1175,101)" alignment="c" scale="1.7"><m>\text{down}</m></label>
+                            <label at="lab-zero-4" anchor="(1237,102)" alignment="c" scale="2.3"><m>0</m></label>
+                            <label at="lab-up-4" anchor="(1302,100)" alignment="c" scale="1.7"><m>\text{up}</m></label>
+                            <label at="lab-thou-4" anchor="(1397,102)" alignment="c" scale="2.3"><m>1000</m></label>
+                            <label at="lab-up-5" anchor="(1492,100)" alignment="c" scale="1.7"><m>\text{up}</m></label>
+                            <label at="lab-caption" anchor="(805,35)" alignment="c" scale="1.8"><m>\frac{1}{A}\times\text{(vertical velocity), where }A\text{ is defined by (2).}</m></label>
+
+                            <!-- curve 1: abstraction at 2 km -->
+                            <group at="curve-1">
+                              <polygon points="((158,1235.5),(158,282),(314.8,282))" stroke="black" thickness="11"/>
+                              <line endpoints="((278.3,122.5),(314.8,282))" thickness="6"/>
+                            </group>
+                            <!-- curve 2: abstraction at 5 km -->
+                            <group at="curve-2">
+                              <polygon points="((452,1235.5),(452,522),(678.5,522))" stroke="black" thickness="9"/>
+                              <spline points="((597.5,122.5),(619.8,240),(648,400),(678.5,522))" stroke="black" thickness="6"/>
+                            </group>
+                            <!-- curve 3: abstraction at 8 km -->
+                            <group at="curve-3">
+                              <polygon points="((764.5,1235.5),(764.5,761),(1073,761))" stroke="black" thickness="9"/>
+                              <spline points="((918,122.5),(939.2,240),(970,400),(1007,560),(1044,682),(1073,761))" stroke="black" thickness="6"/>
+                            </group>
+                            <!-- curve 4: abstraction at 11 km -->
+                            <group at="curve-4">
+                              <polygon points="((1058.5,1235.5),(1058.5,998.5),(1508,998.5))" stroke="black" thickness="9"/>
+                              <spline points="((1235,122.5),(1255.5,240),(1283,400),(1318,560),(1392,762),(1462,921),(1508,998.5))" stroke="black" thickness="6"/>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Graph of height against one over A times the vertical velocity: four step-shaped curves side by side on one ruled grid, for levels of abstraction at 2, 5, 8 and 11 kilometres. Three parts: the grid and height scale, the velocity axis in four panels, the four curves.">
+                              <annotation ref="grid" text="The ruled grid, a frame with a ruling at every kilometre of height from 0 to 14.">
+                                <annotation ref="frame" text="The frame. Its bottom edge is height 0, its top edge height 14 kilometres."/>
+                                <annotation ref="h-rulings" text="Horizontal rulings at every kilometre from 1 to 13."/>
+                                <annotation ref="height-scale" text="The vertical scale, Height in kilometres, numbered 0 to 14 up the left edge.">
+                                  <annotation ref="lab-height"/>
+                                  <annotation ref="height-numbers"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="velocity-axis" text="The horizontal axis, one over A times vertical velocity, where A is defined by equation 2. It is divided into four panels, each running from 1000 down through 0 to 1000 up; the 1000 rulings between panels are shared.">
+                                <annotation ref="lab-caption"/>
+                                <annotation ref="panel-1" text="First panel: 1000 down at the left edge, the zero ruling, then up, to the 1000 ruling.">
+                                  <annotation ref="lab-left-1000"/>
+                                  <annotation ref="lab-down-1"/>
+                                  <annotation ref="zero-1" text="Zero ruling of the first panel."><annotation ref="lab-zero-1"/></annotation>
+                                  <annotation ref="lab-up-1"/>
+                                  <annotation ref="thou-1" text="The 1000 ruling between the first and second panels."><annotation ref="lab-thou-1"/></annotation>
+                                </annotation>
+                                <annotation ref="panel-2" text="Second panel: down, the zero ruling, up, to the 1000 ruling.">
+                                  <annotation ref="lab-down-2"/>
+                                  <annotation ref="zero-2" text="Zero ruling of the second panel."><annotation ref="lab-zero-2"/></annotation>
+                                  <annotation ref="lab-up-2"/>
+                                  <annotation ref="thou-2" text="The 1000 ruling between the second and third panels."><annotation ref="lab-thou-2"/></annotation>
+                                </annotation>
+                                <annotation ref="panel-3" text="Third panel: down, the zero ruling, up, to the 1000 ruling.">
+                                  <annotation ref="lab-down-3"/>
+                                  <annotation ref="zero-3" text="Zero ruling of the third panel."><annotation ref="lab-zero-3"/></annotation>
+                                  <annotation ref="lab-up-3"/>
+                                  <annotation ref="thou-3" text="The 1000 ruling between the third and fourth panels."><annotation ref="lab-thou-3"/></annotation>
+                                </annotation>
+                                <annotation ref="panel-4" text="Fourth panel: down, the zero ruling, up, to the 1000 ruling, and up again to the right edge.">
+                                  <annotation ref="lab-down-4"/>
+                                  <annotation ref="zero-4" text="Zero ruling of the fourth panel."><annotation ref="lab-zero-4"/></annotation>
+                                  <annotation ref="lab-up-4"/>
+                                  <annotation ref="thou-4" text="The 1000 ruling of the fourth panel."><annotation ref="lab-thou-4"/></annotation>
+                                  <annotation ref="lab-up-5"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="curves" text="The four curves, heavy lines, one in each panel, drawn from the table of the text.">
+                                <annotation ref="curve-1" text="First curve, level of abstraction 2 kilometres. From 0 at the ground it slopes up to the up side, reaching about 230 up at 2 kilometres as drawn; there it runs horizontally to about 750 down, and then straight up at that downward velocity to 14 kilometres."/>
+                                <annotation ref="curve-2" text="Second curve, level of abstraction 5 kilometres. From 0 at the ground it rises to the up side, reaching about 500 up at 5 kilometres as drawn; there it runs horizontally to about 900 down, and then straight up to 14 kilometres."/>
+                                <annotation ref="curve-3" text="Third curve, level of abstraction 8 kilometres. From 0 at the ground it rises to the up side, reaching nearly 1000 up at 8 kilometres as drawn; there it runs horizontally to about 950 down, and then straight up to 14 kilometres."/>
+                                <annotation ref="curve-4" text="Fourth curve, level of abstraction 11 kilometres. From 0 at the ground it rises to the up side, bending to the right as it climbs, past the 1000 ruling near 8 kilometres, to about 1700 up at 11 kilometres as drawn; there it runs horizontally to about 1100 down, and then straight up to 14 kilometres."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

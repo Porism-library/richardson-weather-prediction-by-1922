@@ -1,0 +1,9 @@
+figure: ch4-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "H2O panel, the broken part of the curve, x = 411 to 486 (about 13.7 to 18 microns)"
+    scan_shows: "The rising broken part is drawn in clear dashes, each about 12-15 units long with gaps of about 10. Only the short level piece at the top, x = 486 to 514, is in small dots."
+    redraw_shows: "The whole broken part uses one fine pattern (dash=\"8 7\"), so at print size the rising part looks dotted, not dashed like the scan. A longer dash on the rising part, and short dots only on the level top, would match the scan."
+    confidence: medium
+summary: "I checked every grid line, tick number, dot and label, the radiator curve (foot, peak, tail, and that it passes through the 270 dot), the CO2 band, the H2O curve, the ozone peak, and the 210 gap in the line at 10. All match the scan within a line's width, and the annotations are correct. The only difference is that the rising broken part of the H2O curve uses a finer dash than the scan's."

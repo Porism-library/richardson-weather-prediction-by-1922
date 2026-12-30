@@ -1,0 +1,15 @@
+figure: ch6-figure-2
+findings:
+  - kind: place
+    severity: minor
+    where: "lower graph (1911), the minus 10 m/s line at y = 117, left end"
+    scan_shows: "The minus 10 m/s line runs all the way to the left border (from x = 23). The label '-10 m/s' straddles the line, with the line passing between '-10' and 'm/s'."
+    redraw_shows: "The line starts at x = 57.7, so there is a gap of about 35 units between the left border and the line, beside the label."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "lower graph (1911) key, the dotted 'to East' line near x = 1376, y = 1209 to 1228"
+    scan_shows: "The dotted line of the key goes on about 20 units past the lowest cross (y = 1228), to about y = 1209, toward the words 'to East'."
+    redraw_shows: "The dotted line stops at the lowest cross (y = 1228)."
+    confidence: medium
+summary: "The redraw is faithful. All 80 crosses and circles, both pairs of fitted lines and where they cross, the Base of Stratosphere line, the inversion arrow, the keys, the headings and the scale labels match the scan in place, style and labelling, and the annotations agree with what is drawn. The only differences are two small line-end details in the lower graph."

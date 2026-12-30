@@ -272,7 +272,8 @@
         <!-- Original: a full page of two graphs, set sideways, with one caption; no figure number is printed -->
         <figure xml:id="ch6-figure-zurich">
             <caption>Observed Wind-Components in the Stratosphere.</caption>
-            <image source="ch6-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     Two graphs printed sideways on the page. Each plots wind-components in
                     metres per second (horizontal scale, from minus 20 or minus 10 to plus 20 or
@@ -283,6 +284,372 @@
                     first graph is labelled Zurich 1910 Feb. 3d 8h 30m to 10h 46m G.M.T.; the
                     second is labelled Zurich 1910 May 19d 7h 30m to 9h 3m G.M.T.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-1-diagram">
+                    <diagram dimensions="(1500,2792)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1500,2792)">
+
+                        <!-- ============ Graph of 3 February 1910 (lower half of the crop) ============ -->
+                        <group at="feb-grid">
+                          <!-- frame -->
+                          <line endpoints="((17,1197.5),(1484,1197.5))" thickness="2.5"/>
+                          <line endpoints="((17,17),(1484,17))" thickness="2.5"/>
+                          <line endpoints="((17,17),(17,597))" thickness="2.5"/>
+                          <line endpoints="((17,621),(17,1197.5))" thickness="2.5"/>
+                          <line endpoints="((1484,17),(1484,593))" thickness="2.5"/>
+                          <line endpoints="((1484,622),(1484,1197.5))" thickness="2.5"/>
+                          <!-- wind lines: +10, -10 (with a gap for the legend) -->
+                          <line endpoints="((17,903.5),(1484,903.5))" thickness="2.2"/>
+                          <line endpoints="((17,311.5),(1334,311.5))" thickness="2.2"/>
+                          <line endpoints="((1412.6,311.5),(1484,311.5))" thickness="2.2"/>
+                          <!-- height lines: 20, 15, 10, 5 km -->
+                          <line endpoints="((309,17),(309,1197.5))" thickness="2.2"/>
+                          <line endpoints="((602.5,17),(602.5,1197.5))" thickness="2.2"/>
+                          <line endpoints="((895,17),(895,1197.5))" thickness="2.2"/>
+                          <line endpoints="((1189.5,17),(1189.5,1197.5))" thickness="2.2"/>
+                        </group>
+                        <group at="feb-axis">
+                          <line endpoints="((34,608),(70,608))" thickness="2.5"/>
+                          <line endpoints="((216,608),(294,608))" thickness="2.5"/>
+                          <line endpoints="((324,608),(591,608))" thickness="2.5"/>
+                          <line endpoints="((617,608),(882,608))" thickness="2.5"/>
+                          <line endpoints="((914,608),(1173,608))" thickness="2.5"/>
+                          <line endpoints="((1205,608),(1466,608))" thickness="2.5"/>
+                          <label anchor="(21.9,607.5)" alignment="c" rotate="90" scale="1.45"><m>25</m></label>
+                          <label anchor="(309,607)" alignment="c" rotate="90" scale="1.45"><m>20</m></label>
+                          <label anchor="(603.5,606)" alignment="c" rotate="90" scale="1.45"><m>15</m></label>
+                          <label anchor="(897,609)" alignment="c" rotate="90" scale="1.45"><m>10</m></label>
+                          <label anchor="(1190,607)" alignment="c" rotate="90" scale="1.45"><m>5</m></label>
+                          <label anchor="(1480,607)" alignment="c" rotate="90" scale="1.45"><m>0</m></label>
+                          <label anchor="(893,584)" alignment="c" rotate="180" scale="1.75"><m>\textit{kilometres}</m></label>
+                        </group>
+                        <group at="feb-wind-scale">
+                          <label anchor="(42,1160)" alignment="c" rotate="90" scale="1.45"><m>+20\ \mathit{m/s}</m></label>
+                          <label anchor="(42,907)" alignment="c" rotate="90" scale="1.45"><m>+10\ \mathit{m/s}</m></label>
+                          <label anchor="(42,315)" alignment="c" rotate="90" scale="1.45"><m>-10\ \mathit{m/s}</m></label>
+                          <label anchor="(38,65)" alignment="c" rotate="90" scale="1.45"><m>-20\ \mathit{m/s}</m></label>
+                          <label anchor="(1466,1151)" alignment="c" rotate="90" scale="1.45"><m>+20\ \mathit{m/s}</m></label>
+                          <label anchor="(1466,906)" alignment="c" rotate="90" scale="1.45"><m>+10\ \mathit{m/s}</m></label>
+                          <label anchor="(1466,317)" alignment="c" rotate="90" scale="1.45"><m>-10\ \mathit{m/s}</m></label>
+                          <label anchor="(1465,66)" alignment="c" rotate="90" scale="1.45"><m>-20\ \mathit{m/s}</m></label>
+                        </group>
+                        <group at="feb-title">
+                          <label anchor="(90,599)" alignment="c" rotate="90" scale="3"><m>\text{Z\,U\,R\,I\,C\,H}</m></label>
+                          <label anchor="(151.6,425)" alignment="c" rotate="90" scale="1.75"><m>1910</m></label>
+                          <label anchor="(151.6,592.6)" alignment="c" rotate="90" scale="1.75"><m>\textit{Feb. 3d 8h 30m}</m></label>
+                          <label anchor="(192,624)" alignment="c" rotate="90" scale="1.75"><m>\textit{to 10h 46m}</m></label>
+                          <path at="feb-brace" start="(138,706)" stroke="black" thickness="2"><cubic-bezier controls="((140,712),(148,713),(165,713))"/><cubic-bezier controls="((173,713),(176,716),(177,720))"/><cubic-bezier controls="((178,716),(181,713),(189,713))"/><cubic-bezier controls="((206,713),(213,712),(215,706))"/></path>
+                          <label anchor="(176.5,778)" alignment="c" rotate="90" scale="1.75"><m>\text{G.M.T.}</m></label>
+                        </group>
+                        <group at="feb-legend">
+                          <line endpoints="((1353.5,54),(1353.5,89))" thickness="2" arrows="1"/>
+                          <line endpoints="((1392.9,54),(1392.9,89))" thickness="2" arrows="1"/>
+                          <label anchor="(1353.5,160)" alignment="c" rotate="90" scale="1.75"><m>\textit{to East}</m></label>
+                          <label anchor="(1392.9,163)" alignment="c" rotate="90" scale="1.75"><m>\textit{to North}</m></label>
+                          <line endpoints="((1353.5,240),(1353.5,357))" thickness="2.5" dash="2.5 4.5"/>
+                          <point p="(1353.5,240)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1353.5,298.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1353.5,357)" style="plus" size="6" fill="black" stroke="black"/>
+                          <line endpoints="((1392.9,240),(1392.9,357))" thickness="2.5"/>
+                          <point p="(1392.9,240)" size="5" fill="white" stroke="black"/>
+                          <point p="(1392.9,298.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1392.9,357)" size="5" fill="white" stroke="black"/>
+                        </group>
+
+                        <spline at="feb-east" stroke="black" thickness="2.5" dash="2.5 4.5" N="3000" points="((352,1080),(354,1040),(358,980),(366,940),(375,928),(386,930),(400,945),(415,958),(426,961),(440,955),(455,935),(468,910),(480,925),(490,955),(502,975),(512,968),(525,950),(539,936),(560,924),(582,931),(600,945),(615,962),(624,966),(634,952),(640,900),(643,840),(650,795),(658,786),(667,800),(677,880),(688,935),(700,952),(711,940),(717,880),(721,800),(729,760),(740,746),(752,755),(766,800),(784,842),(800,870),(815,890),(828,893),(841,880),(849,825),(857,790),(866,778),(880,800),(894,850),(905,864),(915,850),(922,780),(931,720),(944,690),(954,684),(966,700),(986.8,732.5),(1005,780),(1026.4,828),(1040,846),(1056,853.6),(1067,835),(1072,785),(1079.5,750),(1090,770),(1100,820),(1111.4,858),(1130,905),(1154,945),(1170,958),(1185.7,962),(1196.4,955.6),(1220,945),(1245,934.4),(1260,936),(1273,934.4),(1282,900),(1292,839.6),(1305,800),(1315.4,760),(1320,700),(1322,620),(1326,592),(1333,584),(1339,598),(1341,640),(1345,668),(1351.5,673),(1357,660),(1361,605),(1363,560),(1368,530),(1376,540),(1386.9,565),(1397,590),(1403.8,611.9),(1410,700),(1416,790),(1423.7,813),(1430,780),(1433,650),(1436,560),(1443,521),(1450,540),(1453,590),(1454.4,611.9))"/>
+                        <group at="feb-east-marks">
+                          <point p="(352,1080)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(382,938)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(423,957)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(468,916)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(503,969)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(539,936)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(582,931)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(624,962)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(658,804)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(699,944)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(741,760)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(784,842)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(828,886)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(868,780)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(909.5,858)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(951,696.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(986.8,732.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1026.4,828)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1056,851.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1081.6,762.3)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1111.4,858)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1154,945)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1196.4,955.6)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1245,934.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1273,934.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1292,839.6)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1315.4,760)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1332.8,597.2)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1353.6,666.6)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1369.4,541)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1386.9,565)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1403.8,611.9)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1423.7,796.3)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1442.5,537.2)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1454.4,611.9)" style="plus" size="6" fill="black" stroke="black"/>
+                        </group>
+                        <line at="feb-east-fit" endpoints="((334,1022),(945.6,758))" thickness="3.2"/>
+
+                        <spline at="feb-north" stroke="black" thickness="2.5" N="3000" points="((350.6,434.4),(366,447),(382,464),(392,495),(400,560),(410,615),(422.8,630.4),(433,610),(442,550),(452,505),(460,496.5),(470,507),(484,515),(498.5,516),(510,510),(525,490),(543,466),(553,500),(560,580),(568,645),(580,662),(595,645),(622,620),(640,595),(652.5,575),(658,565),(667,585),(677,630),(688,657),(698,662),(715,663),(738,660),(760,665),(782,678),(800,718),(815,752),(828,758),(845,750),(867,743),(882,790),(898,850),(908.6,877),(928,990),(950,1053),(967,1010),(988,909),(1000,850),(1011.5,806),(1027.6,798.4),(1045,794),(1057.4,781.4),(1068,752),(1079.5,738),(1092,765),(1113.5,841),(1135,920),(1152.6,979),(1175,1045),(1197.6,1086),(1215,1040),(1241,972.6),(1255,944),(1270.7,915.3),(1284.3,883.4),(1296,875),(1309,872.8),(1320,845),(1326,806.9),(1334,755),(1351.5,716.4),(1368.5,713.4),(1386.8,727.4),(1397,705),(1407.6,675),(1425.9,641),(1437.8,625.4),(1442,622),(1447,640),(1450,676.4))"/>
+                        <group at="feb-north-marks">
+                          <point p="(350.6,434.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(382,464)" size="5" fill="white" stroke="black"/>
+                          <point p="(423.7,607)" size="5" fill="black" stroke="black"/>
+                          <point p="(464.4,506.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(498.5,511)" size="5" fill="white" stroke="black"/>
+                          <point p="(543,476.8)" size="5" fill="white" stroke="black"/>
+                          <point p="(582,648)" size="5" fill="white" stroke="black"/>
+                          <point p="(622,620)" size="5" fill="white" stroke="black"/>
+                          <point p="(652.5,581)" size="5" fill="white" stroke="black"/>
+                          <point p="(698,658)" size="5" fill="white" stroke="black"/>
+                          <point p="(738,660)" size="5" fill="white" stroke="black"/>
+                          <point p="(782,678)" size="5" fill="white" stroke="black"/>
+                          <point p="(829,752)" size="5" fill="white" stroke="black"/>
+                          <point p="(867,747.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(908.6,877)" size="5" fill="white" stroke="black"/>
+                          <point p="(950,1035)" size="5" fill="white" stroke="black"/>
+                          <point p="(988,909)" size="5" fill="white" stroke="black"/>
+                          <point p="(1027.6,798.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1057.4,781.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1079.5,749.5)" size="5" fill="white" stroke="black"/>
+                          <point p="(1113.5,841)" size="5" fill="white" stroke="black"/>
+                          <point p="(1152.6,979)" size="5" fill="white" stroke="black"/>
+                          <point p="(1198.5,1067.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1241,972.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(1270.7,915.3)" size="5" fill="white" stroke="black"/>
+                          <point p="(1284.3,883.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1309,872.8)" size="5" fill="white" stroke="black"/>
+                          <point p="(1326,806.9)" size="5" fill="white" stroke="black"/>
+                          <point p="(1351.5,716.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1368.5,713.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1386.8,727.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1407.6,675)" size="5" fill="white" stroke="black"/>
+                          <point p="(1425.9,641)" size="5" fill="white" stroke="black"/>
+                          <point p="(1437.8,625.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1450,676.4)" size="5" fill="white" stroke="black"/>
+                        </group>
+                        <line at="feb-north-fit" endpoints="((352.8,480.3),(920,794))" thickness="3.2"/>
+
+                        <!-- ============ Graph of 19 May 1910 (upper half of the crop) ============ -->
+                        <group at="may-grid">
+                          <line endpoints="((20.6,2774),(1494,2774))" thickness="2.5"/>
+                          <line endpoints="((20.6,1446),(1494,1446))" thickness="2.5"/>
+                          <line endpoints="((20.6,1446),(20.6,1813))" thickness="2.5"/>
+                          <line endpoints="((20.6,1845),(20.6,2774))" thickness="2.5"/>
+                          <line endpoints="((1494,1446),(1494,1815))" thickness="2.5"/>
+                          <line endpoints="((1494,1847),(1494,2774))" thickness="2.5"/>
+                          <!-- wind lines: +30 (gap at the spike), +20 (gap for the legend), +10, -10 (gap at the dip) -->
+                          <line endpoints="((20.6,2711),(796.7,2711))" thickness="2.2"/>
+                          <line endpoints="((848.8,2711),(1494,2711))" thickness="2.2"/>
+                          <line endpoints="((20.6,2420),(1345,2420))" thickness="2.2"/>
+                          <line endpoints="((1426,2420),(1494,2420))" thickness="2.2"/>
+                          <line endpoints="((20.6,2125.5),(1494,2125.5))" thickness="2.2"/>
+                          <line endpoints="((20.6,1537),(1226,1537))" thickness="2.2"/>
+                          <line endpoints="((1333,1537),(1494,1537))" thickness="2.2"/>
+                          <!-- height lines: 20, 15, 10, 5 km -->
+                          <line endpoints="((314.8,1446),(314.8,2774))" thickness="2.2"/>
+                          <line endpoints="((607.5,1446),(607.5,2774))" thickness="2.2"/>
+                          <line endpoints="((902,1446),(902,2774))" thickness="2.2"/>
+                          <line endpoints="((1197.5,1446),(1197.5,2774))" thickness="2.2"/>
+                        </group>
+                        <group at="may-axis">
+                          <line endpoints="((39.3,1831.5),(296,1831.5))" thickness="2.5"/>
+                          <line endpoints="((331,1831.5),(590.6,1831.5))" thickness="2.5"/>
+                          <line endpoints="((624.5,1831.5),(883.5,1831.5))" thickness="2.5"/>
+                          <line endpoints="((918.5,1831.5),(1181,1831.5))" thickness="2.5"/>
+                          <line endpoints="((1215,1831.5),(1474,1831.5))" thickness="2.5"/>
+                          <label anchor="(26.6,1831.6)" alignment="c" rotate="90" scale="1.45"><m>25</m></label>
+                          <label anchor="(612,1834)" alignment="c" rotate="90" scale="1.45"><m>15</m></label>
+                          <label anchor="(900.3,1832)" alignment="c" rotate="90" scale="1.45"><m>10</m></label>
+                          <label anchor="(1199,1834)" alignment="c" rotate="90" scale="1.45"><m>5</m></label>
+                          <label anchor="(1485,1830)" alignment="c" rotate="90" scale="1.45"><m>0</m></label>
+                          <label anchor="(793.5,1811)" alignment="c" rotate="180" scale="1.75"><m>\textit{kilometres}</m></label>
+                        </group>
+                        <group at="may-wind-scale">
+                          <label anchor="(47,2714)" alignment="c" rotate="90" scale="1.45"><m>+30\ \mathit{m/s}</m></label>
+                          <label anchor="(47,2423)" alignment="c" rotate="90" scale="1.45"><m>+20\ \mathit{m/s}</m></label>
+                          <label anchor="(47,2129)" alignment="c" rotate="90" scale="1.45"><m>+10\ \mathit{m/s}</m></label>
+                          <label anchor="(47,1541)" alignment="c" rotate="90" scale="1.45"><m>-10\ \mathit{m/s}</m></label>
+                          <label anchor="(1473,2714)" alignment="c" rotate="90" scale="1.45"><m>+30\ \mathit{m/s}</m></label>
+                          <label anchor="(1473,2423)" alignment="c" rotate="90" scale="1.45"><m>+20\ \mathit{m/s}</m></label>
+                          <label anchor="(1473,2129)" alignment="c" rotate="90" scale="1.45"><m>+10\ \mathit{m/s}</m></label>
+                          <label anchor="(1473,1541)" alignment="c" rotate="90" scale="1.45"><m>-10\ \mathit{m/s}</m></label>
+                        </group>
+                        <group at="may-title">
+                          <label anchor="(94.6,2111.5)" alignment="c" rotate="90" scale="3"><m>\text{Z\,U\,R\,I\,C\,H}</m></label>
+                          <label anchor="(156,1946)" alignment="c" rotate="90" scale="1.75"><m>1910</m></label>
+                          <label anchor="(155,2115)" alignment="c" rotate="90" scale="1.75"><m>\textit{May 19d 7h 30m}</m></label>
+                          <label anchor="(198,2163)" alignment="c" rotate="90" scale="1.75"><m>\textit{to 9h 3m}</m></label>
+                          <path at="may-brace" start="(147,2234)" stroke="black" thickness="2"><cubic-bezier controls="((149,2240),(156,2241),(170,2241))"/><cubic-bezier controls="((176,2241),(178,2244),(179,2248))"/><cubic-bezier controls="((180,2244),(182,2241),(188,2241))"/><cubic-bezier controls="((202,2241),(209,2240),(211,2234))"/></path>
+                          <label anchor="(180,2302)" alignment="c" rotate="90" scale="1.75"><m>\text{G.M.T.}</m></label>
+                        </group>
+                        <group at="may-legend">
+                          <line endpoints="((1364.5,2338),(1364.5,2373))" thickness="2" arrows="1"/>
+                          <line endpoints="((1405,2338),(1405,2373))" thickness="2" arrows="1"/>
+                          <label anchor="(1365,2440)" alignment="c" rotate="90" scale="1.75"><m>\textit{to East}</m></label>
+                          <label anchor="(1405,2445)" alignment="c" rotate="90" scale="1.75"><m>\textit{to North}</m></label>
+                          <line endpoints="((1364.4,2536),(1364.4,2648.5))" thickness="2.5" dash="2.5 4.5"/>
+                          <point p="(1364.4,2536)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1364.4,2589.7)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1364.4,2648.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <line endpoints="((1405.6,2536),(1405.6,2648.5))" thickness="2.5"/>
+                          <point p="(1405.6,2536)" size="5" fill="white" stroke="black"/>
+                          <point p="(1405.6,2589.7)" size="5" fill="white" stroke="black"/>
+                          <point p="(1405.6,2648.5)" size="5" fill="white" stroke="black"/>
+                        </group>
+
+                        <spline at="may-east" stroke="black" thickness="2.5" dash="2.5 4.5" N="3000" points="((255.4,1654.6),(262,1688),(267,1705),(271,1727),(278,1770),(281,1790),(285,1813.75),(288.75,1843),(292.5,1858),(297,1866),(302,1856),(306,1832),(308,1790),(308.75,1765),(311,1752),(317.5,1757),(324,1771),(330,1785),(333,1812),(337,1830),(345,1839),(353,1832),(357,1818),(360,1801),(363,1784),(366,1752),(371,1718),(374,1695),(378,1673),(385,1660),(395,1645),(405,1657.5),(410,1679),(415,1708),(418,1727),(420,1750),(424,1791),(427,1815),(431,1837),(437.5,1844),(447,1838),(458,1822),(472,1805),(488,1796),(504.7,1787.5),(518,1765),(527,1740),(534,1722),(541,1740),(545,1790),(548,1850),(553,1880),(562,1897),(575,1897),(588,1886),(598,1880),(610,1890),(621,1899),(630,1895),(634,1860),(635,1800),(641,1762),(652,1748),(663,1744.5),(674,1758),(683,1798),(691,1850),(701.5,1907),(712,1990),(718,2045),(722,2095),(728,2145),(741.75,2176),(756,2167),(776.75,2143.5),(792.5,2141),(805,2150),(820.5,2166),(832,2196),(846,2216),(862,2209),(876.5,2199.5),(901,2161),(916.75,2133),(927,2110),(943.9,2088.5),(967.5,2035),(984.4,1967.5),(992,1919.5),(1002.5,1860),(1012.5,1815.7),(1022,1760),(1035,1720),(1050,1690),(1068.7,1683.5),(1088.4,1708.8),(1100,1760),(1113.7,1827),(1123.3,1916.9),(1140,1972),(1164.4,1987),(1185,1960),(1203.7,1895.5),(1223.4,1787.6),(1233.5,1708.8),(1245,1600),(1257,1537),(1268.4,1532),(1285,1500),(1306,1466),(1325,1540),(1347,1692),(1364,1749.3),(1378,1815.7),(1393.8,1865),(1397,1850),(1399,1770),(1404,1712),(1411.8,1698.7),(1424.8,1731),(1448.4,1745.4),(1458,1779))"/>
+                        <group at="may-east-marks">
+                          <point p="(255.4,1654.6)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(285,1813.75)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(292.5,1856)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(308.75,1765)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(317.5,1758)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(330,1785)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(345,1837.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(360,1801)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(372,1717.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(394.7,1655)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(437.5,1831)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(472,1805)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(504.7,1787.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(534,1730)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(551.6,1875)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(575,1897)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(598,1880)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(620.5,1898.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(650.75,1765.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(666.5,1749.7)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(701.5,1907)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(733,2157)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(776.75,2143.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(820.5,2166)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(852,2214)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(943.9,2088.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(984.4,1967.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1035,1720)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1088.4,1708.8)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1123.3,1916.9)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1164.4,1978.8)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1203.7,1895.5)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1233.5,1708.8)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1257,1537)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1268.4,1540)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1306,1465.8)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1347,1692)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1364,1749.3)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1378,1815.7)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1393.8,1855)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1411.8,1698.7)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1424.8,1731)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1448.4,1745.4)" style="plus" size="6" fill="black" stroke="black"/>
+                          <point p="(1458,1779)" style="plus" size="6" fill="black" stroke="black"/>
+                        </group>
+                        <line at="may-east-fit" endpoints="((255.6,1733),(724,1846))" thickness="3.2"/>
+
+                        <spline at="may-north" stroke="black" thickness="2.5" N="3000" points="((253.8,1859.6),(262,1810),(271.9,1760.7),(279,1725),(285,1715),(291,1730),(296.3,1785.6),(300,1849),(305,1912),(311,1926),(316,1905),(319,1844),(322,1800),(325,1752),(330.6,1718),(336,1740),(340,1800),(344.4,1813),(350,1900),(357,2010),(365,2035),(372.8,2031),(381,1990),(391,1932),(410,1888),(431,1877),(450,1915),(470.6,2020),(490,2110),(505,2131),(518,2100),(528,2040),(536,2002),(544,2030),(551,2080),(560,2060),(569,2000),(576,1992),(583,2015),(599.4,2096),(608,2178),(618,2214),(634,2238),(647.4,2225),(658,2160),(665,2075),(676,2034),(687.5,2028),(701.5,2043.75),(712,2122.5),(718.4,2152),(729.7,2248.3),(775.4,2350.6),(782.6,2366.6),(786.7,2419),(796.7,2511),(810.7,2651.6),(821,2735),(826,2741),(829,2691.7),(826,2500),(825,2300),(827,2150),(838,2030),(849,1984),(860,2020),(873,2122.5),(885,2210),(896,2256),(901,2272),(913,2210),(930,2145),(941,2121),(952,2140),(985.5,2238.6),(1020,2312),(1040.6,2330.3),(1056,2305),(1074,2219),(1081.7,2213.3),(1102,2190),(1123.3,2160.4),(1142,2120),(1162,2090),(1181,2081),(1202.6,2077.2),(1234,2058.6),(1250,2030),(1255.5,2001.3),(1261,1890),(1269.5,1793),(1277,1835),(1290,2050),(1301,2161.6),(1311,2115),(1322,2000),(1336,1942),(1344.3,1956.3),(1358.4,1985.5),(1375.3,2103.6),(1382,2240),(1388.2,2276.9),(1398,2262),(1409,2229),(1428.7,2109),(1444,2007),(1458.5,1861.8))"/>
+                        <group at="may-north-marks">
+                          <point p="(253.8,1859.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(271.9,1760.7)" size="5" fill="white" stroke="black"/>
+                          <point p="(284.4,1724.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(296.3,1785.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(303.8,1848.8)" size="5" fill="white" stroke="black"/>
+                          <point p="(313,1914)" size="5" fill="white" stroke="black"/>
+                          <point p="(316.9,1843)" size="5" fill="white" stroke="black"/>
+                          <point p="(325,1830.6)" size="4" fill="white" stroke="black"/>
+                          <point p="(330.6,1729.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(344.4,1812.5)" size="5" fill="white" stroke="black"/>
+                          <point p="(360.3,2017.2)" size="5" fill="white" stroke="black"/>
+                          <point p="(372.8,2031)" size="5" fill="white" stroke="black"/>
+                          <point p="(391,1932)" size="5" fill="white" stroke="black"/>
+                          <point p="(440,1894)" size="5" fill="white" stroke="black"/>
+                          <point p="(470.6,2020)" size="5" fill="white" stroke="black"/>
+                          <point p="(506,2118)" size="5" fill="white" stroke="black"/>
+                          <point p="(535,2016)" size="5" fill="white" stroke="black"/>
+                          <point p="(551.6,2073.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(576,2002.5)" size="5" fill="white" stroke="black"/>
+                          <point p="(599.4,2096)" size="5" fill="white" stroke="black"/>
+                          <point p="(626,2216)" size="5" fill="white" stroke="black"/>
+                          <point p="(647.4,2225)" size="5" fill="white" stroke="black"/>
+                          <point p="(666.5,2061)" size="5" fill="white" stroke="black"/>
+                          <point p="(701.5,2043.75)" size="5" fill="white" stroke="black"/>
+                          <point p="(729.7,2248.3)" size="5" fill="white" stroke="black"/>
+                          <point p="(775.4,2350.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(824.8,2737.8)" size="5" fill="white" stroke="black"/>
+                          <point p="(849,2002)" size="5" fill="white" stroke="black"/>
+                          <point p="(896,2254)" size="5" fill="white" stroke="black"/>
+                          <point p="(941,2130.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(985.5,2238.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(1044.6,2322)" size="5" fill="white" stroke="black"/>
+                          <point p="(1081.7,2213.3)" size="5" fill="white" stroke="black"/>
+                          <point p="(1123.3,2160.4)" size="5" fill="white" stroke="black"/>
+                          <point p="(1162,2090)" size="5" fill="white" stroke="black"/>
+                          <point p="(1202.6,2077.2)" size="5" fill="white" stroke="black"/>
+                          <point p="(1234,2058.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(1255.5,2001.3)" size="5" fill="white" stroke="black"/>
+                          <point p="(1269.5,1805.5)" size="5" fill="white" stroke="black"/>
+                          <point p="(1301.6,2143)" size="5" fill="white" stroke="black"/>
+                          <point p="(1344.3,1956.3)" size="5" fill="white" stroke="black"/>
+                          <point p="(1358.4,1985.5)" size="5" fill="white" stroke="black"/>
+                          <point p="(1375.3,2103.6)" size="5" fill="white" stroke="black"/>
+                          <point p="(1390.5,2261.7)" size="5" fill="white" stroke="black"/>
+                          <point p="(1409,2229)" size="5" fill="white" stroke="black"/>
+                          <point p="(1428.7,2109)" size="5" fill="white" stroke="black"/>
+                          <point p="(1444,2007)" size="5" fill="white" stroke="black"/>
+                          <point p="(1458.5,1861.8)" size="5" fill="white" stroke="black"/>
+                        </group>
+                        <line at="may-north-fit" endpoints="((254.7,1770),(765.4,2275.2))" thickness="3.2"/>
+
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two sideways graphs of wind-components at Zurich in 1910, against height in kilometres: crosses on a dotted curve for the component to the east, circles on a full curve for the north, each with a straight line fitted in the stratosphere. Two parts.">
+                          <annotation ref="graph-feb" text="First graph: Zurich, 3 February 1910. Height from 25 kilometres down to 0, wind from minus 20 to plus 20 metres per second. Six parts.">
+                            <annotation ref="feb-title" text="Title: Zurich, 1910 Feb. 3d 8h 30m to 10h 46m G.M.T."/>
+                            <annotation ref="feb-axes" text="Scales and grid.">
+                              <annotation ref="feb-axis" text="The line of zero wind, marked as the height scale: 25, 20, 15, 10, 5, 0 kilometres, with the word kilometres."/>
+                              <annotation ref="feb-wind-scale" text="Wind scale at both edges: plus 20, plus 10, minus 10 and minus 20 metres per second."/>
+                              <annotation ref="feb-grid" text="Frame and grid lines every 5 kilometres and every 10 metres per second."/>
+                            </annotation>
+                            <annotation ref="feb-legend" text="Key: an arrow, to East, crosses joined by dots; an arrow, to North, circles joined by a full line."/>
+                            <annotation ref="feb-east-all" text="Component to the east: the dotted curve through crosses, from about 19 kilometres down to the ground.">
+                              <annotation ref="feb-east" text="The dotted curve. Above about 9 kilometres it swings between about plus 5 and plus 16 metres per second; lower down it swings more widely, between about minus 3 and plus 12, and ends near 0 close to the ground, as drawn."/>
+                              <annotation ref="feb-east-marks" text="The crosses, the observations of the east component, thirty-five of them."/>
+                              <annotation ref="feb-east-fit" text="Straight line fitted to the east component, from about 19 kilometres down to about 9; along it the east component grows with height, from about plus 5 to about plus 14 metres per second, as drawn. It crosses the line fitted to the north component near 10 kilometres."/>
+                            </annotation>
+                            <annotation ref="feb-north-all" text="Component to the north: the full curve through circles, from about 19 kilometres down to the ground.">
+                              <annotation ref="feb-north" text="The full curve. It starts near minus 6 metres per second at about 19 kilometres, rises to peaks of about plus 15 near 9 kilometres and plus 16 near 5, and ends near plus 2 close to the ground, as drawn."/>
+                              <annotation ref="feb-north-marks" text="The circles, the observations of the north component, thirty-five of them; the one at the top of the narrow peak near 18 kilometres is printed filled."/>
+                              <annotation ref="feb-north-fit" text="Straight line fitted to the north component, from about 19 kilometres down to about 10; along it the north component falls with height, from about plus 6 to about minus 4 metres per second, as drawn."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="graph-may" text="Second graph: Zurich, 19 May 1910. Height from 25 kilometres down to 0, wind from minus 10 to plus 30 metres per second. Six parts.">
+                            <annotation ref="may-title" text="Title: Zurich, 1910 May 19d 7h 30m to 9h 3m G.M.T."/>
+                            <annotation ref="may-axes" text="Scales and grid.">
+                              <annotation ref="may-axis" text="The line of zero wind, marked as the height scale: 25, 15, 10, 5, 0 kilometres (no 20 can be read where the curves cross it), with the word kilometres."/>
+                              <annotation ref="may-wind-scale" text="Wind scale at both edges: plus 30, plus 20, plus 10 and minus 10 metres per second."/>
+                              <annotation ref="may-grid" text="Frame and grid lines every 5 kilometres and every 10 metres per second."/>
+                            </annotation>
+                            <annotation ref="may-legend" text="Key: an arrow, to East, crosses joined by dots; an arrow, to North, circles joined by a full line."/>
+                            <annotation ref="may-east-all" text="Component to the east: the dotted curve through crosses, from about 21 kilometres down to the ground.">
+                              <annotation ref="may-east" text="The dotted curve. Above about 14 kilometres it swings between about minus 6 and plus 2 metres per second; between 13 and 9 kilometres it rises to about plus 13; lower down it falls to about minus 12 near 3 kilometres, and ends near minus 2 close to the ground, as drawn."/>
+                              <annotation ref="may-east-marks" text="The crosses, the observations of the east component, forty-four of them."/>
+                              <annotation ref="may-east-fit" text="Straight line fitted to the east component, from about 21 kilometres down to about 13; along it the east component falls slowly with height, from about 0 to about minus 3 metres per second, as drawn."/>
+                            </annotation>
+                            <annotation ref="may-north-all" text="Component to the north: the full curve through circles, from about 21 kilometres down to the ground.">
+                              <annotation ref="may-north" text="The full curve. Between 21 and 13 kilometres it swings sharply about a trend that rises downward; near 11 kilometres it climbs to a sharp peak of about plus 31 metres per second and drops at once to about plus 5; lower down it swings between about minus 1 and plus 15, ending near plus 1 close to the ground, as drawn."/>
+                              <annotation ref="may-north-marks" text="The circles, the observations of the north component, forty-eight of them."/>
+                              <annotation ref="may-north-fit" text="Straight line fitted to the north component, from about 21 kilometres down to about 12; along it the north component falls steeply with height, from about plus 15 to about minus 2 metres per second, as drawn. These slopes are the ones the text uses for 19 May."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -290,7 +657,8 @@
         <!-- Original: a full page of two graphs, set sideways, with one caption; no figure number is printed -->
         <figure xml:id="ch6-figure-uccle">
             <caption>Observed Wind-Components in the Stratosphere.</caption>
-            <image source="ch6-figure-2" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-2.pdf, which stays beside it. -->
                 <description><p>
                     Two graphs printed sideways on the page, in the same style: wind-components
                     in metres per second against height in kilometres, crosses on a dotted curve
@@ -303,6 +671,319 @@
                     G.M.T.; its height scale runs from 0 to 25 km, and an inversion is marked near
                     12 km.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-2-diagram">
+                    <diagram dimensions="(1533,2850)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1533,2850)">
+
+                        <!-- ===== Lower graph: Uccle 1911 Sept. 13 ===== -->
+                        <group at="g11-grid">
+                          <line endpoints="((22.6,58.2),(24.0,395))" thickness="4"/>
+                          <line endpoints="((24.2,440),(27.4,1432))" thickness="4"/>
+                          <line endpoints="((27.4,1432),(1504,1420.7))" thickness="4"/>
+                          <line endpoints="((22.6,58.2),(1499,43.8))" thickness="4"/>
+                          <line endpoints="((1499,43.8),(1500.2,387))" thickness="4"/>
+                          <line endpoints="((1500.3,420),(1501.3,759))" thickness="4"/>
+                          <line endpoints="((1501.5,804),(1504,1420.7))" thickness="4"/>
+                          <!-- km lines -->
+                          <line endpoints="((317.6,57),(318.9,398))" thickness="4"/>
+                          <line endpoints="((319.0,428),(322.4,1430))" thickness="4"/>
+                          <line endpoints="((612.1,57),(613.9,398))" thickness="4"/>
+                          <line endpoints="((614.0,428),(618.4,1428))" thickness="4"/>
+                          <line endpoints="((906.4,51),(908.9,393))" thickness="4"/>
+                          <line endpoints="((909.1,424),(916,1423))" thickness="4"/>
+                          <line endpoints="((1201.9,47),(1204.4,390))" thickness="4"/>
+                          <line endpoints="((1204.7,420),(1211.5,1421))" thickness="4"/>
+                          <!-- velocity lines -->
+                          <line endpoints="((57.7,117.0),(1499,102.5))" thickness="4"/>
+                          <line endpoints="((36,417.5),(286.3,415.2))" thickness="4"/>
+                          <line endpoints="((341.7,414.6),(596.7,412.3))" thickness="4"/>
+                          <line endpoints="((644.9,411.8),(880.9,409.6))" thickness="4"/>
+                          <line endpoints="((938.6,409.1),(1181.7,406.8))" thickness="4"/>
+                          <line endpoints="((1232.2,406.3),(1410.3,404.7))" thickness="4"/>
+                          <line endpoints="((1479,404.0),(1490,403.9))" thickness="4"/>
+                          <line endpoints="((25,713.4),(168.5,712.2))" thickness="4"/>
+                          <line endpoints="((207,711.8),(1437.5,703))" thickness="4"/>
+                          <line endpoints="((25.5,1013),(175.4,1012.2))" thickness="4"/>
+                          <line endpoints="((209.8,1012),(1502,1001))" thickness="4"/>
+                          <line endpoints="((26.5,1311),(1340.5,1300.4))" thickness="4"/>
+                          <line endpoints="((1434,1299.6),(1503,1299))" thickness="4"/>
+                        </group>
+                        <group at="g11-scale-labels">
+                          <label anchor="(42,119)" alignment="c" rotate="90" scale="1.3"><m>-10\ m/s</m></label>
+                          <label anchor="(52,711)" alignment="c" rotate="90" scale="1.3"><m>+10\ m/s</m></label>
+                          <label anchor="(54,1010)" alignment="c" rotate="90" scale="1.3"><m>+20\ m/s</m></label>
+                          <label anchor="(53,1306)" alignment="c" rotate="90" scale="1.3"><m>+30\ m/s</m></label>
+                          <label anchor="(1478,104)" alignment="c" rotate="90" scale="1.3"><m>-10\ m/s</m></label>
+                          <label anchor="(1482,700)" alignment="c" rotate="90" scale="1.3"><m>+10\ m/s</m></label>
+                          <label anchor="(1486,995)" alignment="c" rotate="90" scale="1.3"><m>+20\ m/s</m></label>
+                          <label anchor="(1486,1298)" alignment="c" rotate="90" scale="1.3"><m>+30\ m/s</m></label>
+                          <label anchor="(27.5,414)" alignment="c" rotate="90" scale="1.3"><m>30</m></label>
+                          <label anchor="(321,413)" alignment="c" rotate="90" scale="1.3"><m>25</m></label>
+                          <label anchor="(616,413)" alignment="c" rotate="90" scale="1.3"><m>20</m></label>
+                          <label anchor="(912,408.6)" alignment="c" rotate="90" scale="1.3"><m>15</m></label>
+                          <label anchor="(1207,405)" alignment="c" rotate="90" scale="1.3"><m>10</m></label>
+                          <label anchor="(1503,403)" alignment="c" rotate="90" scale="1.3"><m>5</m></label>
+                          <label anchor="(772,397)" alignment="c" rotate="180" scale="1.6"><m>\textit{kilometres}</m></label>
+                        </group>
+                        <group at="g11-title">
+                          <label anchor="(124,865)" alignment="c" rotate="90" scale="2.5"><m>\mathrm{U\,C\,C\,L\,E}</m></label>
+                          <label anchor="(186.4,872)" alignment="c" rotate="90" scale="1.7"><m>\text{1911}\quad\textit{Sept.13d 6h 50m}</m></label>
+                          <label anchor="(226.8,853)" alignment="c" rotate="90" scale="1.7"><m>\textit{to 8h 38m.}</m></label>
+                        </group>
+                        <group at="g11-base">
+                          <line endpoints="((1029.1,409.5),(1031,1421.6))" thickness="4"/>
+                          <label anchor="(1014.5,577)" alignment="c" rotate="90" scale="1.7"><m>\textit{Base of}</m></label>
+                          <label anchor="(1048,555)" alignment="c" rotate="90" scale="1.7"><m>\textit{Stratosphere}</m></label>
+                        </group>
+                        <group at="g11-note">
+                          <label anchor="(1428,396.5)" alignment="c" rotate="90" scale="1.7"><m>\textit{(The lowest five kilometres}</m></label>
+                          <label anchor="(1468,404.5)" alignment="c" rotate="90" scale="1.7"><m>\textit{have been omitted)}</m></label>
+                        </group>
+
+                        <spline at="g11-east" points="((60.8,517.3),(62,495),(66,465),(69.5,439),(72,405),(77.3,378.9),(82,356),(86,333),(92,310),(101.5,284.7),(114.9,302),(122,305),(130.4,319.7),(137.6,336),(141.7,360),(145.2,384),(149,409),(152,434),(160.3,444.5),(166.9,426),(172.6,407.4),(184,400.2),(198.4,400.2),(226,427),(250,441),(289,470),(337,520),(366,541),(397,568.3),(433,585),(540,636),(642.4,686.2),(700,685),(730,676),(764,675),(790,697),(807,714),(827,753),(847,797),(870,864),(896,864),(924,854),(940,844),(955,844),(965,862),(976,896),(994,978),(1013,1031),(1035,1124.7),(1047,1247),(1061,1329),(1094,1405),(1119,1358),(1138,1247),(1148,1213.7),(1170,1196),(1196,1192),(1225,1182.5),(1244,1161),(1268,1103),(1292,1040.5),(1319.4,960.6),(1335,906),(1352,846),(1366,800),(1383,782),(1393,778),(1403,800),(1413,846),(1427,890),(1437,897),(1447,888),(1459,850),(1474,814),(1489,786),(1500.5,779.5))" stroke="black" thickness="3" dash="3 9"/>
+                        <group at="g11-east-pts">
+                          <point p="(60.8,517.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(77.3,378.9)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(101.5,284.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(130.4,319.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(160.3,444.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(184,400.2)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(397,568.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(642.4,686.2)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(764,675)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(870,864)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(940,844)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1035,1124.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1094,1399)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1148,1213.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1225,1182.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1319.4,960.6)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1383.5,793.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1437.5,881.9)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1500.5,779.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                        </group>
+
+                        <group at="g11-north">
+                          <spline points="((57.1,304.3),(62.7,281.6),(69.7,274.3),(76.9,277.4),(83,298),(89,318.7),(97.5,325.9),(110.8,320.8),(117,302),(121,285.7),(127.3,230),(132.3,190.6),(139.6,118.4),(146.8,79.9),(154,60.6),(161.2,58.2),(168.4,65.4),(169,100))" stroke="black" thickness="4.5"/>
+                          <line endpoints="((169,100),(169.4,470))" thickness="4.5"/>
+                          <spline points="((169.4,470),(172,486),(185,494),(200,500),(250,508),(300,514.8),(400,517),(500,522.2),(600,524.2),(625,525.5),(640,527.5),(650,531),(660,540),(675,554),(700,577.5),(725,609),(740,626),(767,656),(800,686),(844,708),(868,726),(880,744),(885,768),(890,820),(896,872),(902.6,910.6),(914.6,1006.8),(926.6,1079),(938.6,1117.5),(948.3,1124.7),(965,1108),(1003.6,1079),(1027.7,1059.7),(1044.4,1082.1),(1058.7,1106.6),(1073.1,1142.5),(1081.7,1161.2),(1090.4,1169.1),(1101.9,1168.4),(1116.2,1161.2),(1137.8,1152.5),(1153.6,1146.8),(1162.2,1138.2),(1170.9,1120.9),(1180.9,1092.2),(1191,1067.7),(1203.9,1040.4),(1227.4,1004.4),(1244.2,1002),(1321,1025),(1332,1020),(1340,1000),(1390.3,833.5),(1401.5,797.5),(1437.5,698.5),(1446.5,689.5),(1500.5,707.5))" stroke="black" thickness="4.5"/>
+                        </group>
+                        <group at="g11-north-pts">
+                          <point p="(57.1,304.3)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(75.3,285.7)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(101.9,315.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(137.2,152.1)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(158.8,70.3)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(182.9,488.9)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(399.4,522.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(644.9,542.8)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(767,656)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(871,750)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(950.7,1111.7)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1028.6,1071.3)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1096.8,1156.1)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1150,1134.9)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1232.2,1015)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1327,1012.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1390.3,833.5)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1446.5,701.9)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1502.8,715.4)" size="5" fill="white" stroke="black" thickness="2"/>
+                        </group>
+
+                        <line at="g11-east-line" endpoints="((25.2,328.4),(1031,908))" thickness="4.5"/>
+                        <line at="g11-north-line" endpoints="((23.1,223.2),(1031,969.1))" thickness="4.5"/>
+                        <label at="g11-lab-east-l" anchor="(222.5,463.5)" alignment="c" rotate="30" scale="1.7"><m>\textit{East}</m></label>
+                        <label at="g11-lab-north-l" anchor="(233.5,352)" alignment="c" rotate="36.5" scale="1.7"><m>\textit{North}</m></label>
+                        <label at="g11-lab-east-r" anchor="(999,867)" alignment="c" rotate="30" scale="1.7"><m>\textit{East}</m></label>
+                        <label at="g11-lab-north-r" anchor="(954,930)" alignment="c" rotate="36.5" scale="1.7"><m>\textit{North.}</m></label>
+
+                        <group at="g11-legend">
+                          <line endpoints="((1379,1228),(1379,1360.5))" thickness="3" dash="3 9"/>
+                          <point p="(1379,1228)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1379,1295.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1379,1360.5)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <line endpoints="((1417.5,1230.6),(1417.5,1363))" thickness="4"/>
+                          <point p="(1417.5,1230.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1417.5,1295.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1417.5,1363)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <label anchor="(1376.5,1111.5)" alignment="c" rotate="90" scale="1.7"><m>\rightarrow\ \textit{to East}</m></label>
+                          <label anchor="(1419,1120)" alignment="c" rotate="90" scale="1.7"><m>\rightarrow\ \textit{to North}</m></label>
+                        </group>
+
+                        <!-- ===== Upper graph: Uccle 1912 April 13 ===== -->
+                        <group at="g12-grid">
+                          <line endpoints="((27.9,1517.5),(27.9,2159))" thickness="4"/>
+                          <line endpoints="((27.9,2197.5),(27.9,2829.7))" thickness="4"/>
+                          <line endpoints="((27.9,2829.7),(1506.8,2828.3))" thickness="4"/>
+                          <line endpoints="((27.9,1517.5),(1506.5,1518.4))" thickness="4"/>
+                          <line endpoints="((1506.5,1518.4),(1506.7,2155))" thickness="4"/>
+                          <line endpoints="((1506.7,2190),(1506.8,2828.3))" thickness="4"/>
+                          <!-- km lines -->
+                          <line endpoints="((324.5,1518),(324.4,1574))" thickness="4"/>
+                          <line endpoints="((324.4,1605),(324.2,2158))" thickness="4"/>
+                          <line endpoints="((324.2,2188),(323.2,2829))" thickness="4"/>
+                          <line endpoints="((620,1518),(619.7,2158))" thickness="4"/>
+                          <line endpoints="((619.7,2188),(619.2,2829))" thickness="4"/>
+                          <line endpoints="((916,1518),(916,2158))" thickness="4"/>
+                          <line endpoints="((916,2188),(916,2829))" thickness="4"/>
+                          <line endpoints="((1211.5,1518),(1211.1,2158))" thickness="4"/>
+                          <line endpoints="((1211.1,2188),(1210.6,2829))" thickness="4"/>
+                          <!-- velocity lines -->
+                          <line endpoints="((27.9,1575.2),(247.8,1575.2))" thickness="4"/>
+                          <line endpoints="((339.3,1575.2),(517.3,1575.2))" thickness="4"/>
+                          <line endpoints="((577.5,1575.2),(1506.5,1575.2))" thickness="4"/>
+                          <line endpoints="((27.9,1874.6),(1506.5,1873.6))" thickness="4"/>
+                          <line endpoints="((43.5,2172.4),(83,2172.4))" thickness="4"/>
+                          <line endpoints="((72.9,2162.3),(72.9,2182.8))" thickness="4"/>
+                          <line endpoints="((226,2172.4),(312.8,2172.4))" thickness="4"/>
+                          <line endpoints="((336.9,2172.4),(608.8,2172.4))" thickness="4"/>
+                          <line endpoints="((630.5,2172.4),(900.2,2172.3))" thickness="4"/>
+                          <line endpoints="((931.4,2172.3),(1196.1,2172.2))" thickness="4"/>
+                          <line endpoints="((1229.8,2172.2),(1406.7,2172.1))" thickness="4"/>
+                          <line endpoints="((1433,2172.1),(1494,2172.1))" thickness="4"/>
+                          <line endpoints="((27.9,2471.2),(1359.7,2471.2))" thickness="4"/>
+                          <line endpoints="((1441.5,2471.2),(1506.7,2471.2))" thickness="4"/>
+                          <line endpoints="((27.9,2770.5),(1506.8,2770.5))" thickness="4"/>
+                        </group>
+                        <group at="g12-scale-labels">
+                          <label anchor="(58,1576)" alignment="c" rotate="90" scale="1.3"><m>-20\ m/s</m></label>
+                          <label anchor="(57.7,1921.6)" alignment="c" rotate="90" scale="1.3"><m>-10\ m/s</m></label>
+                          <label anchor="(53,2473)" alignment="c" rotate="90" scale="1.3"><m>+10\ m/s</m></label>
+                          <label anchor="(55.5,2768)" alignment="c" rotate="90" scale="1.3"><m>+20\ m/s</m></label>
+                          <label anchor="(1486,1576)" alignment="c" rotate="90" scale="1.3"><m>-20\ m/s</m></label>
+                          <label anchor="(1486,1876)" alignment="c" rotate="90" scale="1.3"><m>-10\ m/s</m></label>
+                          <label anchor="(1490,2472)" alignment="c" rotate="90" scale="1.3"><m>+10\ m/s</m></label>
+                          <label anchor="(1490,2768)" alignment="c" rotate="90" scale="1.3"><m>+20\ m/s</m></label>
+                          <label anchor="(34.5,2175.6)" alignment="c" rotate="90" scale="1.1"><m>25</m></label>
+                          <label anchor="(323.5,2172)" alignment="c" rotate="90" scale="1.1"><m>20</m></label>
+                          <label anchor="(620,2172)" alignment="c" rotate="90" scale="1.1"><m>15</m></label>
+                          <label anchor="(916,2172)" alignment="c" rotate="90" scale="1.1"><m>10</m></label>
+                          <label anchor="(1211,2172)" alignment="c" rotate="90" scale="1.1"><m>5</m></label>
+                          <label anchor="(1506.9,2173)" alignment="c" rotate="90" scale="1.1"><m>0</m></label>
+                          <label anchor="(478.7,2150)" alignment="c" rotate="180" scale="1.6"><m>\textit{kilometres}</m></label>
+                          <label anchor="(1072.5,2150)" alignment="c" rotate="180" scale="1.6"><m>\textit{height}</m></label>
+                        </group>
+                        <group at="g12-title">
+                          <label anchor="(100,2155)" alignment="c" rotate="90" scale="2.5"><m>\mathrm{U\,C\,C\,L\,E}</m></label>
+                          <label anchor="(185.5,2148)" alignment="c" rotate="90" scale="1.65"><m>\left.\begin{array}{r}\text{1912}\quad\textit{April 13d 6h 58m}\\ \textit{to 8h 21m}\end{array}\right\}\text{G.M.T.}</m></label>
+                        </group>
+                        <group at="g12-inversion">
+                          <line endpoints="((832.5,2147.5),(832.5,2197.5))" thickness="2.5" arrows="2"/>
+                          <label anchor="(828,2273.5)" alignment="c" rotate="90" scale="1.7"><m>\textit{inversion}</m></label>
+                        </group>
+
+                        <spline at="g12-east" points="((28.9,2303.7),(45.7,2311),(96.2,2339.8),(144.4,2363.9),(185.3,2388),(226.2,2402.4),(250.2,2440.9),(259.9,2484.2),(271.9,2513),(288.7,2525.1),(317.6,2508.3),(356.1,2484.2),(397,2457.7),(423.5,2448.1),(481.2,2436.1),(543.8,2440.9),(563,2455.3),(582.3,2489),(611.2,2508.3),(640,2522.6),(652,2520.3),(664,2503.4),(671.3,2465),(673.7,2392.7),(678.5,2330.2),(688.2,2301.3),(702.6,2330.2),(717,2392.7),(726.7,2465),(733.9,2532.3),(748.3,2575.6),(765.2,2623.8),(791.9,2647.8),(823.2,2703.1),(849.6,2739.2),(876.1,2777.7),(897.7,2765.7),(912.2,2744),(938.6,2674.3),(970,2599.7),(1008.4,2491.4),(1051.7,2416.8),(1099.9,2368.7),(1146.5,2342.2),(1196.1,2363.9),(1233.7,2375.9),(1273.1,2339.8),(1307.9,2313.8),(1322.5,2290.7),(1336.8,2260.2),(1351.7,2216.8),(1362.3,2178.6),(1372.9,2140),(1382,2115),(1393.2,2104.7),(1400.5,2115.2),(1406.5,2148.6),(1420,2172.1),(1441.4,2198.1),(1454.4,2224.9),(1470,2262.3),(1489,2271.2))" stroke="black" thickness="3" dash="3 9"/>
+                        <group at="g12-east-pts">
+                          <point p="(45.7,2311)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(185.3,2388)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(226.2,2402.4)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(288.7,2525.1)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(397,2457.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(543.8,2440.9)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(652,2520.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(688.2,2301.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(748.3,2575.6)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(823.2,2703.1)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(876.1,2777.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(938.6,2674.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1008.4,2491.4)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1146.5,2342.2)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1233.7,2375.9)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1322.5,2290.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1393.2,2104.7)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1420,2172.1)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1441.4,2198.1)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1470,2262.3)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1489,2271.2)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                        </group>
+
+                        <spline at="g12-north" points="((28.9,1852),(47.2,1852),(96.2,1861.6),(149.2,1869.7),(173.2,1866.4),(192.5,1852),(207,1803.8),(214,1770),(220.3,1740),(223.1,1706.3),(227.8,1680),(231.6,1646.3),(238.1,1623.8),(247.5,1603.2),(258.8,1582.6),(270,1567.6),(283.1,1560.1),(292.5,1559.5),(301.9,1560.1),(315,1571.3),(324.4,1590),(335.6,1620),(348.8,1650),(361.9,1670.7),(373.1,1689.4),(386.3,1704.4),(397.5,1708.4),(410.6,1706.3),(429.4,1695),(446.3,1678.2),(461.3,1661.3),(470,1655.8),(483.7,1636.5),(497.5,1618.6),(511.2,1598),(525,1582.9),(536,1577.4),(547.7,1576),(559.4,1578.8),(573.1,1589.8),(586.9,1603.5),(600.6,1625.5),(611.6,1653),(617.1,1670.9),(622.6,1688.8),(632.2,1701.1),(643.2,1706.6),(654.2,1703),(662.5,1694.3),(673.5,1677.8),(684.5,1664),(691.9,1657.8),(708.8,1651.2),(725.6,1651.2),(740.6,1655),(748.1,1658.7),(757.5,1671.8),(772.5,1696.2),(787.5,1716.8),(796.9,1727.1),(808.1,1730),(821.3,1724.3),(827.8,1715),(832.5,1685),(838.1,1656.8),(843.8,1640),(853.1,1617.4),(862.5,1598.7),(874.7,1588.4),(885,1595),(894.4,1613.7),(899.1,1647.4),(900,1675.6),(903.8,1713),(911.3,1745),(917.8,1760),(936.2,1796.6),(965.1,1815.8),(1006,1831.2),(1051.7,1838.5),(1114.3,1836),(1145.6,1849.5),(1176.9,1876),(1210.6,1897.7),(1234.6,1898.6),(1292.4,1889),(1319.8,1889),(1354.9,1914.5),(1393.4,1962.6),(1417.5,2015.6),(1439.1,2078.1),(1452.5,2092.5),(1468,2107),(1477.7,2128.2),(1485,2171.3),(1487.4,2198),(1489,2229),(1487.9,2236.3))" stroke="black" thickness="4.5"/>
+                        <group at="g12-north-pts">
+                          <point p="(47.2,1852)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(182.9,1859.2)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(225,1688)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(292.5,1559.5)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(397.5,1708.4)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(547.7,1576)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(654.2,1702.5)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(691.9,1657.8)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(748.1,1658.7)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(821.3,1724.3)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(874.7,1588.4)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(937.2,1795.2)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1006,1831.2)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1145.6,1848.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1234.6,1898.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1319.8,1889)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1393.4,1962.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1418.5,2015.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1439.1,2077.6)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1468.2,2107.5)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1487.9,2236.3)" size="5" fill="white" stroke="black" thickness="2"/>
+                        </group>
+
+                        <line at="g12-east-line" endpoints="((28.9,2344.6),(849.6,2561.2))" thickness="4.5"/>
+                        <line at="g12-north-line" endpoints="((28.9,1724.4),(849.6,1643.6))" thickness="4.5"/>
+
+                        <group at="g12-legend">
+                          <line endpoints="((1376.6,2570.8),(1376.6,2708))" thickness="3" dash="3 9"/>
+                          <point p="(1376.6,2570.8)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1376.6,2638)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <point p="(1376.6,2708)" style="plus" size="8" stroke="black" thickness="2.5"/>
+                          <line endpoints="((1418.5,2571.8),(1418.5,2709.4))" thickness="4.5"/>
+                          <point p="(1418.5,2571.8)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1418.5,2638.2)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <point p="(1418.5,2709.4)" size="5" fill="white" stroke="black" thickness="2"/>
+                          <label anchor="(1382.5,2464)" alignment="c" rotate="90" scale="1.7"><m>\rightarrow\ \textit{to East}</m></label>
+                          <label anchor="(1421,2470)" alignment="c" rotate="90" scale="1.7"><m>\rightarrow\ \textit{to North}</m></label>
+                        </group>
+
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two graphs, set sideways, of wind-components against height at Uccle: east as crosses on a dotted curve, north as circles on a full curve, with fitted straight lines. Two parts: 1912 April 13 above, 1911 September 13 below.">
+                          <annotation ref="g12" text="Upper graph: Uccle, 1912 April 13, 6 h 58 m to 8 h 21 m G.M.T., the highest theodolite-balloon record of January to June 1912. Height runs from 25 kilometres at the left to 0 at the right; wind-component from minus 20 metres per second at the bottom to plus 20 at the top. Seven parts.">
+                            <annotation ref="g12-title" text="The heading: UCCLE, 1912 April 13d 6h 58m to 8h 21m, G.M.T."/>
+                            <annotation ref="g12-grid" text="The grid: vertical lines every 5 kilometres of height, 25, 20, 15, 10, 5 and 0, numbered along the zero line; horizontal lines every 10 metres per second, minus 20 to plus 20, marked m slash s at both sides. The height axis is labelled kilometres and height.">
+                              <annotation ref="g12-scale-labels" text="The scale numbers and the words kilometres and height."/>
+                            </annotation>
+                            <annotation ref="g12-east" text="The component to the east, a dotted curve through 21 crosses. It rises from about plus 5 metres per second at 25 kilometres, wavers about plus 7 to 12, dips sharply to about plus 4 near 14 kilometres, climbs to its highest, just over plus 20, near 11 kilometres, then falls, with a small rise near 5 kilometres, to about minus 2 near 2 kilometres, and ends near plus 3 at the ground, as drawn.">
+                              <annotation ref="g12-east-pts" text="The crosses, the observed eastward components."/>
+                            </annotation>
+                            <annotation ref="g12-east-line" text="The straight line fitted to the eastward component, from 25 kilometres to about 11 kilometres, rising from about plus 6 to about plus 13 metres per second."/>
+                            <annotation ref="g12-north" text="The component to the north, a full curve through 21 circles. Above 11 kilometres it swings between about minus 11 and minus 20 metres per second; near 11 kilometres it rises steeply, levels near minus 12 to minus 9, and below about 3 kilometres climbs to about plus 2 at the ground, as drawn.">
+                              <annotation ref="g12-north-pts" text="The circles, the observed northward components."/>
+                            </annotation>
+                            <annotation ref="g12-north-line" text="The straight line fitted to the northward component, from 25 kilometres to about 11 kilometres, falling slightly from about minus 15 to about minus 18 metres per second."/>
+                            <annotation ref="g12-inversion" text="A double-headed arrow on the zero line near 11.5 kilometres, labelled inversion."/>
+                            <annotation ref="g12-legend" text="The key, at the upper right: three crosses on a dotted line, to East; three circles on a full line, to North."/>
+                          </annotation>
+                          <annotation ref="g11" text="Lower graph: Uccle, 1911 September 13, 6 h 50 m to 8 h 38 m, the highest ascent in Dobson's paper. Height runs from 30 kilometres at the left to 5 at the right; the lowest five kilometres are omitted. Wind-component runs from minus 10 metres per second at the bottom to plus 30 at the top. Eight parts.">
+                            <annotation ref="g11-title" text="The heading: UCCLE, 1911 Sept. 13d 6h 50m to 8h 38m."/>
+                            <annotation ref="g11-grid" text="The grid: vertical lines every 5 kilometres of height, 30 to 5, numbered along the zero line; horizontal lines every 10 metres per second, minus 10 to plus 30, marked m slash s at both sides. The height axis is labelled kilometres.">
+                              <annotation ref="g11-scale-labels" text="The scale numbers and the word kilometres."/>
+                            </annotation>
+                            <annotation ref="g11-base" text="A vertical line from the zero line to the top at about 13 kilometres, labelled Base of Stratosphere."/>
+                            <annotation ref="g11-east" text="The component to the east, a dotted curve through 19 crosses. Above 25 kilometres it zigzags between about minus 4 and plus 3 metres per second; from there it rises roughly steadily to about plus 9 at 20 kilometres and plus 15 at 15 kilometres, climbs to its highest, about plus 33, near 12 kilometres, then falls in steps to about plus 12 at 5 kilometres, as drawn.">
+                              <annotation ref="g11-east-pts" text="The crosses, the observed eastward components."/>
+                            </annotation>
+                            <annotation ref="g11-east-line" text="The straight line fitted to the eastward component, from 30 kilometres to the base of the stratosphere, rising from about minus 3 to about plus 17 metres per second.">
+                              <annotation ref="g11-lab-east-l"/>
+                              <annotation ref="g11-lab-east-r"/>
+                            </annotation>
+                            <annotation ref="g11-north" text="The component to the north, a full curve through 19 circles. Near 30 kilometres it wavers about minus 4 metres per second, falls to about minus 12 near 28 kilometres, turns sharply up to about plus 3, stays near plus 3 to 4 down to 20 kilometres, rises to about plus 10 at 16 kilometres, jumps to about plus 24 near 14 kilometres, wavers between plus 20 and plus 25 down to 9 kilometres, and falls to about plus 9 near 6 kilometres, as drawn.">
+                              <annotation ref="g11-north-pts" text="The circles, the observed northward components."/>
+                            </annotation>
+                            <annotation ref="g11-north-line" text="The straight line fitted to the northward component, from 30 kilometres to the base of the stratosphere, rising more steeply, from about minus 6 to about plus 19 metres per second; it crosses the eastward line near 20 kilometres.">
+                              <annotation ref="g11-lab-north-l"/>
+                              <annotation ref="g11-lab-north-r"/>
+                            </annotation>
+                            <annotation ref="g11-note" text="A note at the lower right: The lowest five kilometres have been omitted."/>
+                            <annotation ref="g11-legend" text="The key, at the upper right: three crosses on a dotted line, to East; three circles on a full line, to North."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

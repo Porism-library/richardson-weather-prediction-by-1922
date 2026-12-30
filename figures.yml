@@ -1,0 +1,201 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 10
+settled: 10
+figures:
+  ch2-figure-1:
+    entry: ch2
+    original: Fig. 1
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.18
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the figure is a map of the globe whose coastlines are a dense, irregular, hand-engraved tracing that cannot be redrawn faithfully in PreFigure.\n\n- The crop is 1267 x 1267 units. It shows a globe in orthographic projection, centred on the equator near 70° E. The meridians and parallels are drawn every 10° and numbered. Over them run heavy isobars around two HIGHs (labels 0·385 HIGH, 0·8×0·385, 0·6×0·385, 0·4×0·385, 0·2×0·385), with the ZERO isobars along the equator and the meridi"
+  ch4-figure-1:
+    entry: ch4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.46
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.376
+      redraw_ink_matched: 0.965
+      renderer: rsvg-convert
+    note: I checked every grid line, tick number, dot and label, the radiator curve (foot, peak, tail, and that it passes through the 270 dot), the CO2 band, the H2O curve, the ozone peak, and the 210 gap in the line at 10. All match the scan within a line's width, and the annotations are correct. The only difference is that the rising broken part of the H2O curve uses a finer dash than the scan's.
+  ch4-figure-2:
+    entry: ch4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.25
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.297
+      redraw_ink_matched: 0.962
+      renderer: rsvg-convert
+    note: "The redraw is faithful: every rule, tick, label, symbol, curve (including the dashed one) and legend entry is present and in place to within about a line's width, every crossing and contact matches, and the annotations are correct. The only difference is that the four squares in the 90 degree column are slightly separated in the redraw, where in the scan they touch."
+  ch5-figure-1:
+    entry: ch5
+    original: unnumbered figure, with its caption below
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.61
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.509
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: The frame, the 13 height rulings, the 8 vertical rulings, all labels and the four step curves (verticals at about 750/900/950/1100 down, jumps at 2, 5, 8 and 11 km, sloped parts ending at the same points, curve 4 crossing the 1000 ruling near 8 km and its vertical lying just left of the third 1000 ruling) all match the scan at close zoom, and so do the relative stroke weights. The annotations are correct and hedge the values with 'as drawn'. The small breaks in the rulings where curves pass, and
+  ch6-figure-1:
+    entry: ch6
+    original: a full page of two graphs, set sideways, with one caption; no figure number is printed
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 4.39
+    review:
+      findings: 4
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.266
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: The redraw is faithful. Both graphs' curves, crosses, circles (including the Feb filled dot), fitted lines, grid gaps, legends, titles and braces match the scan, and the annotations' values, slopes and line crossing check out. The only differences are a faint likely-scratch line, an unresolvable possible '20' remnant on the May axis, and grid lines and corner labels overlapping text.
+  ch6-figure-2:
+    entry: ch6
+    original: a full page of two graphs, set sideways, with one caption; no figure number is printed
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 5.87
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: extra
+          where: upper (1912) graph, zero line just right of the title's 'to 8h 21m', x = 230, y = 2159 to 2177
+          what: 'scan shows: The zero line just starts again at about x = 226 after the gap left for the title. There is no cross-tick there. The only tick on that stretch is the one at x = 73 beside the 25. redraw shows: A short vertical bar (g12-grid line (230,2159.3)-(230,2177)) where the zero line starts again, which looks like an added scale tick.'
+        - job: 1
+          round: 1
+          kind: annotation
+          where: g12-east annotation, the part above 14 km
+          what: "scan shows: Between 25 km and the dip near 14 km the east crosses lie at about +7, +8, +12, +9.5, +9 and +11.5 m/s (y = 2388 to 2525). None reaches +15. redraw shows: The annotation says the curve 'wavers about plus 10 to 15'. It should say about plus 7 to 12."
+    match:
+      scan_ink_matched: 0.298
+      redraw_ink_matched: 0.99
+      renderer: rsvg-convert
+    note: The redraw is faithful. All 80 crosses and circles, both pairs of fitted lines and where they cross, the Base of Stratosphere line, the inversion arrow, the keys, the headings and the scale labels match the scan in place, style and labelling, and the annotations agree with what is drawn. The only differences are two small line-end details in the lower graph.
+  ch7-figure-A:
+    entry: ch7
+    original: Fig. A. (PreTeXt numbers it Figure 7.1)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.98
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.167
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: 'All 10 rows check out letter by letter against the scan, including every parenthesised joint point ((P), (M), (P, M)) and the Wilderness and Cultivated words. Each sits at the same lattice place. The annotations describe the arrangement correctly and state the incidences the text uses (each (P) below a Wilderness P, each (P, M) below a Wilderness M). The only differences are typeface: the scan prints bold italic and a roman caption face, which is expected.'
+  ch7-figure-B:
+    entry: ch7
+    original: Fig. B. (PreTeXt numbers it Figure 7.2)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.11
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.202
+      redraw_ink_matched: 0.957
+      renderer: rsvg-convert
+    note: All 102 letters of the lattice (8 ocean, 13 joint row, 6 joint column, 21 right land block, 42 in the three bottom rows, which end at column 10) match the scan. The parentheses are in the same places, each letter lies within a few units of the scan's, and Ocean and Land sit where the scan prints them. The annotation tree states the ninefold ratio, the chessboard order, the two joints with their interpolated points, and where the joint column meets the joint row, all correctly; the red on the rig
+  ch9-figure-1:
+    entry: ch9
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 3.27
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.228
+      redraw_ink_matched: 0.903
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every coast, chequer line, station symbol, P/M letter, scale label and station name matches the scan in place, shape and topology, and the annotations are correct and complete for the text. The only differences are small breaks in the 12.5 degree meridian (none at Munchen; a shorter end above Verona) and two likely print blemishes left out.
+  frontispiece-figure-1:
+    entry: frontispiece
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.14
+    not_redrawable: true
+    note: "NOT REDRAWABLE: a halftone-shaded map, not a line drawing. It is a map of western and central Europe whose coastlines are traced freehand (Britain, Ireland, Scandinavia, the Baltic, Iberia, Italy, the Adriatic, many small islands). Over it lies a 20 x 14 chequer-board of curved, converging cells shaded with a halftone screen, and it carries about 75 station names and 50 margin numbers.\n\nWhat I measured: `./fig sample 400` shows the halftone shading as ink. At x=1200 and x=1600 there is one dark "

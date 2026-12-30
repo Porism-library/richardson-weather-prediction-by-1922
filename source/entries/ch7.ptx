@@ -358,7 +358,8 @@
         <!-- Original: Fig. A. (PreTeXt numbers it Figure 7.1) -->
         <figure xml:id="ch7-fig-A">
             <caption>Joint reducing the density of stations in ratio 4 : 1.</caption>
-            <image source="ch7-figure-A" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-A.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A lattice of italic letters P and M set in a chessboard pattern. In the
@@ -369,13 +370,251 @@
                         that must be filled in by interpolation.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-A-diagram">
+                    <diagram dimensions="(1892,1125)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1892,1125)">
+                        <!-- lattice columns (left to right) and rows (top to bottom), spacing 115.3 units -->
+                        <definition>c0=92</definition>
+                        <definition>c1=207.3</definition>
+                        <definition>c2=322.6</definition>
+                        <definition>c3=437.9</definition>
+                        <definition>c4=553.2</definition>
+                        <definition>c5=668.5</definition>
+                        <definition>c6=783.8</definition>
+                        <definition>c7=899.1</definition>
+                        <definition>c8=1014.4</definition>
+                        <definition>c9=1129.7</definition>
+                        <definition>c10=1245</definition>
+                        <definition>c11=1360.3</definition>
+                        <definition>c12=1475.6</definition>
+                        <definition>c13=1590.9</definition>
+                        <definition>c14=1706.2</definition>
+                        <definition>c15=1821.5</definition>
+                        <definition>r0=1075</definition>
+                        <definition>r1=959.7</definition>
+                        <definition>r2=844.3</definition>
+                        <definition>r3=729</definition>
+                        <definition>r4=613.7</definition>
+                        <definition>r5=498.3</definition>
+                        <definition>r6=383</definition>
+                        <definition>r7=267.7</definition>
+                        <definition>r8=152.3</definition>
+                        <definition>r9=37</definition>
+
+                        <label at="lab-wilderness" anchor="(680,953)" alignment="c" scale="2.9">Wilderness</label>
+                        <label at="lab-cultivated" anchor="(1366,82)" alignment="c" scale="2.9">Cultivated</label>
+
+                        <!-- Wilderness: every second station in both directions -->
+                        <group at="w-row0">
+                          <label anchor="(c0,r0)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c2,r0)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c4,r0)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c6,r0)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c8,r0)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c10,r0)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="w-row2">
+                          <label anchor="(c0,r2)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c2,r2)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c4,r2)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c6,r2)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c8,r2)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c10,r2)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                        <group at="w-row4">
+                          <label anchor="(c0,r4)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c2,r4)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c4,r4)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c6,r4)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c8,r4)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c10,r4)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+
+                        <!-- Points in parentheses, to be filled in by interpolation -->
+                        <label at="lab-j-r0c11" anchor="(c11,r0)" alignment="c" scale="2.4"><m>(P)</m></label>
+                        <label at="lab-j-r1c11" anchor="(c11,r1)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r2c12" anchor="(c12,r2)" alignment="c" scale="2.4"><m>(P, M)</m></label>
+                        <label at="lab-j-r3c11" anchor="(c11,r3)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r4c11" anchor="(c11,r4)" alignment="c" scale="2.4"><m>(P)</m></label>
+                        <label at="lab-j-r5c1" anchor="(c1,r5)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r5c2" anchor="(c2,r5)" alignment="c" scale="2.4"><m>(P)</m></label>
+                        <label at="lab-j-r5c3" anchor="(c3,r5)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r5c5" anchor="(c5,r5)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r5c6" anchor="(c6,r5)" alignment="c" scale="2.4"><m>(P)</m></label>
+                        <label at="lab-j-r5c7" anchor="(c7,r5)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r5c9" anchor="(c9,r5)" alignment="c" scale="2.4"><m>(M)</m></label>
+                        <label at="lab-j-r5c10" anchor="(c10,r5)" alignment="c" scale="2.4"><m>(P)</m></label>
+                        <label at="lab-j-r6c0" anchor="(c0,r6)" alignment="c" scale="2.4"><m>(P, M)</m></label>
+                        <label at="lab-j-r6c4" anchor="(c4,r6)" alignment="c" scale="2.4"><m>(P, M)</m></label>
+                        <label at="lab-j-r6c8" anchor="(c8,r6)" alignment="c" scale="2.4"><m>(P, M)</m></label>
+
+                        <!-- Cultivated: every station -->
+                        <group at="c-row0">
+                          <label anchor="(c12,r0)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c13,r0)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c14,r0)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c15,r0)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="c-row1">
+                          <label anchor="(c12,r1)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c13,r1)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c14,r1)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c15,r1)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                        <group at="c-row2">
+                          <label anchor="(c13,r2)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c14,r2)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c15,r2)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="c-row3">
+                          <label anchor="(c12,r3)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c13,r3)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c14,r3)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c15,r3)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                        <group at="c-row4">
+                          <label anchor="(c12,r4)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c13,r4)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c14,r4)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c15,r4)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="c-row5">
+                          <label anchor="(c11,r5)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c12,r5)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c13,r5)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c14,r5)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c15,r5)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                        <group at="c-row6">
+                          <label anchor="(c1,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c2,r6)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c3,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c5,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c6,r6)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c7,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c9,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c10,r6)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c11,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c12,r6)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c13,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c14,r6)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c15,r6)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="c-row7">
+                          <label anchor="(c0,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c1,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c2,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c3,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c4,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c5,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c6,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c7,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c8,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c9,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c10,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c11,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c12,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c13,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c14,r7)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c15,r7)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                        <group at="c-row8">
+                          <label anchor="(c0,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c1,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c2,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c3,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c4,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c5,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c6,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c7,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c8,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c9,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c10,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c11,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c12,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c13,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c14,r8)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c15,r8)" alignment="c" scale="2.4"><m>P</m></label>
+                        </group>
+                        <group at="c-row9">
+                          <label anchor="(c0,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c1,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c2,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c3,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c4,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c5,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c6,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c7,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c8,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c9,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(c10,r9)" alignment="c" scale="2.4"><m>P</m></label>
+                          <label anchor="(c11,r9)" alignment="c" scale="2.4"><m>M</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Fig. A. A joint between two chessboard patterns of P and M points, ten rows of sixteen places. Upper left, Wilderness, uses every second place both ways; the rest, Cultivated, uses every place. Letters in parentheses along the joint must be interpolated. Three parts.">
+                          <annotation ref="wilderness" text="Wilderness, the open network in the upper left: rows one, three and five from the top, columns one to eleven, a letter at every second place, M and P alternating.">
+                            <annotation ref="lab-wilderness"/>
+                            <annotation ref="w-row0" text="Top row of the Wilderness: M, P, M, P, M, P."/>
+                            <annotation ref="w-row2" text="Third row: P, M, P, M, P, M."/>
+                            <annotation ref="w-row4" text="Fifth row: M, P, M, P, M, P."/>
+                          </annotation>
+                          <annotation ref="joint" text="The points in parentheses, sixteen of them, along the joint: they cannot be predicted by the scheme and are filled in by interpolation between their neighbours. Two parts.">
+                            <annotation ref="joint-vertical" text="The vertical joint, down the twelfth column beside the Wilderness, from the top: (P), (M), (P, M), (M), (P). Five points.">
+                              <annotation ref="j-r0c11" text="(P), top row, twelfth column."><annotation ref="lab-j-r0c11"/></annotation>
+                              <annotation ref="j-r1c11" text="(M), second row, twelfth column."><annotation ref="lab-j-r1c11"/></annotation>
+                              <annotation ref="j-r2c12" text="(P, M), third row, at the thirteenth column: a P and an M both stand there."><annotation ref="lab-j-r2c12"/></annotation>
+                              <annotation ref="j-r3c11" text="(M), fourth row, twelfth column."><annotation ref="lab-j-r3c11"/></annotation>
+                              <annotation ref="j-r4c11" text="(P), fifth row, twelfth column, at the lower right corner of the Wilderness."><annotation ref="lab-j-r4c11"/></annotation>
+                            </annotation>
+                            <annotation ref="joint-horizontal" text="The horizontal joint, below the Wilderness: a row of (M) and (P) points, then a row of (P, M) points. Two rows.">
+                              <annotation ref="joint-row5" text="Sixth row, left to right: (M), (P), (M); (M), (P), (M); then (M), (P), next to the Cultivated M of that row. Each (P) stands below a Wilderness P. Eight points.">
+                                <annotation ref="j-r5c1" text="(M), second column."><annotation ref="lab-j-r5c1"/></annotation>
+                                <annotation ref="j-r5c2" text="(P), third column, below a Wilderness P."><annotation ref="lab-j-r5c2"/></annotation>
+                                <annotation ref="j-r5c3" text="(M), fourth column."><annotation ref="lab-j-r5c3"/></annotation>
+                                <annotation ref="j-r5c5" text="(M), sixth column."><annotation ref="lab-j-r5c5"/></annotation>
+                                <annotation ref="j-r5c6" text="(P), seventh column, below a Wilderness P."><annotation ref="lab-j-r5c6"/></annotation>
+                                <annotation ref="j-r5c7" text="(M), eighth column."><annotation ref="lab-j-r5c7"/></annotation>
+                                <annotation ref="j-r5c9" text="(M), tenth column."><annotation ref="lab-j-r5c9"/></annotation>
+                                <annotation ref="j-r5c10" text="(P), eleventh column, below a Wilderness P."><annotation ref="lab-j-r5c10"/></annotation>
+                              </annotation>
+                              <annotation ref="joint-row6" text="Seventh row: (P, M) at the first, fifth and ninth columns, each below a Wilderness M, a P and an M both standing there. Three points.">
+                                <annotation ref="j-r6c0" text="(P, M), first column."><annotation ref="lab-j-r6c0"/></annotation>
+                                <annotation ref="j-r6c4" text="(P, M), fifth column."><annotation ref="lab-j-r6c4"/></annotation>
+                                <annotation ref="j-r6c8" text="(P, M), ninth column."><annotation ref="lab-j-r6c8"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="cultivated" text="Cultivated, the close network on the right and along the bottom: a letter at every place, M and P alternating like the squares of a chessboard.">
+                            <annotation ref="lab-cultivated"/>
+                            <annotation ref="cultivated-right" text="The right block, columns thirteen to sixteen of the top five rows. Five rows.">
+                              <annotation ref="c-row0" text="Top row: M, P, M, P."/>
+                              <annotation ref="c-row1" text="Second row: P, M, P, M."/>
+                              <annotation ref="c-row2" text="Third row, after the (P, M): P, M, P."/>
+                              <annotation ref="c-row3" text="Fourth row: P, M, P, M."/>
+                              <annotation ref="c-row4" text="Fifth row: M, P, M, P."/>
+                            </annotation>
+                            <annotation ref="cultivated-lower" text="The lower rows, six to ten from the top. Five rows.">
+                              <annotation ref="c-row5" text="Sixth row, right of the joint, columns twelve to sixteen: M, P, M, P, M."/>
+                              <annotation ref="c-row6" text="Seventh row, between the (P, M) points: P, M, P; P, M, P; then P, M, P, M, P, M, P to the right edge."/>
+                              <annotation ref="c-row7" text="Eighth row, full: P, M, alternating, sixteen letters."/>
+                              <annotation ref="c-row8" text="Ninth row, full: M, P, alternating, sixteen letters."/>
+                              <annotation ref="c-row9" text="Bottom row, twelve letters from the left: P, M, alternating; the word Cultivated stands above and to the right of its end."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
         <!-- Original: Fig. B. (PreTeXt numbers it Figure 7.2) -->
         <figure xml:id="ch7-fig-B">
             <caption>Joint reducing the density of stations in ratio 9 : 1. See <xref ref="ch7-sec-4-joints" text="custom">p. 153</xref>.</caption>
-            <image source="ch7-figure-B" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-B.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A lattice of italic letters P and M set in a chessboard pattern. In the
@@ -386,6 +625,157 @@
                         interpolation.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-B-diagram">
+                    <diagram dimensions="(1850,1108)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1850,1108)">
+                        <label at="lab-ocean" anchor="(498,872)" alignment="c" scale="3">Ocean</label>
+                        <label at="lab-land" anchor="(1373,68)" alignment="c" scale="3">Land</label>
+
+                        <!-- coarse (ocean) lattice -->
+                        <label at="r1c1" anchor="(45,1062)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r1c4" anchor="(393,1062)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r1c7" anchor="(740,1062)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r1c10" anchor="(1083,1062)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r4c1" anchor="(45,716)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r4c4" anchor="(393,716)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r4c7" anchor="(740,716)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r4c10" anchor="(1083,716)" alignment="c" scale="3"><m>M</m></label>
+
+                        <!-- joint row -->
+                        <label at="r7c1" anchor="(45,370)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r7c2" anchor="(158,370)" alignment="c" scale="3"><m>(P)</m></label>
+                        <label at="r7c3" anchor="(275,370)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r7c4" anchor="(393,370)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r7c5" anchor="(507,370)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r7c6" anchor="(622,370)" alignment="c" scale="3"><m>(P)</m></label>
+                        <label at="r7c7" anchor="(740,370)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r7c8" anchor="(855,370)" alignment="c" scale="3"><m>(P)</m></label>
+                        <label at="r7c9" anchor="(965,370)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r7c10" anchor="(1083,370)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r7c11" anchor="(1197,370)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r7c12" anchor="(1312,370)" alignment="c" scale="3"><m>(P)</m></label>
+                        <label at="r7c13" anchor="(1426,370)" alignment="c" scale="3"><m>M</m></label>
+
+                        <!-- joint column -->
+                        <label at="r1c13" anchor="(1426,1062)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r2c13" anchor="(1426,945)" alignment="c" scale="3"><m>(P)</m></label>
+                        <label at="r3c13" anchor="(1426,829)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r4c13" anchor="(1426,716)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r5c13" anchor="(1426,600)" alignment="c" scale="3"><m>(M)</m></label>
+                        <label at="r6c13" anchor="(1426,482)" alignment="c" scale="3"><m>(P)</m></label>
+
+                        <!-- dense (land) lattice, right block -->
+                        <label at="r1c14" anchor="(1540,1062)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r1c15" anchor="(1655,1062)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r1c16" anchor="(1769,1062)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r2c14" anchor="(1540,945)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r2c15" anchor="(1655,945)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r2c16" anchor="(1769,945)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r3c14" anchor="(1540,829)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r3c15" anchor="(1655,829)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r3c16" anchor="(1769,829)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r4c14" anchor="(1540,716)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r4c15" anchor="(1655,716)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r4c16" anchor="(1769,716)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r5c14" anchor="(1540,600)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r5c15" anchor="(1655,600)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r5c16" anchor="(1769,600)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r6c14" anchor="(1540,482)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r6c15" anchor="(1655,482)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r6c16" anchor="(1769,482)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r7c14" anchor="(1540,370)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r7c15" anchor="(1655,370)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r7c16" anchor="(1769,370)" alignment="c" scale="3"><m>P</m></label>
+
+                        <!-- dense (land) lattice, bottom rows -->
+                        <label at="r8c1" anchor="(45,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c2" anchor="(158,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c3" anchor="(275,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c4" anchor="(393,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c5" anchor="(507,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c6" anchor="(622,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c7" anchor="(740,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c8" anchor="(855,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c9" anchor="(965,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c10" anchor="(1083,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c11" anchor="(1197,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c12" anchor="(1312,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c13" anchor="(1426,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c14" anchor="(1540,257)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r8c15" anchor="(1655,257)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r8c16" anchor="(1769,257)" alignment="c" scale="3"><m>M</m></label>
+
+                        <label at="r9c1" anchor="(45,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c2" anchor="(158,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c3" anchor="(275,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c4" anchor="(393,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c5" anchor="(507,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c6" anchor="(622,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c7" anchor="(740,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c8" anchor="(855,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c9" anchor="(965,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c10" anchor="(1083,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c11" anchor="(1197,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c12" anchor="(1312,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c13" anchor="(1426,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c14" anchor="(1540,145)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r9c15" anchor="(1655,145)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r9c16" anchor="(1769,145)" alignment="c" scale="3"><m>P</m></label>
+
+                        <label at="r10c1" anchor="(45,30)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r10c2" anchor="(158,30)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r10c3" anchor="(275,30)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r10c4" anchor="(393,30)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r10c5" anchor="(507,30)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r10c6" anchor="(622,30)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r10c7" anchor="(740,30)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r10c8" anchor="(855,30)" alignment="c" scale="3"><m>M</m></label>
+                        <label at="r10c9" anchor="(965,30)" alignment="c" scale="3"><m>P</m></label>
+                        <label at="r10c10" anchor="(1083,30)" alignment="c" scale="3"><m>M</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Fig. B: a joint reducing the density of stations ninefold. Italic letters P and M stand in a chessboard pattern: widely spaced over the Ocean at upper left, three times closer over the Land below and at right. Along the joint, letters in parentheses are filled in by interpolation. Four parts.">
+                          <annotation ref="ocean" text="The Ocean region, upper left. Two rows of four letters, three times as far apart as those over the land, both across and down.">
+                            <annotation ref="lab-ocean"/>
+                            <annotation ref="ocean-row-1" text="Top row: M, P, M, P, from left to right.">
+                              <annotation ref="r1c1"/><annotation ref="r1c4"/><annotation ref="r1c7"/><annotation ref="r1c10"/>
+                            </annotation>
+                            <annotation ref="ocean-row-2" text="Second row of the ocean: P, M, P, M, each under the letter above.">
+                              <annotation ref="r4c1"/><annotation ref="r4c4"/><annotation ref="r4c7"/><annotation ref="r4c10"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="joint-row" text="The horizontal joint, the bottom edge of the ocean: M, (P), (M), P, (M), (P), M, (P), (M), P, (M), (P), M. The unbracketed M and P stand under the ocean letters; the bracketed ones between them are interpolated.">
+                            <annotation ref="r7c1"/><annotation ref="r7c2"/><annotation ref="r7c3"/><annotation ref="r7c4"/><annotation ref="r7c5"/><annotation ref="r7c6"/><annotation ref="r7c7"/><annotation ref="r7c8"/><annotation ref="r7c9"/><annotation ref="r7c10"/><annotation ref="r7c11"/><annotation ref="r7c12"/><annotation ref="r7c13"/>
+                          </annotation>
+                          <annotation ref="joint-column" text="The vertical joint, the right edge of the ocean, from top down: M, (P), (M), P, (M), (P), ending at the M of the horizontal joint. M and P are in line with the ocean rows; the bracketed ones are interpolated.">
+                            <annotation ref="r1c13"/><annotation ref="r2c13"/><annotation ref="r3c13"/><annotation ref="r4c13"/><annotation ref="r5c13"/><annotation ref="r6c13"/>
+                          </annotation>
+                          <annotation ref="land" text="The Land region: the close chessboard to the right of the vertical joint and below the horizontal joint.">
+                            <annotation ref="lab-land"/>
+                            <annotation ref="land-right" text="Right block, three columns beside the vertical joint, seven rows from the top down to the horizontal joint. Rows read P M P, then M P M, alternating, starting with P M P at the top.">
+                              <annotation ref="r1c14"/><annotation ref="r1c15"/><annotation ref="r1c16"/>
+                              <annotation ref="r2c14"/><annotation ref="r2c15"/><annotation ref="r2c16"/>
+                              <annotation ref="r3c14"/><annotation ref="r3c15"/><annotation ref="r3c16"/>
+                              <annotation ref="r4c14"/><annotation ref="r4c15"/><annotation ref="r4c16"/>
+                              <annotation ref="r5c14"/><annotation ref="r5c15"/><annotation ref="r5c16"/>
+                              <annotation ref="r6c14"/><annotation ref="r6c15"/><annotation ref="r6c16"/>
+                              <annotation ref="r7c14"/><annotation ref="r7c15"/><annotation ref="r7c16"/>
+                            </annotation>
+                            <annotation ref="land-row-1" text="First row below the joint, sixteen letters: P, M, P, M and so on across the whole width.">
+                              <annotation ref="r8c1"/><annotation ref="r8c2"/><annotation ref="r8c3"/><annotation ref="r8c4"/><annotation ref="r8c5"/><annotation ref="r8c6"/><annotation ref="r8c7"/><annotation ref="r8c8"/><annotation ref="r8c9"/><annotation ref="r8c10"/><annotation ref="r8c11"/><annotation ref="r8c12"/><annotation ref="r8c13"/><annotation ref="r8c14"/><annotation ref="r8c15"/><annotation ref="r8c16"/>
+                            </annotation>
+                            <annotation ref="land-row-2" text="Second row below the joint, sixteen letters: M, P, M, P and so on across the whole width.">
+                              <annotation ref="r9c1"/><annotation ref="r9c2"/><annotation ref="r9c3"/><annotation ref="r9c4"/><annotation ref="r9c5"/><annotation ref="r9c6"/><annotation ref="r9c7"/><annotation ref="r9c8"/><annotation ref="r9c9"/><annotation ref="r9c10"/><annotation ref="r9c11"/><annotation ref="r9c12"/><annotation ref="r9c13"/><annotation ref="r9c14"/><annotation ref="r9c15"/><annotation ref="r9c16"/>
+                            </annotation>
+                            <annotation ref="land-row-3" text="Bottom row, ten letters from the left: P, M, P, M and so on. The word Land stands to its right, a little higher, under the vertical joint.">
+                              <annotation ref="r10c1"/><annotation ref="r10c2"/><annotation ref="r10c3"/><annotation ref="r10c4"/><annotation ref="r10c5"/><annotation ref="r10c6"/><annotation ref="r10c7"/><annotation ref="r10c8"/><annotation ref="r10c9"/><annotation ref="r10c10"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

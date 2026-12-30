@@ -1,0 +1,3 @@
+figure: ch7-figure-B
+findings: []
+summary: "All 102 letters of the lattice (8 ocean, 13 joint row, 6 joint column, 21 right land block, 42 in the three bottom rows, which end at column 10) match the scan. The parentheses are in the same places, each letter lies within a few units of the scan's, and Ocean and Land sit where the scan prints them. The annotation tree states the ninefold ratio, the chessboard order, the two joints with their interpolated points, and where the joint column meets the joint row, all correctly; the red on the right of the overlay is the scan's grey background, not missing ink."

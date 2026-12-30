@@ -1,0 +1,27 @@
+figure: ch6-figure-1
+findings:
+  - kind: missing
+    severity: minor
+    where: "May graph, a thin straight grey stroke across the north curve's peak near 5-8 km, from about x = 935 to x = 1070 at y = 2240 to 2250 (about +14 m/s)"
+    scan_shows: "A faint, thin, slightly sloping grey line. It starts left of the circle at (985, 2239), runs through the circle and ends at the curve's falling arm near x = 1070. It is much fainter and thinner than any printed line, so it is most likely a scratch or a printing flaw and not part of the figure."
+    redraw_shows: "Nothing there."
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "May graph, where the 20 km grid line crosses the zero-wind axis (x = 315 to 326, y = 1820 to 1835)"
+    scan_shows: "A cluster of ink among the tangled curves where the '20' height label would sit (the Feb graph prints '20' at the same spot). It includes a small ring about 5 units across at (325, 1831) and a curl beside it at about (316, 1825). At the scan's resolution it cannot be told whether these are remains of a '20' label or a small data circle."
+    redraw_shows: "No '20' label. The ring is drawn as a smaller-than-usual north-component circle (size 4) at (325, 1830.6), and the annotation says no 20 can be read. This reading is plausible, but the ring could instead be the '0' of a hidden '20'."
+    confidence: low
+  - kind: style
+    severity: minor
+    where: "Both graphs, height labels 20, 15, 10, 5 on the zero-wind axis (e.g. Feb x = 309, y = 607)"
+    scan_shows: "The vertical height grid line is broken around each height label, e.g. the Feb 20 km line stops at y = 626 and resumes at y = 596, so the digits stand clear."
+    redraw_shows: "The height grid lines run unbroken from frame to frame (e.g. feb-grid line (309,17)-(309,1197.5)), so each digit label sits on top of its grid line."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "Feb graph, corner wind labels '+20 m/s' at right (1466, 1151) and '-20 m/s' at left (38, 65)"
+    scan_shows: "The corner labels sit inside the frame and clear of its top and bottom edges."
+    redraw_shows: "The text runs into the frame corner: '+20 m/s' at the right reaches the top frame line (y = 1197.5), and '-20 m/s' at the left touches the bottom frame line."
+    confidence: medium
+summary: "The redraw is faithful. Both graphs' curves, crosses, circles (including the Feb filled dot), fitted lines, grid gaps, legends, titles and braces match the scan, and the annotations' values, slopes and line crossing check out. The only differences are a faint likely-scratch line, an unresolvable possible '20' remnant on the May axis, and grid lines and corner labels overlapping text."
