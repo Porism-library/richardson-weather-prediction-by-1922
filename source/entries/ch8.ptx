@@ -503,7 +503,7 @@
                 </p>
                 <p>
                     The <alert>second condition</alert><!-- bold sans serif in the print --> to be
-                    satisfied by <m>\chi</m>, if the diffusion equation (8)<fn xml:id="ch8-corrected-1">The original prints <q>(1)</q>, an apparent typo. The diffusion equation is (8), and (1) is Hertz's formula.</fn>
+                    satisfied by <m>\chi</m>, if the diffusion equation (8)<fn xml:id="ch8-corrected-1">The original prints <q>(1)</q>, an apparent typo for <q>(8)</q>. The diffusion equation is (8), and (1) is Hertz's formula.</fn>
                     is to hold, is that <m>\chi</m> should not be changed by delay. See
                     <xref ref="ch4" text="custom">Ch. 4</xref>/8/0 # 3. This applies obviously to
                     <m>\sigma</m> or to <m>\tau</m> provided that the processes are really adiabatic or
@@ -1051,7 +1051,7 @@
                 Apparently the only thorough way out of this
                 <!-- page 171 (PDF 189) -->
                 difficulty is to take a thinner lowest stratum of air. To continue however with the
-                thick stratum, we represent the distribution of entropy per mass by<fn xml:id="ch8-corrected-3">The original prints <m>p</m> without a subscript, an apparent misprint. The stratum is the one between <m>G</m> and 8.</fn>
+                thick stratum, we represent the distribution of entropy per mass by<fn xml:id="ch8-corrected-3">The original prints <m>p</m> without a subscript, an apparent misprint for <m>p_8</m>. The stratum is the one between <m>G</m> and 8.</fn>
                 <!-- Original: (1) of Ch. 8/2/14 -->
                 <md>
                     <mrow xml:id="ch8-eq-2-14-1" number="yes">\frac{\sigma_G-\bar{\sigma}_{G8}}{\frac{g}{2}(p_G-p_8)},</mrow>

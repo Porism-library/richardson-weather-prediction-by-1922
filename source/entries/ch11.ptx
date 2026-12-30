@@ -294,7 +294,7 @@
             means of the above
             formula, that the horizontal eddy-diffusivity<!-- Original: footnote ‡ --><fn xml:id="ch11-fn-race-1921">The
             corresponding race of 1921 Sept. gives diffusivity
-            <m>= 3.6 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>.</fn><fn xml:id="ch11-corrected-1">The original prints <m>\text{cm}\,\text{sec}^{-1}</m>, an apparent misprint. It is a diffusivity, as in the text.</fn> was of the order of
+            <m>= 3.6 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>.</fn><fn xml:id="ch11-corrected-1">The original prints <m>\text{cm}\,\text{sec}^{-1}</m>, an apparent misprint for <m>\text{cm}^{2}\,\text{sec}^{-1}</m>. It is a diffusivity, as in the text.</fn> was of the order of
             <m>2 \times 10^{8}\,\text{cm}^{2}\,\text{sec}^{-1}</m>. This
             figure is also the ratio of viscosity to density, and it lies between the observed values
             for shoemakers' wax and for pitch. The eddy-diffusivity when multiplied by the density
@@ -321,7 +321,7 @@
             <m>\overset{\frown}{xy}</m>, connected with three rates of shear by the following
             equations in
             which <m>C_X</m>, <m>C_Y</m>, <m>C_H</m> would be equal to one another and would be
-            called the viscosity:<fn xml:id="ch11-corrected-2">The original prints <m>\frac{\partial v_H}{\partial h}</m>, an apparent misprint. It is the shearing in the plane of <m>h</m> and <m>x</m>; the first line has the same form.</fn>
+            called the viscosity:<fn xml:id="ch11-corrected-2">The original prints <m>\frac{\partial v_H}{\partial h}</m>, an apparent misprint for <m>\frac{\partial v_H}{\partial x}</m>. It is the shearing in the plane of <m>h</m> and <m>x</m>; the first line has the same form.</fn>
             <!-- Original: (2); one number for the three lines, which a right brace groups -->
             <md>
                 <mrow xml:id="ch11-eq-shearing-stresses" number="yes">\left.\begin{aligned}

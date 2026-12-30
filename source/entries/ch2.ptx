@@ -145,7 +145,7 @@
         where <m>\Delta p_G</m> signifies the deviation from the general mean.
     </p>
     <p>
-        The isobars are shown in <xref ref="ch2-fig-1" text="custom">Fig. 1</xref><fn xml:id="ch2-corrected-1">The original prints <m>\sin l</m> in the caption of Fig. 1, an apparent misprint. The initial distribution is given with <m>\sin\lambda</m>.</fn> on the map of
+        The isobars are shown in <xref ref="ch2-fig-1" text="custom">Fig. 1</xref><fn xml:id="ch2-corrected-1">The original prints <m>\sin l</m> in the caption of Fig. 1, an apparent misprint for <m>\sin \lambda</m>. The initial distribution is given with <m>\sin\lambda</m>.</fn> on the map of
         the globe. The equator and the meridian of Greenwich are isobars. There is high pressure
         over Asia, and over the south Indian Ocean. Low pressure is at the antipodes of each
         high. The maxima and minima of pressure occur in latitude <m>54^\circ.7</m>, that is
@@ -991,7 +991,7 @@
             <mrow>0 = -\frac{a}{g}\left[\frac{\partial^2}{\partial t^2} + \Omega^2\right]^2\frac{\partial p_G}{\partial t} + H'a\left(\frac{\partial^2}{\partial t^2} + \Omega^2\right)\nabla^2\frac{\partial p_G}{\partial t} - \frac{H'2\omega}{a}\left(\frac{\partial^2}{\partial t^2} + \Omega^2\right)\frac{\partial p_G}{\partial\lambda}</mrow>
             <mrow>\qquad - \frac{H'}{a}\,8\omega^2\sin\phi\,.\,\cos\phi\left(\frac{\partial^2p_G}{\partial t\,\partial\phi} - \frac{2\omega\sin\phi}{\cos\phi}\frac{\partial p_G}{\partial\lambda}\right),</mrow>
         </md>
-        where <m>\Omega = 2\omega\sin\phi</m> and <m>\nabla^2</m> stands for<fn xml:id="ch2-corrected-2">The original prints a minus sign before <m>\frac{1}{(\cos\phi)^2}</m>, an apparent misprint. It is the operator <m>\nabla^2</m> on the sphere.</fn>
+        where <m>\Omega = 2\omega\sin\phi</m> and <m>\nabla^2</m> stands for<fn xml:id="ch2-corrected-2">The original prints a minus sign before <m>\frac{1}{(\cos\phi)^2}</m>, an apparent misprint for a plus sign. It is the operator <m>\nabla^2</m> on the sphere.</fn>
         <md>
             \frac{1}{a^2}\left(\frac{\partial^2}{\partial\phi^2} - \tan\phi\,\frac{\partial}{\partial\phi} + \frac{1}{(\cos\phi)^2}\frac{\partial^2}{\partial\lambda^2}\right).
         </md>
