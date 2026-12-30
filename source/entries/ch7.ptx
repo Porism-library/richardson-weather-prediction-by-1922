@@ -231,7 +231,7 @@
             the differential equation is <m>\partial\theta/\partial t = -\theta</m> and that the
             initial condition is that <m>\theta = 1</m> when <m>t = 0</m> so that the exact
             solution is <m>\theta = e^{-t}</m>. Let the normal interval between the tabulated
-            values of <m>\theta</m> be taken as <m>\delta t = 0{\cdot}2</m>.
+            values of <m>\theta</m> be taken as <m>\delta t = 0.2</m>.
         </p>
         <!-- Original: unnumbered, uncaptioned table (PDF 170). The page sets "t time" and "Exact" over three header rows, the "advancing" and "Maclaurin" heads over two; PreTeXt has no row spans, so those heads stand in the first row and the cells below them are empty. -->
         <tabular top="minor" bottom="minor">
@@ -246,15 +246,15 @@
             <row header="yes">
                 <cell halign="center"><m>t</m> time</cell>
                 <cell>Exact <m>\theta = e^{-t}</m></cell>
-                <cell><m>\theta</m> by advancing time-steps of 0·2 throughout</cell>
-                <cell colspan="4" bottom="minor"><m>\theta</m> by centered time-steps of 0·4, stepping over intermediate values, except at the beginning, where the following methods are employed</cell>
+                <cell><m>\theta</m> by advancing time-steps of 0.2 throughout</cell>
+                <cell colspan="4" bottom="minor"><m>\theta</m> by centered time-steps of 0.4, stepping over intermediate values, except at the beginning, where the following methods are employed</cell>
                 <cell><m>\theta</m> by Maclaurin as far as available</cell>
             </row>
             <row header="yes" bottom="minor">
                 <cell/>
                 <cell/>
                 <cell/>
-                <cell>First step of 0·2 uncentered</cell>
+                <cell>First step of 0.2 uncentered</cell>
                 <cell>Small initial steps; only first uncentered</cell>
                 <cell>Double initial data</cell>
                 <cell>Algebraic first step</cell>
@@ -266,38 +266,38 @@
                 <cell colspan="6">Excess of approximate over exact</cell>
             </row>
             <row>
-                <cell>0</cell><cell>1·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell><cell>·0000</cell>
+                <cell>0</cell><cell>1.0000</cell><cell>.0000</cell><cell>.0000</cell><cell>.0000</cell><cell>.0000</cell><cell>.0000</cell><cell>.0000</cell>
             </row>
             <row>
-                <cell>0·025</cell><cell>·9753</cell><cell/><cell/><cell>−·0003</cell><cell/><cell/><cell/>
+                <cell>0.025</cell><cell>.9753</cell><cell/><cell/><cell>−.0003</cell><cell/><cell/><cell/>
             </row>
             <row>
-                <cell>0·05</cell><cell>·9512</cell><cell/><cell/><cell>·0000</cell><cell/><cell/><cell/>
+                <cell>0.05</cell><cell>.9512</cell><cell/><cell/><cell>.0000</cell><cell/><cell/><cell/>
             </row>
             <row>
-                <cell>0·1</cell><cell>·9048</cell><cell/><cell/><cell>·0001</cell><cell/><cell/><cell/>
+                <cell>0.1</cell><cell>.9048</cell><cell/><cell/><cell>.0001</cell><cell/><cell/><cell/>
             </row>
             <row>
-                <cell>0·2</cell><cell>·8187</cell><cell>−·0187</cell><cell>−·0187</cell><cell>·0003</cell><cell>·0000</cell><cell>−·0005</cell><cell>−·0187</cell>
+                <cell>0.2</cell><cell>.8187</cell><cell>−.0187</cell><cell>−.0187</cell><cell>.0003</cell><cell>.0000</cell><cell>−.0005</cell><cell>−.0187</cell>
             </row>
             <row>
-                <cell>0·4</cell><cell>·6703</cell><cell>−·0303</cell><cell>·0097</cell><cell>·0021</cell><cell>·0022</cell><cell>·0024</cell><cell>·0097</cell>
+                <cell>0.4</cell><cell>.6703</cell><cell>−.0303</cell><cell>.0097</cell><cell>.0021</cell><cell>.0022</cell><cell>.0024</cell><cell>.0097</cell>
             </row>
             <row>
-                <cell>0·6</cell><cell>·5488</cell><cell>−·0368</cell><cell>−·0208</cell><cell>·0012</cell><cell>·0009</cell><cell>·0003</cell><cell>−·0048</cell>
+                <cell>0.6</cell><cell>.5488</cell><cell>−.0368</cell><cell>−.0208</cell><cell>.0012</cell><cell>.0009</cell><cell>.0003</cell><cell>−.0048</cell>
             </row>
             <row>
-                <cell>0·8</cell><cell>·4493</cell><cell>−·0397</cell><cell>·0195</cell><cell>·0031</cell><cell>·0033</cell><cell>·0038</cell><cell>·0024</cell>
+                <cell>0.8</cell><cell>.4493</cell><cell>−.0397</cell><cell>.0195</cell><cell>.0031</cell><cell>.0033</cell><cell>.0038</cell><cell>.0024</cell>
             </row>
             <row>
-                <cell>1·0</cell><cell>·3679</cell><cell>−·0402</cell><cell>−·0274</cell><cell>·0011</cell><cell>·0008</cell><cell>·0000</cell><cell>−·0012</cell>
+                <cell>1.0</cell><cell>.3679</cell><cell>−.0402</cell><cell>−.0274</cell><cell>.0011</cell><cell>.0008</cell><cell>.0000</cell><cell>−.0012</cell>
             </row>
         </tabular>
         <!-- page 153 (PDF 171) -->
         <p>
             On examining the last two rows of the above table it is seen that advancing
             time-steps have produced errors of about 10 per cent., while the errors of the four
-            methods on the right are only about 0·5 per cent. There is a curious oscillation in
+            methods on the right are only about 0.5 per cent. There is a curious oscillation in
             time about the errors of the step-over method, the amplitude increasing as it goes.
             <q>Maclaurin as far as available</q> has also produced an oscillating error, but its
             amplitude decreases with time. If we consider not merely accuracy but also ease of

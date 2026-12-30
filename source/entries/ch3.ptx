@@ -51,7 +51,7 @@
             In making a conventional division of the atmosphere into horizontal layers the
             following considerations have to be borne in mind. It is desirable to have one
             conventional dividing surface at or near the natural boundary between the
-            stratosphere and troposphere, at an average height of 10·5 km<!-- Original: footnote * (PDF 34) --><fn xml:id="ch3-fn-gold-dines">E. Gold, <pubtitle>Geophys. Mem.</pubtitle> V.; W. H. Dines, <pubtitle>Geophys. Mem.</pubtitle> II.</fn>
+            stratosphere and troposphere, at an average height of 10.5 km<!-- Original: footnote * (PDF 34) --><fn xml:id="ch3-fn-gold-dines">E. Gold, <pubtitle>Geophys. Mem.</pubtitle> V.; W. H. Dines, <pubtitle>Geophys. Mem.</pubtitle> II.</fn>
             over Europe. Secondly, that to represent the convergence of currents at the bottom
             of a cyclone and the divergence at the top<!-- Original: footnote † (PDF 34) --><fn xml:id="ch3-fn-dines-qj">W. H. Dines, <pubtitle>Q. J. R. Met. Soc.</pubtitle> 38, pp. 41<ndash/>50.</fn>,
             the troposphere must be divided into at least two layers. Thirdly, that the lowest
@@ -118,7 +118,7 @@
             (2) The divisions between the five conventional strata are taken at fixed heights
             above mean sea-level, so chosen as to correspond to the mean heights of the 2, 4, 6
             and 8 decibar surfaces. These mean positions<!-- Original: footnote * (PDF 35) --><fn xml:id="ch3-fn-dines-mem">W. H. Dines, <pubtitle>Geophys. Mem.</pubtitle> 2. Also Bjerknes' synoptic charts.</fn>
-            are at about 2·0, 4·2, 7·2, 11·8 kilometres over Europe.
+            are at about 2.0, 4.2, 7.2, 11.8 kilometres over Europe.
         </p>
         <p>
             Gravity has a small north-south component parallel to a surface at a fixed height
@@ -221,8 +221,8 @@
             used on the equator should be divisible by 2 many times over. For instance, instead
             of 120 meridians 3<degree/> apart it would be better to have
             <md>
-                2^7 = 128 \text{ meridians } 2^\circ\, 48'\, 45''{\cdot}0
-                = 0{\cdot}0490874 \text{ radian apart.}
+                2^7 = 128 \text{ meridians } 2^\circ\, 48'\, 45''.0
+                = 0.0490874 \text{ radian apart.}
             </md>
             Unfortunately this was not thought of, until after the 3<degree/> difference of longitude
             had been used in the example of <xref ref="ch9" text="custom">Ch. 9</xref>.
@@ -242,7 +242,7 @@
             parallels of latitude separated by 200 km and by meridians spaced uniformly at the
             rate of 128 to the whole equator. The chequer is then nearly a square of
             <m>200 \times 200</m> km in latitude 50<degree/>. At the equator even, it is not too
-            elongated, as it measures there 313·09 km east <m>\times</m> 200 km north. In
+            elongated, as it measures there 313.09 km east <m>\times</m> 200 km north. In
             latitude 63<degree/> the chequer is about 142 km from east to west. As
             <m>\frac{142}{200} = \sqrt{1/2}</m> this would be the latitude for the first omission
             of alternate meridians. The discussion of the polar caps is deferred to
@@ -258,7 +258,7 @@
         </p>
         <p>
             Horizontally the atmosphere may conveniently be divided into five conventional
-            strata at the fixed heights of 2·0, 4·2, 7·2, 11·8 km above mean sea-level, heights
+            strata at the fixed heights of 2.0, 4.2, 7.2, 11.8 km above mean sea-level, heights
             which correspond to mean pressures of 8, 6, 4, and 2 decibars. Ten layers would give
             four times the accuracy obtained with these five layers. A technically more perfect
             division would be to take the separating surfaces at constant gravity potential
@@ -301,7 +301,7 @@
             </p>
             <p>
                 Again difficulties connected with the stratosphere in the tropics may make it
-                necessary to divide the atmosphere above 11·8 km into two conventional layers.
+                necessary to divide the atmosphere above 11.8 km into two conventional layers.
             </p>
         </paragraphs>
     </section>

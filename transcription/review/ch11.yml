@@ -4,7 +4,8 @@ decisions:
     where: "Ch. 11/1, Wind, first sentence: 0·1 metre/sec"
     reviewers: [claude, codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "The full-size photograph (zoom p235-01-photo) shows a raised decimal point at mid-height of the figures in 0·1. The full stops in 'p. 184.' and 'Ch. 7/3' on the same page (p235-03, p235-04) sit on the baseline, so this is the book's raised decimal point, not a full stop or a speck, and the file's 0·1 matches the print. The photograph cannot settle what remains open: the book-wide rule in conventions.md, still marked not settled (keep 0·1 / 3{\\cdot}6, or modernise to 0.1 / 3.6). A person must decide that rule. Nothing here changes the sense."
   - pdf_page: 236
     where: "Ch. 11/1, Wind, last sentence: 'near to the hut'"
@@ -24,7 +25,8 @@ decisions:
     where: "Ch. 11/4, footnote ‡: 3·6 × 10⁸ cm sec⁻¹"
     reviewers: [claude, codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "The full-size photograph (zoom p239-01-photo) shows a raised decimal point in 3·6. The full stop that ends the same footnote after sec⁻¹, and those in 'edn. Arts.' in footnote § (p239-02), sit on the baseline, so the file's 3{\\cdot}6 matches the print. What remains open is the same book-wide rule as on PDF 235, still not settled in conventions.md, and the photograph cannot decide it. A person must settle the rule for the whole book."
   - pdf_page: 239
     where: "Ch. 11/4, footnote ‡: unit 'cm sec⁻¹'"

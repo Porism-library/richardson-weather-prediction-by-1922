@@ -19,6 +19,7 @@ decisions:
     where: "Ch. 7/2, δt = 0·2, the table, and '0·5 per cent.'"
     reviewers: [claude, codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "The raised decimal point is transcribed in the provisional form of conventions.md (0{\\cdot}2 in math, 0·2 in text). On PDF 170 the full-size photograph confirms the transcription (zooms p170-dt-point-line, p170-dt-point, p170-table-points). In 'δt = 0·2.' the point between 0 and 2 is a round dot at the middle height of the figures, and the full stop after the 2 sits on the baseline. The column head 'of 0·2' and the table entries 0·8, 1·0, ·4493 and −·0402 show the same raised dot. No PDF 171 photograph was fetched, so '0·5 per cent.' was checked only on the 150-dpi image, which shows the same form. The photograph settles what is printed, not the policy: whether to keep the raised point or modernise it to 0.2 is a book-wide decision still open in conventions.md, and a person must make it. Nothing was changed."
 summary: "One real error: on PDF 167 the misprint 'h_8 and h_8' had been quietly corrected to h_6. It is now kept as printed with a comment. The flagged word 'arc' is correct as transcribed. The raised decimal point waits on the book-wide decision in conventions.md."

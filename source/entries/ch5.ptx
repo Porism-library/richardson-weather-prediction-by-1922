@@ -482,7 +482,6 @@
                 over Europe, with the following results:
             </p>
             <!-- Original: unnumbered, untitled table; boxed, with a double rule between its two halves -->
-            <!-- FLAG: raised decimal point (conventions.md, not settled): every height in this table (20·5 ... 0·5, [0·0) is printed with a raised point and kept as · -->
             <tabular top="minor" bottom="minor" left="minor" halign="center">
                 <col right="minor"/>
                 <col right="major"/>
@@ -494,21 +493,21 @@
                     <cell><line>Height above</line><line>M.S.L.</line><line>kilometres</line></cell>
                     <cell><line><m>\frac{\gamma_v}{\gamma_p}g\int_0^h\frac{dh}{p}</m></line><line>cm<m>^3</m> grm<m>^{-1}</m></line></cell>
                 </row>
-                <row><cell>20·5</cell><cell>8540</cell><cell>9·5</cell><cell>1293</cell></row>
-                <row><cell>19·5</cell><cell>7220</cell><cell>8·5</cell><cell>1064</cell></row>
-                <row><cell>18·5</cell><cell>6180</cell><cell>7·5</cell><cell>866</cell></row>
-                <row><cell>17·5</cell><cell>5240</cell><cell>6·5</cell><cell>694</cell></row>
-                <row><cell>16·5</cell><cell>4430</cell><cell>5·5</cell><cell>545</cell></row>
-                <row><cell>15·5</cell><cell>3750</cell><cell>4·5</cell><cell>415</cell></row>
-                <row><cell>14·5</cell><cell>3170</cell><cell>3·5</cell><cell>301</cell></row>
-                <row><cell>13·5</cell><cell>2670</cell><cell>2·5</cell><cell>201</cell></row>
-                <row><cell>12·5</cell><cell>2240</cell><cell>1·5</cell><cell>112</cell></row>
-                <row><cell>11·5</cell><cell>1870</cell><cell>0·5</cell><cell>35</cell></row>
-                <row><cell>10·5</cell><cell>1560</cell><cell>[0·0</cell><cell>0]</cell></row>
+                <row><cell>20.5</cell><cell>8540</cell><cell>9.5</cell><cell>1293</cell></row>
+                <row><cell>19.5</cell><cell>7220</cell><cell>8.5</cell><cell>1064</cell></row>
+                <row><cell>18.5</cell><cell>6180</cell><cell>7.5</cell><cell>866</cell></row>
+                <row><cell>17.5</cell><cell>5240</cell><cell>6.5</cell><cell>694</cell></row>
+                <row><cell>16.5</cell><cell>4430</cell><cell>5.5</cell><cell>545</cell></row>
+                <row><cell>15.5</cell><cell>3750</cell><cell>4.5</cell><cell>415</cell></row>
+                <row><cell>14.5</cell><cell>3170</cell><cell>3.5</cell><cell>301</cell></row>
+                <row><cell>13.5</cell><cell>2670</cell><cell>2.5</cell><cell>201</cell></row>
+                <row><cell>12.5</cell><cell>2240</cell><cell>1.5</cell><cell>112</cell></row>
+                <row><cell>11.5</cell><cell>1870</cell><cell>0.5</cell><cell>35</cell></row>
+                <row><cell>10.5</cell><cell>1560</cell><cell>[0.0</cell><cell>0]</cell></row>
             </tabular>
             <!-- Original: note in small type, centred under the table -->
             <p>
-                Note <m>g</m> has here been taken as 980 and <m>\gamma_v/\gamma_p</m> as 1/1·405.<!-- FLAG: raised decimal point (conventions.md, not settled), kept as printed -->
+                Note <m>g</m> has here been taken as 980 and <m>\gamma_v/\gamma_p</m> as 1/1.405.
                 The latter is of doubtful validity in a moisture-containing atmosphere.
             </p>
             <!-- page 122 (PDF 140) -->

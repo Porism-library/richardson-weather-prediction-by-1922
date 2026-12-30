@@ -66,9 +66,9 @@
             <xref ref="frontispiece" text="custom">frontispiece</xref>. Above every point marked
             <m>M</m> on the map, suppose that the momenta-per-area, <m>M_E</m> and <m>M_N</m>, are
             given for each of the five conventional strata. Above every point marked <m>P</m> on the
-            map suppose that the pressure is given at the ground and at the heights of exactly 2·0,
-            4·2, 7·2 and 11·8 kilometres above sea-level, that is to say at the dividing surfaces
-            between the strata.<!-- FLAG: raised decimal point (conventions.md, not settled): 2·0, 4·2, 7·2, 11·8 kept as printed -->
+            map suppose that the pressure is given at the ground and at the heights of exactly 2.0,
+            4.2, 7.2 and 11.8 kilometres above sea-level, that is to say at the dividing surfaces
+            between the strata.
             Also, above the points marked <m>P</m>, suppose that the
             mass-of-water-per-horizontal-area, <m>W</m>, is given for the four lower strata; and
             that the temperature is given for the uppermost stratum only. Suppose further that,
@@ -111,9 +111,8 @@
                 </md>
                 For the uppermost stratum this formula is replaced by
                 <md>
-                    <mrow>P_{20}=\frac{2{\cdot}870\times10^6\theta_1}{g_{20}}\cdot p_2.</mrow>
+                    <mrow>P_{20}=\frac{2.870\times10^6\theta_1}{g_{20}}\cdot p_2.</mrow>
                 </md>
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 2·870 kept as printed -->
                 See <xref ref="ch6" text="custom">Ch. 6</xref>/1 # 7. The result is entered on Computing
                 Form P I.
             </p>
@@ -161,8 +160,8 @@
                 in which the air is saturated, we multiply the density of saturated vapour <m>w_s</m>
                 by <m>\delta h</m> so as to obtain <m>W_s</m> the mass of vapour per horizontal area of
                 the stratum. Then <m>W-W_s</m> is the mass of condensed water per horizontal area. If
-                <m>W-W_s</m> exceeds 0·4 grm cm<m>^{-2}</m>, we deduct the
-                excess from the stratum and transfer it to the ground as precipitation.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·4 kept as printed -->
+                <m>W-W_s</m> exceeds 0.4 grm cm<m>^{-2}</m>, we deduct the
+                excess from the stratum and transfer it to the ground as precipitation.
                 See <xref ref="ch4" text="custom">Ch. 4</xref>/6. The cloud is entered on Form P I, the
                 precipitation on Forms P I and P XVIII. Local cloud and precipitation due to
                 heterogeneity are treated separately, see
@@ -325,9 +324,9 @@
                     where <m>\coptiche_s</m> is the latent heat of fusion. At 180<degree/> A the water per mass
                     <m>\mu</m> would be practically zero, so that <m>d\sigma</m> is simply
                     <m>-b\cdot d\log p</m> as above. As the isopleths of <m>\sigma</m> are drawn at
-                    intervals of 0·0025 calorie/degree C, it follows that <m>d\sigma</m> at any
+                    intervals of 0.0025 calorie/degree C, it follows that <m>d\sigma</m> at any
                     temperature and pressure in the snow stage may be read off easily, without any need
-                    to trace the air down to 180<degree/> A, which lies beyond the limits of the diagram.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·0025 kept as printed -->
+                    to trace the air down to 180<degree/> A, which lies beyond the limits of the diagram.
                 </p>
                 <p>
                     When we wish to find the difference of entropy-per-mass of two samples of air,
@@ -336,10 +335,10 @@
                     proceed as follows. By the aid of Hertz's diagram trace the expansion of each sample
                     when no heat or water is lost. Its course will in general be broken by the jump
                     peculiar to the hail stage. On arriving at the snow stage read off the entropy
-                    difference at the rate of 0·0025 (kg-calorie) (kg)<m>^{-1}</m>. (degree
+                    difference at the rate of 0.0025 (kg-calorie) (kg)<m>^{-1}</m>. (degree
                     C)<m>^{-1}</m> per interval between consecutive adiabatic lines. In erg units the
-                    same interval is <m>0{\cdot}1045\times10^6</m> erg grm<m>^{-1}</m>
-                    degree<m>^{-1}</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 0·0025, 0·1045 kept as printed -->
+                    same interval is <m>0.1045\times10^6</m> erg grm<m>^{-1}</m>
+                    degree<m>^{-1}</m>.
                 </p>
                 <p>
                     If instead we had read off <m>d\sigma</m> on the lines in the same diagram
@@ -370,9 +369,8 @@
                     In this way the following values of <m>\alpha_\mu</m> have been computed for
                     <em>unsaturated air</em>:
                     <!-- Original: (6) of Ch. 8/2/6, a small table closed by a brace and labelled (6) -->
-                    <!-- FLAG: raised decimal point (conventions.md, not settled): 1·5 in the table kept as printed -->
                     <md>
-                        <mrow xml:id="ch8-eq-2-6-6" number="yes">\left.\begin{array}{cccl}\text{temperature} \amp \text{pressure} \amp \mu \amp \quad\alpha_\mu\\ {}^\circ\text{A} \amp \text{mb} \amp 10^{-3}\times \amp 10^6\text{ ergs/degree}\\ 300 \amp 1000 \amp 6 \amp \quad 96\\ 300 \amp 1000 \amp 18 \amp \quad 84\\ 280 \amp 700 \amp 5 \amp \quad 98\\ 272 \amp 600 \amp 3 \amp \quad 101\\ 263 \amp 450 \amp 3 \amp \quad 117\\ 253 \amp 500 \amp 1{\cdot}5 \amp \quad 120\text{ roughly}\end{array}\right\}</mrow>
+                        <mrow xml:id="ch8-eq-2-6-6" number="yes">\left.\begin{array}{cccl}\text{temperature} \amp \text{pressure} \amp \mu \amp \quad\alpha_\mu\\ {}^\circ\text{A} \amp \text{mb} \amp 10^{-3}\times \amp 10^6\text{ ergs/degree}\\ 300 \amp 1000 \amp 6 \amp \quad 96\\ 300 \amp 1000 \amp 18 \amp \quad 84\\ 280 \amp 700 \amp 5 \amp \quad 98\\ 272 \amp 600 \amp 3 \amp \quad 101\\ 263 \amp 450 \amp 3 \amp \quad 117\\ 253 \amp 500 \amp 1.5 \amp \quad 120\text{ roughly}\end{array}\right\}</mrow>
                     </md>
                 </p>
                 <p>
@@ -577,7 +575,7 @@
                     the potential temperature <m>\tau</m> except for the presence of the last term. Now
                     in a paper on the <articletitle>Supply of energy to and from atmospheric
                     eddies</articletitle><!-- the footnote mark stands inside the closing quotation mark --><fn xml:id="ch8-fn-supply"><pubtitle>Roy. Soc. Proc.</pubtitle> A, vol. 97,
-                    p. 366, equation (6·4).<!-- FLAG: raised decimal point (conventions.md, not settled): (6·4) kept as printed --> But note that in the second member
+                    p. 366, equation (6·4). But note that in the second member
                     <m>(\partial\sigma/\partial p)</m> should be squared.</fn> a term of just this
                     form <m>\xi/\gamma_p\cdot(\partial\sigma/\partial p)^2</m> is found to correspond to
                     the irreversible part of <m>\bar{D}\sigma/\bar{D}t</m>. The square seems appropriate
@@ -664,9 +662,8 @@
                     and, as the moisture in the clear air increases, <m>b</m> and <m>\gamma_p</m>,
                     though both increasing, do so in an almost constant ratio: thus
                     <!-- Original: (14) of Ch. 8/2/6, two rows closed by a brace -->
-                    <!-- FLAG: raised decimal point (conventions.md, not settled): ·000, ·010, ·020, ·2893, ·2881, ·2870 kept as printed -->
                     <md>
-                        <mrow xml:id="ch8-eq-2-6-14" number="yes">\left.\begin{array}{llll}\mu={\cdot}000 \amp \quad{\cdot}010 \amp \quad{\cdot}020\\ b/\gamma_p={\cdot}2893 \amp \quad{\cdot}2881 \amp \quad{\cdot}2870\end{array}\right\}.</mrow>
+                        <mrow xml:id="ch8-eq-2-6-14" number="yes">\left.\begin{array}{llll}\mu=.000 \amp \quad.010 \amp \quad.020\\ b/\gamma_p=.2893 \amp \quad.2881 \amp \quad.2870\end{array}\right\}.</mrow>
                     </md>
                 </p>
                 <p>
@@ -693,17 +690,16 @@
                     or approximately, with values of the constants corresponding to an ordinary value
                     of <m>\mu</m>
                     <!-- Original: (17) of Ch. 8/2/6 -->
-                    <!-- FLAG: raised decimal point (conventions.md, not settled): 0·983 and the exponents ·288 kept as printed -->
                     <md>
-                        <mrow xml:id="ch8-eq-2-6-17" number="yes">\tau=-0{\cdot}983\times10^{-4}\cdot p_i^{{\cdot}288}\left(\frac{dh}{dp^{{\cdot}288}}\right)_{\text{vertically}}.</mrow>
+                        <mrow xml:id="ch8-eq-2-6-17" number="yes">\tau=-0.983\times10^{-4}\cdot p_i^{.288}\left(\frac{dh}{dp^{.288}}\right)_{\text{vertically}}.</mrow>
                     </md>
                     Here <m>h</m> is the height in centimetres. The unit for <m>p</m> is arbitrary
                     provided that the same is used for <m>p_i</m>.
                 </p>
                 <p>
-                    A table giving <m>p^{{\cdot}288}</m> as a function of <m>p</m> will be found in the
+                    A table giving <m>p^{.288}</m> as a function of <m>p</m> will be found in the
                     <pubtitle>Quarterly Journal of the Royal Meteorological Society</pubtitle> for July
-                    1921.<!-- FLAG: raised decimal point (conventions.md, not settled): exponent ·288 kept as printed -->
+                    1921.
                 </p>
             </paragraphs>
         </subsection>
@@ -857,9 +853,8 @@
             <p>
                 For a field of growing barley <m>\kappa\rho</m> is of the order of
                 <!-- Original: (2) of Ch. 8/2/11 -->
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 0·25 kept as printed -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-11-2" number="yes">0{\cdot}25\times10^{-3}\text{ grm sec}^{-1}\text{ per horizontal cm}^2.</mrow>
+                    <mrow xml:id="ch8-eq-2-11-2" number="yes">0.25\times10^{-3}\text{ grm sec}^{-1}\text{ per horizontal cm}^2.</mrow>
                 </md>
             </p>
             <p>
@@ -915,9 +910,8 @@
                 </md>
                 In this case one-fifth of the whole was evaporated on the average, whence with
                 appropriate values of the other quantities in C.G.S. units
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 1·2 kept as printed -->
                 <md>
-                    <mrow>n=1{\cdot}2\times10^5\text{ for beech forest bare of leaves.}</mrow>
+                    <mrow>n=1.2\times10^5\text{ for beech forest bare of leaves.}</mrow>
                 </md>
             </p>
         </subsection>
@@ -1023,8 +1017,8 @@
             <title>The heat rendered latent by evaporation</title>
             <p>
                 This usually concerns the evaporation of liquid water. In that case the heat
-                absorbed is <m>597-0{\cdot}6\,(\theta-273^\circ)</m> calories
-                grm<m>^{-1}</m> <m>=(3182-2{\cdot}51\,\theta)\times10^7</m><fn xml:id="ch8-corrected-2">The original prints the difference without brackets, an apparent typo. Both terms have the factor, as in (15) of Ch. 8/2/15.</fn> ergs
+                absorbed is <m>597-0.6\,(\theta-273^\circ)</m> calories
+                grm<m>^{-1}</m> <m>=(3182-2.51\,\theta)\times10^7</m><fn xml:id="ch8-corrected-2">The original prints the difference without brackets, an apparent typo. Both terms have the factor, as in (15) of Ch. 8/2/15.</fn> ergs
                 grm<m>^{-1}</m>.
                 In <xref ref="ch8-sec-2-6" text="custom">Ch. 8/2/6</xref> we have found it
                 convenient to suppose that water carries its latent heat of fusion about with it. But
@@ -1101,8 +1095,8 @@
                 the air were the same where they touch one another. The nearest approach to a test
                 of this question that I have seen was made by T. Bedford Franklin
                 (<pubtitle>Edinburgh Roy. Soc. Proc.</pubtitle> Vol. 39, Part 2, No. 10;
-                1918<ndash/>1919). A thermometer just above the soil was compared with one 1·3 cm
-                under the surface.<!-- FLAG: raised decimal point (conventions.md, not settled): 1·3 kept as printed -->
+                1918<ndash/>1919). A thermometer just above the soil was compared with one 1.3 cm
+                under the surface.
                 On clear nights the upper thermometer tended to have a minimum about 1<degree/> C colder than
                 the minimum of the other, if the soil was firm, or 2<degree/> C if the soil was raked loose.
                 But we can hardly regard a thermometer covered by soil as measuring the temperature
@@ -1289,12 +1283,11 @@
             <p>
                 The thermal conductivity of soil has been repeatedly measured. For a loam rich in
                 humus, T. B. Franklin<fn xml:id="ch8-fn-franklin"><pubtitle>Edinburgh Roy. Soc.
-                Proc.</pubtitle> Vol. 39, Part 2, No. 10.</fn> gives for the conductivity 0·004
+                Proc.</pubtitle> Vol. 39, Part 2, No. 10.</fn> gives for the conductivity 0.004
                 calories sec<m>^{-1}</m> cm<m>^{-1}</m> degree<m>^{-1}</m>, which is
                 <!-- Original: (9) of Ch. 8/2/15 -->
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 0·004, 1·67 kept as printed -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-15-9" number="yes">1{\cdot}67\times10^5\text{ ergs sec}^{-1}\text{ cm}^{-1}\text{ degree}^{-1}.</mrow>
+                    <mrow xml:id="ch8-eq-2-15-9" number="yes">1.67\times10^5\text{ ergs sec}^{-1}\text{ cm}^{-1}\text{ degree}^{-1}.</mrow>
                 </md>
             </p>
             <p>
@@ -1317,9 +1310,8 @@
                 </md>
                 where
                 <!-- Original: (12) of Ch. 8/2/15 -->
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 5·36 kept as printed -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-15-12" number="yes">\stefanconstant\text{ is Stefan's constant}=5{\cdot}36\times10^{-5}\text{ erg cm}^{-2}\text{ sec}^{-1}</mrow>
+                    <mrow xml:id="ch8-eq-2-15-12" number="yes">\stefanconstant\text{ is Stefan's constant}=5.36\times10^{-5}\text{ erg cm}^{-2}\text{ sec}^{-1}</mrow>
                 </md>
                 and
                 <!-- Original: (13) of Ch. 8/2/15 -->
@@ -1352,9 +1344,8 @@
                 Let the latent heat of evaporation be denoted
                 by<fn xml:id="ch8-fn-he"><m>\coptiche</m> is a Coptic letter named <q>he.</q></fn>
                 <!-- Original: (15) of Ch. 8/2/15 -->
-                <!-- FLAG: raised decimal point (conventions.md, not settled): 2·51 kept as printed -->
                 <md>
-                    <mrow xml:id="ch8-eq-2-15-15" number="yes">\coptiche=(3182-2{\cdot}51\,\theta)\times10^7\text{ erg grm}^{-1}.</mrow>
+                    <mrow xml:id="ch8-eq-2-15-15" number="yes">\coptiche=(3182-2.51\,\theta)\times10^7\text{ erg grm}^{-1}.</mrow>
                 </md>
             </p>
             <p>
@@ -1463,9 +1454,9 @@
                 We may neglect any accumulation of heat in the vegetation film itself. Thus, for
                 example, in a field of ripe wheat the mass<fn xml:id="ch8-fn-fream">Fream's
                 <pubtitle>Elements of Agriculture</pubtitle>, 10th edn. pp. 320<ndash/>321. An acre is
-                <m>4{\cdot}047\times10^7</m> cm<m>^2</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 4·047 kept as printed --></fn>
-                of the vegetation is about 2·4 tons per acre, that is 6 tons per hectare, which is
-                0·06 gram cm<m>^{-2}</m>.<!-- FLAG: raised decimal point (conventions.md, not settled): 2·4, 0·06 kept as printed -->
+                <m>4.047\times10^7</m> cm<m>^2</m>.</fn>
+                of the vegetation is about 2.4 tons per acre, that is 6 tons per hectare, which is
+                0.06 gram cm<m>^{-2}</m>.
                 The mass of the vegetation is therefore of the same order as the mass of the layer of
                 air between the tops of the stalks and the soil; and the sum of the two masses is
                 negligible in comparison with that of the conventional stratum of air which extends

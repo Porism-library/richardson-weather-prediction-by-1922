@@ -178,17 +178,17 @@
             Papers</pubtitle>, No. XIX. (Macmillan &amp; Co.).</fn> paper. Dry air
             <!-- Original: (1) of Ch. 4/1 -->
             <md>
-                <mrow xml:id="ch4-eq-1-1" number="yes">p=2{\cdot}870\times 10^6\rho\theta,</mrow>
+                <mrow xml:id="ch4-eq-1-1" number="yes">p=2.870\times 10^6\rho\theta,</mrow>
             </md>
             moist unsaturated air
             <!-- Original: (2) of Ch. 4/1 -->
             <md>
-                <mrow xml:id="ch4-eq-1-2" number="yes">p=(2{\cdot}870+1{\cdot}746\mu)\times 10^6\rho\theta,</mrow>
+                <mrow xml:id="ch4-eq-1-2" number="yes">p=(2.870+1.746\mu)\times 10^6\rho\theta,</mrow>
             </md>
             saturated with liquid water or with ice
             <!-- Original: (3) of Ch. 4/1 -->
             <md>
-                <mrow xml:id="ch4-eq-1-3" number="yes">(p-p_w)=2{\cdot}870\times 10^6(1-\mu)\rho\theta,</mrow>
+                <mrow xml:id="ch4-eq-1-3" number="yes">(p-p_w)=2.870\times 10^6(1-\mu)\rho\theta,</mrow>
             </md>
             here <m>p_w</m> is the saturation pressure of vapour in equilibrium with water or with ice.
             A table of <m>p_w</m>, in <m>10^3</m> dynes/<m>\text{cm}^2</m> as unit, is given in Sir Napier Shaw's
@@ -200,7 +200,7 @@
             equation <xref ref="ch4-eq-1-3"/> yields the following equation in <m>w_s</m>,
             <!-- Original: (4) of Ch. 4/1 -->
             <md>
-                <mrow xml:id="ch4-eq-1-4" number="yes">p=\theta\{\rho(1-\mu)\times 2{\cdot}87\times 10^6+w_s\times 4{\cdot}616\times 10^6\}.</mrow>
+                <mrow xml:id="ch4-eq-1-4" number="yes">p=\theta\{\rho(1-\mu)\times 2.87\times 10^6+w_s\times 4.616\times 10^6\}.</mrow>
             </md>
             We shall frequently require to find <m>\theta</m> from the characteristic equations, being given
             <m>p</m>, <m>\rho</m>, <m>\mu</m>. Now in order to find <m>\theta</m> we must know whether to use equation
@@ -256,7 +256,7 @@
             atmosphere moves like a liquid. As cyclones and anticyclones sweep past an observatory,
             W. H. Dines has shown that the increases of pressure are compensated by increases
             of temperature in the troposphere, so that the density there has a standard deviation,
-            at a fixed point, as small as 1·5%<!-- printed with the old per cent sign °/₀ --> of its mean value. In the stratosphere, up to 13 km
+            at a fixed point, as small as 1.5%<!-- printed with the old per cent sign °/₀ --> of its mean value. In the stratosphere, up to 13 km
             of height, the variation of density at a fixed point is about the same in absolute
             magnitude as in the troposphere, but therefore much greater relative to its
             mean<!-- Original: footnote ‡ --><fn xml:id="ch4-fn-dines-characteristics">W. H. Dines,
@@ -445,7 +445,7 @@
                 <pubtitle>Meteorologie</pubtitle>, 3 Auf. pp. 227<ndash/>234.</fn> function of height. (9)
             </p>
             <p xml:id="ch4-eq-3-10">
-                That between heights of 0·5 km and 8 km <m>m_E</m> and <m>m_N</m> are nearly
+                That between heights of 0.5 km and 8 km <m>m_E</m> and <m>m_N</m> are nearly
                 independent<!-- Original: footnote † --><fn xml:id="ch4-fn-gold-138">Gold,
                 <pubtitle>Geophysical Memoirs</pubtitle>, No. 5, p. 138, Meteor. Off. London.</fn> of
                 height. This is sometimes known as Egnell's law. (10)
@@ -756,7 +756,7 @@
                 </row>
                 <row>
                     <cell colspan="2" right="minor">Distance from equator</cell>
-                    <cell>1·0</cell><cell>3·0</cell><cell>5·5</cell><cell>9·1</cell><cell>16·3</cell>
+                    <cell>1.0</cell><cell>3.0</cell><cell>5.5</cell><cell>9.1</cell><cell>16.3</cell>
                 </row>
                 <row>
                     <cell colspan="2" right="minor"/>
@@ -799,7 +799,7 @@
             </md>
         </p>
         <p>
-            The term <m>2\omega\cos\phi\,.\,m_E</m> may produce a pressure of 0·5 millibar at sea-level under
+            The term <m>2\omega\cos\phi\,.\,m_E</m> may produce a pressure of 0.5 millibar at sea-level under
             extreme conditions. Mr W. H. Dines points out that this term <m>2\omega\cos\phi\,.\,m_E</m> may be
             taken to mean that air moving eastward is lighter than the same air moving westward,
             and suggests that this may explain the fact that westerly winds commonly increase
@@ -1262,7 +1262,7 @@
                     </md>
                     Thus if the air at <m>\theta</m>, <m>p</m> be brought adiabatically to a standard pressure <m>p_i</m>, its final
                     temperature <m>\theta</m>, now called its potential temperature <m>\tau</m>, will be
-                    <m>\tau=\theta\left(\dfrac{p_i}{p}\right)^{b/\gamma_p}=\theta\left(\dfrac{p_i}{p}\right)^{0{\cdot}289}</m>,
+                    <m>\tau=\theta\left(\dfrac{p_i}{p}\right)^{b/\gamma_p}=\theta\left(\dfrac{p_i}{p}\right)^{0.289}</m>,
                     so that <m>\sigma=\gamma_p\log\tau+\text{const.}</m> again independently of any kinetic energy generated en
                     route.
                 </p>
@@ -1277,7 +1277,7 @@
                     to that. Let the initial temperatures be <m>\theta'</m>, <m>\theta''</m>. Then the potential temperatures are
                     initially
                     <md>
-                        <mrow>\tau'=\theta'\left(\frac{p_i}{p}\right)^{0{\cdot}289};\quad\tau''=\theta''\left(\frac{p_i}{p}\right)^{0{\cdot}289}.</mrow>
+                        <mrow>\tau'=\theta'\left(\frac{p_i}{p}\right)^{0.289};\quad\tau''=\theta''\left(\frac{p_i}{p}\right)^{0.289}.</mrow>
                     </md>
                     On mixing portions of dry air under constant pressure, without loss or gain of heat,
                     there is no change in the total intrinsic energy, so the final temperature is <m>\frac{1}{2}(\theta'+\theta'')</m>
@@ -1317,15 +1317,15 @@
                     <md>
                         <mrow xml:id="ch4-eq-5-1-1" number="yes">\amp p'=b'\rho\theta,\ \text{for dry air,}</mrow>
                         <mrow xml:id="ch4-eq-5-1-2" number="yes">\text{or}\quad \amp p''=b''w\theta,\ \text{for water vapour,}</mrow>
-                        <mrow xml:id="ch4-eq-5-1-3" number="yes">\text{are}\quad \amp b'=2{\cdot}870\times 10^6,</mrow>
-                        <mrow xml:id="ch4-eq-5-1-4" number="yes">\amp b''=4{\cdot}616\times 10^6,</mrow>
+                        <mrow xml:id="ch4-eq-5-1-3" number="yes">\text{are}\quad \amp b'=2.870\times 10^6,</mrow>
+                        <mrow xml:id="ch4-eq-5-1-4" number="yes">\amp b''=4.616\times 10^6,</mrow>
                     </md>
                     when expressed in erg <m>\text{grm}^{-1}</m> <m>(\text{degree C})^{-1}</m>. In the same unit the specific heats <m>\gamma_p'</m> and
                     <m>\gamma_p''</m> of dry air and water vapour at constant pressure are respectively
                     <!-- Original: (5) and (6) of Ch. 4/5/1 -->
                     <md>
-                        <mrow xml:id="ch4-eq-5-1-5" number="yes">\gamma_p' \amp =9{\cdot}92\times 10^6;</mrow>
-                        <mrow xml:id="ch4-eq-5-1-6" number="yes">\gamma_p'' \amp =20{\cdot}08\times 10^6.</mrow>
+                        <mrow xml:id="ch4-eq-5-1-5" number="yes">\gamma_p' \amp =9.92\times 10^6;</mrow>
+                        <mrow xml:id="ch4-eq-5-1-6" number="yes">\gamma_p'' \amp =20.08\times 10^6.</mrow>
                     </md>
                     Note that <m>b</m> or <m>\gamma</m>, without dashes, refer to the atmospheric mixture.
                 </p>
@@ -1346,7 +1346,7 @@
                     <!-- Original: (8) of Ch. 4/5/1 -->
                     <md>
                         <mrow>\sigma \amp =c+\{\mu(\gamma_p''-\gamma_p')+\gamma_p'\}\log_e\theta-\{\mu(b''-b')+b'\}\log_e p</mrow>
-                        <mrow xml:id="ch4-eq-5-1-8" number="yes">\amp =c+10^6(10{\cdot}16\mu+9{\cdot}92)\log_e\theta-10^6(1{\cdot}746\mu+2{\cdot}870)\log_e p,</mrow>
+                        <mrow xml:id="ch4-eq-5-1-8" number="yes">\amp =c+10^6(10.16\mu+9.92)\log_e\theta-10^6(1.746\mu+2.870)\log_e p,</mrow>
                     </md>
                     where <m>c</m> is an arbitrary constant of integration.
                 </p>
@@ -1355,15 +1355,15 @@
                     <!-- Original: (9) of Ch. 4/5/1 -->
                     <md>
                         <mrow>\log_e\theta \amp =\log_e p-\log_e\rho-\log_e\{\mu(b''-b')+b'\}</mrow>
-                        <mrow xml:id="ch4-eq-5-1-9" number="yes">\amp =\log_e p-\log_e\rho-\log_e(1{\cdot}746\mu+2{\cdot}870)\times 10^6.</mrow>
+                        <mrow xml:id="ch4-eq-5-1-9" number="yes">\amp =\log_e p-\log_e\rho-\log_e(1.746\mu+2.870)\times 10^6.</mrow>
                     </md>
                 </p>
                 <p>
                     Eliminating <m>\log\theta</m> between <xref ref="ch4-eq-5-1-8"/> and <xref ref="ch4-eq-5-1-9"/> we get
                     <!-- Original: (10) of Ch. 4/5/1 -->
                     <md>
-                        <mrow>\sigma \amp =c'+\log_e p(8{\cdot}41\mu+7{\cdot}05)\times 10^6-\log_e\rho(10{\cdot}16\mu+9{\cdot}92)\times 10^6</mrow>
-                        <mrow xml:id="ch4-eq-5-1-10" number="yes">\amp \qquad -(10{\cdot}16\mu+9{\cdot}92)\times 10^6\log_e\{(1{\cdot}746\mu+2{\cdot}870)\times 10^6\},</mrow>
+                        <mrow>\sigma \amp =c'+\log_e p(8.41\mu+7.05)\times 10^6-\log_e\rho(10.16\mu+9.92)\times 10^6</mrow>
+                        <mrow xml:id="ch4-eq-5-1-10" number="yes">\amp \qquad -(10.16\mu+9.92)\times 10^6\log_e\{(1.746\mu+2.870)\times 10^6\},</mrow>
                     </md>
                     where <m>c'</m> is another arbitrary constant.
                 </p>
@@ -1372,11 +1372,11 @@
                     From <xref ref="ch4-eq-5-1-10"/> <m>\alpha_p</m>, <m>\alpha_\rho</m>, <m>\alpha_\mu</m> can be found by differentiation, thus:
                     <!-- Original: (11), (12), (13) of Ch. 4/5/1.  The Additional errata slip (PDF 17) corrects p. 42, eq. 13; transcribed here as the page prints it. -->
                     <md>
-                        <mrow xml:id="ch4-eq-5-1-11" number="yes">\alpha_p \amp =\left(\frac{\partial\sigma}{\partial p}\right)_{\rho,\,\mu\ \text{const.}} \amp \amp =+\frac{1}{p}(8{\cdot}41\mu+7{\cdot}05)\times 10^6=\frac{\gamma_v}{p},</mrow>
-                        <mrow xml:id="ch4-eq-5-1-12" number="yes">\alpha_\rho \amp =\left(\frac{\partial\sigma}{\partial\rho}\right)_{\mu,\,p\ \text{const.}} \amp \amp =-\frac{1}{\rho}(10{\cdot}16\mu+9{\cdot}92)\times 10^6=-\frac{\gamma_p}{\rho},</mrow>
-                        <mrow>\alpha_\mu \amp =\left(\frac{\partial\sigma}{\partial\mu}\right)_{p,\,\rho\ \text{const.}} \amp \amp =+8{\cdot}41\times 10^6\log_e p-10{\cdot}16\times 10^6\log_e\rho</mrow>
-                        <mrow>\amp \amp \amp \quad -10{\cdot}16\times 10^6\log_e\{10^6(1{\cdot}746\mu+2{\cdot}870)\}</mrow>
-                        <mrow xml:id="ch4-eq-5-1-13" number="yes">\amp \amp \amp \quad -10^6(10{\cdot}16\mu+9{\cdot}92)\frac{1}{\mu+1{\cdot}644}.</mrow>
+                        <mrow xml:id="ch4-eq-5-1-11" number="yes">\alpha_p \amp =\left(\frac{\partial\sigma}{\partial p}\right)_{\rho,\,\mu\ \text{const.}} \amp \amp =+\frac{1}{p}(8.41\mu+7.05)\times 10^6=\frac{\gamma_v}{p},</mrow>
+                        <mrow xml:id="ch4-eq-5-1-12" number="yes">\alpha_\rho \amp =\left(\frac{\partial\sigma}{\partial\rho}\right)_{\mu,\,p\ \text{const.}} \amp \amp =-\frac{1}{\rho}(10.16\mu+9.92)\times 10^6=-\frac{\gamma_p}{\rho},</mrow>
+                        <mrow>\alpha_\mu \amp =\left(\frac{\partial\sigma}{\partial\mu}\right)_{p,\,\rho\ \text{const.}} \amp \amp =+8.41\times 10^6\log_e p-10.16\times 10^6\log_e\rho</mrow>
+                        <mrow>\amp \amp \amp \quad -10.16\times 10^6\log_e\{10^6(1.746\mu+2.870)\}</mrow>
+                        <mrow xml:id="ch4-eq-5-1-13" number="yes">\amp \amp \amp \quad -10^6(10.16\mu+9.92)\frac{1}{\mu+1.644}.</mrow>
                     </md>
                 </p>
                 <p>
@@ -1385,7 +1385,7 @@
                     and <xref ref="ch4-eq-5-1-12"/>
                     <!-- Original: (14) of Ch. 4/5/1 -->
                     <md>
-                        <mrow xml:id="ch4-eq-5-1-14" number="yes">\beta=+\frac{p}{\rho}\,.\,\frac{10{\cdot}16\mu+9{\cdot}92}{8{\cdot}41\mu+7{\cdot}05}=\frac{p}{\rho}\,.\,\frac{\gamma_p}{\gamma_v}.</mrow>
+                        <mrow xml:id="ch4-eq-5-1-14" number="yes">\beta=+\frac{p}{\rho}\,.\,\frac{10.16\mu+9.92}{8.41\mu+7.05}=\frac{p}{\rho}\,.\,\frac{\gamma_p}{\gamma_v}.</mrow>
                     </md>
                 </p>
                 <p>
@@ -1393,9 +1393,9 @@
                     The result is
                     <!-- Original: (15) of Ch. 4/5/1 -->
                     <md>
-                        <mrow xml:id="ch4-eq-5-1-15" number="yes">\beta=\theta\,.\,10^6\,.\,\frac{4{\cdot}04+6{\cdot}593\mu+2{\cdot}516\mu^2}{1+1{\cdot}193\mu}.</mrow>
+                        <mrow xml:id="ch4-eq-5-1-15" number="yes">\beta=\theta\,.\,10^6\,.\,\frac{4.04+6.593\mu+2.516\mu^2}{1+1.193\mu}.</mrow>
                     </md>
-                    So that for dry air <m>\beta</m> is simply <m>4{\cdot}04\times 10^6\theta</m>.
+                    So that for dry air <m>\beta</m> is simply <m>4.04\times 10^6\theta</m>.
                 </p>
             </paragraphs>
             <!-- Original: unnumbered centred subhead in bold type, page 42 -->
@@ -1493,7 +1493,7 @@
             </row>
             <row>
                 <cell>Gaseous water in grams per square centimetre of horizontal area of stratum</cell>
-                <cell/><cell>1·34</cell><cell/><cell>0·67</cell><cell/><cell>0·25</cell><cell/><cell>0·04</cell><cell/><cell>?</cell><cell/>
+                <cell/><cell>1.34</cell><cell/><cell>0.67</cell><cell/><cell>0.25</cell><cell/><cell>0.04</cell><cell/><cell>?</cell><cell/>
             </row>
             <row>
                 <cell/>
@@ -1525,18 +1525,18 @@
             has studied these clouds while flying through them, writes: <q>The snow particles of
             alto-stratus or false cirrus are usually of the order of 1 m.m. in length and of
             elongated form. Occasionally much smaller particles are met with, perhaps of the
-            order of 0·1 m.m. These are usually thinly scattered and cause halos readily. They
+            order of 0.1 m.m. These are usually thinly scattered and cause halos readily. They
             are occasionally met with quite low down. A layer of dense grey alto-stratus usually
             consists of larger particles. Occasionally alto-stratus consists of water drops,
             especially in summer, or with warm damp upper currents in the autumn or early winter.
             The water drops may of course be super-cooled, but the water drop clouds more often
             have the appearance of alto-cumulus. The water drops are usually too small to be
             felt on the face.</q> According to Douglas' observations we might take the volume of
-            the particle to be that of a sphere of about 0·03 cm in diameter, and it would then
+            the particle to be that of a sphere of about 0.03 cm in diameter, and it would then
             follow, from the photometric observations, that the mass of water or of ice per mass
             of air is of the order of <m>2\times 10^{-3}</m>, which is about half of the maximum value observed
             on mountains. Thus the limiting amount of condensed water which can float in any
-            one conventional stratum will be about 0·8 gram per square centimetre of horizontal
+            one conventional stratum will be about 0.8 gram per square centimetre of horizontal
             area.
         </p>
         <p>
@@ -1553,7 +1553,7 @@
             <pubtitle>Roy. Soc. Proc.</pubtitle> A, 96, p. 15.</fn>
             <!-- Original: (1) of Ch. 4/6.  The velocity of fall is a script capital V, here and below. -->
             <md>
-                <mrow xml:id="ch4-eq-6-1" number="yes">\mathcal{V}_H=-0{\cdot}3\times 10^6\,(\text{diameter in cms})^2\ \text{cm sec}^{-1}.</mrow>
+                <mrow xml:id="ch4-eq-6-1" number="yes">\mathcal{V}_H=-0.3\times 10^6\,(\text{diameter in cms})^2\ \text{cm sec}^{-1}.</mrow>
             </md>
         </p>
         <!-- page 45 (PDF 63) -->
@@ -1690,7 +1690,7 @@
                 <caption/>
                 <image width="80%">
                     <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-1.pdf, which stays beside it. -->
-                    <description><p>Upper panel: the radiation of a full radiator at 270<degree/> A plotted against wave length from 0 to 60 microns, the ordinate (marked <q>See Table</q>) from 0 to 40; the curve rises from about 4 microns to a peak near 11 microns and falls slowly towards 60 microns. Dots at 14·6 microns mark the values for temperatures from 200 to 300<degree/> A. Labelled <q>Full radiator at 270<degree/> A and 14·6 microns at various temperatures</q>. Below, on the same scale of microns, four panels of percentage absorptions (0 to 100) of a stratum 200 millibars thick for a vertical ray: O2 and N2 (none); CO2, Rubens and Aschkinass (a dashed band near 15 microns); H2O, Fowle, Rubens and Aschkinass, 0·25 g per horizontal square centimetre (a band near 6 microns and rising absorption beyond about 12 microns); Ozone, Ladenburg, Lehman, Fowle (a narrow line near 10 microns).</p></description>
+                    <description><p>Upper panel: the radiation of a full radiator at 270<degree/> A plotted against wave length from 0 to 60 microns, the ordinate (marked <q>See Table</q>) from 0 to 40; the curve rises from about 4 microns to a peak near 11 microns and falls slowly towards 60 microns. Dots at 14.6 microns mark the values for temperatures from 200 to 300<degree/> A. Labelled <q>Full radiator at 270<degree/> A and 14.6 microns at various temperatures</q>. Below, on the same scale of microns, four panels of percentage absorptions (0 to 100) of a stratum 200 millibars thick for a vertical ray: O2 and N2 (none); CO2, Rubens and Aschkinass (a dashed band near 15 microns); H2O, Fowle, Rubens and Aschkinass, 0.25 g per horizontal square centimetre (a band near 6 microns and rising absorption beyond about 12 microns); Ozone, Ladenburg, Lehman, Fowle (a narrow line near 10 microns).</p></description>
                     <prefigure xmlns="https://prefigure.org" label="ch4-figure-1-diagram">
                         <diagram dimensions="(1658,1925)" margins="(0,0,0,0)">
                           <coordinates bbox="(0,0,1658,1925)">
@@ -1745,7 +1745,7 @@
                               <label anchor="(1384,1431.2)" alignment="c" scale="2.1"><m>270^\circ\ \text{A}</m></label>
                             </group>
                             <group at="lab-dots">
-                              <label anchor="(1384,1394)" alignment="c" scale="2.1"><m>\text{and } 14{\cdot}6 \text{ microns}</m></label>
+                              <label anchor="(1384,1394)" alignment="c" scale="2.1"><m>\text{and } 14.6 \text{ microns}</m></label>
                               <label anchor="(1384,1358)" alignment="c" scale="2.1"><m>\text{at various}</m></label>
                               <label anchor="(1384,1322)" alignment="c" scale="2.1"><m>\text{temperatures}</m></label>
                             </group>
@@ -1829,7 +1829,7 @@
                               <label anchor="(1430,461.6)" alignment="c" scale="2.1"><m>\mathrm{H}_2\mathrm{O}</m></label>
                               <label anchor="(1430,426.7)" alignment="c" scale="2.1"><m>\text{Fowle, Rubens and}</m></label>
                               <label anchor="(1430,390.7)" alignment="c" scale="2.1"><m>\text{Aschkinass}</m></label>
-                              <label anchor="(1430,355.8)" alignment="c" scale="2.1"><m>0{\cdot}25\text{ g per}</m></label>
+                              <label anchor="(1430,355.8)" alignment="c" scale="2.1"><m>0.25\text{ g per}</m></label>
                               <label anchor="(1430,322.2)" alignment="c" scale="2.1"><m>\text{horizontal cm}^2</m></label>
                             </group>
 
@@ -1853,8 +1853,8 @@
                             </group>
                           </coordinates>
                           <annotations>
-                            <annotation ref="figure" text="Radiation of a full radiator, and percentage absorptions of the atmospheric gases, against wave length in microns from 0 to 60. Above, the radiation curve with dots at 14·6 microns; below, four absorption panels. Two parts.">
-                              <annotation ref="top-panel" text="Upper panel: radiation of a full radiator against wave length. Three parts: the grid, the curve for 270 A, and the dots at 14·6 microns.">
+                            <annotation ref="figure" text="Radiation of a full radiator, and percentage absorptions of the atmospheric gases, against wave length in microns from 0 to 60. Above, the radiation curve with dots at 14.6 microns; below, four absorption panels. Two parts.">
+                              <annotation ref="top-panel" text="Upper panel: radiation of a full radiator against wave length. Three parts: the grid, the curve for 270 A, and the dots at 14.6 microns.">
                                 <annotation ref="top-grid" text="The grid: wave length across, 0 to 60 microns in steps of 10, marked Microns; the ordinate up, 0 to 40 in steps of 10, marked See Table.">
                                   <annotation ref="top-ticks" text="The numbers along the axes: 0 to 60 below, 10 to 40 at the left."/>
                                   <annotation ref="lab-microns"/>
@@ -1863,19 +1863,19 @@
                                 <annotation ref="radiator-curve" text="The spectrum of a full radiator at 270 A. Near zero up to about 3 microns, it rises steeply to a peak of about 35 near 11 microns, then falls slowly, to nearly zero at 60 microns. It passes through the dot for 270.">
                                   <annotation ref="lab-radiator"/>
                                 </annotation>
-                                <annotation ref="dots" text="Eleven dots in a column at 14·6 microns, the radiation at that wave length for temperatures from 300 A down to 200 A, as in the Table. Top to bottom.">
+                                <annotation ref="dots" text="Eleven dots in a column at 14.6 microns, the radiation at that wave length for temperatures from 300 A down to 200 A, as in the Table. Top to bottom.">
                                   <annotation ref="lab-dots"/>
-                                  <annotation ref="d300" text="300 degrees A: 42·8, above the top of the grid."><annotation ref="lab-d300"/></annotation>
-                                  <annotation ref="d290" text="290: 38·0."><annotation ref="lab-d290"/></annotation>
-                                  <annotation ref="d280" text="280: 33·5."><annotation ref="lab-d280"/></annotation>
-                                  <annotation ref="d270" text="270: 29·2, on the curve for 270 A."><annotation ref="lab-d270"/></annotation>
-                                  <annotation ref="d260" text="260: 25·2."><annotation ref="lab-d260"/></annotation>
-                                  <annotation ref="d250" text="250: 21·6."><annotation ref="lab-d250"/></annotation>
-                                  <annotation ref="d240" text="240: 18·2."><annotation ref="lab-d240"/></annotation>
-                                  <annotation ref="d230" text="230: 15·2."><annotation ref="lab-d230"/></annotation>
-                                  <annotation ref="d220" text="220: 12·4."><annotation ref="lab-d220"/></annotation>
-                                  <annotation ref="d210" text="210: 10·0, on the line at 10."><annotation ref="lab-d210"/></annotation>
-                                  <annotation ref="d200" text="200: 7·8."><annotation ref="lab-d200"/></annotation>
+                                  <annotation ref="d300" text="300 degrees A: 42.8, above the top of the grid."><annotation ref="lab-d300"/></annotation>
+                                  <annotation ref="d290" text="290: 38.0."><annotation ref="lab-d290"/></annotation>
+                                  <annotation ref="d280" text="280: 33.5."><annotation ref="lab-d280"/></annotation>
+                                  <annotation ref="d270" text="270: 29.2, on the curve for 270 A."><annotation ref="lab-d270"/></annotation>
+                                  <annotation ref="d260" text="260: 25.2."><annotation ref="lab-d260"/></annotation>
+                                  <annotation ref="d250" text="250: 21.6."><annotation ref="lab-d250"/></annotation>
+                                  <annotation ref="d240" text="240: 18.2."><annotation ref="lab-d240"/></annotation>
+                                  <annotation ref="d230" text="230: 15.2."><annotation ref="lab-d230"/></annotation>
+                                  <annotation ref="d220" text="220: 12.4."><annotation ref="lab-d220"/></annotation>
+                                  <annotation ref="d210" text="210: 10.0, on the line at 10."><annotation ref="lab-d210"/></annotation>
+                                  <annotation ref="d200" text="200: 7.8."><annotation ref="lab-d200"/></annotation>
                                 </annotation>
                               </annotation>
                               <annotation ref="absorption" text="Four panels on the same scale of microns: percentage absorptions, 0 to 100, of a stratum 200 millibars thick for a vertical ray. Top to bottom: oxygen and nitrogen, carbon dioxide, water vapour, ozone.">
@@ -1884,15 +1884,15 @@
                                   <annotation ref="o2-ticks" text="0 and 100 at the left."/>
                                   <annotation ref="lab-o2"/>
                                 </annotation>
-                                <annotation ref="co2-panel" text="C O 2, after Rubens and Aschkinass: a dashed band from about 12 to 17 microns, peaking near 14·5 microns at about 90 per cent.">
+                                <annotation ref="co2-panel" text="C O 2, after Rubens and Aschkinass: a dashed band from about 12 to 17 microns, peaking near 14.5 microns at about 90 per cent.">
                                   <annotation ref="co2-ticks" text="0 and 100 at the left."/>
                                   <annotation ref="lab-co2"/>
                                   <annotation ref="co2-curve" text="The dashed band."/>
                                 </annotation>
-                                <annotation ref="h2o-panel" text="H 2 O, after Fowle, Rubens and Aschkinass, 0·25 g per horizontal square centimetre. Two parts of the curve.">
+                                <annotation ref="h2o-panel" text="H 2 O, after Fowle, Rubens and Aschkinass, 0.25 g per horizontal square centimetre. Two parts of the curve.">
                                   <annotation ref="h2o-ticks" text="0 and 100 at the left."/>
                                   <annotation ref="lab-h2o"/>
-                                  <annotation ref="h2o-solid" text="Solid line: starting at about 45 per cent near 5 microns, it rises to about 95 per cent, level from about 6 to 7 microns, drops to zero by 9 microns, stays at zero to about 11·5, then rises to about 25 per cent near 14 microns."/>
+                                  <annotation ref="h2o-solid" text="Solid line: starting at about 45 per cent near 5 microns, it rises to about 95 per cent, level from about 6 to 7 microns, drops to zero by 9 microns, stays at zero to about 11.5, then rises to about 25 per cent near 14 microns."/>
                                   <annotation ref="h2o-dashed" text="Dashed line, continuing it: rising to about 95 per cent near 18 microns, then level to about 19 microns."/>
                                 </annotation>
                                 <annotation ref="ozone-panel" text="Ozone, after Ladenburg, Lehman and Fowle: only a small narrow peak at 10 microns, a few per cent high.">
@@ -1908,14 +1908,14 @@
                 </image>
             </figure>
             <p>
-                Between wave lengths of 9 and 11·5 microns there is a transparent region where
+                Between wave lengths of 9 and 11.5 microns there is a transparent region where
                 none of the atmospheric gases absorb, except ozone, and that only slightly.
             </p>
             <!-- The two tables stand side by side, each under its descriptive paragraph. -->
             <sidebyside widths="45% 50%" valign="top">
                 <table xml:id="ch4-table-radiation-14-6">
                     <title>Radiation from a full radiator at the
-                    fixed wave length of 14·6 microns (<m>\text{CO}_2</m>
+                    fixed wave length of 14.6 microns (<m>\text{CO}_2</m>
                     band), being the energy given out from a
                     plane in the totality of directions to one
                     side expressed in gram calories <m>\text{cm}^{-2}</m> per
@@ -1931,17 +1931,17 @@
                         <row bottom="minor">
                             <cell><degree/>A</cell><cell>per day</cell><cell>per minute</cell>
                         </row>
-                        <row><cell>300</cell><cell>42·8</cell><cell>·0297</cell></row>
-                        <row><cell>290</cell><cell>38·0</cell><cell>·0264</cell></row>
-                        <row><cell>280</cell><cell>33·5</cell><cell>·0232</cell></row>
-                        <row><cell>270</cell><cell>29·2</cell><cell>·0203</cell></row>
-                        <row><cell>260</cell><cell>25·2</cell><cell>·0175</cell></row>
-                        <row><cell>250</cell><cell>21·6</cell><cell>·0150</cell></row>
-                        <row><cell>240</cell><cell>18·2</cell><cell>·0126</cell></row>
-                        <row><cell>230</cell><cell>15·2</cell><cell>·0106</cell></row>
-                        <row><cell>220</cell><cell>12·4</cell><cell>·0086</cell></row>
-                        <row><cell>210</cell><cell>10·0</cell><cell>·0070</cell></row>
-                        <row><cell>200</cell><cell>7·8</cell><cell>·0054</cell></row>
+                        <row><cell>300</cell><cell>42.8</cell><cell>.0297</cell></row>
+                        <row><cell>290</cell><cell>38.0</cell><cell>.0264</cell></row>
+                        <row><cell>280</cell><cell>33.5</cell><cell>.0232</cell></row>
+                        <row><cell>270</cell><cell>29.2</cell><cell>.0203</cell></row>
+                        <row><cell>260</cell><cell>25.2</cell><cell>.0175</cell></row>
+                        <row><cell>250</cell><cell>21.6</cell><cell>.0150</cell></row>
+                        <row><cell>240</cell><cell>18.2</cell><cell>.0126</cell></row>
+                        <row><cell>230</cell><cell>15.2</cell><cell>.0106</cell></row>
+                        <row><cell>220</cell><cell>12.4</cell><cell>.0086</cell></row>
+                        <row><cell>210</cell><cell>10.0</cell><cell>.0070</cell></row>
+                        <row><cell>200</cell><cell>7.8</cell><cell>.0054</cell></row>
                     </tabular>
                 </table>
                 <table xml:id="ch4-table-radiation-270">
@@ -1956,16 +1956,16 @@
                         <row bottom="minor">
                             <cell>Wave length microns</cell><cell>Radiation</cell><cell>Wave length microns</cell><cell>Radiation</cell>
                         </row>
-                        <row><cell>3</cell><cell>0·05</cell><cell>18</cell><cell>21·3</cell></row>
-                        <row><cell>4</cell><cell>1·0</cell><cell>20</cell><cell>17·1</cell></row>
-                        <row><cell>5</cell><cell>4·9</cell><cell>22</cell><cell>13·8</cell></row>
-                        <row><cell>6</cell><cell>11·9</cell><cell>24</cell><cell>11·4</cell></row>
-                        <row><cell>7</cell><cell>20·1</cell><cell>26</cell><cell>9·2</cell></row>
-                        <row><cell>8</cell><cell>27·2</cell><cell>30</cell><cell>6·2</cell></row>
-                        <row><cell>10</cell><cell>34·5</cell><cell>40</cell><cell>2·6</cell></row>
-                        <row><cell>12</cell><cell>34·3</cell><cell>50</cell><cell>0·8</cell></row>
-                        <row><cell>14</cell><cell>30·7</cell><cell>60</cell><cell>0·4</cell></row>
-                        <row><cell>16</cell><cell>25·7</cell><cell/><cell/></row>
+                        <row><cell>3</cell><cell>0.05</cell><cell>18</cell><cell>21.3</cell></row>
+                        <row><cell>4</cell><cell>1.0</cell><cell>20</cell><cell>17.1</cell></row>
+                        <row><cell>5</cell><cell>4.9</cell><cell>22</cell><cell>13.8</cell></row>
+                        <row><cell>6</cell><cell>11.9</cell><cell>24</cell><cell>11.4</cell></row>
+                        <row><cell>7</cell><cell>20.1</cell><cell>26</cell><cell>9.2</cell></row>
+                        <row><cell>8</cell><cell>27.2</cell><cell>30</cell><cell>6.2</cell></row>
+                        <row><cell>10</cell><cell>34.5</cell><cell>40</cell><cell>2.6</cell></row>
+                        <row><cell>12</cell><cell>34.3</cell><cell>50</cell><cell>0.8</cell></row>
+                        <row><cell>14</cell><cell>30.7</cell><cell>60</cell><cell>0.4</cell></row>
+                        <row><cell>16</cell><cell>25.7</cell><cell/><cell/></row>
                     </tabular>
                 </table>
             </sidebyside>
@@ -1975,10 +1975,10 @@
                 precipitated, form a layer equal in depth to about twice the millimetres of mercury which
                 express the vapour pressure at the bottom level. (Hann, <pubtitle>Meteor.</pubtitle> 3 Auf. p. 231, also
                 A. Ångström, <pubtitle>Met. Zeit.</pubtitle> 1916, Heft 12.) Fowle<!-- Original: footnote * --><fn xml:id="ch4-fn-smithsonian-fowle"><pubtitle>Smithsonian
-                Misc. Coll.</pubtitle> Vol. 68, No. 8.</fn> observed at a wave length of 13·5
+                Misc. Coll.</pubtitle> Vol. 68, No. 8.</fn> observed at a wave length of 13.5
                 microns, an absorption of 15% by aqueous vapour in a tube when the precipitable
-                water amounted to 0·1 cm, which according to the above rule would correspond to a
-                surface vapour pressure of 0·5 mm Hg. Now A. Ångström has observed the
+                water amounted to 0.1 cm, which according to the above rule would correspond to a
+                surface vapour pressure of 0.5 mm Hg. Now A. Ångström has observed the
                 downward radiation from a clear sky at very low vapour pressures of this order and the
                 radiation is considerable, and remains as much as half the radiation from a black
                 body at the temperature of the level of observation, even after having been
@@ -2027,10 +2027,10 @@
                     At the summit of Mount Whitney, California, on the dry clear
                     night of 11 Aug. 1913 Ångström<!-- Original: footnote * --><fn xml:id="ch4-fn-smithsonian-1917"><pubtitle>Smithsonian
                     Miscellaneous Collections</pubtitle>, Vol. 68, No. 8 (1917).</fn> found that the radiation falling from above, in all
-                    directions, on to a fully exposed horizontal surface was at the rate of 0·218 cal
-                    <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. The temperature at the place of observation was 270·5<degree/> A and the
-                    vapour pressure there only 0·6 mm of mercury. An extrapolation to absolute dryness,
-                    by means of fig. 5 in the same publication<!-- The footnote mark * is printed here too, for the same footnote (Smithsonian Miscellaneous Collections), which is attached to the first mark, after "Ångström". -->, reduces the radiation only to 0·210 cal
+                    directions, on to a fully exposed horizontal surface was at the rate of 0.218 cal
+                    <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. The temperature at the place of observation was 270.5<degree/> A and the
+                    vapour pressure there only 0.6 mm of mercury. An extrapolation to absolute dryness,
+                    by means of fig. 5 in the same publication<!-- The footnote mark * is printed here too, for the same footnote (Smithsonian Miscellaneous Collections), which is attached to the first mark, after "Ångström". -->, reduces the radiation only to 0.210 cal
                     <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. The pressure at the top of the mountain at the time of observation is
                     not stated, so I have taken a normal pressure of 586 millibars. The temperatures of
                     the air radiating down on to the mountain are known approximately, from balloon
@@ -2067,7 +2067,7 @@
                         <mrow xml:id="ch4-eq-7-1-3" number="yes">\stefan\frac{\theta^4}{\pi}\frac{dA_1\,.\,dA_2\,.\,\cos\zeta_1\,.\,\cos\zeta_2}{r^2},</mrow>
                     </md>
                     where <m>\zeta_1</m>, <m>\zeta_2</m> are the angles between the normal to <m>dA_1</m>, <m>dA_2</m> respectively and the line
-                    joining <m>dA_1</m> to <m>dA_2</m>; and where <m>\stefan=7{\cdot}68\times 10^{-11}</m> cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> (Kurlbaum's value).
+                    joining <m>dA_1</m> to <m>dA_2</m>; and where <m>\stefan=7.68\times 10^{-11}</m> cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> (Kurlbaum's value).
                 </p>
                 <p>
                     The symbol <m>\stefan</m> is chosen because of its resemblance to the enclosure with a small
@@ -2241,18 +2241,18 @@
                         <mrow>2\pi\cos 45^\circ(\cos 30^\circ-\cos 60^\circ).</mrow>
                     </md>
                     Similarly in calculating <m>\eta</m> from <xref ref="ch4-eq-7-1-5"/>, for this conical shell, <m>\zeta</m> is put equal to its mean
-                    value <m>45^\circ</m>. In calculating <m>\eta</m> a trial value of <m>\absorptivity</m>, namely <m>\absorptivity=1{\cdot}601\times 10^{-3}</m> c.g.s. units is
+                    value <m>45^\circ</m>. In calculating <m>\eta</m> a trial value of <m>\absorptivity</m>, namely <m>\absorptivity=1.601\times 10^{-3}</m> c.g.s. units is
                     first assumed. The mean temperatures of the layers of air are found from the balloon
                     observation and from them the full radiation <m>\stefan\theta^4/\pi</m> is deduced for each layer. Then the
                     descending radiation in each cone or conical shell can be traced downwards by making
                     successive applications of <xref ref="ch4-eq-7-1-12"/>, from the top, where it is assumed to be zero, to
                     the instrument. The computation is set out in the accompanying table. It gives
-                    0·2267 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> at the instrument, for the stated trial value of the
+                    0.2267 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> at the instrument, for the stated trial value of the
                     absorptivity-per-density <m>\absorptivity</m>.
                 </p>
                 <!-- The table's rows are interleaved in print: each temperature and full radiation stands on the line between two strata, and each pressure against the middle line of its three lines; the values of zeta at the zone boundaries (0°, 30°, 60°, 90°) stand over the column rules.  The three lines transmitted, emitted, total are joined by a left brace. -->
                 <table xml:id="ch4-table-computation-radiation">
-                    <title><em>Computation of Radiation from the Atmosphere</em> Assuming <m>\absorptivity=1{\cdot}601\times 10^{-3}</m> c.g.s. units and temperatures from balloon at Avalon, California on 28 July 1913</title>
+                    <title><em>Computation of Radiation from the Atmosphere</em> Assuming <m>\absorptivity=1.601\times 10^{-3}</m> c.g.s. units and temperatures from balloon at Avalon, California on 28 July 1913</title>
                     <tabular top="minor" bottom="minor" left="minor" right="minor">
                         <col halign="center" right="minor"/>
                         <col halign="center" right="minor"/>
@@ -2281,19 +2281,19 @@
                         <row>
                             <cell/><cell/><cell/>
                             <cell halign="center"><m>1-\eta</m></cell>
-                            <cell>·718</cell><cell>·636</cell><cell>·291</cell>
+                            <cell>.718</cell><cell>.636</cell><cell>.291</cell>
                             <cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
                             <cell halign="center"><m>\eta</m></cell>
-                            <cell>·282</cell><cell>·364</cell><cell>·709</cell>
+                            <cell>.282</cell><cell>.364</cell><cell>.709</cell>
                             <cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
                             <cell>approx. area of parcel per <m>\text{cm}^2</m> at instr.</cell>
-                            <cell>·813</cell><cell>1·626</cell><cell>·813</cell>
+                            <cell>.813</cell><cell>1.626</cell><cell>.813</cell>
                             <cell/>
                         </row>
                         <row>
@@ -2309,7 +2309,7 @@
                             <cell/>
                         </row>
                         <row>
-                            <cell/><cell>214<degree/></cell><cell>·0510</cell>
+                            <cell/><cell>214<degree/></cell><cell>.0510</cell>
                             <cell/><cell/><cell/><cell/><cell/>
                         </row>
                         <row>
@@ -2318,43 +2318,43 @@
                         </row>
                         <row>
                             <cell><m>\frac{1}{3}\times 586</m></cell><cell/><cell/>
-                            <cell>emitted</cell><cell>·0117</cell><cell>·0302</cell><cell>·0294</cell><cell/>
+                            <cell>emitted</cell><cell>.0117</cell><cell>.0302</cell><cell>.0294</cell><cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
-                            <cell>total</cell><cell>·0117</cell><cell>·0302</cell><cell>·0294</cell><cell>·0712</cell>
+                            <cell>total</cell><cell>.0117</cell><cell>.0302</cell><cell>.0294</cell><cell>.0712</cell>
                         </row>
                         <row>
-                            <cell/><cell>231<degree/></cell><cell>·0701</cell>
+                            <cell/><cell>231<degree/></cell><cell>.0701</cell>
                             <cell/><cell/><cell/><cell/><cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
-                            <cell>transmitted</cell><cell>·0084</cell><cell>·0192</cell><cell>·0086</cell><cell/>
+                            <cell>transmitted</cell><cell>.0084</cell><cell>.0192</cell><cell>.0086</cell><cell/>
                         </row>
                         <row>
                             <cell><m>\frac{2}{3}\times 586</m></cell><cell/><cell/>
-                            <cell>emitted</cell><cell>·0161</cell><cell>·0415</cell><cell>·0405</cell><cell/>
+                            <cell>emitted</cell><cell>.0161</cell><cell>.0415</cell><cell>.0405</cell><cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
-                            <cell>total</cell><cell>·0245</cell><cell>·0607</cell><cell>·0491</cell><cell>·1343</cell>
+                            <cell>total</cell><cell>.0245</cell><cell>.0607</cell><cell>.0491</cell><cell>.1343</cell>
                         </row>
                         <row>
-                            <cell/><cell>260<degree/></cell><cell>·1118</cell>
+                            <cell/><cell>260<degree/></cell><cell>.1118</cell>
                             <cell/><cell/><cell/><cell/><cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
-                            <cell>transmitted</cell><cell>·0176</cell><cell>·0386</cell><cell>·0143</cell><cell/>
+                            <cell>transmitted</cell><cell>.0176</cell><cell>.0386</cell><cell>.0143</cell><cell/>
                         </row>
                         <row>
                             <cell>586</cell><cell/><cell/>
-                            <cell>emitted</cell><cell>·0256</cell><cell>·0661</cell><cell>·0645</cell><cell/>
+                            <cell>emitted</cell><cell>.0256</cell><cell>.0661</cell><cell>.0645</cell><cell/>
                         </row>
                         <row>
                             <cell/><cell/><cell/>
-                            <cell>total</cell><cell>·0432</cell><cell>·1047</cell><cell>·0788</cell><cell>·2267</cell>
+                            <cell>total</cell><cell>.0432</cell><cell>.1047</cell><cell>.0788</cell><cell>.2267</cell>
                         </row>
                     </tabular>
                 </table>
@@ -2363,24 +2363,24 @@
                     repeated in exactly the same manner, but taking 6 layers of equal mass instead of 3,
                     and dividing the hemisphere into 6 parts by the cones <m>\zeta=15^\circ</m>, <m>30^\circ</m>, <m>45^\circ</m>, <m>60^\circ</m>, <m>75^\circ</m>.
                     <!-- page 54 (PDF 72) -->
-                    This gave 0·2210 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> at the instrument. Now the errors are usually
+                    This gave 0.2210 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m> at the instrument. Now the errors are usually
                     proportional to the square of the coordinate differences, when these are small enough.
                     If this rule holds in the present case, the radiation at the instrument would be
-                    0·2192 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>, if calculated by infinitesimal steps for the same
-                    absorptivity-per-density <m>\absorptivity=1{\cdot}601\times 10^{-3}</m> c.g.s units. The observed value of the radiation was
-                    0·210 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>, which is slightly less than the calculated. To correct <m>\absorptivity</m> to the
+                    0.2192 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>, if calculated by infinitesimal steps for the same
+                    absorptivity-per-density <m>\absorptivity=1.601\times 10^{-3}</m> c.g.s units. The observed value of the radiation was
+                    0.210 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>, which is slightly less than the calculated. To correct <m>\absorptivity</m> to the
                     observed value of the radiation, the variation of the radiation was recalculated with
-                    a slightly different value of <m>\absorptivity</m>, namely <m>\absorptivity=1{\cdot}501\times 10^{-3}</m> c.g.s. units.
+                    a slightly different value of <m>\absorptivity</m>, namely <m>\absorptivity=1.501\times 10^{-3}</m> c.g.s. units.
                 </p>
                 <p>
                     In this calculation the larger of the two afore-mentioned sizes of differences was
                     used, to save trouble, and it was assumed that the small correction would be
                     practically the same, whether determined by comparing two coarse difference tables or two
-                    fine difference tables. For <m>\absorptivity=1{\cdot}501\times 10^{-3}</m> c.g.s. units coarse differences gave a
-                    radiation at the instrument of 0·2195 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. The final result is that, with
+                    fine difference tables. For <m>\absorptivity=1.501\times 10^{-3}</m> c.g.s. units coarse differences gave a
+                    radiation at the instrument of 0.2195 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. The final result is that, with
                     infinitesimal differences, the observed radiation would be given when
                     <md>
-                        <mrow>\absorptivity=1{\cdot}48\times 10^{-3}\ \text{c.g.s. units,}</mrow>
+                        <mrow>\absorptivity=1.48\times 10^{-3}\ \text{c.g.s. units,}</mrow>
                     </md>
                     for dry clear upper air, for its own radiation.
                 </p>
@@ -2396,7 +2396,7 @@
                     </md>
                     in which both <m>dp</m> and <m>dh</m> are to be taken as positive. Putting in the value of <m>\absorptivity</m> and
                     taking <m>g=980\ \text{cm/sec}^2</m> it follows that: <em>a horizontal lamina of air</em> <m>\delta p</m> <em>millibars thick
-                    emits from each side radiant energy at a rate</em> <m>0{\cdot}00302\delta p</m> <em>times that from an ideally
+                    emits from each side radiant energy at a rate</em> <m>0.00302\delta p</m> <em>times that from an ideally
                     black plane to one side, for the same area.</em>
                 </p>
                 <p>
@@ -2404,8 +2404,8 @@
                     <pubtitle>Proc. Roy. Soc.</pubtitle> Vol. 82, we require <m>\dfrac{\partial}{\partial\theta}</m> of the radiation emitted by a layer of air
                     1 cm thick. Gold does not state the temperature or the pressure of the layer, so I
                     have assumed them to be normal, that is 273<degree/> A and 1013 mb. It then follows from
-                    <xref ref="ch4-eq-7-1-16"/> that the increase in the radiation from the layer per degree is <m>0{\cdot}143\times 10^{-5}</m> cal <m>\text{cm}^{-2}</m>
-                    per <em>hour</em>, when <m>\absorptivity</m> is given the value <m>1{\cdot}48\times 10^{-3}</m> c.g.s. units. Thus the figures quoted
+                    <xref ref="ch4-eq-7-1-16"/> that the increase in the radiation from the layer per degree is <m>0.143\times 10^{-5}</m> cal <m>\text{cm}^{-2}</m>
+                    per <em>hour</em>, when <m>\absorptivity</m> is given the value <m>1.48\times 10^{-3}</m> c.g.s. units. Thus the figures quoted
                     by Gold correspond to much greater absorptivities than the one deduced above. In
                     another paper<!-- Original: footnote * --><fn xml:id="ch4-fn-gold-qjrms"><pubtitle>Q. J. R. Met.
                     Soc.</pubtitle> Oct. 1913.</fn> Gold has criticized the deduction of the absorptivity from observations
@@ -2430,10 +2430,10 @@
                     sky upon a horizontal plane. Then having corrected all the observations empirically
                     to a standard air temperature of 293<degree/> A at the instrument, he plotted them against
                     vapour pressure at the instrument. A range of vapour pressure of 0 to 10 mm of
-                    Hg caused the radiation to vary from 0·27 to 0·41 g cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. That was when
+                    Hg caused the radiation to vary from 0.27 to 0.41 g cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. That was when
                     observations at all levels were combined in a single diagram. In view of the result
                     which has been obtained above, that a stratum of dry-air 200 millibars thick allows as
-                    much as 0·7 of vertical radiation to pass through, it does not appear to be permissible
+                    much as 0.7 of vertical radiation to pass through, it does not appear to be permissible
                     to combine the results from levels differing by several kilometres. And for the same
                     reason the humidity and temperature at the instrument are only of interest in so far
                     as they are a guide to the whole distribution above.
@@ -2451,13 +2451,13 @@
                         <cell>Height (metres)</cell>
                         <cell>Increase of radiation per 1 mm of vapour pressure at the instrument. Radiation being in g cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>. Temperature constant at 293<degree/> C.</cell>
                     </row>
-                    <row><cell>Mt Whitney</cell><cell>4420</cell><cell>·016</cell></row>
+                    <row><cell>Mt Whitney</cell><cell>4420</cell><cell>.016</cell></row>
                     <row><cell>Mt San Gorgonio</cell><cell>3500</cell><cell/></row>
-                    <row><cell>Mt San Antonio</cell><cell>3000</cell><cell>·017</cell></row>
+                    <row><cell>Mt San Antonio</cell><cell>3000</cell><cell>.017</cell></row>
                     <row><cell>Lone Pine Canyon</cell><cell>2500</cell><cell/></row>
-                    <row><cell>Bassour</cell><cell>1160</cell><cell>·007</cell></row>
-                    <row><cell>Lone Pine</cell><cell>1140</cell><cell>·009</cell></row>
-                    <row><cell>Indio</cell><cell>0</cell><cell>·005</cell></row>
+                    <row><cell>Bassour</cell><cell>1160</cell><cell>.007</cell></row>
+                    <row><cell>Lone Pine</cell><cell>1140</cell><cell>.009</cell></row>
+                    <row><cell>Indio</cell><cell>0</cell><cell>.005</cell></row>
                 </tabular>
                 <p>
                     Thus the down-coming radiation is most increased by water vapour in the higher
@@ -2477,7 +2477,7 @@
                     that the constant is of the order of 40, so that
                     <!-- Original: (17) of Ch. 4/7/1 -->
                     <md>
-                        <mrow xml:id="ch4-eq-7-1-17" number="yes">\absorptivity=1{\cdot}48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}.</mrow>
+                        <mrow xml:id="ch4-eq-7-1-17" number="yes">\absorptivity=1.48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}.</mrow>
                     </md>
                     <!-- page 56 (PDF 74) -->
                     The definition of <m>\absorptivity</m> is contained in equation <xref ref="ch4-eq-7-1-1" text="custom">(1)</xref> above. The absorptances of the
@@ -2532,7 +2532,7 @@
                         <cell/><cell><m>p_0</m></cell><cell/><cell><m>p_2</m></cell><cell/><cell><m>p_4</m></cell><cell/><cell><m>p_6</m></cell>
                     </row>
                     <row>
-                        <cell><m>\bar{\zeta}</m></cell><cell><m>=</m></cell><cell><m>57^\circ{\cdot}1</m></cell><cell/><cell><m>54^\circ{\cdot}5</m></cell><cell/><cell><m>54^\circ{\cdot}7</m></cell><cell/>
+                        <cell><m>\bar{\zeta}</m></cell><cell><m>=</m></cell><cell><m>57^\circ.1</m></cell><cell/><cell><m>54^\circ.5</m></cell><cell/><cell><m>54^\circ.7</m></cell><cell/>
                     </row>
                     <row>
                         <cell/><cell/><cell>(1 radian nearly)</cell><cell/><cell/><cell/><cell/><cell/>
@@ -2546,7 +2546,7 @@
                 <p>
                     This simplified process will be illustrated in connection with the data for 20 May
                     1910, which will be discussed in <xref ref="ch9" text="custom">Ch. 9</xref>. There <m>\bar{\zeta}</m> is taken as <m>55^\circ</m> throughout, <m>\absorptivity</m> is taken
-                    as <m>1{\cdot}48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}</m>, <m>\bar{\eta}</m><fn xml:id="ch4-corrected-4">The original prints <m>\absorptivity</m>, an apparent misprint for <m>\bar{\eta}</m>. Equation (13) gives <m>\eta</m>.</fn> is calculated by putting <m>\bar{\zeta}</m> in place of <m>\zeta</m> in <xref ref="ch4-eq-7-1-13"/>,
+                    as <m>1.48\times 10^{-3}(1+40\mu)\ \text{cm}^2\ \text{grm}^{-1}</m>, <m>\bar{\eta}</m><fn xml:id="ch4-corrected-4">The original prints <m>\absorptivity</m>, an apparent misprint for <m>\bar{\eta}</m>. Equation (13) gives <m>\eta</m>.</fn> is calculated by putting <m>\bar{\zeta}</m> in place of <m>\zeta</m> in <xref ref="ch4-eq-7-1-13"/>,
                     and <m>\Sigma E</m> is traced from stratum to stratum by means of <xref ref="ch4-eq-7-1-18"/>.
                 </p>
                 <p>
@@ -2571,7 +2571,7 @@
                 <p>
                     The radiation from water may be calculated by Kirchhoff's law
                     from its reflectivity, which in turn may be deduced, by Fresnel's formulae, from its
-                    refractive index. The reflectivity varies from unity for grazing incidence to 0·02
+                    refractive index. The reflectivity varies from unity for grazing incidence to 0.02
                     for normal incidence. But for rays distributed as they would be in all directions
                     A. Ångström has computed, in this way, that a flat water surface gives out 94% of
                     the radiation from a black surface.
@@ -2672,10 +2672,10 @@
                     from observations made at large and small zenith distances of the sun, found the
                     distribution of energy in the solar spectrum outside the atmosphere; and then by
                     integrating with respect to wave length they found the total energy. Their mean
-                    value for this total is 1·93 calories <m>\text{cm}^{-2}\ \text{min}^{-1}</m> which is equivalent to
+                    value for this total is 1.93 calories <m>\text{cm}^{-2}\ \text{min}^{-1}</m> which is equivalent to
                     <!-- Original: (3) of Ch. 4/7/2 -->
                     <md>
-                        <mrow xml:id="ch4-eq-7-2-3" number="yes">1{\cdot}16\times 10^{11}\ \text{ergs cm}^{-2}\ \text{per mean solar day.}</mrow>
+                        <mrow xml:id="ch4-eq-7-2-3" number="yes">1.16\times 10^{11}\ \text{ergs cm}^{-2}\ \text{per mean solar day.}</mrow>
                     </md>
                     By simultaneous observations at different stations Abbot<!-- Original: footnote ‡ --><fn xml:id="ch4-fn-nature-1920"><pubtitle>Nature</pubtitle>,
                     July 29, 1920.</fn> has found evidence of small
@@ -2712,14 +2712,14 @@
                         <cell><m>5^{\text{h}}</m> to <m>11^{\text{h}}</m> local apparent time</cell>
                         <cell><m>11^{\text{h}}</m> to <m>17^{\text{h}}</m> local apparent time</cell>
                     </row>
-                    <row><cell>6200</cell><cell>0·522</cell><cell>0·693</cell></row>
-                    <row><cell>6000</cell><cell>0·523</cell><cell>0·706</cell></row>
-                    <row><cell>5800</cell><cell>0·528</cell><cell>0·718</cell></row>
-                    <row><cell>5600</cell><cell>0·531</cell><cell>0·729</cell></row>
-                    <row><cell>5400</cell><cell>0·535</cell><cell>0·740</cell></row>
-                    <row><cell>5200</cell><cell>0·537</cell><cell>0·750</cell></row>
-                    <row><cell>5000</cell><cell>0·539</cell><cell>0·759</cell></row>
-                    <row><cell>4800</cell><cell>0·541</cell><cell>0·766</cell></row>
+                    <row><cell>6200</cell><cell>0.522</cell><cell>0.693</cell></row>
+                    <row><cell>6000</cell><cell>0.523</cell><cell>0.706</cell></row>
+                    <row><cell>5800</cell><cell>0.528</cell><cell>0.718</cell></row>
+                    <row><cell>5600</cell><cell>0.531</cell><cell>0.729</cell></row>
+                    <row><cell>5400</cell><cell>0.535</cell><cell>0.740</cell></row>
+                    <row><cell>5200</cell><cell>0.537</cell><cell>0.750</cell></row>
+                    <row><cell>5000</cell><cell>0.539</cell><cell>0.759</cell></row>
+                    <row><cell>4800</cell><cell>0.541</cell><cell>0.766</cell></row>
                 </tabular>
             </paragraphs>
             <!-- Original: unnumbered centred subhead in bold type, page 59 -->
@@ -2932,26 +2932,26 @@
                         </row>
                         <row bottom="minor">
                             <cell>Mt. Whitney</cell>
-                            <cell>mean 1909, 1910</cell><cell>4420</cell><cell>595</cell><cell>0·082</cell><cell>0·884</cell>
-                            <cell>0·014 <m>\pm 0{\cdot}003</m></cell><cell>0·017 (17 Aug. 1910)</cell><cell>0·085</cell>
-                            <cell>0·127</cell><cell>0·042</cell><cell>0·014</cell><cell>0·092</cell>
+                            <cell>mean 1909, 1910</cell><cell>4420</cell><cell>595</cell><cell>0.082</cell><cell>0.884</cell>
+                            <cell>0.014 <m>\pm 0.003</m></cell><cell>0.017 (17 Aug. 1910)</cell><cell>0.085</cell>
+                            <cell>0.127</cell><cell>0.042</cell><cell>0.014</cell><cell>0.092</cell>
                         </row>
                         <row bottom="minor">
                             <cell>Mt. Wilson</cell>
-                            <cell>mean 1910</cell><cell>1780</cell><cell>circa 831</cell><cell>0·765</cell><cell>0·808</cell>
-                            <cell>0·023 <m>\pm 0{\cdot}001</m></cell><cell>0·047 (Oct. 1906)</cell><cell>0·122</cell>
-                            <cell>0·337</cell><cell>0·061</cell><cell>0·023</cell><cell>0·133</cell>
+                            <cell>mean 1910</cell><cell>1780</cell><cell>circa 831</cell><cell>0.765</cell><cell>0.808</cell>
+                            <cell>0.023 <m>\pm 0.001</m></cell><cell>0.047 (Oct. 1906)</cell><cell>0.122</cell>
+                            <cell>0.337</cell><cell>0.061</cell><cell>0.023</cell><cell>0.133</cell>
                         </row>
                         <row bottom="minor">
                             <cell>difference between Mt. Whitney and Mt. Wilson</cell>
-                            <cell/><cell>2640</cell><cell>236</cell><cell>0·683</cell><cell>0·076</cell>
-                            <cell>0·009</cell><cell>0·030</cell><cell>0·037</cell>
-                            <cell>0·210</cell><cell>0·010</cell><cell>0·009</cell><cell>0·041</cell>
+                            <cell/><cell>2640</cell><cell>236</cell><cell>0.683</cell><cell>0.076</cell>
+                            <cell>0.009</cell><cell>0.030</cell><cell>0.037</cell>
+                            <cell>0.210</cell><cell>0.010</cell><cell>0.009</cell><cell>0.041</cell>
                         </row>
                         <row>
                             <cell colspan="9">Energy descending at level of Mt. Whitney = unity minus absorption and scattering above Mt. Whitney</cell>
-                            <cell colspan="2">0·831</cell>
-                            <cell colspan="2">0·894</cell>
+                            <cell colspan="2">0.831</cell>
+                            <cell colspan="2">0.894</cell>
                         </row>
                     </tabular>
                 </table>
@@ -2982,19 +2982,19 @@
                     </row>
                     <row bottom="minor">
                         <cell>Air above Mt. Whitney</cell>
-                        <cell><m>2{\cdot}28\times 10^{-4}</m></cell>
-                        <cell><m>0{\cdot}76\times 10^{-4}</m></cell>
-                        <cell><m>0{\cdot}24\times 10^{-4}</m></cell>
-                        <cell><m>1{\cdot}60\times 10^{-4}</m></cell>
-                        <cell><m>0{\cdot}135\times 10^{-3}</m></cell>
+                        <cell><m>2.28\times 10^{-4}</m></cell>
+                        <cell><m>0.76\times 10^{-4}</m></cell>
+                        <cell><m>0.24\times 10^{-4}</m></cell>
+                        <cell><m>1.60\times 10^{-4}</m></cell>
+                        <cell><m>0.135\times 10^{-3}</m></cell>
                     </row>
                     <row>
                         <cell>Air between levels of Mt. Whitney and Mt. Wilson</cell>
-                        <cell><m>12{\cdot}8\times 10^{-4}</m></cell>
-                        <cell><m>0{\cdot}6\times 10^{-4}</m></cell>
-                        <cell><m>0{\cdot}43\times 10^{-4}</m></cell>
-                        <cell><m>1{\cdot}98\times 10^{-4}</m></cell>
-                        <cell><m>2{\cdot}83\times 10^{-3}</m></cell>
+                        <cell><m>12.8\times 10^{-4}</m></cell>
+                        <cell><m>0.6\times 10^{-4}</m></cell>
+                        <cell><m>0.43\times 10^{-4}</m></cell>
+                        <cell><m>1.98\times 10^{-4}</m></cell>
+                        <cell><m>2.83\times 10^{-3}</m></cell>
                     </row>
                 </tabular>
                 <!-- The note is set in small type under the table. -->
@@ -3489,13 +3489,13 @@
                     <md>
                         <mrow>(\text{mass})\times(\text{ordinary temperature})\times(\text{specific heat at constant pressure}),</mrow>
                     </md>
-                    and this will be <m>\gamma_p(p/p')^{0{\cdot}29}</m> times the flux of <m>Z</m>.
+                    and this will be <m>\gamma_p(p/p')^{0.29}</m> times the flux of <m>Z</m>.
                 </p>
                 <p>
                     That is to say the flux of heat will be, in dry air,
                     <!-- Original: (21) of Ch. 4/8/0 -->
                     <md>
-                        <mrow xml:id="ch4-eq-8-0-21" number="yes">-\gamma_p\left(\frac{p}{p'}\right)^{0{\cdot}29}c\frac{\partial\tau}{\partial h}.</mrow>
+                        <mrow xml:id="ch4-eq-8-0-21" number="yes">-\gamma_p\left(\frac{p}{p'}\right)^{0.29}c\frac{\partial\tau}{\partial h}.</mrow>
                     </md>
                 </p>
                 <p>
@@ -3597,11 +3597,11 @@
                     </row>
                     <!-- The heights "21 to 305" and the remark "Eiffel Tower winds" are each joined by a brace to both rows. -->
                     <row>
-                        <cell>83</cell><cell>6·8</cell><cell>0·4?</cell><cell>2·4</cell><cell>21 to 305</cell>
+                        <cell>83</cell><cell>6.8</cell><cell>0.4?</cell><cell>2.4</cell><cell>21 to 305</cell>
                         <cell>239</cell><cell>2100</cell><cell>Paris, winter</cell><cell>Eiffel Tower winds</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>113</cell><cell>4·1</cell><cell>0·8?</cell><cell>1·6</cell><cell/>
+                        <cell>113</cell><cell>4.1</cell><cell>0.8?</cell><cell>1.6</cell><cell/>
                         <cell>205</cell><cell>2100</cell><cell>Paris, summer</cell><cell/>
                     </row>
                     <row>
@@ -3621,11 +3621,11 @@
                         <cell>330</cell><cell/><cell/><cell/>
                     </row>
                     <row>
-                        <cell>0·9 to 8·0</cell><cell>mean 2·0</cell><cell>mean 1·8</cell><cell>mean 6·0</cell><cell>0 to 200</cell>
+                        <cell>0.9 to 8.0</cell><cell>mean 2.0</cell><cell>mean 1.8</cell><cell>mean 6.0</cell><cell>0 to 200</cell>
                         <cell/><cell/><cell>Sea, Newfoundland</cell><cell><q>Scotia</q> kites</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>0·9 to 4·8</cell><cell>1·8</cell><cell>3·4</cell><cell>0·9</cell><cell>0 to 200</cell>
+                        <cell>0.9 to 4.8</cell><cell>1.8</cell><cell>3.4</cell><cell>0.9</cell><cell>0 to 200</cell>
                         <cell>440</cell><cell>1000?</cell><cell>Sea</cell><cell>1913, Aug. <m>2^{\text{d}}\,11^{\text{h}}</m></cell>
                     </row>
                     <row>
@@ -3633,23 +3633,23 @@
                     </row>
                     <!-- "2·6 for 0 to 500 at 8 a.m." is joined by a brace to the rows 9 to 209 ... 309 to 509; "564" is joined by a brace to the rows 9 to 209 ... 9 to 3009; "Anem. 900" and "Lindenberg" stand against the same group. -->
                     <row>
-                        <cell>0·9</cell><cell/><cell/><cell/><cell>0 to 9</cell>
+                        <cell>0.9</cell><cell/><cell/><cell/><cell>0 to 9</cell>
                         <cell/><cell/><cell>Stevenson and Hellmann obsns.</cell><cell/>
                     </row>
                     <row>
-                        <cell>40</cell><cell>2·6</cell><cell>1·7</cell><cell>2·6 for 0 to 500 at 8 a.m.</cell><cell>9 to 209</cell>
+                        <cell>40</cell><cell>2.6</cell><cell>1.7</cell><cell>2.6 for 0 to 500 at 8 a.m.</cell><cell>9 to 209</cell>
                         <cell>564</cell><cell>Anem. 900</cell><cell>Lindenberg</cell><cell/>
                     </row>
                     <row>
-                        <cell>50</cell><cell>0·5</cell><cell>0·8</cell><cell/><cell>109 to 309</cell>
+                        <cell>50</cell><cell>0.5</cell><cell>0.8</cell><cell/><cell>109 to 309</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
-                        <cell>50</cell><cell>0·1</cell><cell>0·2</cell><cell/><cell>209 to 409</cell>
+                        <cell>50</cell><cell>0.1</cell><cell>0.2</cell><cell/><cell>209 to 409</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
-                        <cell>60</cell><cell>0·0</cell><cell>0·0</cell><cell/><cell>309 to 509</cell>
+                        <cell>60</cell><cell>0.0</cell><cell>0.0</cell><cell/><cell>309 to 509</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
@@ -3667,15 +3667,15 @@
                         <cell colspan="9" halign="left">[30 assumed as basis at height of 200]</cell>
                     </row>
                     <row>
-                        <cell>2·6</cell><cell/><cell/><cell/><cell>9</cell>
+                        <cell>2.6</cell><cell/><cell/><cell/><cell>9</cell>
                         <cell/><cell/><cell/><cell>Hellmann, Anemometers</cell>
                     </row>
                     <row>
-                        <cell>1·3</cell><cell/><cell/><cell/><cell>2</cell>
+                        <cell>1.3</cell><cell/><cell/><cell/><cell>2</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row bottom="minor">
-                        <cell>1·1</cell><cell/><cell/><cell/><cell>1</cell>
+                        <cell>1.1</cell><cell/><cell/><cell/><cell>1</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
@@ -3683,15 +3683,15 @@
                     </row>
                     <!-- "640", "1000?" and "Sea" are joined by a brace to all three rows. -->
                     <row>
-                        <cell>140</cell><cell>0·08</cell><cell>0·00</cell><cell>1·7 (zero near sea)</cell><cell>0 to 1200</cell>
+                        <cell>140</cell><cell>0.08</cell><cell>0.00</cell><cell>1.7 (zero near sea)</cell><cell>0 to 1200</cell>
                         <cell>640</cell><cell>1000?</cell><cell>Sea</cell><cell>Trade wind</cell>
                     </row>
                     <row>
-                        <cell>260</cell><cell>0·01</cell><cell>0·32</cell><cell>2·6</cell><cell>1200 to 1800</cell>
+                        <cell>260</cell><cell>0.01</cell><cell>0.32</cell><cell>2.6</cell><cell>1200 to 1800</cell>
                         <cell/><cell/><cell/><cell>Intermediate layer</cell>
                     </row>
                     <row>
-                        <cell>90</cell><cell>0·07</cell><cell>0·02</cell><cell>2·6</cell><cell>1800 to 2000</cell>
+                        <cell>90</cell><cell>0.07</cell><cell>0.02</cell><cell>2.6</cell><cell>1800 to 2000</cell>
                         <cell/><cell/><cell/><cell>Anti-trade wind</cell>
                     </row>
                 </tabular>
@@ -3796,7 +3796,7 @@
                         <cell colspan="9">L. F. Richardson (<xref ref="ch4-bib-eddy-32" text="custom">32</xref>). From irregularities in the flight of a free balloon observed by Capt. Cave with two theodolites.</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>6</cell><cell>0·2</cell><cell>0·1</cell><cell><m>10^{\text{h}}</m> in February</cell><cell>1000</cell>
+                        <cell>6</cell><cell>0.2</cell><cell>0.1</cell><cell><m>10^{\text{h}}</m> in February</cell><cell>1000</cell>
                         <cell>700</cell><cell/><cell>Hills 150 m. high</cell><cell/>
                     </row>
                     <row>
@@ -3812,7 +3812,7 @@
                         <cell/><cell/><cell>Moor</cell><cell/>
                     </row>
                     <row>
-                        <cell>0·16</cell><cell>13</cell><cell>?</cell><cell>13?</cell><cell>3·4</cell>
+                        <cell>0.16</cell><cell>13</cell><cell>?</cell><cell>13?</cell><cell>3.4</cell>
                         <cell>120</cell><cell>340</cell><cell>Flat fields</cell><cell>Bibliog. (<xref ref="ch4-bib-eddy-32" text="custom">32</xref>), fig. 3</cell>
                     </row>
                     <row>
@@ -3888,8 +3888,8 @@
                     </row>
                     <!-- The first entry is "0·006 to 0·38" with a brace. -->
                     <row>
-                        <cell>0·006 to 0·38</cell><cell>0·15<!-- Original: footnote *, printed at the foot of the page; PreTeXt allows only a table note (tn) in a table --><tn>This figure is a rough estimate of the mean <em>square</em> of <m>\partial v/\partial h</m> derived from G. M. B. Dobson's diagram in
-                        <pubtitle>Q. J. R. Met. Soc.</pubtitle>, Jan. 1920, p. 55.</tn></cell><cell>0·0</cell><cell>1·5</cell><cell>8500</cell>
+                        <cell>0.006 to 0.38</cell><cell>0.15<!-- Original: footnote *, printed at the foot of the page; PreTeXt allows only a table note (tn) in a table --><tn>This figure is a rough estimate of the mean <em>square</em> of <m>\partial v/\partial h</m> derived from G. M. B. Dobson's diagram in
+                        <pubtitle>Q. J. R. Met. Soc.</pubtitle>, Jan. 1920, p. 55.</tn></cell><cell>0.0</cell><cell>1.5</cell><cell>8500</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
@@ -3897,7 +3897,7 @@
                         <cell/><cell/><cell/><cell/>
                     </row>
                     <row>
-                        <cell>0·8 or less</cell><cell/><cell/><cell/><cell>0·5</cell>
+                        <cell>0.8 or less</cell><cell/><cell/><cell/><cell>0.5</cell>
                         <cell/><cell/><cell/><cell/>
                     </row>
                 </tabular>
@@ -3916,7 +3916,7 @@
                     <col halign="center"/>
                     <!-- The column heads are not repeated: the columns are those of the tables above.  The page prints the footnote mark * after 0·15 here too, for the same footnote, which is attached as a table note to the same figure in the table for water. -->
                     <row>
-                        <cell><m>c</m> 0·001?</cell><cell>0·15</cell><cell>0·0</cell><cell>2·8</cell><cell>10000</cell>
+                        <cell><m>c</m> 0.001?</cell><cell>0.15</cell><cell>0.0</cell><cell>2.8</cell><cell>10000</cell>
                         <cell/><cell/><cell/><cell>Wigand's Observation, <pubtitle>Met. Zeit.</pubtitle>, 33, 433 (1916).</cell>
                     </row>
                 </tabular>
@@ -3968,19 +3968,19 @@
                     </row>
                     <!-- "Sea Newfoundland banks" is joined by a brace to all four rows; in the last two rows "zero", "zero?" and "1000?" are each joined by a brace to both rows.  The year 1913 stands above the remarks. -->
                     <row>
-                        <cell>1·6</cell><cell>11·3</cell><cell>0·3</cell><cell>8·7</cell><cell>0 to 170</cell>
+                        <cell>1.6</cell><cell>11.3</cell><cell>0.3</cell><cell>8.7</cell><cell>0 to 170</cell>
                         <cell>440</cell><cell>1000?</cell><cell>Sea Newfoundland banks</cell><cell>1913 July 29</cell>
                     </row>
                     <row>
-                        <cell>3·0</cell><cell>1·8</cell><cell>3·4</cell><cell>0·9</cell><cell>0 to 200</cell>
+                        <cell>3.0</cell><cell>1.8</cell><cell>3.4</cell><cell>0.9</cell><cell>0 to 200</cell>
                         <cell>440</cell><cell>1000?</cell><cell/><cell>Aug. <m>2^{\text{d}}\,11^{\text{h}}</m></cell>
                     </row>
                     <row>
-                        <cell>3·1</cell><cell>zero</cell><cell>zero?</cell><cell>8·7</cell><cell>0 to 370</cell>
+                        <cell>3.1</cell><cell>zero</cell><cell>zero?</cell><cell>8.7</cell><cell>0 to 370</cell>
                         <cell>220</cell><cell>1000?</cell><cell/><cell>Aug. <m>4^{\text{d}}\,19^{\text{h}}</m></cell>
                     </row>
                     <row bottom="minor">
-                        <cell>4·1</cell><cell/><cell/><cell>1·3</cell><cell>370 to 770</cell>
+                        <cell>4.1</cell><cell/><cell/><cell>1.3</cell><cell>370 to 770</cell>
                         <cell>220</cell><cell/><cell/><cell/>
                     </row>
                     <row>
@@ -4000,11 +4000,11 @@
                         <cell>208</cell><cell/><cell/><cell>July</cell>
                     </row>
                     <row>
-                        <cell>54</cell><cell>8·7</cell><cell>0·8</cell><cell>1·8</cell><cell>18 to 302</cell>
+                        <cell>54</cell><cell>8.7</cell><cell>0.8</cell><cell>1.8</cell><cell>18 to 302</cell>
                         <cell>238</cell><cell/><cell>Paris</cell><cell>Jan.</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>221</cell><cell>3·6</cell><cell>0·2</cell><cell>0·7</cell><cell/>
+                        <cell>221</cell><cell>3.6</cell><cell>0.2</cell><cell>0.7</cell><cell/>
                         <cell>206</cell><cell/><cell/><cell>June</cell>
                     </row>
                     <row>
@@ -4012,23 +4012,23 @@
                     </row>
                     <!-- "197 to 302" is joined by a brace to the first four rows; "2100" and "Paris" to all five. -->
                     <row>
-                        <cell>31·2</cell><cell/><cell/><cell>1·77</cell><cell>197 to 302</cell>
+                        <cell>31.2</cell><cell/><cell/><cell>1.77</cell><cell>197 to 302</cell>
                         <cell>228</cell><cell>2100</cell><cell>Paris</cell><cell>Spring</cell>
                     </row>
                     <row>
-                        <cell>46·5</cell><cell/><cell/><cell>1·61</cell><cell/>
+                        <cell>46.5</cell><cell/><cell/><cell>1.61</cell><cell/>
                         <cell>205</cell><cell/><cell/><cell>Summer</cell>
                     </row>
                     <row>
-                        <cell>10·6</cell><cell/><cell/><cell>1·98</cell><cell/>
+                        <cell>10.6</cell><cell/><cell/><cell>1.98</cell><cell/>
                         <cell>290</cell><cell/><cell/><cell>Autumn</cell>
                     </row>
                     <row>
-                        <cell>9·9</cell><cell/><cell/><cell>2·47</cell><cell/>
+                        <cell>9.9</cell><cell/><cell/><cell>2.47</cell><cell/>
                         <cell>238</cell><cell/><cell/><cell>Winter</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>9·2</cell><cell/><cell/><cell/><cell>2 to 123</cell>
+                        <cell>9.2</cell><cell/><cell/><cell/><cell>2 to 123</cell>
                         <cell/><cell/><cell/><cell>Year</cell>
                     </row>
                     <row>
@@ -4036,27 +4036,27 @@
                     </row>
                     <!-- Each height range is joined by a brace to three rows. -->
                     <row>
-                        <cell>0·6</cell><cell/><cell/><cell/><cell>1·2 to 14</cell>
+                        <cell>0.6</cell><cell/><cell/><cell/><cell>1.2 to 14</cell>
                         <cell/><cell/><cell/><cell>cold</cell>
                     </row>
                     <row>
-                        <cell>0·7</cell><cell/><cell/><cell/><cell/>
+                        <cell>0.7</cell><cell/><cell/><cell/><cell/>
                         <cell/><cell/><cell/><cell>hot</cell>
                     </row>
                     <row>
-                        <cell>2·8</cell><cell/><cell/><cell/><cell/>
+                        <cell>2.8</cell><cell/><cell/><cell/><cell/>
                         <cell/><cell/><cell/><cell>rainy</cell>
                     </row>
                     <row>
-                        <cell>4·6</cell><cell/><cell/><cell/><cell>31·7 to 50·6</cell>
+                        <cell>4.6</cell><cell/><cell/><cell/><cell>31.7 to 50.6</cell>
                         <cell/><cell/><cell/><cell>cold</cell>
                     </row>
                     <row>
-                        <cell>3·3</cell><cell/><cell/><cell/><cell/>
+                        <cell>3.3</cell><cell/><cell/><cell/><cell/>
                         <cell/><cell/><cell/><cell>hot</cell>
                     </row>
                     <row>
-                        <cell>7·4</cell><cell/><cell/><cell/><cell/>
+                        <cell>7.4</cell><cell/><cell/><cell/><cell/>
                         <cell/><cell/><cell/><cell>rainy</cell>
                     </row>
                 </tabular>
@@ -4065,27 +4065,27 @@
             <p>
                 <em>A. Ångström</em> (<xref ref="ch4-bib-eddy-27" text="custom">27</xref>) <em>by observing, during the polar night, the net radiation leaving
                 a surface of snow</em>, which he assumes<fn xml:id="ch4-corrected-6">The original prints <q>asumes</q>, an apparent typo for <q>assumes</q>.</fn> to be a full radiator, and by observing also the
-                temperature gradient in the first 0·6 metre of air above the surface, and by allowing
+                temperature gradient in the first 0.6 metre of air above the surface, and by allowing
                 for the conduction through the snow, found an eddy flux of heat equal to
                 <md>
-                    <mrow>-0{\cdot}03\,\partial\theta/\partial h\ \text{grm cal cm}^{-2}\ \text{sec}^{-1}.</mrow>
+                    <mrow>-0.03\,\partial\theta/\partial h\ \text{grm cal cm}^{-2}\ \text{sec}^{-1}.</mrow>
                 </md>
                 As the up-grade of temperature was so large<mdash/>at the rate of about 4400<degree/> C per
                 kilometre<mdash/>we may neglect pressure variations, and by taking the standard pressure as
                 that at the surface, we may put <m>\partial\tau/\partial h=\partial\theta/\partial h</m>. It follows that
                 <md>
-                    <mrow>-\gamma_p\,.\,c\,.\,\partial\theta/\partial h=-0{\cdot}03\,\partial\theta/\partial h</mrow>
+                    <mrow>-\gamma_p\,.\,c\,.\,\partial\theta/\partial h=-0.03\,\partial\theta/\partial h</mrow>
                 </md>
                 if energy is expressed in calories.
             </p>
             <p>
-                Whence as <m>\gamma_p=0{\cdot}24</m> g-cal <m>\text{grm}^{-1}\ \text{degree}^{-1}</m>, it appears that
+                Whence as <m>\gamma_p=0.24</m> g-cal <m>\text{grm}^{-1}\ \text{degree}^{-1}</m>, it appears that
                 <md>
-                    <mrow>c=0{\cdot}12.</mrow>
+                    <mrow>c=0.12.</mrow>
                 </md>
             </p>
             <p>
-                The mean wind velocity was 2·8 metres per second at a height of 15 metres above
+                The mean wind velocity was 2.8 metres per second at a height of 15 metres above
                 ground.
                 <md>
                     <mrow>\frac{g}{\gamma_p}\frac{\partial\sigma}{\partial h}\ \text{comes to}\ 1650\times 10^{-4}\ \text{sec}^{-2}.</mrow>
@@ -4120,7 +4120,7 @@
                     A single computation quoted on <xref ref="ch4-table-eddy-viscosity-continued" text="custom">page 73</xref> shows <m>c_v</m> at a height of 400 metres to be
                     seven times greater across the wind than along it<!-- Original: footnote † --><fn xml:id="ch4-fn-errata-phil-trans">Errata
                     in the paper referred to, <pubtitle>Phil. Trans.</pubtitle> A, Vol. 221, p. 5, Table II. Delete the data at a
-                    height of 1·0 and 0·8 kilometres. The unit for the rates of mean shearing should be <m>10^{-3}</m> not <m>10^{+3}</m>.</fn>. This problem deserves further
+                    height of 1.0 and 0.8 kilometres. The unit for the rates of mean shearing should be <m>10^{-3}</m> not <m>10^{+3}</m>.</fn>. This problem deserves further
                     attention. The columns containing <m>(\partial v_X/\partial h)^2</m>, <m>(\partial v_Y/\partial h)^2</m> and <m>g/\gamma_p\,.\,\partial\sigma/\partial h</m> have been
                     added because of their relation to the criterion of turbulence. Here <m>\sigma</m> is the entropy
                     per mass, so <m>g/\gamma_p\,.\,\partial\sigma/\partial h</m> is negative for a thermally unstable atmosphere, zero in an
@@ -4199,7 +4199,7 @@
                     <caption>The numbers are <m>\log_{10}</m> of <m>10^4c</m>. See description on <xref ref="ch4-sec-8-1-diagram" text="custom">p. 79</xref>.</caption>
                     <image width="75%">
                         <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-2.pdf, which stays beside it. -->
-                        <description><p>Diagram with a logarithmic vertical scale of height above ground from 10 cm to 100 km, and a horizontal scale of the angle <m>\tan^{-1}\left[\left\{\left(\frac{\partial v_x}{\partial h}\right)^2+\left(\frac{\partial v_y}{\partial h}\right)^2\right\}\Big/\frac{g}{\gamma_p}\frac{\partial\sigma}{\partial h}\right]</m>, the ratio of the sum of the squares of the vertical shears of the two horizontal velocity components to (g over gamma_p) times the vertical gradient of entropy, from 0 to 120 degrees. Each observation is a symbol enclosing the logarithm to base 10 of <m>10^4c</m>: a triangle for potential temperature, a square for velocity, a diamond for water, a pentagon for carbon dioxide, a circle for artificial smoke. Plotted values include 1 and 3 near 10 km; 4·3, 4·6, 4·5, 5·6 and 6·0 near 100 m to 1 km; 6·0, 6·4, 7·0, 6·1 near 1 km at 90 degrees; 3·2, 5·4 and 4·8 between 1 m and 10 m; 3·1 below 1 m. Curves join some of the points, one of them dashed.</p></description>
+                        <description><p>Diagram with a logarithmic vertical scale of height above ground from 10 cm to 100 km, and a horizontal scale of the angle <m>\tan^{-1}\left[\left\{\left(\frac{\partial v_x}{\partial h}\right)^2+\left(\frac{\partial v_y}{\partial h}\right)^2\right\}\Big/\frac{g}{\gamma_p}\frac{\partial\sigma}{\partial h}\right]</m>, the ratio of the sum of the squares of the vertical shears of the two horizontal velocity components to (g over gamma_p) times the vertical gradient of entropy, from 0 to 120 degrees. Each observation is a symbol enclosing the logarithm to base 10 of <m>10^4c</m>: a triangle for potential temperature, a square for velocity, a diamond for water, a pentagon for carbon dioxide, a circle for artificial smoke. Plotted values include 1 and 3 near 10 km; 4.3, 4.6, 4.5, 5.6 and 6.0 near 100 m to 1 km; 6.0, 6.4, 7.0, 6.1 near 1 km at 90 degrees; 3.2, 5.4 and 4.8 between 1 m and 10 m; 3.1 below 1 m. Curves join some of the points, one of them dashed.</p></description>
                         <prefigure xmlns="https://prefigure.org" label="ch4-figure-2-diagram">
                             <diagram dimensions="(1571,1729)" margins="(0,0,0,0)">
                               <coordinates bbox="(0,0,1571,1729)">
@@ -4288,27 +4288,27 @@
 
                                 <!-- observations: triangles (tau) -->
                                 <polygon at="tri-31" closed="yes" stroke="black" thickness="5" points="((333,492),(278,423),(392,420))"/>
-                                <label at="lab-tri-31" anchor="(334,445)" alignment="c" scale="2"><m>3{\cdot}1</m></label>
+                                <label at="lab-tri-31" anchor="(334,445)" alignment="c" scale="2"><m>3.1</m></label>
                                 <polygon at="tri-45" closed="yes" stroke="black" thickness="5" points="((642.7,1106),(590,1042),(698.8,1036))"/>
-                                <label at="lab-tri-45" anchor="(645,1060)" alignment="c" scale="2"><m>4{\cdot}5</m></label>
+                                <label at="lab-tri-45" anchor="(645,1060)" alignment="c" scale="2"><m>4.5</m></label>
 
                                 <!-- squares (v) -->
                                 <polygon at="sq-48" closed="yes" stroke="black" thickness="5" points="((474.5,1127.5),(538,1127.5),(538,1181.5),(474.5,1181.5))"/>
-                                <label at="lab-sq-48" anchor="(506,1154)" alignment="c" scale="2"><m>4{\cdot}8</m></label>
+                                <label at="lab-sq-48" anchor="(506,1154)" alignment="c" scale="2"><m>4.8</m></label>
                                 <polygon at="sq-46" closed="yes" stroke="black" thickness="5" points="((472.5,988),(530,988),(530,1042.5),(472.5,1042.5))"/>
-                                <label at="lab-sq-46" anchor="(501,1015)" alignment="c" scale="2"><m>4{\cdot}6</m></label>
+                                <label at="lab-sq-46" anchor="(501,1015)" alignment="c" scale="2"><m>4.6</m></label>
                                 <polygon at="sq-56" closed="yes" stroke="black" thickness="5" points="((804,989.5),(868.5,989.5),(868.5,1047),(804,1047))"/>
-                                <label at="lab-sq-56" anchor="(836,1018)" alignment="c" scale="2"><m>5{\cdot}6</m></label>
+                                <label at="lab-sq-56" anchor="(836,1018)" alignment="c" scale="2"><m>5.6</m></label>
                                 <polygon at="sq-60-low" closed="yes" stroke="black" thickness="5" points="((932.5,1037.5),(1000,1037.5),(1000,1091),(932.5,1091))"/>
-                                <label at="lab-sq-60-low" anchor="(966,1064)" alignment="c" scale="2"><m>6{\cdot}0</m></label>
+                                <label at="lab-sq-60-low" anchor="(966,1064)" alignment="c" scale="2"><m>6.0</m></label>
                                 <polygon at="sq-60" closed="yes" stroke="black" thickness="5" points="((1162,1302),(1224.5,1302),(1224.5,1345),(1162,1345))"/>
-                                <label at="lab-sq-60" anchor="(1193,1323)" alignment="c" scale="2"><m>6{\cdot}0</m></label>
+                                <label at="lab-sq-60" anchor="(1193,1323)" alignment="c" scale="2"><m>6.0</m></label>
                                 <polygon at="sq-64" closed="yes" stroke="black" thickness="5" points="((1165.5,1251.5),(1235,1251.5),(1235,1291),(1165.5,1291))"/>
-                                <label at="lab-sq-64" anchor="(1200,1271)" alignment="c" scale="2"><m>6{\cdot}4</m></label>
+                                <label at="lab-sq-64" anchor="(1200,1271)" alignment="c" scale="2"><m>6.4</m></label>
                                 <polygon at="sq-70" closed="yes" stroke="black" thickness="5" points="((1164.5,1203.5),(1229.5,1203.5),(1229.5,1240),(1164.5,1240))"/>
-                                <label at="lab-sq-70" anchor="(1197,1222)" alignment="c" scale="2"><m>7{\cdot}0</m></label>
+                                <label at="lab-sq-70" anchor="(1197,1222)" alignment="c" scale="2"><m>7.0</m></label>
                                 <polygon at="sq-61" closed="yes" stroke="black" thickness="5" points="((1161.5,1148.5),(1214.5,1148.5),(1214.5,1195.5),(1161.5,1195.5))"/>
-                                <label at="lab-sq-61" anchor="(1188,1172)" alignment="c" scale="2"><m>6{\cdot}1</m></label>
+                                <label at="lab-sq-61" anchor="(1188,1172)" alignment="c" scale="2"><m>6.1</m></label>
 
                                 <!-- diamond (mu) and pentagon (CO2) -->
                                 <polygon at="dia-3" closed="yes" stroke="black" thickness="5" points="((243.7,1472),(267,1438.4),(228.7,1412),(204,1449.6))"/>
@@ -4318,11 +4318,11 @@
 
                                 <!-- circles (artificial smoke) -->
                                 <circle at="circ-32" center="(670.5,609)" radius="34" stroke="black" thickness="4.5"/>
-                                <label at="lab-circ-32" anchor="(670.5,609)" alignment="c" scale="2"><m>3{\cdot}2</m></label>
+                                <label at="lab-circ-32" anchor="(670.5,609)" alignment="c" scale="2"><m>3.2</m></label>
                                 <circle at="circ-54" center="(1189,718)" radius="32" stroke="black" thickness="4.5"/>
-                                <label at="lab-circ-54" anchor="(1189,718)" alignment="c" scale="2"><m>5{\cdot}4</m></label>
+                                <label at="lab-circ-54" anchor="(1189,718)" alignment="c" scale="2"><m>5.4</m></label>
                                 <circle at="circ-48" center="(1478.5,636.5)" radius="31" stroke="black" thickness="4.5"/>
-                                <label at="lab-circ-48" anchor="(1478.5,636.5)" alignment="c" scale="2"><m>4{\cdot}8</m></label>
+                                <label at="lab-circ-48" anchor="(1478.5,636.5)" alignment="c" scale="2"><m>4.8</m></label>
 
                                 <!-- legend -->
                                 <label at="lab-notation-1" anchor="(298,148)" alignment="c" scale="2.2"><m>\text{Notation}</m></label>
@@ -4456,7 +4456,7 @@
                 <p xml:id="ch4-sec-8-1-diagram">
                     The observations in the tables have, as far as possible, been shown in the diagram.
                     Special scales have been necessary. The numbers in the body of the diagram are
-                    <m>4+\log_{10}c</m>, so that the molecular viscosity would be represented by 0·2. The
+                    <m>4+\log_{10}c</m>, so that the molecular viscosity would be represented by 0.2. The
                     ordinate is the logarithm of the height. The peculiar function chosen for the abscissa
                     has the following advantages: (i) it does not commit us in the derivation of the
                     criterion to supposing that the eddy-viscosity <m>c_v</m> is equal to the eddy-conductivity
@@ -4465,7 +4465,7 @@
                     expect no eddies. The stability used in the diagram is that of the lowest layer
                     which happens to be given in the tables. This interim procedure is due to be improved
                     when there is a better understanding of how eddies diffuse. In particular the
-                    observations at 8·5 and 10 km have been plotted against the stability at their own
+                    observations at 8.5 and 10 km have been plotted against the stability at their own
                     height. Many of the observations refer to a considerable vertical range. In this
                     case they have been plotted against the mean height, not against the mean of its
                     logarithm.
@@ -4619,7 +4619,7 @@
                     dry or at least clear. In the troposphere, on the average, <m>\tau</m> only varies by 5 or 10%
                     of itself in the thickness of a stratum, so that it does not much matter whether we
                     take an arithmetic, geometric, or harmonic mean. <em>For dry air</em> exactly, and very
-                    closely for clear air, <m>\tau=\theta(p'/p)^{0{\cdot}289}</m>, (10)
+                    closely for clear air, <m>\tau=\theta(p'/p)^{0.289}</m>, (10)
                 </p>
                 <p>
                     where <m>p'</m> is the standard pressure used in defining <m>\tau</m>, so that the vertical static equation
@@ -4627,8 +4627,8 @@
                     <pubtitle>Dynamische Meteorologie</pubtitle>, § 70.</fn>
                     <!-- Original: (11) and (12) of Ch. 4/8/2, with "whence" at the left margin before (12).  In (12) the first exponent prints 0·280 (PDF 99, read at zoom), the second 0·289. -->
                     <md>
-                        <mrow xml:id="ch4-eq-8-2-11" number="yes">\amp \frac{\partial p}{\partial h}=-g\rho=-\frac{gp}{b\theta}=-\frac{gp}{b\tau}\left(\frac{p'}{p}\right)^{0{\cdot}289},</mrow>
-                        <mrow xml:id="ch4-eq-8-2-12" number="yes">\text{whence}\quad \amp \tau=-0{\cdot}289\frac{g}{b}(p')^{0{\cdot}289}\,.\,\frac{dh}{d(p^{0{\cdot}289})}.</mrow>
+                        <mrow xml:id="ch4-eq-8-2-11" number="yes">\amp \frac{\partial p}{\partial h}=-g\rho=-\frac{gp}{b\theta}=-\frac{gp}{b\tau}\left(\frac{p'}{p}\right)^{0.289},</mrow>
+                        <mrow xml:id="ch4-eq-8-2-12" number="yes">\text{whence}\quad \amp \tau=-0.289\frac{g}{b}(p')^{0.289}\,.\,\frac{dh}{d(p^{0.289})}.</mrow>
                     </md>
                 </p>
                 <!-- page 82 (PDF 100) -->
@@ -4637,9 +4637,9 @@
                     formula:
                     <!-- Original: (13) of Ch. 4/8/2 -->
                     <md>
-                        <mrow xml:id="ch4-eq-8-2-13" number="yes">\bar{\tau}_{64}=-0{\cdot}289\frac{g}{b}(p')^{0{\cdot}289}\,.\,\frac{h_6-h_4}{p_6{}^{0{\cdot}289}-p_4{}^{0{\cdot}289}}.</mrow>
+                        <mrow xml:id="ch4-eq-8-2-13" number="yes">\bar{\tau}_{64}=-0.289\frac{g}{b}(p')^{0.289}\,.\,\frac{h_6-h_4}{p_6{}^{0.289}-p_4{}^{0.289}}.</mrow>
                     </md>
-                    Tables of 0·289th powers would be a useful aid.
+                    Tables of 0.289th powers would be a useful aid.
                 </p>
                 <p>
                     For cloudy air we come in for more complications, as in
@@ -4684,8 +4684,8 @@
                     <cell>Velocity at 305 m Eiffel Tower <m>\text{cm sec}^{-1}</m></cell>
                     <cell/>
                 </row>
-                <row><cell>0·40</cell><cell>234</cell><cell>982</cell><cell>Winter</cell></row>
-                <row><cell>0·29</cell><cell>209</cell><cell>777</cell><cell>Summer</cell></row>
+                <row><cell>0.40</cell><cell>234</cell><cell>982</cell><cell>Winter</cell></row>
+                <row><cell>0.29</cell><cell>209</cell><cell>777</cell><cell>Summer</cell></row>
             </tabular>
             <p>
                 Hesselberg and Sverdrup <xref ref="ch4-bib-eddy-14" text="custom">(14)</xref>, treating the same data by a different method, confirm
@@ -4712,9 +4712,9 @@
                     <cell>Gradient wind <m>\text{cm sec}^{-1}</m></cell>
                     <cell><m>\bar{m}</m> <m>\text{grm sec}^{-1}\ \text{cm}^{-2}</m></cell>
                 </row>
-                <row><cell>0·31</cell><cell>460</cell><cell><mdash/></cell></row>
-                <row><cell>1·37</cell><cell>910</cell><cell><mdash/></cell></row>
-                <row><cell>2·44</cell><cell>1560</cell><cell>1·70</cell></row>
+                <row><cell>0.31</cell><cell>460</cell><cell><mdash/></cell></row>
+                <row><cell>1.37</cell><cell>910</cell><cell><mdash/></cell></row>
+                <row><cell>2.44</cell><cell>1560</cell><cell>1.70</cell></row>
             </tabular>
             <p>
                 As velocity varies so rapidly with height near the surface it may well be that the
@@ -4764,7 +4764,7 @@
                     <cell>Height</cell><cell>Mean velocity</cell><cell>Stress dragging lower air to right of wind</cell><cell>Probable error</cell>
                 </row>
                 <row>
-                    <cell>200 cm</cell><cell>145 <m>\text{cm sec}^{-1}</m></cell><cell><m>+0{\cdot}48</m> <m>\text{dyne cm}^{-2}</m></cell><cell>0·20</cell>
+                    <cell>200 cm</cell><cell>145 <m>\text{cm sec}^{-1}</m></cell><cell><m>+0.48</m> <m>\text{dyne cm}^{-2}</m></cell><cell>0.20</cell>
                 </row>
             </tabular>
             <!-- page 84 (PDF 102) -->
@@ -4793,59 +4793,59 @@
                         <cell><m>\bar{\xi}_{G8}</m> for use in Ch. 4/8/5 <m>\text{grm}^2\ \text{cm}^{-2}\ \text{sec}^{-5}</m></cell>
                     </row>
                     <row bottom="minor">
-                        <cell>Eskdalemuir</cell><cell>55·3<degree/></cell><cell>0·72</cell><cell>6·7</cell><cell><m>-8^\circ</m></cell>
-                        <cell><m>+2{\cdot}9</m></cell><cell><m>+1{\cdot}9</m></cell>
-                        <cell>Mean of 39 observations in 1913 and 1914. Light winds omitted</cell><cell><m>2{\cdot}9\times 10^5</m></cell>
+                        <cell>Eskdalemuir</cell><cell>55.3<degree/></cell><cell>0.72</cell><cell>6.7</cell><cell><m>-8^\circ</m></cell>
+                        <cell><m>+2.9</m></cell><cell><m>+1.9</m></cell>
+                        <cell>Mean of 39 observations in 1913 and 1914. Light winds omitted</cell><cell><m>2.9\times 10^5</m></cell>
                     </row>
                     <row bottom="minor">
-                        <cell>Lindenberg</cell><cell>52·2<degree/></cell><cell>1·24</cell><cell>1·0</cell><cell>26<degree/></cell>
-                        <cell><m>+1{\cdot}5</m></cell><cell><m>+0{\cdot}05</m></cell>
-                        <cell>General mean. E. Gold, Met. Office, <pubtitle>Geophys. Mem.</pubtitle>, V. p. 143</cell><cell><m>1{\cdot}1\times 10^5</m></cell>
+                        <cell>Lindenberg</cell><cell>52.2<degree/></cell><cell>1.24</cell><cell>1.0</cell><cell>26<degree/></cell>
+                        <cell><m>+1.5</m></cell><cell><m>+0.05</m></cell>
+                        <cell>General mean. E. Gold, Met. Office, <pubtitle>Geophys. Mem.</pubtitle>, V. p. 143</cell><cell><m>1.1\times 10^5</m></cell>
                     </row>
                     <row bottom="minor">
-                        <cell>Upavon</cell><cell>51·3<degree/></cell><cell>1·70</cell><cell>1·0</cell><cell>assumed to be zero to fit Taylor's</cell>
-                        <cell><m>+2{\cdot}9</m></cell><cell><m>+0{\cdot}8</m></cell>
-                        <cell>Strong winds. Dobson, <pubtitle>Q. J. R. Met. Soc.</pubtitle>, April, 1914</cell><cell><m>1{\cdot}5\times 10^5</m></cell>
+                        <cell>Upavon</cell><cell>51.3<degree/></cell><cell>1.70</cell><cell>1.0</cell><cell>assumed to be zero to fit Taylor's</cell>
+                        <cell><m>+2.9</m></cell><cell><m>+0.8</m></cell>
+                        <cell>Strong winds. Dobson, <pubtitle>Q. J. R. Met. Soc.</pubtitle>, April, 1914</cell><cell><m>1.5\times 10^5</m></cell>
                     </row>
                     <row>
-                        <cell>Batavia</cell><cell><m>-6{\cdot}2^\circ</m></cell><cell>0·26</cell><cell>1·3</cell><cell><m>-21^\circ</m></cell>
-                        <cell><m>+0{\cdot}08</m></cell><cell><m>-0{\cdot}03</m></cell>
-                        <cell>May and June; Van Bemmelen; Batavia, <pubtitle>Verhandelingen</pubtitle>, vol. I, 1911, pp. 13, 14</cell><cell><m>0{\cdot}3\times 10^5</m></cell>
+                        <cell>Batavia</cell><cell><m>-6.2^\circ</m></cell><cell>0.26</cell><cell>1.3</cell><cell><m>-21^\circ</m></cell>
+                        <cell><m>+0.08</m></cell><cell><m>-0.03</m></cell>
+                        <cell>May and June; Van Bemmelen; Batavia, <pubtitle>Verhandelingen</pubtitle>, vol. I, 1911, pp. 13, 14</cell><cell><m>0.3\times 10^5</m></cell>
                     </row>
                     <row>
-                        <cell/><cell/><cell>0·47</cell><cell>1·1</cell><cell>30<degree/></cell>
-                        <cell><m>+0{\cdot}04</m></cell><cell><m>-0{\cdot}24</m></cell>
-                        <cell>July to September</cell><cell><m>0{\cdot}11\times 10^5</m></cell>
+                        <cell/><cell/><cell>0.47</cell><cell>1.1</cell><cell>30<degree/></cell>
+                        <cell><m>+0.04</m></cell><cell><m>-0.24</m></cell>
+                        <cell>July to September</cell><cell><m>0.11\times 10^5</m></cell>
                     </row>
                     <row bottom="minor">
-                        <cell/><cell/><cell>0·47</cell><cell>0·6</cell><cell><m>\pm 180^\circ</m></cell>
-                        <cell><m>-0{\cdot}12</m></cell><cell><m>-0{\cdot}05</m></cell>
+                        <cell/><cell/><cell>0.47</cell><cell>0.6</cell><cell><m>\pm 180^\circ</m></cell>
+                        <cell><m>-0.12</m></cell><cell><m>-0.05</m></cell>
                         <cell>December to February</cell><cell>meaningless</cell>
                     </row>
                     <row bottom="minor">
                         <cell colspan="9">The above were obtained by the method described in the preceding page. Below follow two results taken from G. I. Taylor's paper, 1915.</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>Upavon</cell><cell>51·3<degree/></cell><cell>as above</cell><cell>0·83</cell><cell>assumed to be zero</cell>
+                        <cell>Upavon</cell><cell>51.3<degree/></cell><cell>as above</cell><cell>0.83</cell><cell>assumed to be zero</cell>
                         <cell><mdash/></cell><cell><mdash/></cell>
                         <cell>The same observations as above</cell><cell/>
                     </row>
                     <row bottom="minor">
-                        <cell>Newfoundland Banks</cell><cell>52<degree/></cell><cell><mdash/></cell><cell>about 0·06</cell><cell><mdash/></cell>
+                        <cell>Newfoundland Banks</cell><cell>52<degree/></cell><cell><mdash/></cell><cell>about 0.06</cell><cell><mdash/></cell>
                         <cell><mdash/></cell><cell><mdash/></cell>
-                        <cell/><cell>about <m>0{\cdot}06\bar{m}\times 10^5</m></cell>
+                        <cell/><cell>about <m>0.06\bar{m}\times 10^5</m></cell>
                     </row>
                     <row bottom="minor">
                         <cell colspan="9">L. H. G. Dines by a similar method has obtained the following results. Winds of all velocities were included except those of <m>5^{\text{m}}/\text{s}</m> or less at the anemometer.</cell>
                     </row>
                     <row bottom="minor">
-                        <cell>Cahirciveen</cell><cell>51·9<degree/></cell><cell>1·38</cell><cell>1·3</cell><cell><m>-56^\circ</m></cell>
-                        <cell><m>+1{\cdot}37</m></cell><cell><m>+2{\cdot}03</m></cell>
+                        <cell>Cahirciveen</cell><cell>51.9<degree/></cell><cell>1.38</cell><cell>1.3</cell><cell><m>-56^\circ</m></cell>
+                        <cell><m>+1.37</m></cell><cell><m>+2.03</m></cell>
                         <cell>33 ascents. Wind from S. 20<degree/> W. to S. 80<degree/> W. from Atlantic, partly crossing Valentia Island</cell><cell/>
                     </row>
                     <row>
-                        <cell>Cahirciveen</cell><cell>51·9<degree/></cell><cell>1·08</cell><cell>5·1</cell><cell><m>+19^\circ</m></cell>
-                        <cell>5·97</cell><cell><m>-0{\cdot}3</m></cell>
+                        <cell>Cahirciveen</cell><cell>51.9<degree/></cell><cell>1.08</cell><cell>5.1</cell><cell><m>+19^\circ</m></cell>
+                        <cell>5.97</cell><cell><m>-0.3</m></cell>
                         <cell>15 ascents. Wind from S. 20<degree/> E. to S. 20<degree/> W. over hills</cell><cell/>
                     </row>
                 </tabular>
@@ -4907,12 +4907,12 @@
                     <row bottom="minor">
                         <cell>1919 Oct. 22</cell><cell>70 m. at <m>7^{\text{h}}\,12^{\text{m}}</m></cell><cell>500 at 120 m</cell>
                         <cell><m>10^{\text{h}}\,55^{\text{m}}</m></cell><cell><m>12^{\text{h}}\,30^{\text{m}}</m></cell><cell>500</cell>
-                        <cell><m>\dfrac{120\ \text{m}}{5^{\text{h}}\,18^{\text{m}}}=0{\cdot}63\ \text{cm sec}^{-1}</m></cell><cell>0·39</cell>
+                        <cell><m>\dfrac{120\ \text{m}}{5^{\text{h}}\,18^{\text{m}}}=0.63\ \text{cm sec}^{-1}</m></cell><cell>0.39</cell>
                     </row>
                     <row>
                         <cell>1920 Feb. 23</cell><cell>170 m at <m>6^{\text{h}}\,50^{\text{m}}</m></cell><cell>300 at 250 m</cell>
                         <cell><m>13^{\text{h}}\,50^{\text{m}}</m></cell><cell><m>15^{\text{h}}\,10^{\text{m}}</m></cell><cell>300</cell>
-                        <cell><m>\dfrac{250\ \text{m}}{8^{\text{h}}\,30^{\text{m}}}=0{\cdot}83\ \text{cm sec}^{-1}</m></cell><cell>0·31</cell>
+                        <cell><m>\dfrac{250\ \text{m}}{8^{\text{h}}\,30^{\text{m}}}=0.83\ \text{cm sec}^{-1}</m></cell><cell>0.31</cell>
                     </row>
                 </tabular>
             </table>
@@ -4931,10 +4931,10 @@
                 1 cm deflection of the centre of force corresponded on the average to a horizontal
                 <!-- page 86 (PDF 104) -->
                 force of about 130 dynes applied at that level. The number of ears per square metre
-                was about 175. Therefore a deflection of the centre of force of about 1·5 cm on the
+                was about 175. Therefore a deflection of the centre of force of about 1.5 cm on the
                 average corresponded to a stress of
                 <md>
-                    <mrow>1{\cdot}5\times 130\times 175\times 10^{-4}=3{\cdot}4\ \text{dynes cm}^{-2}.</mrow>
+                    <mrow>1.5\times 130\times 175\times 10^{-4}=3.4\ \text{dynes cm}^{-2}.</mrow>
                 </md>
             </p>
             <tabular top="major" bottom="major" left="minor" right="minor">
@@ -4957,11 +4957,11 @@
                     <cell><m>\frac{\text{Stress}}{(\bar{m})^2}</m> <m>\text{cm}^3/\text{grm}</m></cell>
                 </row>
                 <row bottom="minor">
-                    <cell><m>17^{\text{d}}\,10^{\text{h}}</m></cell><cell>3·4</cell><cell>130</cell><cell>350</cell><cell>550</cell><cell>0·6</cell>
+                    <cell><m>17^{\text{d}}\,10^{\text{h}}</m></cell><cell>3.4</cell><cell>130</cell><cell>350</cell><cell>550</cell><cell>0.6</cell>
                     <cell>Lapse rate nearly normal. Overcast</cell><cell>9</cell>
                 </row>
                 <row>
-                    <cell><m>22^{\text{d}}\,16^{\text{h}}</m></cell><cell>16</cell><cell>400</cell><cell>550</cell><cell><mdash/></cell><cell>1·2?</cell>
+                    <cell><m>22^{\text{d}}\,16^{\text{h}}</m></cell><cell>16</cell><cell>400</cell><cell>550</cell><cell><mdash/></cell><cell>1.2?</cell>
                     <cell>2/10 cumulus</cell><cell>11?</cell>
                 </row>
             </tabular>
@@ -5097,7 +5097,7 @@
                 writer<!-- Original: footnote * --><fn xml:id="ch4-fn-phil-trans-221-26"><pubtitle>Phil. Trans.</pubtitle>
                 A, Vol. 221, p. 26.</fn> to be
                 <md>
-                    <mrow>1{\cdot}1\times 10^6\ \text{grm}^2\ \text{cm}^{-2}\ \text{sec}^{-5}</mrow>
+                    <mrow>1.1\times 10^6\ \text{grm}^2\ \text{cm}^{-2}\ \text{sec}^{-5}</mrow>
                 </md>
                 for velocity<mdash/>and it would be greater still for potential temperature<mdash/>which is about
                 ten times greater than the average turbulivity found by various authors at this height.
@@ -5174,10 +5174,10 @@
                     <cell>Surface</cell><cell>Granite rock</cell><cell>Sandy heath</cell><cell>Grass moor</cell>
                 </row>
                 <row>
-                    <cell>By day <m>6^{\text{h}}</m> to <m>18^{\text{h}}</m></cell><cell>0·84</cell><cell>2·34</cell><cell>2·80</cell>
+                    <cell>By day <m>6^{\text{h}}</m> to <m>18^{\text{h}}</m></cell><cell>0.84</cell><cell>2.34</cell><cell>2.80</cell>
                 </row>
                 <row>
-                    <cell>By night <m>18^{\text{h}}</m> to <m>6^{\text{h}}</m></cell><cell><m>-0{\cdot}35</m></cell><cell>0·60</cell><cell>1·86</cell>
+                    <cell>By night <m>18^{\text{h}}</m> to <m>6^{\text{h}}</m></cell><cell><m>-0.35</m></cell><cell>0.60</cell><cell>1.86</cell>
                 </row>
             </tabular>
             <p>
@@ -5190,7 +5190,7 @@
                 water than over land.
             </p>
             <p>
-                W. Schmidt <xref ref="ch4-bib-eddy-35" text="custom">(35)</xref> estimates that <m>\partitioncoef=0{\cdot}0037</m>, on the average, over the sea. But
+                W. Schmidt <xref ref="ch4-bib-eddy-35" text="custom">(35)</xref> estimates that <m>\partitioncoef=0.0037</m>, on the average, over the sea. But
                 that estimate is deduced from a theory of a simple harmonic oscillation.
             </p>
             <p>
@@ -5561,21 +5561,21 @@
                 <row>
                     <cell colspan="4">Baldonnel <em>minus</em> either South Farnborough, Upavon or Andover. Distance about 400 kilometres.</cell>
                 </row>
-                <row><cell>3·55</cell><cell>12</cell><cell><m>+0{\cdot}8</m></cell><cell>3·7</cell></row>
-                <row><cell>3·05</cell><cell>16</cell><cell>0·2</cell><cell>3·1</cell></row>
-                <row><cell>2·44</cell><cell>15</cell><cell><m>-0{\cdot}3</m></cell><cell>2·6</cell></row>
-                <row><cell>1·83</cell><cell>17</cell><cell><m>-0{\cdot}3</m></cell><cell>2·5</cell></row>
-                <row><cell>1·22</cell><cell>17</cell><cell>0·0</cell><cell>2·9</cell></row>
-                <row><cell>0·61</cell><cell>17</cell><cell>0·2<!-- the decimal point has not printed (PDF 113) --></cell><cell>3·1</cell></row>
-                <row><cell>0·30</cell><cell>14</cell><cell><m>-0{\cdot}1</m></cell><cell>2·0</cell></row>
-                <row bottom="minor"><cell>0·0</cell><cell>16</cell><cell>1·1</cell><cell>3·9</cell></row>
+                <row><cell>3.55</cell><cell>12</cell><cell><m>+0.8</m></cell><cell>3.7</cell></row>
+                <row><cell>3.05</cell><cell>16</cell><cell>0.2</cell><cell>3.1</cell></row>
+                <row><cell>2.44</cell><cell>15</cell><cell><m>-0.3</m></cell><cell>2.6</cell></row>
+                <row><cell>1.83</cell><cell>17</cell><cell><m>-0.3</m></cell><cell>2.5</cell></row>
+                <row><cell>1.22</cell><cell>17</cell><cell>0.0</cell><cell>2.9</cell></row>
+                <row><cell>0.61</cell><cell>17</cell><cell>0.2<!-- the decimal point has not printed (PDF 113) --></cell><cell>3.1</cell></row>
+                <row><cell>0.30</cell><cell>14</cell><cell><m>-0.1</m></cell><cell>2.0</cell></row>
+                <row bottom="minor"><cell>0.0</cell><cell>16</cell><cell>1.1</cell><cell>3.9</cell></row>
                 <row>
                     <cell colspan="4">South Farnborough <em>minus</em> Andover. Distance 53 kilometres.</cell>
                 </row>
-                <row><cell>1·83</cell><cell>4</cell><cell>0·0<!-- a faint short dash stands before 0·0 on the scan (PDF 113); it may be a minus sign --></cell><cell>1·0</cell></row>
-                <row><cell>1·22</cell><cell>5</cell><cell><m>-0{\cdot}7</m></cell><cell>2·3</cell></row>
-                <row><cell>0·61</cell><cell>5</cell><cell><m>-0{\cdot}1</m></cell><cell>1·4</cell></row>
-                <row><cell>0·0</cell><cell>4</cell><cell><m>-0{\cdot}7</m></cell><cell>1·5</cell></row>
+                <row><cell>1.83</cell><cell>4</cell><cell>0.0<!-- a faint short dash stands before 0·0 on the scan (PDF 113); it may be a minus sign --></cell><cell>1.0</cell></row>
+                <row><cell>1.22</cell><cell>5</cell><cell><m>-0.7</m></cell><cell>2.3</cell></row>
+                <row><cell>0.61</cell><cell>5</cell><cell><m>-0.1</m></cell><cell>1.4</cell></row>
+                <row><cell>0.0</cell><cell>4</cell><cell><m>-0.7</m></cell><cell>1.5</cell></row>
             </tabular>
             <p>
                 In telegraphic meteorology the smaller diversities are smoothed-out. The
@@ -5690,9 +5690,9 @@
                 We might give to <m>b\overline{\rho'\theta'}</m> the name <q><em>pressure of heterogeneity.</em></q>
             </p>
             <p>
-                Suppose that the standard deviation of <m>\theta</m> were <m>2^\circ{\cdot}8</m> C that is to say 1% of its
+                Suppose that the standard deviation of <m>\theta</m> were <m>2^\circ.8</m> C that is to say 1% of its
                 mean value, and suppose that the pressure had no local variations. Then the <q>pressure
-                of heterogeneity</q> would come to <m>10^{-4}</m> of the mean, that is to 0·1 millibar.
+                of heterogeneity</q> would come to <m>10^{-4}</m> of the mean, that is to 0.1 millibar.
             </p>
             <p>
                 If the moisture is also diversified then <m>b'</m> will not vanish and
@@ -6000,7 +6000,7 @@
                 <md>
                     <mrow xml:id="ch4-eq-9-8-1" number="yes">\frac{\partial w}{\partial t}=\kappa\left(\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}+\frac{\partial^2}{\partial h^2}\right)w,</mrow>
                 </md>
-                where <m>\kappa</m> is the molecular diffusivity and equal to 0·2 <m>\text{cm}^2\ \text{sec}^{-1}</m> for the interdiffusion of
+                where <m>\kappa</m> is the molecular diffusivity and equal to 0.2 <m>\text{cm}^2\ \text{sec}^{-1}</m> for the interdiffusion of
                 water vapour and air.
             </p>
             <p>
@@ -6170,8 +6170,8 @@
                     <mrow xml:id="ch4-eq-10-0-1" number="yes">j=\log_e(z+1).</mrow>
                 </md>
                 Giving to <m>j</m> the values 0, 1, 2, 3, 4, 5 in succession we get the following depths in
-                centimetres as the boundaries of the conventional strata: 0; 1·92; 6·39; 19·1; 53·6;
-                147·5. To transform the differential equations we must substitute
+                centimetres as the boundaries of the conventional strata: 0; 1.92; 6.39; 19.1; 53.6;
+                147.5. To transform the differential equations we must substitute
                 <!-- Original: (2) and (3) of Ch. 4/10/0, with "and" at the left margin before (3) -->
                 <md>
                     <mrow xml:id="ch4-eq-10-0-2" number="yes">\amp \frac{1}{(z+1)}\frac{d}{dj}\ \text{for}\ \frac{d}{dz},</mrow>
@@ -6190,7 +6190,7 @@
         <subsection xml:id="ch4-sec-10-1">
             <title>The sea</title>
             <p>
-                A layer of sea 2·4 metres deep has a thermal capacity equalling that of the whole
+                A layer of sea 2.4 metres deep has a thermal capacity equalling that of the whole
                 of a dry atmosphere standing upon it.
             </p>
             <p>
@@ -6226,8 +6226,8 @@
                         The solar radiation which penetrates to much greater depths. O.
                         Krümmel<!-- Original: footnote † --><fn xml:id="ch4-fn-krummel"><pubtitle>Handbuch der
                         Oceanographie</pubtitle>, I. 389.</fn>
-                        gives a table of absorption coefficients ranging from 0·01 per metre for a
-                        wave length of <m>450\mu\mu</m> to 0·30 per metre for a wave length of <m>660\mu\mu</m>.
+                        gives a table of absorption coefficients ranging from 0.01 per metre for a
+                        wave length of <m>450\mu\mu</m> to 0.30 per metre for a wave length of <m>660\mu\mu</m>.
                     </li>
                     <li>
                         The turbulence in the sea which depends on the down-grade of <q>potential
@@ -6389,7 +6389,7 @@
                     curvature. The curvature in turn depends on <m>w</m>, so that we may write for the vapour
                     density <m>\vapourdensity(w,\theta)</m>. Soil which feels dry to the hand may still contain considerable
                     quantities of occluded, adsorbed or <q>hygroscopic</q> water. From this cause <m>w</m> may amount to
-                    as much as 0·05 grm <m>\text{cm}^{-3}</m> or more<!-- Original: footnote * --><fn xml:id="ch4-fn-warington-60">Warington,
+                    as much as 0.05 grm <m>\text{cm}^{-3}</m> or more<!-- Original: footnote * --><fn xml:id="ch4-fn-warington-60">Warington,
                     <em>loc. cit.</em> p. 60.</fn>. Now the adsorption of gases by solids has been
                     the subject of many investigations<!-- Original: footnote † --><fn xml:id="ch4-fn-winkelmann-1524">Winkelmann,
                     <pubtitle>Handb. der Physik</pubtitle>, 2 Aufl. Bd. II. p. 1524.</fn>, which have shown that an equilibrium state is
@@ -6449,7 +6449,7 @@
                 </p>
                 <p>
                     Natural soils are rarely uniform so that in <xref ref="ch4-eq-10-2-5"/> <m>\Psi</m>, <m>\copticshai</m>, <m>\vapourdensity</m>, <m>\copticjanja</m> will depend on height.
-                    Temperature reduces the capillary tension, and therefore <m>\Psi</m>, by 0·002 of itself per 1<degree/> C.
+                    Temperature reduces the capillary tension, and therefore <m>\Psi</m>, by 0.002 of itself per 1<degree/> C.
                     The porosity <m>\copticshai</m> varies rapidly with the temperature in a known manner, because it is
                     proportional to the reciprocal of the viscosity.
                 </p>
@@ -6474,7 +6474,7 @@
                     <md>
                         <mrow xml:id="ch4-eq-10-2-6" number="yes">\frac{\partial\theta}{\partial t}=s\frac{\partial^2\theta}{\partial z^2},</mrow>
                     </md>
-                    where the diffusivity <m>s</m> is of the order of 0·008 <m>\text{cm}^2\ \text{sec}^{-1}</m>. The treatment of this
+                    where the diffusivity <m>s</m> is of the order of 0.008 <m>\text{cm}^2\ \text{sec}^{-1}</m>. The treatment of this
                     equation by arithmetical differences has been illustrated by the present
                     writer<!-- Original: footnote ‡ --><fn xml:id="ch4-fn-phil-trans-210-313"><pubtitle>Phil.
                     Trans. Roy. Soc. London</pubtitle>, A, Vol. 210, p. 313.</fn>.
@@ -6498,16 +6498,16 @@
                     temperature due to condensation, in the form
                     <!-- Original: (8) of Ch. 4/10/2 -->
                     <md>
-                        <mrow xml:id="ch4-eq-10-2-8" number="yes">\frac{4{\cdot}18\times 10^7\{598-0{\cdot}60(\theta-273^\circ)\}}{u}\frac{\partial}{\partial z}\left\{\copticjanja\frac{\partial\vapourdensity}{\partial z}\right\},</mrow>
+                        <mrow xml:id="ch4-eq-10-2-8" number="yes">\frac{4.18\times 10^7\{598-0.60(\theta-273^\circ)\}}{u}\frac{\partial}{\partial z}\left\{\copticjanja\frac{\partial\vapourdensity}{\partial z}\right\},</mrow>
                     </md>
                     where <m>u</m> is the number of ergs required to raise the temperature of one cubic
                     centimetre of soil by one degree. For sand, for example, if the grains are of pure quartz
                     and occupy half the volume of the soil, then <m>u</m> will be
                     <md>
-                        <mrow>\tfrac{1}{2}(\text{density})\times(\text{specific heat of quartz})=0{\cdot}23\times 4{\cdot}18\times 10^7,</mrow>
+                        <mrow>\tfrac{1}{2}(\text{density})\times(\text{specific heat of quartz})=0.23\times 4.18\times 10^7,</mrow>
                     </md>
-                    when the sand is quite dry; and, when water is present <m>u=(0{\cdot}23+w)\times 4{\cdot}18\times 10^7</m>, with
-                    an upper limit of <m>u=0{\cdot}73\times 4{\cdot}18\times 10^7</m>, when the sand is saturated. On the other hand,
+                    when the sand is quite dry; and, when water is present <m>u=(0.23+w)\times 4.18\times 10^7</m>, with
+                    an upper limit of <m>u=0.73\times 4.18\times 10^7</m>, when the sand is saturated. On the other hand,
                     if the soil contains fine powders which attract water, as peat dust does, both the specific
                     and the latent heat of the water may be expected to differ from their normal values.
                 </p>
@@ -6519,14 +6519,14 @@
                     at any point will be the same as that of the particles, so that the symbol <m>\theta</m> will serve
                     <!-- page 111 (PDF 129) -->
                     for both. The upward flow of water is given by <xref ref="ch4-eq-10-2-1"/> in <m>\text{grm sec}^{-1}\ \text{cm}^{-2}</m>. Multiplying this
-                    flow by <m>\theta</m> and by the specific heat of water, which is <m>4{\cdot}2\times 10^7</m> ergs <m>\text{gram}^{-1}\ \text{degree}^{-1}</m> we get
+                    flow by <m>\theta</m> and by the specific heat of water, which is <m>4.2\times 10^7</m> ergs <m>\text{gram}^{-1}\ \text{degree}^{-1}</m> we get
                     the upward flow of heat in so far as it depends on the motion of water. Differentiating
                     the flow of heat with respect to <m>z</m>, and dividing the result by the thermal capacity of
                     unit volume of the soil, we get the rate of rise of temperature, due to the flow of
                     water, in the form:
                     <!-- Original: (9) of Ch. 4/10/2 -->
                     <md>
-                        <mrow xml:id="ch4-eq-10-2-9" number="yes">\frac{1}{u}\frac{\partial}{\partial z}\left[\theta\times 4{\cdot}2\times 10^7\times\copticshai\left\{\frac{\partial\Psi}{\partial z}-g\right\}\right].</mrow>
+                        <mrow xml:id="ch4-eq-10-2-9" number="yes">\frac{1}{u}\frac{\partial}{\partial z}\left[\theta\times 4.2\times 10^7\times\copticshai\left\{\frac{\partial\Psi}{\partial z}-g\right\}\right].</mrow>
                     </md>
                 </p>
                 <p>
@@ -6535,7 +6535,7 @@
                     <!-- Original: (10) of Ch. 4/10/2 -->
                     <md>
                         <mrow>\frac{\partial\theta}{\partial t}=\frac{1}{u}\frac{\partial}{\partial z}\left(k\frac{\partial\theta}{\partial z}\right)+\frac{\text{latent ht. of evapn.}}{u}\frac{\partial}{\partial z}\left[\copticjanja\frac{\partial\vapourdensity}{\partial z}\right]</mrow>
-                        <mrow xml:id="ch4-eq-10-2-10" number="yes">\qquad +\frac{4{\cdot}2\times 10^7}{u}\frac{\partial}{\partial z}\left[\theta\,.\,\copticshai\left\{\frac{\partial\Psi}{\partial z}-g\right\}\right].</mrow>
+                        <mrow xml:id="ch4-eq-10-2-10" number="yes">\qquad +\frac{4.2\times 10^7}{u}\frac{\partial}{\partial z}\left[\theta\,.\,\copticshai\left\{\frac{\partial\Psi}{\partial z}-g\right\}\right].</mrow>
                     </md>
                     This is the complete temperature equation. The latent heat of fusion of ice in the
                     soil may be regarded as a very large increase in the thermal capacity in the
@@ -6556,7 +6556,7 @@
                     statement, but as we cannot have it both ways, this exception has been ignored.
                     Again, in order to calculate the radiation and the evaporation from bare soil, it is
                     desirable that <m>\theta</m> and <m>w</m> should be tabulated actually at the surface, rather than as
-                    mean values for the upper layer which is 1·7 centimetres thick. These principles have
+                    mean values for the upper layer which is 1.7 centimetres thick. These principles have
                     been embodied in the corresponding forms in <xref ref="ch9" text="custom">Ch. 9</xref>.
                 </p>
             </paragraphs>
@@ -6598,7 +6598,7 @@
                 experiments set out on pages 106 to 109 of Brown and Escombe's paper show that a
                 reduction of sunshine to one-half of its intensity may increase the resistance by
                 perhaps 10% in the case of <em>Helianthus annuus</em><fn xml:id="ch4-corrected-9">The original prints <q>annus</q>, an apparent typo for <q>annuus</q>.</fn>. The initial sunshine averaged about
-                0·4 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>.
+                0.4 cal <m>\text{cm}^{-2}\ \text{min}^{-1}</m>.
             </p>
             <p>
                 The temperature of the leaf is above or below that of the surrounding air according
@@ -6610,7 +6610,7 @@
                 Brown and Wilson measured the emissivity and found that it was a linear function of
                 the wind velocity; thus for <em>Helianthus multiflorus</em>
                 <md>
-                    <mrow>\text{emissivity in cal cm}^{-2}\ \text{min}^{-1}\ (\text{degree C})^{-1}=0{\cdot}015+0{\cdot}010\times(\text{velocity in metres sec}^{-1}).</mrow>
+                    <mrow>\text{emissivity in cal cm}^{-2}\ \text{min}^{-1}\ (\text{degree C})^{-1}=0.015+0.010\times(\text{velocity in metres sec}^{-1}).</mrow>
                 </md>
                 The emissivity is so great that although, in the absence of any loss of energy,
                 sunshine would raise the temperature of a particular leaf at the rate of 35<degree/> C per minute,
@@ -6669,8 +6669,8 @@
                 If the amount of water in the soil at the level of the roots falls below a certain small
                 amount, the leaves lose their turgescence and transpiration diminishes. This critical
                 amount of water has been determined by Heinrich<!-- Original: footnote † --><fn xml:id="ch4-fn-warington-64">Warington,
-                <em>loc. cit.</em> p. 64.</fn>. It is, for example, about <m>w=0{\cdot}02</m>
-                for a coarse sandy soil, <m>w=0{\cdot}1</m> for a sandy loam. Now <m>w</m> is already one of our
+                <em>loc. cit.</em> p. 64.</fn>. It is, for example, about <m>w=0.02</m>
+                for a coarse sandy soil, <m>w=0.1</m> for a sandy loam. Now <m>w</m> is already one of our
                 dependent variables, so its effect on transpiration can be taken into account.
             </p>
             <!-- Original: bold run-in heading "A Conventional Film of Vegetation." -->
@@ -6720,7 +6720,7 @@
                 thermal conductivity of snow is remarkable in being low. Jansson found that when
                 expressed in G-cal <m>\text{cm}^{-1}\ \text{sec}^{-1}\ \text{degree-C}^{-1}</m> it was equal to
                 <md>
-                    <mrow>0{\cdot}00005+0{\cdot}0019\rho_1+0{\cdot}006\rho_1^4,</mrow>
+                    <mrow>0.00005+0.0019\rho_1+0.006\rho_1^4,</mrow>
                 </md>
                 where <m>\rho_1</m> is the density of the snow. This figure is quoted from an interesting paper
                 on the radiation and temperature of snow by Anders

@@ -23,18 +23,17 @@
     <section xml:id="ch9-sec-1">
         <title>Initial distribution observed at 1910 May 20 d 7 h G.M.T.</title>
         <p>
-            <alert>The initial pressures</alert> are tabulated at the ground and at exactly 2·0, 4·2,
-            7·2, 11·8 kilometres above M.S.L.<!-- "M.S.L." printed in small capitals --> They are
+            <alert>The initial pressures</alert> are tabulated at the ground and at exactly 2.0, 4.2,
+            7.2, 11.8 kilometres above M.S.L.<!-- "M.S.L." printed in small capitals --> They are
             read from V. Bjerknes' maps for the instant in question. These maps give the
             <q>dynamic height</q> of the isobaric surfaces, so that various conversions were
-            necessary. V. Bjerknes has provided suitable conversion-tables. In the first place 2·0,
-            4·2, 7·2, 11·8 km are equivalent to 1·959, 4·113, 7·048, 11·543 <q>dynamic
-            kilometres</q> when <m>g=980{\cdot}00</m> cm sec<m>^{-2}</m> at sea-level. The pressures
+            necessary. V. Bjerknes has provided suitable conversion-tables. In the first place 2.0,
+            4.2, 7.2, 11.8 km are equivalent to 1.959, 4.113, 7.048, 11.543 <q>dynamic
+            kilometres</q> when <m>g=980.00</m> cm sec<m>^{-2}</m> at sea-level. The pressures
             corresponding to these <q>dynamic heights</q> were obtained from the maps with the aid
             of V. Bjerknes' table <q>10M.</q> Then a small correction has to be applied for the
             variation of gravity. This was obtained from tables 2M, 4M and 10M and worked
             out as follows:
-            <!-- FLAG: raised decimal point (conventions.md, not settled): every decimal number in this chapter, in prose, mathematics and tables, is printed with a raised point and kept as · ({\cdot} in mathematics) -->
         </p>
         <table xml:id="ch9-table-gravity">
             <!-- The page prints no caption; the title is supplied from the table's heading. -->
@@ -48,7 +47,7 @@
                 <col/>
                 <row bottom="minor" valign="middle">
                     <cell><line>Kilometres</line><line>from</line><line>equator</line></cell>
-                    <cell colspan="5"><line>Corrections in millibars to be SUBTRACTED from pressures at fixed</line><line><q>dynamic heights,</q> to bring them to pressures at fixed heights</line><line>corresponding to the dynamic height for <m>g=980{\cdot}00</m> cm sec<m>^{-2}</m> at sea-level</line></cell>
+                    <cell colspan="5"><line>Corrections in millibars to be SUBTRACTED from pressures at fixed</line><line><q>dynamic heights,</q> to bring them to pressures at fixed heights</line><line>corresponding to the dynamic height for <m>g=980.00</m> cm sec<m>^{-2}</m> at sea-level</line></cell>
                 </row>
                 <row bottom="minor">
                     <cell/>
@@ -58,12 +57,12 @@
                     <cell><m>p=800</m> mb</cell>
                     <cell><m>p=1000</m> mb</cell>
                 </row>
-                <row><cell>6000</cell><cell>0·4</cell><cell>0·5</cell><cell>0·4</cell><cell>0·3</cell><cell>0·0</cell></row>
-                <row><cell>5800</cell><cell>0·4</cell><cell>0·5</cell><cell>0·4</cell><cell>0·3</cell><cell>0·0</cell></row>
-                <row><cell>5600</cell><cell>0·3</cell><cell>0·4</cell><cell>0·3</cell><cell>0·2</cell><cell>0·0</cell></row>
-                <row><cell>5400</cell><cell>0·3</cell><cell>0·4</cell><cell>0·3</cell><cell>0·2</cell><cell>0·0</cell></row>
-                <row><cell>5200</cell><cell>0·2</cell><cell>0·3</cell><cell>0·2</cell><cell>0·1</cell><cell>0·0</cell></row>
-                <row><cell>5000</cell><cell>0·2</cell><cell>0·2</cell><cell>0·2</cell><cell>0·1</cell><cell>0·0</cell></row>
+                <row><cell>6000</cell><cell>0.4</cell><cell>0.5</cell><cell>0.4</cell><cell>0.3</cell><cell>0.0</cell></row>
+                <row><cell>5800</cell><cell>0.4</cell><cell>0.5</cell><cell>0.4</cell><cell>0.3</cell><cell>0.0</cell></row>
+                <row><cell>5600</cell><cell>0.3</cell><cell>0.4</cell><cell>0.3</cell><cell>0.2</cell><cell>0.0</cell></row>
+                <row><cell>5400</cell><cell>0.3</cell><cell>0.4</cell><cell>0.3</cell><cell>0.2</cell><cell>0.0</cell></row>
+                <row><cell>5200</cell><cell>0.2</cell><cell>0.3</cell><cell>0.2</cell><cell>0.1</cell><cell>0.0</cell></row>
+                <row><cell>5000</cell><cell>0.2</cell><cell>0.2</cell><cell>0.2</cell><cell>0.1</cell><cell>0.0</cell></row>
             </tabular>
         </table>
         <p>
@@ -105,7 +104,7 @@
             information.</fn> by the observing stations, by reconverting the winds to
             components and the heights to pressures. The component velocities <m>v_E</m>,
             <m>v_N</m> were then plotted against the pressures. The divisions between the
-            conventional strata, at 2·0, 4·2, 7·2 and 11·8 km were then marked off on the pressure
+            conventional strata, at 2.0, 4.2, 7.2 and 11.8 km were then marked off on the pressure
             scale, and areas on the diagram were measured with an Amsler planimeter so as to obtain
             <m>\int v_E\,dp</m>, <m>\int v_N\,dp</m> between the limits of the strata. Then, for
             instance,
@@ -123,7 +122,7 @@
             stratosphere. In accordance with the theory of <xref ref="ch6" text="custom">Ch. 6</xref>/3 the
             mean velocities <m>M_{E20}/R_{20}</m> and <m>M_{N20}/R_{20}</m> were taken as the
             velocities on these straight lines at a height of
-            <m>h_2+\dfrac{b\theta_1}{g}=11{\cdot}8+6{\cdot}3=18{\cdot}1</m> kilometres.<!-- a speck after the full stop; not transcribed -->
+            <m>h_2+\dfrac{b\theta_1}{g}=11.8+6.3=18.1</m> kilometres.<!-- a speck after the full stop; not transcribed -->
             The lines could be drawn satisfactorily for Vienna, tolerably well for Hamburg and
             Strassburg, and with considerable uncertainty for Copenhagen and Zürich. At Zürich
             <!-- page 183 (PDF 201) -->
@@ -195,11 +194,11 @@
                     <cell><m>\dfrac{\text{degrees sec}}{\text{cm}}</m></cell>
                     <cell colspan="2">degrees per 200 km</cell>
                 </row>
-                <row><cell>Copenhagen <ellipsis/></cell><cell><m>+22</m></cell><cell><m>-19</m></cell><cell><m>2{\cdot}6\times 10^{-5}</m></cell><cell><m>+1{\cdot}2</m></cell><cell><m>+1{\cdot}0</m></cell></row>
-                <row><cell>Hamburg <ellipsis/></cell><cell><m>+10</m></cell><cell><m>-14</m></cell><cell>2·6</cell><cell><m>+0{\cdot}5</m></cell><cell><m>+0{\cdot}7</m></cell></row>
-                <row><cell>Strassburg <ellipsis/></cell><cell><m>-19</m></cell><cell><m>+22</m></cell><cell>2·4</cell><cell><m>-0{\cdot}9</m></cell><cell><m>-1{\cdot}2</m></cell></row>
-                <row><cell>Zürich <ellipsis/></cell><cell><m>-6</m></cell><cell><m>+15</m></cell><cell>2·3</cell><cell><m>-0{\cdot}3</m></cell><cell><m>-0{\cdot}7</m></cell></row>
-                <row><cell>Vienna <ellipsis/></cell><cell><m>+3</m></cell><cell><m>+2</m><!-- the page shows a speck between + and 2, like a stray point; read as +2 --></cell><cell>2·4</cell><cell><m>+0{\cdot}1</m></cell><cell><m>-0{\cdot}1</m></cell></row>
+                <row><cell>Copenhagen <ellipsis/></cell><cell><m>+22</m></cell><cell><m>-19</m></cell><cell><m>2.6\times 10^{-5}</m></cell><cell><m>+1.2</m></cell><cell><m>+1.0</m></cell></row>
+                <row><cell>Hamburg <ellipsis/></cell><cell><m>+10</m></cell><cell><m>-14</m></cell><cell>2.6</cell><cell><m>+0.5</m></cell><cell><m>+0.7</m></cell></row>
+                <row><cell>Strassburg <ellipsis/></cell><cell><m>-19</m></cell><cell><m>+22</m></cell><cell>2.4</cell><cell><m>-0.9</m></cell><cell><m>-1.2</m></cell></row>
+                <row><cell>Zürich <ellipsis/></cell><cell><m>-6</m></cell><cell><m>+15</m></cell><cell>2.3</cell><cell><m>-0.3</m></cell><cell><m>-0.7</m></cell></row>
+                <row><cell>Vienna <ellipsis/></cell><cell><m>+3</m></cell><cell><m>+2</m><!-- the page shows a speck between + and 2, like a stray point; read as +2 --></cell><cell>2.4</cell><cell><m>+0.1</m></cell><cell><m>-0.1</m></cell></row>
             </tabular>
         </table>
         <!-- page 184 (PDF 202) -->
@@ -208,10 +207,10 @@
             depths proposed in <xref ref="ch4" text="custom">Ch. 4</xref>/10/0 appear to be unnecessarily
             thin when their thermal conductance is compared with that of the atmospheric strata,
             and so the alternate divisions are here omitted, leaving those at
-            <m>z_{12}=6{\cdot}39</m>, <m>z_{14}=53{\cdot}6</m> cm etc. The temperature is required at
+            <m>z_{12}=6.39</m>, <m>z_{14}=53.6</m> cm etc. The temperature is required at
             intermediate depths which, by following the process of gradation proposed in
-            <xref ref="ch4" text="custom">Ch. 4</xref>/10/0, are taken to be <m>z_{11}=1{\cdot}72</m>,
-            <m>z_{13}=19{\cdot}1</m> cm.
+            <xref ref="ch4" text="custom">Ch. 4</xref>/10/0, are taken to be <m>z_{11}=1.72</m>,
+            <m>z_{13}=19.1</m> cm.
         </p>
         <p>
             In default of direct observations the temperature at <m>z_{11}</m> may be estimated
@@ -590,13 +589,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 214<degree/> A</line>
                         <line><m>p_2</m> 2047</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4090</line>
-                        <line><m>W_{64}</m> 0·2</line>
+                        <line><m>W_{64}</m> 0.2</line>
                         <line><m>p_6</m> 6086</line>
-                        <line><m>W_{86}</m> 0·4</line>
+                        <line><m>W_{86}</m> 0.4</line>
                         <line><m>p_8</m> 7983</line>
-                        <line><m>W_{G8}</m> 0·9</line>
+                        <line><m>W_{G8}</m> 0.9</line>
                         <line><m>p_G</m> 9883</line>
                         <line><m>h_G</m> 20000</line>
                     </cell>
@@ -626,13 +625,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 212<degree/> A</line>
                         <line><m>p_2</m> 2047</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4083</line>
-                        <line><m>W_{64}</m> 0·2</line>
+                        <line><m>W_{64}</m> 0.2</line>
                         <line><m>p_6</m> 6067</line>
-                        <line><m>W_{86}</m> 0·5</line>
+                        <line><m>W_{86}</m> 0.5</line>
                         <line><m>p_8</m> 7950</line>
-                        <line><m>W_{G8}</m> 1·2</line>
+                        <line><m>W_{G8}</m> 1.2</line>
                         <line><m>p_G</m> 9834</line>
                         <line><m>h_G</m> 20000</line>
                     </cell>
@@ -649,13 +648,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 214<degree/> A</line>
                         <line><m>p_2</m> 2049</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4091</line>
-                        <line><m>W_{64}</m> 0·1</line>
+                        <line><m>W_{64}</m> 0.1</line>
                         <line><m>p_6</m> 6087</line>
-                        <line><m>W_{86}</m> 0·4</line>
+                        <line><m>W_{86}</m> 0.4</line>
                         <line><m>p_8</m> 7979</line>
-                        <line><m>W_{G8}</m> 0·9</line>
+                        <line><m>W_{G8}</m> 0.9</line>
                         <line><m>p_G</m> 9763</line>
                         <line><m>h_G</m> 30000</line>
                     </cell>
@@ -675,13 +674,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 214<degree/> A</line>
                         <line><m>p_2</m> 2030</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4049</line>
-                        <line><m>W_{64}</m> 0·2</line>
+                        <line><m>W_{64}</m> 0.2</line>
                         <line><m>p_6</m> 6044</line>
-                        <line><m>W_{86}</m> 0·7</line>
+                        <line><m>W_{86}</m> 0.7</line>
                         <line><m>p_8</m> 7928</line>
-                        <line><m>W_{G8}</m> 1·4</line>
+                        <line><m>W_{G8}</m> 1.4</line>
                         <line><m>p_G</m> 9744</line>
                         <line><m>h_G</m> 20000</line>
                     </cell>
@@ -698,13 +697,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 212<degree/> A</line>
                         <line><m>p_2</m> 2050</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4090</line>
-                        <line><m>W_{64}</m> 0·1</line>
+                        <line><m>W_{64}</m> 0.1</line>
                         <line><m>p_6</m> 6079</line>
-                        <line><m>W_{86}</m> 0·4</line>
+                        <line><m>W_{86}</m> 0.4</line>
                         <line><m>p_8</m> 7960</line>
-                        <line><m>W_{G8}</m> 0·9</line>
+                        <line><m>W_{G8}</m> 0.9</line>
                         <line><m>p_G</m> 9626</line>
                         <line><m>h_G</m> 40000</line>
                     </cell>
@@ -723,11 +722,11 @@
                         <line><m>p_2</m> 2044</line>
                         <line><m>W_{42}</m> zero</line>
                         <line><m>p_4</m> 4082</line>
-                        <line><m>W_{64}</m> 0·1</line>
+                        <line><m>W_{64}</m> 0.1</line>
                         <line><m>p_6</m> 6068</line>
-                        <line><m>W_{86}</m> 0·4</line>
+                        <line><m>W_{86}</m> 0.4</line>
                         <line><m>p_8</m> 7978</line>
-                        <line><m>W_{G8}</m> 0·9</line>
+                        <line><m>W_{G8}</m> 0.9</line>
                         <line><m>p_G</m> 9882</line>
                         <line><m>h_G</m> 20000</line>
                     </cell>
@@ -739,13 +738,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 214<degree/> A</line>
                         <line><m>p_2</m> 2039</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4062</line>
-                        <line><m>W_{64}</m> 0·2</line>
+                        <line><m>W_{64}</m> 0.2</line>
                         <line><m>p_6</m> 6050</line>
-                        <line><m>W_{86}</m> 0·6</line>
+                        <line><m>W_{86}</m> 0.6</line>
                         <line><m>p_8</m> 7949</line>
-                        <line><m>W_{G8}</m> 0·9</line>
+                        <line><m>W_{G8}</m> 0.9</line>
                         <line><m>p_G</m> 8746</line>
                         <line><m>h_G</m> 120000</line>
                     </cell>
@@ -762,13 +761,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 214<degree/> A</line>
                         <line><m>p_2</m> 2043</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4075</line>
-                        <line><m>W_{64}</m> 0·1</line>
+                        <line><m>W_{64}</m> 0.1</line>
                         <line><m>p_6</m> 6065</line>
-                        <line><m>W_{86}</m> 0·4</line>
+                        <line><m>W_{86}</m> 0.4</line>
                         <line><m>p_8</m> 7967</line>
-                        <line><m>W_{G8}</m> 1·0</line>
+                        <line><m>W_{G8}</m> 1.0</line>
                         <line><m>p_G</m> 8458</line>
                         <line><m>h_G</m> 150000</line>
                     </cell>
@@ -782,13 +781,13 @@
                         <line>100 <times/></line>
                         <line><m>\theta_1</m> 213<degree/> A</line>
                         <line><m>p_2</m> 2034</line>
-                        <line><m>W_{42}</m> 0·0</line>
+                        <line><m>W_{42}</m> 0.0</line>
                         <line><m>p_4</m> 4034</line>
-                        <line><m>W_{64}</m> 0·2</line>
+                        <line><m>W_{64}</m> 0.2</line>
                         <line><m>p_6</m> 6031</line>
-                        <line><m>W_{86}</m> 0·6</line>
+                        <line><m>W_{86}</m> 0.6</line>
                         <line><m>p_8</m> 7957</line>
-                        <line><m>W_{G8}</m> 1·4</line>
+                        <line><m>W_{G8}</m> 1.4</line>
                         <line><m>p_G</m> 9972</line>
                         <line><m>h_G</m> 10000</line>
                     </cell>
@@ -810,8 +809,8 @@
         </table>
         <!-- page 186 (PDF 204) -->
         <p>
-            height of 1·6 m had a temperature exceeding that of the soil at <m>z_{11}</m> by
-            0·8<degree/> C in the open or 3·3<degree/> C in the forest. Again at Tiflis<fn xml:id="ch9-fn-5">Hann,
+            height of 1.6 m had a temperature exceeding that of the soil at <m>z_{11}</m> by
+            0.8<degree/> C in the open or 3.3<degree/> C in the forest. Again at Tiflis<fn xml:id="ch9-fn-5">Hann,
             <pubtitle>Lehrb. der Meteorologie</pubtitle>, 3 Aufl. p. 64.</fn>, in a latitude only
             2<degree/> nearer the equator, the difference between soil and air-at-3-metres-height passes
             through its daily mean value at just about the time of day that concerns us, namely
@@ -843,7 +842,7 @@
             centimetre-gram-second units; unless the contrary is stated. Temperatures are in degrees
             centigrade absolute. Energy, whether by itself, or as involved in specific heat and
             entropy, is expressed, not in calories, but in ergs. Some numerical quantities are total
-            amounts during the time step <m>\delta t</m> of <m>2{\cdot}16\times 10^4</m> seconds, for
+            amounts during the time step <m>\delta t</m> of <m>2.16\times 10^4</m> seconds, for
             example the energies of radiation. Other quantities are reckoned as totals for unit area
             of the individual strata. Others again are reckoned per second and per gram.
         </p>
@@ -881,7 +880,7 @@
             <!-- page 187 (PDF 205) -->
             by W. H. Dines<fn xml:id="ch9-fn-7"><pubtitle>Q. J. R. Met. Soc.</pubtitle> April
             1920.</fn>. The fact that some clouds were present was not noticed until after
-            these forms had been filled in and for that reason a cloudiness of 1·4 tenths has been
+            these forms had been filled in and for that reason a cloudiness of 1.4 tenths has been
             neglected.
         </p>
         <p>
@@ -927,7 +926,7 @@
             unnaturally large; and these two terms depend, on this occasion, mainly on
             <m>\partial\theta/\partial e</m> and <m>\partial\theta/\partial n</m> since
             <m>\partial p_2/\partial e</m> and <m>\partial p_2/\partial n</m> are small. In fact it
-            appears necessary to have the temperature in the stratosphere tabulated to 0<degree/>·1 C. If it
+            appears necessary to have the temperature in the stratosphere tabulated to 0<degree/>.1 C. If it
             cannot be observed with this accuracy, the observations will have to undergo a
             preliminary smoothing, before being used as initial conditions. Near the
             base<fn xml:id="ch9-fn-9"><em>Vide</em> G. M. B. Dobson, <pubtitle>Q. J. R. Met.
@@ -994,7 +993,7 @@
                     <cell><m>\theta</m></cell>
                     <cell><line>Density of</line><line>saturated</line><line>vapour</line><line><m>w_s</m></line></cell>
                     <cell><m>W_s=w_s\,\delta h</m></cell>
-                    <cell><line>Precipitated =</line><line><m>W-W_s-0{\cdot}4</m></line></cell>
+                    <cell><line>Precipitated =</line><line><m>W-W_s-0.4</m></line></cell>
                     <cell><line><m>Q</m> in continuous</line><line>cloud</line></cell>
                     <cell><line>Potential</line><line>temperature at</line><line>surface pressure</line></cell>
                 </row>
@@ -1015,16 +1014,16 @@
                     <cell><line>By</line><line><xref ref="ch8" text="custom">Ch. 8</xref>/2/6 # 13</line></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell>0</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell/><cell/><cell>975?<!-- printed so, with a question mark and no decimal point --></cell><cell>210·3</cell><cell/><cell>1278</cell><cell/><cell>zero</cell><cell>zero</cell><cell>212<!-- a speck before the number --></cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell><m>h_2=11{\cdot}8</m></cell><cell/><cell>2050</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>4·6</cell><cell/><cell>978·2</cell><cell>209·0</cell><cell>0·454</cell><cell>1362</cell><cell>2965</cell><cell>0·0</cell><cell>0·0</cell><cell>227·5</cell><cell/><cell>0·0</cell><cell>0·0</cell><cell>0·0</cell><cell>320·8</cell></row>
-                <row><cell><m>h_4=7{\cdot}2</m></cell><cell/><cell>4090</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>3·0</cell><cell/><cell>979·2</cell><cell>203·3</cell><cell>0·677</cell><cell>1501</cell><cell>5003</cell><cell>0·1</cell><cell>0·5</cell><cell>257·7</cell><cell>1·3</cell><cell>0·4</cell><cell>0·0</cell><cell>0·0</cell><cell>312·0</cell></row>
-                <row><cell><m>h_6=4{\cdot}2</m></cell><cell/><cell>6079</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·2</cell><cell/><cell>980·0</cell><cell>192·1</cell><cell>0·875</cell><cell>1538</cell><cell>6990</cell><cell>0·4</cell><cell>2·1</cell><cell>279·0</cell><cell>6·0</cell><cell>1·6</cell><cell>0·0</cell><cell>0·0</cell><cell>305·8</cell></row>
-                <row><cell><m>h_8=2{\cdot}0</m></cell><cell/><cell>7960</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>1·6</cell><cell/><cell>980·6</cell><cell>169·9</cell><cell>1·061</cell><cell>*1402</cell><cell>8770</cell><cell>0·9</cell><cell>5·3</cell><cell>287·5</cell><cell>12·3</cell><cell>2·0</cell><cell>0·0</cell><cell>0·0</cell><cell>295·3</cell></row>
-                <row bottom="minor"><cell><m>h_G=0{\cdot}4</m></cell><cell/><cell>9626</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell/><cell/><cell>975?<!-- printed so, with a question mark and no decimal point --></cell><cell>210.3</cell><cell/><cell>1278</cell><cell/><cell>zero</cell><cell>zero</cell><cell>212<!-- a speck before the number --></cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell><m>h_2=11.8</m></cell><cell/><cell>2050</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>4.6</cell><cell/><cell>978.2</cell><cell>209.0</cell><cell>0.454</cell><cell>1362</cell><cell>2965</cell><cell>0.0</cell><cell>0.0</cell><cell>227.5</cell><cell/><cell>0.0</cell><cell>0.0</cell><cell>0.0</cell><cell>320.8</cell></row>
+                <row><cell><m>h_4=7.2</m></cell><cell/><cell>4090</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>3.0</cell><cell/><cell>979.2</cell><cell>203.3</cell><cell>0.677</cell><cell>1501</cell><cell>5003</cell><cell>0.1</cell><cell>0.5</cell><cell>257.7</cell><cell>1.3</cell><cell>0.4</cell><cell>0.0</cell><cell>0.0</cell><cell>312.0</cell></row>
+                <row><cell><m>h_6=4.2</m></cell><cell/><cell>6079</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>2.2</cell><cell/><cell>980.0</cell><cell>192.1</cell><cell>0.875</cell><cell>1538</cell><cell>6990</cell><cell>0.4</cell><cell>2.1</cell><cell>279.0</cell><cell>6.0</cell><cell>1.6</cell><cell>0.0</cell><cell>0.0</cell><cell>305.8</cell></row>
+                <row><cell><m>h_8=2.0</m></cell><cell/><cell>7960</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>1.6</cell><cell/><cell>980.6</cell><cell>169.9</cell><cell>1.061</cell><cell>*1402</cell><cell>8770</cell><cell>0.9</cell><cell>5.3</cell><cell>287.5</cell><cell>12.3</cell><cell>2.0</cell><cell>0.0</cell><cell>0.0</cell><cell>295.3</cell></row>
+                <row bottom="minor"><cell><m>h_G=0.4</m></cell><cell/><cell>9626</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="16" halign="left">* But see <xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14.<!-- printed as a footnote under the form, to the starred entry *1402 --></cell></row>
             </tabular>
         </table>
@@ -1090,17 +1089,17 @@
                     <cell><m>10^4\times</m></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·870</cell><cell>7·05</cell><cell>9·92</cell><cell/><cell><m>+68{\cdot}7</m>*</cell><cell/><cell/><cell>858</cell><cell>14·42*</cell></row>
+                <row><cell/><cell>2.870</cell><cell>7.05</cell><cell>9.92</cell><cell/><cell><m>+68.7</m>*</cell><cell/><cell/><cell>858</cell><cell>14.42*</cell></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·870<!-- a speck under the number --></cell><cell>7·05</cell><cell>9·92</cell><cell/><cell>23·8</cell><cell><m>-2{\cdot}182</m></cell><cell/><cell>919</cell><cell>41·7</cell></row>
+                <row><cell/><cell>2.870<!-- a speck under the number --></cell><cell>7.05</cell><cell>9.92</cell><cell/><cell>23.8</cell><cell><m>-2.182</m></cell><cell/><cell>919</cell><cell>41.7</cell></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·871</cell><cell>7·05</cell><cell>9·93</cell><cell/><cell>14·10</cell><cell><m>-1{\cdot}464</m></cell><cell>100 <em>approx.</em></cell><cell>1038</cell><cell>70·4</cell></row>
+                <row><cell/><cell>2.871</cell><cell>7.05</cell><cell>9.93</cell><cell/><cell>14.10</cell><cell><m>-1.464</m></cell><cell>100 <em>approx.</em></cell><cell>1038</cell><cell>70.4</cell></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·874</cell><cell>7·07</cell><cell>9·94</cell><cell/><cell>10·09</cell><cell><m>-1{\cdot}135</m></cell><cell>100 <em>approx.</em></cell><cell>1126</cell><cell>98·4</cell></row>
+                <row><cell/><cell>2.874</cell><cell>7.07</cell><cell>9.94</cell><cell/><cell>10.09</cell><cell><m>-1.135</m></cell><cell>100 <em>approx.</em></cell><cell>1126</cell><cell>98.4</cell></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·879</cell><cell>7·09</cell><cell>9·97</cell><cell/><cell>8·08</cell><cell><m>-0{\cdot}938</m></cell><cell>100 <em>approx.</em></cell><cell>1160</cell><cell>123·3</cell></row>
+                <row><cell/><cell>2.879</cell><cell>7.09</cell><cell>9.97</cell><cell/><cell>8.08</cell><cell><m>-0.938</m></cell><cell>100 <em>approx.</em></cell><cell>1160</cell><cell>123.3</cell></row>
                 <row><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell>2·884</cell><cell>7·12</cell><cell>10·00</cell><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell>2.884</cell><cell>7.12</cell><cell>10.00</cell><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="10" halign="left">* Taking <m>p</m> as <m>\tfrac12 p_2</m>.<!-- printed as a footnote under the form, to the starred entries +68·7* and 14·42* --></cell></row>
             </tabular>
         </table>
@@ -1155,17 +1154,17 @@
                 <!-- The first height label (for h_0) is left blank on the form. -->
                 <row><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell>11·8</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>0</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-11{\cdot}0</m></cell><cell><m>-0{\cdot}5</m></cell><cell/><cell/><cell/><cell>0·0</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell>7·2</cell><cell>3·8</cell><cell/><cell/><cell>0·03</cell><cell>·028</cell><cell>0·7</cell><cell/><cell/><cell>50</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-6{\cdot}1</m></cell><cell><m>+4{\cdot}4</m></cell><cell/><cell/><cell/><cell>0·5</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell>4·2</cell><cell>2·6</cell><cell/><cell/><cell>0·02</cell><cell>·021</cell><cell>0·8</cell><cell/><cell/><cell>1000</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-2{\cdot}7</m></cell><cell><m>+3{\cdot}6</m></cell><cell/><cell/><cell/><cell>2·1</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell>2·0</cell><cell>1·9</cell><cell/><cell/><cell>0·01</cell><cell>·034</cell><cell>1·8</cell><cell/><cell/><cell><m>10^5</m></cell><cell colspan="2">Interim values</cell><cell/></row>
-                <row><cell/><cell/><cell><m>-4{\cdot}2</m></cell><cell><m>+2{\cdot}8</m></cell><cell/><cell/><cell/><cell>5·3</cell><cell/><cell/><cell><m>10^5</m></cell><cell><m>10^5</m></cell><cell/></row>
-                <row><cell>0·4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/>
+                <row><cell>11.8</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>0</cell><cell/><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-11.0</m></cell><cell><m>-0.5</m></cell><cell/><cell/><cell/><cell>0.0</cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell>7.2</cell><cell>3.8</cell><cell/><cell/><cell>0.03</cell><cell>.028</cell><cell>0.7</cell><cell/><cell/><cell>50</cell><cell/><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-6.1</m></cell><cell><m>+4.4</m></cell><cell/><cell/><cell/><cell>0.5</cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell>4.2</cell><cell>2.6</cell><cell/><cell/><cell>0.02</cell><cell>.021</cell><cell>0.8</cell><cell/><cell/><cell>1000</cell><cell/><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-2.7</m></cell><cell><m>+3.6</m></cell><cell/><cell/><cell/><cell>2.1</cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell>2.0</cell><cell>1.9</cell><cell/><cell/><cell>0.01</cell><cell>.034</cell><cell>1.8</cell><cell/><cell/><cell><m>10^5</m></cell><cell colspan="2">Interim values</cell><cell/></row>
+                <row><cell/><cell/><cell><m>-4.2</m></cell><cell><m>+2.8</m></cell><cell/><cell/><cell/><cell>5.3</cell><cell/><cell/><cell><m>10^5</m></cell><cell><m>10^5</m></cell><cell/></row>
+                <row><cell>0.4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/>
                     <cell colspan="2"><line>for trial surface tem-</line><line>perature of <m>\theta_A=290</m><degree/>,</line><line>for revised estimates see</line><line>Forms <xref ref="ch9-form-P9" text="custom">P IX</xref>, <xref ref="ch9-form-P10" text="custom">P X</xref></line></cell>
-                    <cell><line><em>Mean observed</em></line><line><em>cloudiness at</em> <m>6^{\text{h}}</m></line><line><em>G.M.T. about</em></line><line><em>1·4 tenths.</em></line><line><em>Distribution</em></line><line><em>unknown.</em></line><line><em>Neglected.</em></line></cell>
+                    <cell><line><em>Mean observed</em></line><line><em>cloudiness at</em> <m>6^{\text{h}}</m></line><line><em>G.M.T. about</em></line><line><em>1.4 tenths.</em></line><line><em>Distribution</em></line><line><em>unknown.</em></line><line><em>Neglected.</em></line></cell>
                 </row>
                 <row><cell colspan="13" halign="left">* Formulae relating to the stability of dry air. The stability of cloud remains to be investigated.<!-- printed as a footnote under the form --></cell></row>
             </tabular>
@@ -1183,7 +1182,7 @@
                 <row bottom="minor" halign="left">
                     <cell colspan="3"><line>Longitude 11<degree/> <em>East</em></line><line>Latitude 5400 <em>km North</em></line></cell>
                     <cell colspan="3"><line>Time from 1910 <em>May</em> <m>20^{\text{d}}\,4^{\text{h}}</m> to <m>10^{\text{h}}</m> <em>G.M.T.</em></line><line>Interval <em>6 hours</em><!-- the two lines are joined by a brace to "Interval" --></line></cell>
-                    <cell colspan="4"><line>Mean <m>\cos\zeta=0{\cdot}535</m></line><line>Solar constant <m>=1{\cdot}16\times 10^{11}</m> ergs cm<m>^{-2}</m> day<m>^{-1}</m></line></cell>
+                    <cell colspan="4"><line>Mean <m>\cos\zeta=0.535</m></line><line>Solar constant <m>=1.16\times 10^{11}</m> ergs cm<m>^{-2}</m> day<m>^{-1}</m></line></cell>
                     <cell colspan="3"><line>Incident radiation during</line><line>interval in whole spectrum 1550<!-- joined by a brace to the two lines before --></line></cell>
                 </row>
                 <row bottom="minor">
@@ -1218,17 +1217,17 @@
                     <cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell>230</cell><cell/><cell/><cell>0</cell><cell/><cell/><cell>12</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·067</cell><cell>0·026</cell><cell/><cell>15</cell><cell>6</cell><cell/><cell>0·062</cell><cell>0</cell><cell/><cell>0·062</cell><cell>1</cell><cell>16</cell></row>
+                <row><cell/><cell>0.067</cell><cell>0.026</cell><cell/><cell>15</cell><cell>6</cell><cell/><cell>0.062</cell><cell>0</cell><cell/><cell>0.062</cell><cell>1</cell><cell>16</cell></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell>209</cell><cell/><cell/><cell>3</cell><cell/><cell/><cell>10</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·067</cell><cell>0·026</cell><cell/><cell>14</cell><cell>5</cell><cell/><cell>0·061</cell><cell>0</cell><cell/><cell>0·061</cell><cell>0</cell><cell>14</cell></row>
+                <row><cell/><cell>0.067</cell><cell>0.026</cell><cell/><cell>14</cell><cell>5</cell><cell/><cell>0.061</cell><cell>0</cell><cell/><cell>0.061</cell><cell>0</cell><cell>14</cell></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell>190</cell><cell/><cell/><cell>5</cell><cell/><cell/><cell>7</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·130</cell><cell>0·024</cell><cell/><cell>25</cell><cell>5</cell><cell/><cell>0·122</cell><cell>1</cell><cell/><cell>0·122<!-- the point is faint in the print --></cell><cell>0</cell><cell>26</cell></row>
+                <row><cell/><cell>0.130</cell><cell>0.024</cell><cell/><cell>25</cell><cell>5</cell><cell/><cell>0.122</cell><cell>1</cell><cell/><cell>0.122<!-- the point is faint in the print --></cell><cell>0</cell><cell>26</cell></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell>160</cell><cell/><cell/><cell>7</cell><cell/><cell/><cell>5</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·288</cell><cell>0·020</cell><cell/><cell>46</cell><cell>3</cell><cell/><cell>0·271</cell><cell>2</cell><cell/><cell>0·271</cell><cell>1</cell><cell>49</cell></row>
+                <row><cell/><cell>0.288</cell><cell>0.020</cell><cell/><cell>46</cell><cell>3</cell><cell/><cell>0.271</cell><cell>2</cell><cell/><cell>0.271</cell><cell>1</cell><cell>49</cell></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell>111</cell><cell/><cell/><cell>7</cell><cell/><cell/><cell>5</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·500</cell><cell>0·015</cell><cell/><cell>55</cell><cell>2</cell><cell/><cell>0·476</cell><cell>3</cell><cell/><cell>0·476</cell><cell>3</cell><cell>61</cell></row>
+                <row><cell/><cell>0.500</cell><cell>0.015</cell><cell/><cell>55</cell><cell>2</cell><cell/><cell>0.476</cell><cell>3</cell><cell/><cell>0.476</cell><cell>3</cell><cell>61</cell></row>
                 <row><cell><m>h_L</m></cell><cell/><cell/><cell>54</cell><cell/><cell/><cell>5</cell><cell/><cell/><cell>7</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell><line>Absorbed</line><line>0·88*</line></cell><cell><line>Reflected</line><line>0·12*</line></cell><cell/><cell>48</cell><cell><line>Reflected</line><line>6</line></cell><cell/><cell>0·88*</cell><cell>4</cell><cell/><cell>0·88*</cell><cell>0</cell><cell>52</cell></row>
+                <row><cell/><cell><line>Absorbed</line><line>0.88*</line></cell><cell><line>Reflected</line><line>0.12*</line></cell><cell/><cell>48</cell><cell><line>Reflected</line><line>6</line></cell><cell/><cell>0.88*</cell><cell>4</cell><cell/><cell>0.88*</cell><cell>0</cell><cell>52</cell></row>
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="9" halign="left">* Arbitrary reflectivity assumed for illustration.<!-- printed below the form, across these columns --></cell><cell colspan="3" halign="right"><line>ABSORBED, SUM</line><line>TO SPACE</line></cell><cell><line>218</line><line>12</line></cell></row>
                 <row><cell colspan="9"/><cell colspan="3" halign="right">SUM = INCIDENT</cell><cell>230</cell></row>
@@ -1248,7 +1247,7 @@
                 <row bottom="minor" halign="left">
                     <cell colspan="3"><line>Longitude 11<degree/> <em>East</em></line><line>Latitude 5400 <em>km North</em></line></cell>
                     <cell colspan="3"><line>Time from 1910 <em>May</em> <m>20^{\text{d}}\,4^{\text{h}}</m> to <m>10^{\text{h}}</m> <em>G.M.T.</em></line><line>Interval <em>6 hours</em><!-- the two lines are joined by a brace to "Interval" --></line></cell>
-                    <cell colspan="4"><line>Mean <m>\cos\zeta=0{\cdot}535</m></line><line>Solar constant <m>=1{\cdot}16\times 10^{11}</m> ergs cm<m>^{-2}</m> day<m>^{-1}</m></line></cell>
+                    <cell colspan="4"><line>Mean <m>\cos\zeta=0.535</m></line><line>Solar constant <m>=1.16\times 10^{11}</m> ergs cm<m>^{-2}</m> day<m>^{-1}</m></line></cell>
                     <cell colspan="3"><line>Incident radiation during</line><line>interval in whole spectrum 1550<!-- joined by a brace to the two lines before --></line></cell>
                 </row>
                 <row bottom="minor">
@@ -1283,17 +1282,17 @@
                     <cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell>1320</cell><cell/><cell/><cell>0</cell><cell/><cell/><cell>257</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·009</cell><cell>0·059</cell><cell/><cell>12</cell><cell>78</cell><cell/><cell>0·008</cell><cell>0</cell><cell/><cell>0·008</cell><cell>2</cell><cell>14</cell></row>
+                <row><cell/><cell>0.009</cell><cell>0.059</cell><cell/><cell>12</cell><cell>78</cell><cell/><cell>0.008</cell><cell>0</cell><cell/><cell>0.008</cell><cell>2</cell><cell>14</cell></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell>1230</cell><cell/><cell/><cell>39</cell><cell/><cell/><cell>220</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·009</cell><cell>0·059</cell><cell/><cell>11</cell><cell>72</cell><cell/><cell>0·008</cell><cell>0</cell><cell/><cell>0·008</cell><cell>1</cell><cell>12</cell></row>
+                <row><cell/><cell>0.009</cell><cell>0.059</cell><cell/><cell>11</cell><cell>72</cell><cell/><cell>0.008</cell><cell>0</cell><cell/><cell>0.008</cell><cell>1</cell><cell>12</cell></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell>1147</cell><cell/><cell/><cell>75</cell><cell/><cell/><cell>185</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·010</cell><cell>0·060</cell><cell/><cell>11</cell><cell>69</cell><cell/><cell>0·009</cell><cell>1</cell><cell/><cell>0·009</cell><cell>1</cell><cell>13</cell></row>
+                <row><cell/><cell>0.010</cell><cell>0.060</cell><cell/><cell>11</cell><cell>69</cell><cell/><cell>0.009</cell><cell>1</cell><cell/><cell>0.009</cell><cell>1</cell><cell>13</cell></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell>1067</cell><cell/><cell/><cell>109</cell><cell/><cell/><cell>152</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·013</cell><cell>0·064</cell><cell/><cell>14</cell><cell>68</cell><cell/><cell>0·012</cell><cell>1</cell><cell/><cell>0·012</cell><cell>2</cell><cell>17</cell></row>
+                <row><cell/><cell>0.013</cell><cell>0.064</cell><cell/><cell>14</cell><cell>68</cell><cell/><cell>0.012</cell><cell>1</cell><cell/><cell>0.012</cell><cell>2</cell><cell>17</cell></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell>985</cell><cell/><cell/><cell>142</cell><cell/><cell/><cell>120</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·018</cell><cell>0·071</cell><cell/><cell>18</cell><cell>70<!-- a speck after the number --></cell><cell/><cell>0·017</cell><cell>2</cell><cell/><cell>0·017</cell><cell>1</cell><cell>21</cell></row>
+                <row><cell/><cell>0.018</cell><cell>0.071</cell><cell/><cell>18</cell><cell>70<!-- a speck after the number --></cell><cell/><cell>0.017</cell><cell>2</cell><cell/><cell>0.017</cell><cell>1</cell><cell>21</cell></row>
                 <row><cell><m>h_L</m></cell><cell/><cell/><cell>897</cell><cell/><cell/><cell>175</cell><cell/><cell/><cell>86</cell><cell/><cell/><cell/></row>
-                <row><cell/><cell>0·92*</cell><cell><line>Reflected</line><line>0·08*</line></cell><cell/><cell>825</cell><cell><line>Reflected</line><line>72</line></cell><cell/><cell>0·92*</cell><cell>161</cell><cell/><cell>0·92*</cell><cell>0</cell><cell>986</cell></row>
+                <row><cell/><cell>0.92*</cell><cell><line>Reflected</line><line>0.08*</line></cell><cell/><cell>825</cell><cell><line>Reflected</line><line>72</line></cell><cell/><cell>0.92*</cell><cell>161</cell><cell/><cell>0.92*</cell><cell>0</cell><cell>986</cell></row>
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="9" halign="left">* Arbitrary reflectivity assumed for illustration.<!-- printed below the form, across these columns --></cell><cell colspan="3" halign="right"><line>ABSORBED, SUM</line><line>TO SPACE</line></cell><cell><line>1063</line><line>257</line></cell></row>
                 <row><cell colspan="9"/><cell colspan="3" halign="right">SUM = INCIDENT</cell><cell>1320</cell></row>
@@ -1318,7 +1317,7 @@
                 <row bottom="minor" halign="left">
                     <cell colspan="2"><line>Longitude 11<degree/> <em>East</em></line><line>Latitude 5400 <em>km North</em></line></cell>
                     <cell colspan="4"><line>Time from 1910 <em>May</em> <m>20^{\text{d}}\,4^{\text{h}}</m> to <m>10^{\text{h}}</m> <em>G.M.T.</em></line><line>Interval <em>6 hours</em><!-- the two lines are joined by a brace to "Interval" --></line></cell>
-                    <cell colspan="4"><line><m>\stefanconstant=5{\cdot}36\times 10^{-5}</m> ergs cm<m>^{-2}</m> sec<m>^{-1}</m></line><line><m>\absorptivity=1{\cdot}48\,(1+40\mu)\times 10^{-3}</m> cm<m>^2</m> grm<m>^{-1}</m><!-- FLAG: small-capital Λ, absorptivity per density (conventions: invented signs of Ch. 12/2, not settled); macro \absorptivity --></line></cell>
+                    <cell colspan="4"><line><m>\stefanconstant=5.36\times 10^{-5}</m> ergs cm<m>^{-2}</m> sec<m>^{-1}</m></line><line><m>\absorptivity=1.48\,(1+40\mu)\times 10^{-3}</m> cm<m>^2</m> grm<m>^{-1}</m><!-- FLAG: small-capital Λ, absorptivity per density (conventions: invented signs of Ch. 12/2, not settled); macro \absorptivity --></line></cell>
                 </row>
                 <row bottom="minor">
                     <cell colspan="6"/>
@@ -1343,20 +1342,20 @@
                     <cell><line>Total gain</line><line>by stratum</line></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell>0</cell><cell/><cell/><cell>398</cell><cell/><cell/></row>
-                <row><cell/><cell>0·581</cell><cell>97</cell><cell>0</cell><cell/><cell><m>-97</m></cell><cell>301</cell><cell/><cell><m>+121</m><!-- a speck above the 2 --></cell><cell><m>+24</m></cell></row>
+                <row><cell/><cell>0.581</cell><cell>97</cell><cell>0</cell><cell/><cell><m>-97</m></cell><cell>301</cell><cell/><cell><m>+121</m><!-- a speck above the 2 --></cell><cell><m>+24</m></cell></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell>97</cell><cell/><cell/><cell>519</cell><cell/><cell/></row>
-                <row><cell/><cell>0·583</cell><cell>129</cell><cell>57</cell><cell/><cell><m>-89</m></cell><cell>390</cell><cell/><cell><m>+150</m></cell><cell><m>+61</m><!-- specks beside the + --></cell></row>
+                <row><cell/><cell>0.583</cell><cell>129</cell><cell>57</cell><cell/><cell><m>-89</m></cell><cell>390</cell><cell/><cell><m>+150</m></cell><cell><m>+61</m><!-- specks beside the + --></cell></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell>186</cell><cell/><cell/><cell>669</cell><cell/><cell/></row>
-                <row><cell/><cell>0·586</cell><cell>212</cell><cell>109</cell><cell/><cell><m>-135</m></cell><cell>457</cell><cell/><cell><m>+111</m></cell><cell><m>-24</m></cell></row>
+                <row><cell/><cell>0.586</cell><cell>212</cell><cell>109</cell><cell/><cell><m>-135</m></cell><cell>457</cell><cell/><cell><m>+111</m></cell><cell><m>-24</m></cell></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell>321</cell><cell/><cell/><cell>780</cell><cell/><cell/></row>
-                <row><cell/><cell>0·584</cell><cell>292</cell><cell>187</cell><cell/><cell><m>-158</m></cell><cell>488</cell><cell/><cell><m>+56</m></cell><cell><m>-102</m></cell></row>
+                <row><cell/><cell>0.584</cell><cell>292</cell><cell>187</cell><cell/><cell><m>-158</m></cell><cell>488</cell><cell/><cell><m>+56</m></cell><cell><m>-102</m></cell></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell>479</cell><cell/><cell/><cell>836</cell><cell/><cell/></row>
-                <row><cell/><cell>0·588</cell><cell>326</cell><cell>282</cell><cell/><cell><m>-129</m></cell><cell>510<!-- a speck after the number --></cell><cell/><cell><m>+33</m><!-- a speck above the 3 --></cell><cell><m>-96</m></cell></row>
+                <row><cell/><cell>0.588</cell><cell>326</cell><cell>282</cell><cell/><cell><m>-129</m></cell><cell>510<!-- a speck after the number --></cell><cell/><cell><m>+33</m><!-- a speck above the 3 --></cell><cell><m>-96</m></cell></row>
                 <row><cell><m>h_L</m></cell><cell/><cell/><cell/><cell>608</cell><cell/><cell/><cell>869</cell><cell/><cell/></row>
                 <row><cell/><cell>zero</cell><cell>869*</cell><cell>0</cell><cell/><cell><m>-261</m></cell><cell>0</cell><cell/><cell>0</cell><cell><m>-261</m></cell></row>
                 <!-- The last height label is left blank on the form; a blot stands in the "Amount gained" column of this row. -->
                 <row bottom="minor"><cell/><cell/><cell/><cell/><cell>869</cell><cell/><cell/><cell>869</cell><cell/><cell/></row>
-                <row><cell colspan="6" halign="left">* At 294<degree/>·3 <em>abs</em> see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.<!-- printed below the form --></cell><cell colspan="4">Loss to space = sum = <m>-398</m></cell></row>
+                <row><cell colspan="6" halign="left">* At 294<degree/>.3 <em>abs</em> see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.<!-- printed below the form --></cell><cell colspan="4">Loss to space = sum = <m>-398</m></cell></row>
                 <row><cell colspan="10" halign="left"><line>For <m>R</m>, <m>\theta</m> and <m>\mu</m> see Computing Form <xref ref="ch9-form-P1" text="custom">P I</xref></line><line>For continuous cloud see Computing Form <xref ref="ch9-form-P1" text="custom">P I</xref></line><line>For detached cloud see Computing Form <xref ref="ch9-form-P3" text="custom">P III</xref><!-- printed upside down along the edge of the form beside the Height column --></line></cell></row>
             </tabular>
         </table>
@@ -1386,18 +1385,18 @@
                 <row bottom="minor"><cell/><cell><q>Resistance</q> of half air stratum <m>=g\,(p_G-p_8)/(2\bar{\xi}_{G8})=B</m><nbsp/><nbsp/> cm<m>^2</m> grm<m>^{-1}</m> sec</cell><cell/><cell>780</cell><cell/><cell><m>B</m></cell><cell/></row>
                 <row bottom="minor"><cell/><cell><q>Resistance</q> of stomata <m>=(\kappa\rho)^{-1}=A</m><nbsp/><nbsp/> cm<m>^2</m> grm<m>^{-1}</m> sec</cell><cell/><cell>4000</cell><cell><mdash/></cell><cell><m>z_{11}/f(\mu)</m></cell><cell/></row>
                 <row bottom="minor"><cell/><cell>Sum of two preceding = whole <q>resistance</q> <m>=1/C'_\mu</m><nbsp/><nbsp/> cm<m>^2</m> grm<m>^{-1}</m> sec</cell><cell/><cell>4780</cell><cell/><cell>whole resistance</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>\mu'=\mu</m> for air saturated at <m>\theta'</m> and <m>p_G</m>. A pure number</cell><cell/><cell><m>12{\cdot}7\times 10^{-3}</m></cell><cell/><cell><m>\mu_{11}=\soilvapourdensity_{11}/\rho_G</m><!-- FLAG: the italic F with curled hooks, vapour density in soil (conventions: invented signs of Ch. 12/2, not settled); macro \soilvapourdensity --></cell><cell/></row>
-                <row bottom="minor"><cell/><cell>Difference <m>\mu'-\mu_9</m>. For <m>\mu_9</m> see Form <xref ref="ch9-form-P1" text="custom">P I</xref></cell><cell/><cell><m>5{\cdot}3\times 10^{-3}</m></cell><cell/><cell><m>\mu_{11}-\mu_9</m></cell><cell/></row>
-                <row bottom="minor"><cell/><cell>Flux <m>=(\mu'-\mu_9)\,C'_\mu</m></cell><cell/><cell><m>1{\cdot}11\times 10^{-6}</m></cell><cell/><cell><m>z_{11}\copticshai g/f(\mu)</m><!-- FLAG: Coptic shai, bold, as in Ch. 12/2, PDF 245 (conventions: Coptic letters, not settled); macro \copticshai --></cell><cell/></row>
-                <row bottom="minor"><cell/><cell><line>For evaporation from wet vegetation add a portion of simultaneous rainfall.</line><line>This portion is provisionally taken to be <m>n\,\dfrac{(\mu'-\mu_G)}{B}</m> (rainfall per second)</line><line>where <m>n=1{\cdot}2\times 10^5</m> <em>for beech forest in winter</em></line></cell><cell/><cell>0</cell><cell/><cell><line>sum of last</line><line>two</line><line><mdash/><!-- a rule divides the cell --></line><line>sum <m>\div</m> whole</line><line>resistance</line></cell><cell/></row>
-                <row bottom="major"><cell/><cell>Total rate of evaporation <m>=\Xi'</m><nbsp/><nbsp/> grm cm<m>^{-2}</m> sec<m>^{-1}</m></cell><cell/><cell><m>1{\cdot}11\times 10^{-6}</m></cell><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell>Here complete Forms <xref ref="ch9-form-P9" text="custom">P IX</xref>, <xref ref="ch9-form-P10" text="custom">P X</xref> to find true surface temperature <m>\theta_A</m></cell><cell/><cell>294·3</cell><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell><line>Correction to <m>(\mu'-\mu_9)\,C'_\mu</m> that is <m>(\theta_A-\theta')\left\{C'_\mu\dfrac{d\mu'}{d\theta'}+\mu'\dfrac{dC'_\mu}{d\theta'}\right\}</m></line><line>For differential coefficients see Form <xref ref="ch9-form-P10" text="custom">P X</xref></line></cell><cell/><cell><m>1{\cdot}04\times 10^{-6}</m><!-- a speck before the number --></cell><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell><m>\mu'=\mu</m> for air saturated at <m>\theta'</m> and <m>p_G</m>. A pure number</cell><cell/><cell><m>12.7\times 10^{-3}</m></cell><cell/><cell><m>\mu_{11}=\soilvapourdensity_{11}/\rho_G</m><!-- FLAG: the italic F with curled hooks, vapour density in soil (conventions: invented signs of Ch. 12/2, not settled); macro \soilvapourdensity --></cell><cell/></row>
+                <row bottom="minor"><cell/><cell>Difference <m>\mu'-\mu_9</m>. For <m>\mu_9</m> see Form <xref ref="ch9-form-P1" text="custom">P I</xref></cell><cell/><cell><m>5.3\times 10^{-3}</m></cell><cell/><cell><m>\mu_{11}-\mu_9</m></cell><cell/></row>
+                <row bottom="minor"><cell/><cell>Flux <m>=(\mu'-\mu_9)\,C'_\mu</m></cell><cell/><cell><m>1.11\times 10^{-6}</m></cell><cell/><cell><m>z_{11}\copticshai g/f(\mu)</m><!-- FLAG: Coptic shai, bold, as in Ch. 12/2, PDF 245 (conventions: Coptic letters, not settled); macro \copticshai --></cell><cell/></row>
+                <row bottom="minor"><cell/><cell><line>For evaporation from wet vegetation add a portion of simultaneous rainfall.</line><line>This portion is provisionally taken to be <m>n\,\dfrac{(\mu'-\mu_G)}{B}</m> (rainfall per second)</line><line>where <m>n=1.2\times 10^5</m> <em>for beech forest in winter</em></line></cell><cell/><cell>0</cell><cell/><cell><line>sum of last</line><line>two</line><line><mdash/><!-- a rule divides the cell --></line><line>sum <m>\div</m> whole</line><line>resistance</line></cell><cell/></row>
+                <row bottom="major"><cell/><cell>Total rate of evaporation <m>=\Xi'</m><nbsp/><nbsp/> grm cm<m>^{-2}</m> sec<m>^{-1}</m></cell><cell/><cell><m>1.11\times 10^{-6}</m></cell><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell>Here complete Forms <xref ref="ch9-form-P9" text="custom">P IX</xref>, <xref ref="ch9-form-P10" text="custom">P X</xref> to find true surface temperature <m>\theta_A</m></cell><cell/><cell>294.3</cell><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell><line>Correction to <m>(\mu'-\mu_9)\,C'_\mu</m> that is <m>(\theta_A-\theta')\left\{C'_\mu\dfrac{d\mu'}{d\theta'}+\mu'\dfrac{dC'_\mu}{d\theta'}\right\}</m></line><line>For differential coefficients see Form <xref ref="ch9-form-P10" text="custom">P X</xref></line></cell><cell/><cell><m>1.04\times 10^{-6}</m><!-- a speck before the number --></cell><cell/><cell/><cell/></row>
                 <row bottom="minor"><cell/><cell>Correction to rainfall evaporated</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell>True rate of evaporation <m>=\Xi</m><nbsp/><nbsp/> grm cm<m>^{-2}</m> sec<m>^{-1}</m></cell><cell/><cell><m>2{\cdot}15\times 10^{-6}</m></cell><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell>Rate of evaporation <m>\times</m> interval of time <m>=\Xi\,\delta t</m><nbsp/><nbsp/> grm cm<m>^{-2}</m></cell><cell/><cell>0·0464</cell><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell/><cell>Fractions of coordinate chequer having the several characters</cell><cell>0·25</cell><cell>0·70</cell><cell>0·00</cell><cell/><cell>0·05</cell></row>
-                <row><cell/><cell>Mean evaporation over the whole chequer in <m>\delta t</m><nbsp/><nbsp/> grm cm<m>^{-1}</m><!-- so printed, cm with index -1 --></cell><cell colspan="5"><em>say</em> 0·05</cell></row>
+                <row bottom="minor"><cell/><cell>True rate of evaporation <m>=\Xi</m><nbsp/><nbsp/> grm cm<m>^{-2}</m> sec<m>^{-1}</m></cell><cell/><cell><m>2.15\times 10^{-6}</m></cell><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell>Rate of evaporation <m>\times</m> interval of time <m>=\Xi\,\delta t</m><nbsp/><nbsp/> grm cm<m>^{-2}</m></cell><cell/><cell>0.0464</cell><cell/><cell/><cell/></row>
+                <row bottom="minor"><cell/><cell>Fractions of coordinate chequer having the several characters</cell><cell>0.25</cell><cell>0.70</cell><cell>0.00</cell><cell/><cell>0.05</cell></row>
+                <row><cell/><cell>Mean evaporation over the whole chequer in <m>\delta t</m><nbsp/><nbsp/> grm cm<m>^{-1}</m><!-- so printed, cm with index -1 --></cell><cell colspan="5"><em>say</em> 0.05</cell></row>
             </tabular>
         </table>
 
@@ -1421,27 +1420,27 @@
                     <cell>water</cell>
                 </row>
                 <row bottom="minor"><cell colspan="2">Height <m>(h_A-h_G)</m> at which radiation converted<nbsp/><nbsp/> cms</cell><cell>1000</cell><cell>30</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-                <row bottom="minor"><cell colspan="2">Part of depth of top soil stratum <m>=z_{11}</m><nbsp/><nbsp/> cms</cell><cell>1·7</cell><cell>1·7</cell><cell>1·7</cell><cell><mdash/></cell></row>
-                <row bottom="minor"><cell colspan="2">Thermal conductivity of soil <m>=k</m><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> degree<m>^{-1}</m> <m>10^5\times</m></cell><cell>1·6</cell><cell>1·6</cell><cell>1·6</cell><cell><line>very</line><line>large</line></cell></row>
+                <row bottom="minor"><cell colspan="2">Part of depth of top soil stratum <m>=z_{11}</m><nbsp/><nbsp/> cms</cell><cell>1.7</cell><cell>1.7</cell><cell>1.7</cell><cell><mdash/></cell></row>
+                <row bottom="minor"><cell colspan="2">Thermal conductivity of soil <m>=k</m><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> degree<m>^{-1}</m> <m>10^5\times</m></cell><cell>1.6</cell><cell>1.6</cell><cell>1.6</cell><cell><line>very</line><line>large</line></cell></row>
                 <row bottom="minor"><cell colspan="2">Trial value of <m>\theta_A</m> the temperature of the surface <m>=\theta'</m><nbsp/><nbsp/> <degree/>Abs</cell><cell/><cell>290</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><line>Trial</line><line>Resistances</line><line>above <m>h_A</m></line><!-- printed once, beside the three rows that follow; PreTeXt has no cell spanning rows --></cell><cell><m>1/C'_{L9}=g\,(p_6-p_8)/(2\copticmi'\gamma_p)</m><nbsp/><nbsp/> cm<m>^2</m> grm<m>^{-1}</m> sec <m>10^{-4}\times</m><!-- FLAG: Coptic mi, bold, as in Ch. 12/2, PDF 245 (conventions: Coptic letters, not settled); macro \copticmi --></cell><cell>0·780</cell><cell>0·780</cell><cell>0·780</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>1/C'_{AL}=</m><nbsp/><nbsp/> ,, ,, ,,<!-- ditto marks --></cell><cell>0·005<nbsp/>†</cell><cell>0·010<nbsp/>†</cell><cell><alert>0·00</alert><!-- heavy figures --></cell><cell><alert>0</alert><!-- heavy figure --></cell></row>
-                <row bottom="minor"><cell/><cell>Sum of previous pair <m>=1/C'_{A,9}</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>0·785</cell><cell>0·785<!-- the point is lost in the print --></cell><cell>0·780</cell><cell/></row>
-                <row bottom="minor"><cell><line>Trial</line><line>Resistances</line><line>below <m>h_A</m></line><!-- printed once, beside the three rows that follow --></cell><cell><m>1/C'_{11,10}=z_{11}/k</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>0·106</cell><cell>0·106</cell><cell>0·106</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>1/C'_{10,A}=</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>1·5*</cell><cell>0·05<nbsp/>†</cell><cell><alert>0</alert><!-- heavy figure --></cell><cell/></row>
-                <row bottom="minor"><cell/><cell>Sum of previous pair <m>=1/C'_{11,A}</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>1·61</cell><cell>0·156</cell><cell>0·106</cell><cell/></row>
-                <row bottom="minor"><cell colspan="2">Here fill up Forms <xref ref="ch9-form-P9" text="custom">P IX</xref>, <xref ref="ch9-form-P10" text="custom">P X</xref> to find corrected <m>\theta_A</m>, which is</cell><cell/><cell>294·3</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2"><line>Corrected value <m>C_{A9}</m> of <m>C'_{A9}</m><nbsp/><nbsp/> <m>10^4\times</m></line><line>For <m>\partial/\partial\theta'</m> see Form <xref ref="ch9-form-P10" text="custom">P X</xref><!-- printed once, joined by a brace to this row and the next --></line></cell><cell/><cell>1·70</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">Corrected value <m>C_{11A}</m> of <m>C'_{11A}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7·27</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><line>Trial</line><line>Resistances</line><line>above <m>h_A</m></line><!-- printed once, beside the three rows that follow; PreTeXt has no cell spanning rows --></cell><cell><m>1/C'_{L9}=g\,(p_6-p_8)/(2\copticmi'\gamma_p)</m><nbsp/><nbsp/> cm<m>^2</m> grm<m>^{-1}</m> sec <m>10^{-4}\times</m><!-- FLAG: Coptic mi, bold, as in Ch. 12/2, PDF 245 (conventions: Coptic letters, not settled); macro \copticmi --></cell><cell>0.780</cell><cell>0.780</cell><cell>0.780</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>1/C'_{AL}=</m><nbsp/><nbsp/> ,, ,, ,,<!-- ditto marks --></cell><cell>0.005<nbsp/>†</cell><cell>0.010<nbsp/>†</cell><cell><alert>0.00</alert><!-- heavy figures --></cell><cell><alert>0</alert><!-- heavy figure --></cell></row>
+                <row bottom="minor"><cell/><cell>Sum of previous pair <m>=1/C'_{A,9}</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>0.785</cell><cell>0.785<!-- the point is lost in the print --></cell><cell>0.780</cell><cell/></row>
+                <row bottom="minor"><cell><line>Trial</line><line>Resistances</line><line>below <m>h_A</m></line><!-- printed once, beside the three rows that follow --></cell><cell><m>1/C'_{11,10}=z_{11}/k</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>0.106</cell><cell>0.106</cell><cell>0.106</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>1/C'_{10,A}=</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>1.5*</cell><cell>0.05<nbsp/>†</cell><cell><alert>0</alert><!-- heavy figure --></cell><cell/></row>
+                <row bottom="minor"><cell/><cell>Sum of previous pair <m>=1/C'_{11,A}</m><nbsp/><nbsp/> ,, ,, ,,</cell><cell>1.61</cell><cell>0.156</cell><cell>0.106</cell><cell/></row>
+                <row bottom="minor"><cell colspan="2">Here fill up Forms <xref ref="ch9-form-P9" text="custom">P IX</xref>, <xref ref="ch9-form-P10" text="custom">P X</xref> to find corrected <m>\theta_A</m>, which is</cell><cell/><cell>294.3</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2"><line>Corrected value <m>C_{A9}</m> of <m>C'_{A9}</m><nbsp/><nbsp/> <m>10^4\times</m></line><line>For <m>\partial/\partial\theta'</m> see Form <xref ref="ch9-form-P10" text="custom">P X</xref><!-- printed once, joined by a brace to this row and the next --></line></cell><cell/><cell>1.70</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">Corrected value <m>C_{11A}</m> of <m>C'_{11A}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7.27</cell><cell/><cell/></row>
                 <row bottom="minor"><cell colspan="2">Temperature at <m>z_{11}</m> in soil <m>=\theta_{11}</m><nbsp/><nbsp/> <degree/>Abs</cell><cell>288</cell><cell>290</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2"><m>\tau_9=\theta_9</m> plus 9·9<degree/> C per km of <m>\tfrac12\,(h_8-h_G)</m> if air clear<nbsp/><nbsp/> <degree/>Abs</cell><cell>295·4</cell><cell>295·4</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2"><line>Trial jump in Flux of sensible heat</line><line><m>=\Gamma-\interfaceemissivity\stefanconstant\theta'^4-\coptiche'\Xi'+\varpi'</m>. See form <xref ref="ch9-form-P9" text="custom">P IX</xref><nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: the ȣ-like sign, emissivity of the interface (conventions: invented signs of Ch. 12/2, not settled); macro \interfaceemissivity --><!-- FLAG: Ↄ, Stefan's constant (conventions: invented signs, not settled); macro \stefanconstant --><!-- FLAG: Coptic he, bold, latent heat of evaporation (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell>34·6</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">Correction to preceding <m>=\copticdalda\,.\,\dfrac{\partial}{\partial\theta'}\left(-\interfaceemissivity\stefanconstant\theta'^4-\coptiche'\Xi'+\varpi'\right)</m><nbsp/><nbsp/> <m>10^4\times</m><!-- FLAG: Coptic dalda, the correction to the estimate of surface temperature (conventions: Coptic letters, not settled); macro \copticdalda --></cell><cell/><cell>4·7</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">Corrected jump, <m>f_{10}-f_G</m><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></cell><cell/><cell>29·9</cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">Flux of sensible heat upward just above <m>h_A</m>, <m>=f_G=C_{A9}\,(\theta_A-\tau_9)</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>-1{\cdot}7</m></cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">,, ,, ,, below ,, , <m>=f_{10}=C_{11,A}\,(\theta_{11}-\theta_A)</m><nbsp/><nbsp/> <m>10^4\times</m><!-- ditto marks as printed --></cell><cell/><cell><m>-31{\cdot}3</m></cell><cell/><cell/></row>
-                <row bottom="minor"><cell colspan="2">Difference of preceding pair. This should agree with <m>f_{10}-f_G</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>29·3</cell><cell/><cell/></row>
-                <row><cell colspan="2">Mean <m>f_G</m> for whole chequer<nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></cell><cell colspan="4" halign="left"><em>say</em> <m>-1{\cdot}7</m></cell></row>
+                <row bottom="minor"><cell colspan="2"><m>\tau_9=\theta_9</m> plus 9.9<degree/> C per km of <m>\tfrac12\,(h_8-h_G)</m> if air clear<nbsp/><nbsp/> <degree/>Abs</cell><cell>295.4</cell><cell>295.4</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2"><line>Trial jump in Flux of sensible heat</line><line><m>=\Gamma-\interfaceemissivity\stefanconstant\theta'^4-\coptiche'\Xi'+\varpi'</m>. See form <xref ref="ch9-form-P9" text="custom">P IX</xref><nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: the ȣ-like sign, emissivity of the interface (conventions: invented signs of Ch. 12/2, not settled); macro \interfaceemissivity --><!-- FLAG: Ↄ, Stefan's constant (conventions: invented signs, not settled); macro \stefanconstant --><!-- FLAG: Coptic he, bold, latent heat of evaporation (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell>34.6</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">Correction to preceding <m>=\copticdalda\,.\,\dfrac{\partial}{\partial\theta'}\left(-\interfaceemissivity\stefanconstant\theta'^4-\coptiche'\Xi'+\varpi'\right)</m><nbsp/><nbsp/> <m>10^4\times</m><!-- FLAG: Coptic dalda, the correction to the estimate of surface temperature (conventions: Coptic letters, not settled); macro \copticdalda --></cell><cell/><cell>4.7</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">Corrected jump, <m>f_{10}-f_G</m><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></cell><cell/><cell>29.9</cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">Flux of sensible heat upward just above <m>h_A</m>, <m>=f_G=C_{A9}\,(\theta_A-\tau_9)</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>-1.7</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">,, ,, ,, below ,, , <m>=f_{10}=C_{11,A}\,(\theta_{11}-\theta_A)</m><nbsp/><nbsp/> <m>10^4\times</m><!-- ditto marks as printed --></cell><cell/><cell><m>-31.3</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell colspan="2">Difference of preceding pair. This should agree with <m>f_{10}-f_G</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>29.3</cell><cell/><cell/></row>
+                <row><cell colspan="2">Mean <m>f_G</m> for whole chequer<nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></cell><cell colspan="4" halign="left"><em>say</em> <m>-1.7</m></cell></row>
                 <row><cell colspan="6" halign="left">* Layer of dead leaves on ground. Guess.<nbsp/><nbsp/><nbsp/><nbsp/> † Guesses inserted for illustration.<!-- printed as footnotes under the form --></cell></row>
             </tabular>
         </table>
@@ -1463,17 +1462,17 @@
                     <cell>bare soil</cell>
                 </row>
                 <row bottom="minor"><cell>Trial value of <m>\theta_A</m> used on Forms <xref ref="ch9-form-P7" text="custom">P VII</xref>, <xref ref="ch9-form-P8" text="custom">P VIII</xref> is <m>\theta'=</m></cell><cell/><cell>290</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>C'_{A9}</m> = <q>conductance</q> of upper portion corresponding to <m>\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>1·27</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>C'_{11,A}=</m> ,, ,, lower ,, ,, ,,<!-- ditto marks as printed --><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6·41</cell><cell/><cell/></row>
-                <row bottom="minor"><cell>sum <m>=C'_{A9}+C'_{11,A}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7·68</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>C'_{A9}\,(\tau_9-\theta')</m> since <m>\tau_9-\theta'=5^\circ{\cdot}4\ A</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6·86</cell><cell/><cell/></row>
-                <row bottom="major"><cell><m>C'_{11,A}\,(\theta_{11}-\theta')</m> since <m>\theta_{11}-\theta'=</m><nbsp/> for forest, <em>0</em> for other crops,<nbsp/><nbsp/> for bare soil<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0·00</cell><cell/><cell/></row>
-                <row bottom="minor"><cell>sum <m>=C'_{11,A}\,(\theta_{11}-\theta')+C'_{A9}\,(\tau_9-\theta')</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6·9</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><line><m>\Gamma</m> = sum of radiation absorbed from solar <q>bands,</q> solar <q>remainder</q> and from</line><line>the atmosphere. Forms <xref ref="ch9-form-P4" text="custom">P IV</xref>, <xref ref="ch9-form-P5" text="custom">P V</xref>, <xref ref="ch9-form-P6" text="custom">P VI</xref><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></line></cell><cell/><cell>76·3</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><line><m>-\interfaceemissivity\stefanconstant\theta'^4</m> = minus the long wave radiation emitted, where</line><line><m>\stefanconstant=5{\cdot}36\times 10^{-5}</m> erg cm<m>^{-2}</m> sec<m>^{-1}</m> degree<m>^{-4}</m></line><line>and <m>\interfaceemissivity</m> = emissivity =<nbsp/> for forest, <em>1·0</em> for other crops, and<nbsp/> for bare soil<nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: the ȣ-like sign (conventions: invented signs, not settled); macro \interfaceemissivity --><!-- FLAG: Ↄ (conventions: invented signs, not settled); macro \stefanconstant --></cell><cell/><cell><m>-37{\cdot}9</m></cell><cell/><cell/></row>
-                <row bottom="minor"><cell><line><m>-\coptiche'\Xi'</m> = minus the heat rendered latent if <m>\theta_A=\theta'</m>, where</line><line><m>\coptiche'=(3182-2{\cdot}51\theta')\times 10^7</m> erg grm<m>^{-1}</m> provided no ice is being fused,</line><line>and where <m>\Xi'</m> is taken from Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell><m>-3{\cdot}8</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>C'_{A9}</m> = <q>conductance</q> of upper portion corresponding to <m>\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>1.27</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>C'_{11,A}=</m> ,, ,, lower ,, ,, ,,<!-- ditto marks as printed --><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6.41</cell><cell/><cell/></row>
+                <row bottom="minor"><cell>sum <m>=C'_{A9}+C'_{11,A}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7.68</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>C'_{A9}\,(\tau_9-\theta')</m> since <m>\tau_9-\theta'=5^\circ.4\ A</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6.86</cell><cell/><cell/></row>
+                <row bottom="major"><cell><m>C'_{11,A}\,(\theta_{11}-\theta')</m> since <m>\theta_{11}-\theta'=</m><nbsp/> for forest, <em>0</em> for other crops,<nbsp/><nbsp/> for bare soil<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0.00</cell><cell/><cell/></row>
+                <row bottom="minor"><cell>sum <m>=C'_{11,A}\,(\theta_{11}-\theta')+C'_{A9}\,(\tau_9-\theta')</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>6.9</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><line><m>\Gamma</m> = sum of radiation absorbed from solar <q>bands,</q> solar <q>remainder</q> and from</line><line>the atmosphere. Forms <xref ref="ch9-form-P4" text="custom">P IV</xref>, <xref ref="ch9-form-P5" text="custom">P V</xref>, <xref ref="ch9-form-P6" text="custom">P VI</xref><nbsp/><nbsp/> erg cm<m>^{-2}</m> sec<m>^{-1}</m> <m>10^4\times</m></line></cell><cell/><cell>76.3</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><line><m>-\interfaceemissivity\stefanconstant\theta'^4</m> = minus the long wave radiation emitted, where</line><line><m>\stefanconstant=5.36\times 10^{-5}</m> erg cm<m>^{-2}</m> sec<m>^{-1}</m> degree<m>^{-4}</m></line><line>and <m>\interfaceemissivity</m> = emissivity =<nbsp/> for forest, <em>1.0</em> for other crops, and<nbsp/> for bare soil<nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: the ȣ-like sign (conventions: invented signs, not settled); macro \interfaceemissivity --><!-- FLAG: Ↄ (conventions: invented signs, not settled); macro \stefanconstant --></cell><cell/><cell><m>-37.9</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell><line><m>-\coptiche'\Xi'</m> = minus the heat rendered latent if <m>\theta_A=\theta'</m>, where</line><line><m>\coptiche'=(3182-2.51\theta')\times 10^7</m> erg grm<m>^{-1}</m> provided no ice is being fused,</line><line>and where <m>\Xi'</m> is taken from Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>10^4\times</m></line><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell><m>-3.8</m></cell><cell/><cell/></row>
                 <row bottom="minor"><cell>Heat brought to surface by precipitation <m>\varpi</m> erg cm<m>^{-2}</m> sec<m>^{-1}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0</cell><cell/><cell/></row>
-                <row><cell><line>Numerator of equation <xref ref="ch8" text="custom">Ch. 8</xref>/2/15 # 20 is the sum of the preceding numbers</line><line>up to the thick line. (For denominator see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.)<nbsp/><nbsp/> <m>10^4\times</m></line></cell><cell/><cell><m>+41{\cdot}5</m></cell><cell/><cell/></row>
+                <row><cell><line>Numerator of equation <xref ref="ch8" text="custom">Ch. 8</xref>/2/15 # 20 is the sum of the preceding numbers</line><line>up to the thick line. (For denominator see Form <xref ref="ch9-form-P10" text="custom">P X</xref>.)<nbsp/><nbsp/> <m>10^4\times</m></line></cell><cell/><cell><m>+41.5</m></cell><cell/><cell/></row>
             </tabular>
         </table>
 
@@ -1493,22 +1492,22 @@
                     <cell/>
                     <cell>bare soil</cell>
                 </row>
-                <row bottom="minor"><cell><m>\partial C'_{A9}/\partial\theta'</m> (<em>the numbers are guesses</em>)<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>+0{\cdot}1</m></cell><cell/><cell/></row>
-                <row bottom="major"><cell><m>\partial C'_{11,A}/\partial\theta'</m> ,, ,,<!-- ditto marks --><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>+0{\cdot}2</m></cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>-(\tau_9-\theta')\,.\,\partial C'_{A9}/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>-0{\cdot}54</m></cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>-(\theta_{11}-\theta')\,.\,\partial C'_{11,A}/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0·000</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>C'_{11,A}+C'_{A9}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7·68</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>4\interfaceemissivity\stefanconstant\theta'^3</m> (for <m>\interfaceemissivity</m> and <m>\stefanconstant</m> see previous form <xref ref="ch9-form-P9" text="custom">P IX</xref>)<nbsp/><nbsp/> <m>10^4\times</m><!-- FLAG: ȣ-like sign and Ↄ (conventions: invented signs, not settled); macros \interfaceemissivity, \stefanconstant --></cell><cell/><cell>0·523</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>\partial C'_{A9}/\partial\theta'</m> (<em>the numbers are guesses</em>)<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>+0.1</m></cell><cell/><cell/></row>
+                <row bottom="major"><cell><m>\partial C'_{11,A}/\partial\theta'</m> ,, ,,<!-- ditto marks --><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>+0.2</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>-(\tau_9-\theta')\,.\,\partial C'_{A9}/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell><m>-0.54</m></cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>-(\theta_{11}-\theta')\,.\,\partial C'_{11,A}/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>0.000</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>C'_{11,A}+C'_{A9}</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell>7.68</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>4\interfaceemissivity\stefanconstant\theta'^3</m> (for <m>\interfaceemissivity</m> and <m>\stefanconstant</m> see previous form <xref ref="ch9-form-P9" text="custom">P IX</xref>)<nbsp/><nbsp/> <m>10^4\times</m><!-- FLAG: ȣ-like sign and Ↄ (conventions: invented signs, not settled); macros \interfaceemissivity, \stefanconstant --></cell><cell/><cell>0.523</cell><cell/><cell/></row>
                 <row bottom="minor"><cell><m>\dfrac{\partial(\interfaceemissivity'\Xi')}{\partial\theta'}</m>. This must be worked differently for vegetation and for bare soil<!-- FLAG: the sign before Ξ' is printed as the ȣ-like loop of the emissivity, as in the row before, not the horned Coptic he of Form P IX's -he'Ξ'; kept as printed (macro \interfaceemissivity) --></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-                <row><cell><line>For Vegetation see Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>\dfrac{\partial C'_\mu}{\partial\theta'}=5\times 10^{-6}</m> (<em>guess</em>).<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial C'_\mu}{\partial\theta'}\,.\,\coptiche'\,.\,(\mu'-\mu_9)=10^4\times</m></line><!-- "For Vegetation see Form P VII" is printed once, joined by a brace to the three rows of this block --><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell>0·091</cell><cell/><cell><mdash/></cell></row>
-                <row><cell><m>\dfrac{\partial\coptiche'}{\partial\theta'}=-2{\cdot}51\times 10^7</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\coptiche'}{\partial\theta'}\,.\,C'_\mu\,.\,(\mu'-\mu_9)=10^4\times</m></cell><cell/><cell><m>-0{\cdot}004</m></cell><cell/><cell><mdash/></cell></row>
-                <row bottom="minor"><cell><m>\dfrac{\partial\mu'}{\partial\theta'}=0{\cdot}85\times 10^{-3}</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\mu'}{\partial\theta'}\,.\,C'_\mu\,.\,\coptiche'=10^4\times</m></cell><cell/><cell>0·463</cell><cell/><cell><mdash/></cell></row>
+                <row><cell><line>For Vegetation see Form <xref ref="ch9-form-P7" text="custom">P VII</xref><nbsp/><nbsp/> <m>\dfrac{\partial C'_\mu}{\partial\theta'}=5\times 10^{-6}</m> (<em>guess</em>).<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial C'_\mu}{\partial\theta'}\,.\,\coptiche'\,.\,(\mu'-\mu_9)=10^4\times</m></line><!-- "For Vegetation see Form P VII" is printed once, joined by a brace to the three rows of this block --><!-- FLAG: Coptic he, bold (conventions: Coptic 'he', not settled); macro \coptiche --></cell><cell/><cell>0.091</cell><cell/><cell><mdash/></cell></row>
+                <row><cell><m>\dfrac{\partial\coptiche'}{\partial\theta'}=-2.51\times 10^7</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\coptiche'}{\partial\theta'}\,.\,C'_\mu\,.\,(\mu'-\mu_9)=10^4\times</m></cell><cell/><cell><m>-0.004</m></cell><cell/><cell><mdash/></cell></row>
+                <row bottom="minor"><cell><m>\dfrac{\partial\mu'}{\partial\theta'}=0.85\times 10^{-3}</m>.<nbsp/><nbsp/> <m>\therefore\ \dfrac{\partial\mu'}{\partial\theta'}\,.\,C'_\mu\,.\,\coptiche'=10^4\times</m></cell><cell/><cell>0.463</cell><cell/><cell><mdash/></cell></row>
                 <row bottom="minor"><cell>For bare soil see <xref ref="ch8" text="custom">Ch. 8</xref>/2/12<nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell/><cell/><cell/></row>
                 <row bottom="minor"><cell><m>-\partial\varpi/\partial\theta'</m><nbsp/><nbsp/> <m>10^4\times</m></cell><cell/><cell/><cell/><cell/></row>
-                <row bottom="minor"><cell>Denominator = algebraic sum of all numbers up to thick line<nbsp/><nbsp/> <m>=10^4\times</m></cell><cell/><cell>8·213</cell><cell/><cell/></row>
-                <row bottom="minor"><cell><m>\copticdalda</m> = <q>numerator</q> from Form <xref ref="ch9-form-P9" text="custom">P IX</xref> divided by denominator<nbsp/><nbsp/> <degree/>Abs<!-- FLAG: Coptic dalda (conventions: Coptic letters, not settled); macro \copticdalda --></cell><cell/><cell>5·0</cell><cell/><cell/></row>
-                <row bottom="minor"><cell>Corrected surface temperature <m>=\theta'+\copticdalda</m><nbsp/><nbsp/> = <degree/>Abs</cell><cell/><cell>295·0</cell><cell/><cell/></row>
-                <row><cell>Second approximation<nbsp/><nbsp/> <degree/>Abs</cell><cell/><cell>294·3</cell><cell/><cell/></row>
+                <row bottom="minor"><cell>Denominator = algebraic sum of all numbers up to thick line<nbsp/><nbsp/> <m>=10^4\times</m></cell><cell/><cell>8.213</cell><cell/><cell/></row>
+                <row bottom="minor"><cell><m>\copticdalda</m> = <q>numerator</q> from Form <xref ref="ch9-form-P9" text="custom">P IX</xref> divided by denominator<nbsp/><nbsp/> <degree/>Abs<!-- FLAG: Coptic dalda (conventions: Coptic letters, not settled); macro \copticdalda --></cell><cell/><cell>5.0</cell><cell/><cell/></row>
+                <row bottom="minor"><cell>Corrected surface temperature <m>=\theta'+\copticdalda</m><nbsp/><nbsp/> = <degree/>Abs</cell><cell/><cell>295.0</cell><cell/><cell/></row>
+                <row><cell>Second approximation<nbsp/><nbsp/> <degree/>Abs</cell><cell/><cell>294.3</cell><cell/><cell/></row>
             </tabular>
         </table>
 
@@ -1567,15 +1566,15 @@
                     <cell><m>10^4\times</m></cell>
                 </row>
                 <row><cell/><cell/><cell><m>-2050</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell><m>h_2</m></cell><cell>11·8</cell><cell/><cell><m>-2045</m></cell><cell/><cell/><cell>0</cell><cell>0</cell><cell/><cell>2·44</cell><cell>0</cell><cell>0</cell><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-2040</m></cell><cell/><cell>0·0</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-{\cdot}0004</m></cell><cell/></row>
-                <row><cell><m>h_4</m></cell><cell>7·2</cell><cell/><cell><m>-2015</m></cell><cell/><cell>0·25</cell><cell>50</cell><cell>0·003</cell><cell/><cell>0·16<nbsp/>†</cell><cell>50</cell><cell><m>-0{\cdot}86</m></cell><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-1989</m></cell><cell/><cell>0·5</cell><cell/><cell/><cell/><cell>0·001</cell><cell/><cell/><cell/><cell>·003</cell><cell><em>Omitted pending investigation</em><!-- printed once, down the whole column --></cell></row>
-                <row><cell><m>h_6</m></cell><cell>4·2</cell><cell/><cell><m>-1935</m></cell><cell/><cell>0·83</cell><cell>1000</cell><cell>0·179</cell><cell/><cell><m>-0{\cdot}05</m><nbsp/>‡</cell><cell>1000</cell><cell>5·6</cell><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-1881</m></cell><cell/><cell>2·1</cell><cell/><cell/><cell/><cell>0·207</cell><cell/><cell/><cell/><cell><m>-{\cdot}326</m></cell><cell/></row>
-                <row><cell><m>h_8</m></cell><cell>2·0</cell><cell/><cell><m>-1774</m></cell><cell/><cell>1·81</cell><cell><m>10^5</m></cell><cell>39·1</cell><cell/><cell>0·05<nbsp/>‡</cell><cell><m>10^5</m></cell><cell><m>-608{\cdot}</m><!-- so printed, with a point after 608 --></cell><cell/><cell/></row>
-                <row><cell/><cell/><cell><m>-1666</m></cell><cell/><cell>5·3</cell><cell/><cell/><cell/><cell>0·059</cell><cell/><cell/><cell/><cell>2·47</cell><cell/></row>
-                <row bottom="minor"><cell><m>h_G</m></cell><cell>0·4</cell><cell/><cell/><cell/><cell/><cell/><cell>49·0*</cell><cell/><cell/><cell/><cell>3500<nbsp/>§</cell><cell/><cell/></row>
+                <row><cell><m>h_2</m></cell><cell>11.8</cell><cell/><cell><m>-2045</m></cell><cell/><cell/><cell>0</cell><cell>0</cell><cell/><cell>2.44</cell><cell>0</cell><cell>0</cell><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-2040</m></cell><cell/><cell>0.0</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-.0004</m></cell><cell/></row>
+                <row><cell><m>h_4</m></cell><cell>7.2</cell><cell/><cell><m>-2015</m></cell><cell/><cell>0.25</cell><cell>50</cell><cell>0.003</cell><cell/><cell>0.16<nbsp/>†</cell><cell>50</cell><cell><m>-0.86</m></cell><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-1989</m></cell><cell/><cell>0.5</cell><cell/><cell/><cell/><cell>0.001</cell><cell/><cell/><cell/><cell>.003</cell><cell><em>Omitted pending investigation</em><!-- printed once, down the whole column --></cell></row>
+                <row><cell><m>h_6</m></cell><cell>4.2</cell><cell/><cell><m>-1935</m></cell><cell/><cell>0.83</cell><cell>1000</cell><cell>0.179</cell><cell/><cell><m>-0.05</m><nbsp/>‡</cell><cell>1000</cell><cell>5.6</cell><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-1881</m></cell><cell/><cell>2.1</cell><cell/><cell/><cell/><cell>0.207</cell><cell/><cell/><cell/><cell><m>-.326</m></cell><cell/></row>
+                <row><cell><m>h_8</m></cell><cell>2.0</cell><cell/><cell><m>-1774</m></cell><cell/><cell>1.81</cell><cell><m>10^5</m></cell><cell>39.1</cell><cell/><cell>0.05<nbsp/>‡</cell><cell><m>10^5</m></cell><cell><m>-608.</m><!-- so printed, with a point after 608 --></cell><cell/><cell/></row>
+                <row><cell/><cell/><cell><m>-1666</m></cell><cell/><cell>5.3</cell><cell/><cell/><cell/><cell>0.059</cell><cell/><cell/><cell/><cell>2.47</cell><cell/></row>
+                <row bottom="minor"><cell><m>h_G</m></cell><cell>0.4</cell><cell/><cell/><cell/><cell/><cell/><cell>49.0*</cell><cell/><cell/><cell/><cell>3500<nbsp/>§</cell><cell/><cell/></row>
                 <row><cell colspan="14" halign="left">
                     <!-- printed as footnotes under the form -->
                     <line>* This quantity is <m>g</m> times the evaporation in gram cm<m>^{-2}</m> during <m>\delta t</m>. It is obtained from the last row of Form <xref ref="ch9-form-P7" text="custom">P VII</xref>.</line>
@@ -1650,15 +1649,15 @@
                     <cell><m>10^4\times</m></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>76</cell><cell>67</cell><cell>114</cell><cell>0</cell><cell>257</cell><cell>212</cell><cell>1·21</cell><cell>0·00</cell><cell/><cell>1·21</cell><cell>0·00</cell><cell>0</cell><cell>0·00</cell><cell>0·0</cell><cell>1·21</cell></row>
+                <row><cell/><cell>76</cell><cell>67</cell><cell>114</cell><cell>0</cell><cell>257</cell><cell>212</cell><cell>1.21</cell><cell>0.00</cell><cell/><cell>1.21</cell><cell>0.00</cell><cell>0</cell><cell>0.00</cell><cell>0.0</cell><cell>1.21</cell></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>67</cell><cell>57</cell><cell>292</cell><cell>0</cell><cell>416</cell><cell>227·5</cell><cell>1·83</cell><cell>0·00</cell><cell><em>Omitted pending further theoretical investigation</em><!-- printed once, down the whole column --></cell><cell>1·83</cell><cell>0·00</cell><cell>0</cell><cell>0·00</cell><cell>0·0</cell><cell>1·83</cell></row>
+                <row><cell/><cell>67</cell><cell>57</cell><cell>292</cell><cell>0</cell><cell>416</cell><cell>227.5</cell><cell>1.83</cell><cell>0.00</cell><cell><em>Omitted pending further theoretical investigation</em><!-- printed once, down the whole column --></cell><cell>1.83</cell><cell>0.00</cell><cell>0</cell><cell>0.00</cell><cell>0.0</cell><cell>1.83</cell></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>127</cell><cell>64</cell><cell><m>-118</m></cell><cell>0</cell><cell>73</cell><cell>257·7</cell><cell>0·28</cell><cell>0·00</cell><cell/><cell>0·28</cell><cell>0·00</cell><cell>0</cell><cell>0·00</cell><cell>0·0</cell><cell>0·28</cell></row>
+                <row><cell/><cell>127</cell><cell>64</cell><cell><m>-118</m></cell><cell>0</cell><cell>73</cell><cell>257.7</cell><cell>0.28</cell><cell>0.00</cell><cell/><cell>0.28</cell><cell>0.00</cell><cell>0</cell><cell>0.00</cell><cell>0.0</cell><cell>0.28</cell></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>255</cell><cell>89</cell><cell><m>-531</m></cell><cell>0</cell><cell><m>-187</m></cell><cell>279·0</cell><cell><m>-0{\cdot}67</m></cell><cell><m>-0{\cdot}33</m></cell><cell/><cell><m>-1{\cdot}00</m></cell><cell>0·21</cell><cell>0</cell><cell>0·21</cell><cell>2·1</cell><cell><m>-3{\cdot}10</m></cell></row>
+                <row><cell/><cell>255</cell><cell>89</cell><cell><m>-531</m></cell><cell>0</cell><cell><m>-187</m></cell><cell>279.0</cell><cell><m>-0.67</m></cell><cell><m>-0.33</m></cell><cell/><cell><m>-1.00</m></cell><cell>0.21</cell><cell>0</cell><cell>0.21</cell><cell>2.1</cell><cell><m>-3.10</m></cell></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>359</cell><cell>124</cell><cell><m>-565</m></cell><cell>0</cell><cell><m>-82</m></cell><cell>287·5</cell><cell><m>-0{\cdot}29</m></cell><cell>2·47</cell><cell/><cell>2·18</cell><cell>0·06</cell><cell>0</cell><cell>0·06</cell><cell>0·6</cell><cell>1·56</cell></row>
+                <row><cell/><cell>359</cell><cell>124</cell><cell><m>-565</m></cell><cell>0</cell><cell><m>-82</m></cell><cell>287.5</cell><cell><m>-0.29</m></cell><cell>2.47</cell><cell/><cell>2.18</cell><cell>0.06</cell><cell>0</cell><cell>0.06</cell><cell>0.6</cell><cell>1.56</cell></row>
                 <row><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
             </tabular>
         </table>
@@ -1679,7 +1678,7 @@
                 <row bottom="minor" halign="left">
                     <cell colspan="5"><line>Longitude 11<degree/> <em>East</em></line><line><m>\delta e=441\times 10^5</m></line></cell>
                     <cell colspan="3"><line>Latitude 5400 <em>km North</em></line><line><m>\delta n=400\times 10^5</m></line></cell>
-                    <cell colspan="5"><line>Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> Interval, <m>\delta t</m> <em>6 hours</em></line><line><m>a^{-1}\,.\tan\phi=1{\cdot}78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> <m>a=6{\cdot}36\times 10^8</m></line></cell>
+                    <cell colspan="5"><line>Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> Interval, <m>\delta t</m> <em>6 hours</em></line><line><m>a^{-1}\,.\tan\phi=1.78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> <m>a=6.36\times 10^8</m></line></cell>
                 </row>
                 <row bottom="minor">
                     <cell>Ref.:<mdash/></cell>
@@ -1725,15 +1724,15 @@
                     <cell><m>100\times</m></cell>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell>0</cell><cell/><cell/><cell/><cell/><cell>0</cell></row>
-                <row><cell/><cell><m>-61</m></cell><cell><m>-245</m></cell><cell><m>-6</m></cell><cell><m>-312</m></cell><cell>656</cell><cell><line>Leave the subsequent columns to be filled up after</line><line>the vertical velocity has been computed on</line><line>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></line><!-- printed once, upside down, down the whole column --></cell><cell/><cell/><cell><m>-229</m></cell><cell>49·5</cell><cell>483</cell><cell/></row>
+                <row><cell/><cell><m>-61</m></cell><cell><m>-245</m></cell><cell><m>-6</m></cell><cell><m>-312</m></cell><cell>656</cell><cell><line>Leave the subsequent columns to be filled up after</line><line>the vertical velocity has been computed on</line><line>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></line><!-- printed once, upside down, down the whole column --></cell><cell/><cell/><cell><m>-229</m></cell><cell>49.5</cell><cell>483</cell><cell/></row>
                 <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-83</m></cell><cell/><cell/><cell/><cell/><cell>483</cell></row>
-                <row><cell/><cell>367</cell><cell><m>-257</m></cell><cell>2</cell><cell>112</cell><cell><m>-236</m></cell><cell/><cell/><cell>0·06</cell><cell><m>-136</m></cell><cell>29·4</cell><cell>287</cell><cell/></row>
+                <row><cell/><cell>367</cell><cell><m>-257</m></cell><cell>2</cell><cell>112</cell><cell><m>-236</m></cell><cell/><cell/><cell>0.06</cell><cell><m>-136</m></cell><cell>29.4</cell><cell>287</cell><cell/></row>
                 <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell>165</cell><cell/><cell/><cell/><cell/><cell>770</cell></row>
-                <row><cell/><cell>93</cell><cell><m>-303</m></cell><cell><m>-16</m></cell><cell><m>-226</m></cell><cell>478</cell><cell/><cell/><cell>0·11</cell><cell><m>-124</m></cell><cell>26·8</cell><cell>262</cell><cell/></row>
+                <row><cell/><cell>93</cell><cell><m>-303</m></cell><cell><m>-16</m></cell><cell><m>-226</m></cell><cell>478</cell><cell/><cell/><cell>0.11</cell><cell><m>-124</m></cell><cell>26.8</cell><cell>262</cell><cell/></row>
                 <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell>63</cell><cell/><cell/><cell/><cell/><cell>1032</cell></row>
-                <row><cell/><cell>32</cell><cell><m>-55</m></cell><cell><m>-12</m></cell><cell><m>-35</m></cell><cell>74</cell><cell/><cell/><cell>0·07</cell><cell><m>-110</m></cell><cell>23·8</cell><cell>233</cell><cell/></row>
+                <row><cell/><cell>32</cell><cell><m>-55</m></cell><cell><m>-12</m></cell><cell><m>-35</m></cell><cell>74</cell><cell/><cell/><cell>0.07</cell><cell><m>-110</m></cell><cell>23.8</cell><cell>233</cell><cell/></row>
                 <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell>138</cell><cell/><cell/><cell/><cell/><cell>1265</cell></row>
-                <row><cell/><cell><m>-256</m></cell><cell>38</cell><cell><m>-8</m></cell><cell><m>-226</m></cell><cell>479</cell><cell/><cell/><cell>0·03</cell><cell><m>-88</m></cell><cell>19·0</cell><cell>186</cell><cell/></row>
+                <row><cell/><cell><m>-256</m></cell><cell>38</cell><cell><m>-8</m></cell><cell><m>-226</m></cell><cell>479</cell><cell/><cell/><cell>0.03</cell><cell><m>-88</m></cell><cell>19.0</cell><cell>186</cell><cell/></row>
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>1451</cell></row>
                 <row>
                     <cell colspan="5"><line><em>Note</em>: <m>\operatorname{div}'_{EN}M</m> is a contraction for</line><line><m>\dfrac{\delta M_E}{\delta e}+\dfrac{\delta M_N}{\delta n}-M_N\,\dfrac{\tan\phi}{a}</m></line><!-- "Note" in small capitals --></cell>
@@ -1759,7 +1758,7 @@
                     <cell>Interval <m>\delta t=6</m> <em>hours</em></cell>
                 </row>
                 <row bottom="minor">
-                    <cell colspan="7"><line><m>\delta e=4{\cdot}41\times 10^7</m> for <m>\delta\lambda=6^\circ</m>;<nbsp/><nbsp/> <m>2\omega\sin\phi=1{\cdot}092\times 10^{-4}</m>;<nbsp/><nbsp/> <m>\dfrac{\tan\phi}{a}=1{\cdot}78\times 10^{-9}</m>;<nbsp/><nbsp/> <m>\dfrac{\cot\phi}{a}=1{\cdot}38\times 10^{-9}</m></line><line><m>g=975</m>;<nbsp/><nbsp/> <m>b=2{\cdot}870\times 10^6</m>;<nbsp/><nbsp/> <m>\gamma_v=7{\cdot}05\times 10^6</m>;<nbsp/><nbsp/> <m>\gamma_p=9{\cdot}92\times 10^6</m>;<nbsp/><nbsp/> <m>p_2=2{\cdot}050\times 10^5</m>;<nbsp/><nbsp/> <m>\theta=212^\circ</m></line></cell>
+                    <cell colspan="7"><line><m>\delta e=4.41\times 10^7</m> for <m>\delta\lambda=6^\circ</m>;<nbsp/><nbsp/> <m>2\omega\sin\phi=1.092\times 10^{-4}</m>;<nbsp/><nbsp/> <m>\dfrac{\tan\phi}{a}=1.78\times 10^{-9}</m>;<nbsp/><nbsp/> <m>\dfrac{\cot\phi}{a}=1.38\times 10^{-9}</m></line><line><m>g=975</m>;<nbsp/><nbsp/> <m>b=2.870\times 10^6</m>;<nbsp/><nbsp/> <m>\gamma_v=7.05\times 10^6</m>;<nbsp/><nbsp/> <m>\gamma_p=9.92\times 10^6</m>;<nbsp/><nbsp/> <m>p_2=2.050\times 10^5</m>;<nbsp/><nbsp/> <m>\theta=212^\circ</m></line></cell>
                 </row>
                 <row>
                     <cell/><cell/><cell/>
@@ -1769,24 +1768,24 @@
                 </row>
                 <row bottom="major">
                     <cell><line><m>\dfrac{M_E}{R}=+65</m></line><line><m>\dfrac{M_N}{R}=+148</m></line></cell>
-                    <cell><line><m>\dfrac{\delta\theta}{\delta e}=</m> <em>zero</em></line><line><m>\dfrac{\delta\theta}{\delta n}=+1{\cdot}25\times 10^{-8}</m></line></cell>
+                    <cell><line><m>\dfrac{\delta\theta}{\delta e}=</m> <em>zero</em></line><line><m>\dfrac{\delta\theta}{\delta n}=+1.25\times 10^{-8}</m></line></cell>
                     <cell><line><m>\dfrac{\delta p_2}{\delta e}=+158\times 10^{-7}</m></line><line><m>\dfrac{\delta p_2}{\delta n}=+162\times 10^{-7}</m></line></cell>
                     <cell><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta p_2}{\delta n}=0</m></line><line><m>-\dfrac{\delta\theta}{\delta n}\,.\,\dfrac{\delta p_2}{\delta e}=-198\times 10^{-15}</m></line><line>sum <m>=-198\times 10^{-15}</m></line></cell>
                     <cell><line><m>\dfrac{M_E}{R}\dfrac{\delta\theta}{\delta e}=0</m></line><line><m>\dfrac{M_N}{R}\dfrac{\delta\theta}{\delta n}=+185\times 10^{-8}</m></line><line>sum <m>=+185\times 10^{-8}</m></line></cell>
-                    <cell><line><m>\dfrac{M_E}{R}\dfrac{\delta p_2}{\delta e}=1{\cdot}032\times 10^{-3}</m></line><line><m>\dfrac{M_N}{R}\dfrac{\delta p_2}{\delta n}=2{\cdot}40\times 10^{-3}</m></line><line><m>\dfrac{\partial p_2}{\partial t}=2250\times 10^{-2}</m></line><line>sum <m>=2253\times 10^{-2}</m></line></cell>
-                    <cell><line><m>\dfrac{b\theta}{g}=6{\cdot}24\times 10^5</m></line><line><m>R\theta\,\dfrac{D\sigma}{Dt}=+115</m></line></cell>
+                    <cell><line><m>\dfrac{M_E}{R}\dfrac{\delta p_2}{\delta e}=1.032\times 10^{-3}</m></line><line><m>\dfrac{M_N}{R}\dfrac{\delta p_2}{\delta n}=2.40\times 10^{-3}</m></line><line><m>\dfrac{\partial p_2}{\partial t}=2250\times 10^{-2}</m></line><line>sum <m>=2253\times 10^{-2}</m></line></cell>
+                    <cell><line><m>\dfrac{b\theta}{g}=6.24\times 10^5</m></line><line><m>R\theta\,\dfrac{D\sigma}{Dt}=+115</m></line></cell>
                 </row>
                 <row>
-                    <cell colspan="4"><line><m>\dfrac{1}{1{\cdot}405\,\theta p_2}\left\{\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta p_2}{\delta n}-\dfrac{\delta\theta}{\delta n}\,.\,\dfrac{\delta p_2}{\delta e}\right\}=-0{\cdot}323\times 10^{-20}</m></line><line><m>-\dfrac{1}{\theta}\dfrac{\delta\theta}{\delta e}\left(\dfrac{\cot\phi+\tan\phi}{a}\right)=</m> <em>zero</em></line><line>sum <m>=-0{\cdot}32\times 10^{-20}</m></line><line><m>-\dfrac{b\theta}{2\omega\sin\phi}\times\text{sum}=+0{\cdot}18\times 10^{-7}</m></line><line>From Form <xref ref="ch9-form-P15" text="custom">P XV</xref>: <m>0{\cdot}289\operatorname{div}'_{EN}\left(\dfrac{M}{R}\right)=-43{\cdot}0\times 10^{-7}</m></line><line>sum of last two <m>=-42{\cdot}8\times 10^{-7}=\dfrac{\Upsilon}{g}</m></line><!-- FLAG: Υ printed with curled arms (conventions: capital Greek of Ch. 12/2, not settled) --></cell>
-                    <cell colspan="3"><line><m>M_{H20}=R\left[v_{H2}+\dfrac{b\theta}{g}\left\{-\dfrac{\Upsilon}{g}+\dfrac{1}{\gamma_p}\dfrac{D\sigma}{Dt}\right\}-\dfrac{\Phi}{g}\left(\dfrac{b\theta}{g}\right)^2\right]=+62{\cdot}2</m></line><line><mdash/><!-- a rule across the block --></line><line><m>-\dfrac{M_E}{R}\dfrac{\delta\theta}{\delta e}-\dfrac{M_N}{R}\dfrac{\delta\theta}{\delta n}=+0{\cdot}0019\times 10^{-3}</m></line><line><m>\dfrac{b\theta}{\gamma_v\,.\,p_2}\left\{\dfrac{\partial p_2}{\partial t}+\dfrac{M_E}{R}\dfrac{\partial p_2}{\partial e}+\dfrac{M_N}{R}\dfrac{\partial p_2}{\partial n}\right\}=+0{\cdot}95\times 10^{-3}</m></line><line><m>-\dfrac{g}{\gamma_v}\dfrac{M_H}{R}=-0{\cdot}041\times 10^{-3}</m></line><line><m>+\dfrac{\theta}{\gamma_v}\,.\,\dfrac{D\sigma}{Dt}=+0{\cdot}00008\times 10^{-3}</m><!-- the first point is faint in the print --></line></cell>
+                    <cell colspan="4"><line><m>\dfrac{1}{1.405\,\theta p_2}\left\{\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta p_2}{\delta n}-\dfrac{\delta\theta}{\delta n}\,.\,\dfrac{\delta p_2}{\delta e}\right\}=-0.323\times 10^{-20}</m></line><line><m>-\dfrac{1}{\theta}\dfrac{\delta\theta}{\delta e}\left(\dfrac{\cot\phi+\tan\phi}{a}\right)=</m> <em>zero</em></line><line>sum <m>=-0.32\times 10^{-20}</m></line><line><m>-\dfrac{b\theta}{2\omega\sin\phi}\times\text{sum}=+0.18\times 10^{-7}</m></line><line>From Form <xref ref="ch9-form-P15" text="custom">P XV</xref>: <m>0.289\operatorname{div}'_{EN}\left(\dfrac{M}{R}\right)=-43.0\times 10^{-7}</m></line><line>sum of last two <m>=-42.8\times 10^{-7}=\dfrac{\Upsilon}{g}</m></line><!-- FLAG: Υ printed with curled arms (conventions: capital Greek of Ch. 12/2, not settled) --></cell>
+                    <cell colspan="3"><line><m>M_{H20}=R\left[v_{H2}+\dfrac{b\theta}{g}\left\{-\dfrac{\Upsilon}{g}+\dfrac{1}{\gamma_p}\dfrac{D\sigma}{Dt}\right\}-\dfrac{\Phi}{g}\left(\dfrac{b\theta}{g}\right)^2\right]=+62.2</m></line><line><mdash/><!-- a rule across the block --></line><line><m>-\dfrac{M_E}{R}\dfrac{\delta\theta}{\delta e}-\dfrac{M_N}{R}\dfrac{\delta\theta}{\delta n}=+0.0019\times 10^{-3}</m></line><line><m>\dfrac{b\theta}{\gamma_v\,.\,p_2}\left\{\dfrac{\partial p_2}{\partial t}+\dfrac{M_E}{R}\dfrac{\partial p_2}{\partial e}+\dfrac{M_N}{R}\dfrac{\partial p_2}{\partial n}\right\}=+0.95\times 10^{-3}</m></line><line><m>-\dfrac{g}{\gamma_v}\dfrac{M_H}{R}=-0.041\times 10^{-3}</m></line><line><m>+\dfrac{\theta}{\gamma_v}\,.\,\dfrac{D\sigma}{Dt}=+0.00008\times 10^{-3}</m><!-- the first point is faint in the print --></line></cell>
                 </row>
                 <row bottom="minor">
-                    <cell colspan="4"><m>-\dfrac{0{\cdot}289g}{2\omega\sin\phi}\left(\dfrac{\cot\phi+\tan\phi}{a}\right)\dfrac{1}{\theta}\,.\,\dfrac{\delta\theta}{\delta e}=</m> <em>zero</em> <m>=\dfrac{\Phi}{g}</m></cell>
-                    <cell colspan="3"><line>Temperature change</line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/7/3 # 8<!-- the two lines joined by a brace to the next --><nbsp/><nbsp/> <m>\dfrac{\partial\theta}{\partial t}=\text{sum}=+0{\cdot}91\times 10^{-3}</m></line></cell>
+                    <cell colspan="4"><m>-\dfrac{0.289g}{2\omega\sin\phi}\left(\dfrac{\cot\phi+\tan\phi}{a}\right)\dfrac{1}{\theta}\,.\,\dfrac{\delta\theta}{\delta e}=</m> <em>zero</em> <m>=\dfrac{\Phi}{g}</m></cell>
+                    <cell colspan="3"><line>Temperature change</line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/7/3 # 8<!-- the two lines joined by a brace to the next --><nbsp/><nbsp/> <m>\dfrac{\partial\theta}{\partial t}=\text{sum}=+0.91\times 10^{-3}</m></line></cell>
                 </row>
                 <row>
-                    <cell colspan="4"><line>Up-grade of vertical velocity =</line><line><m>\dfrac{\partial v_H}{\partial h}=-\dfrac{\Upsilon}{g}+\dfrac{D\sigma}{\gamma_p Dt}-\dfrac{\Phi}{g}(h-h_2)=+43{\cdot}3\times 10^{-7}+(h-h_2)\times 0</m></line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/6 # 21</line></cell>
-                    <cell colspan="3"><line>Alternative, involving more assumptions,</line><line><m>\dfrac{\partial\theta}{\partial t}=\theta\,\dfrac{\partial v_H}{\partial h}=+0{\cdot}92\times 10^{-3}+(h-h_2)\times 0</m></line><line>See <xref ref="ch6" text="custom">Ch. 6</xref>/7/2 # 14</line></cell>
+                    <cell colspan="4"><line>Up-grade of vertical velocity =</line><line><m>\dfrac{\partial v_H}{\partial h}=-\dfrac{\Upsilon}{g}+\dfrac{D\sigma}{\gamma_p Dt}-\dfrac{\Phi}{g}(h-h_2)=+43.3\times 10^{-7}+(h-h_2)\times 0</m></line><line>by <xref ref="ch6" text="custom">Ch. 6</xref>/6 # 21</line></cell>
+                    <cell colspan="3"><line>Alternative, involving more assumptions,</line><line><m>\dfrac{\partial\theta}{\partial t}=\theta\,\dfrac{\partial v_H}{\partial h}=+0.92\times 10^{-3}+(h-h_2)\times 0</m></line><line>See <xref ref="ch6" text="custom">Ch. 6</xref>/7/2 # 14</line></cell>
                 </row>
             </tabular>
         </table>
@@ -1808,8 +1807,8 @@
                     <cell>Height</cell>
                     <cell><m>\delta p</m></cell>
                     <cell><m>\dfrac{\delta v_E}{\delta e}</m></cell>
-                    <cell><line><m>v_E</m></line><line>220·5 km</line><line>to</line><line>West</line></cell>
-                    <cell><line><m>v_E</m></line><line>220·5 km</line><line>to</line><line>East</line></cell>
+                    <cell><line><m>v_E</m></line><line>220.5 km</line><line>to</line><line>West</line></cell>
+                    <cell><line><m>v_E</m></line><line>220.5 km</line><line>to</line><line>East</line></cell>
                     <cell><line><m>v_E</m></line><line>mean*</line><line>at</line><line>centre</line></cell>
                     <cell><m>\left(\dfrac{\delta v_E}{\delta p}\right)_{\lambda,\,\phi}</m></cell>
                     <cell><m>\left(\dfrac{\delta p}{\delta e}\right)_{h,\,\phi}</m></cell>
@@ -1922,16 +1921,16 @@
                     <cell/>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>h_0</m></cell></row>
-                <row><cell/><cell>2050</cell><cell><m>-149</m></cell><cell>215</cell><cell/><cell/><cell/><cell>82</cell><cell/><cell/><cell>62*</cell><cell>0·433<nbsp/>†</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell><m>-221</m></cell><cell><m>-46</m></cell><cell><m>-1{\cdot}14</m></cell><cell/><cell>1·3</cell><cell><m>-265</m></cell><cell/><cell/><cell><m>-2{\cdot}465</m></cell><cell>337</cell><cell><m>-831</m></cell><cell/><cell><m>h_2</m></cell></row>
-                <row><cell/><cell>2040</cell><cell>57</cell><cell><m>-237</m></cell><cell/><cell/><cell/><cell>356</cell><cell/><cell/><cell><m>-480</m></cell><cell><m>-1{\cdot}152</m></cell><cell/><cell/><cell/><cell>188</cell><cell/></row>
-                <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell>506</cell><cell><m>-27</m></cell><cell>2·84</cell><cell/><cell><m>-1{\cdot}3</m></cell><cell>475</cell><cell/><cell/><cell>2·833</cell><cell>582</cell><cell>1648</cell><cell/><cell><m>h_4</m></cell></row>
-                <row><cell/><cell>1989</cell><cell><m>-111</m></cell><cell>782</cell><cell/><cell/><cell/><cell>92</cell><cell/><cell/><cell>477</cell><cell>0·678</cell><cell/><cell/><cell/><cell>341</cell><cell/></row>
-                <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell><m>-318</m></cell><cell><m>-64</m></cell><cell>0·31</cell><cell/><cell><m>-7{\cdot}8</m></cell><cell><m>-390</m></cell><cell/><cell/><cell>0·800</cell><cell>785</cell><cell>628</cell><cell/><cell><m>h_6</m></cell></row>
-                <row><cell/><cell>1881</cell><cell><m>-17</m></cell><cell>167</cell><cell/><cell/><cell/><cell><m>-1422</m></cell><cell/><cell/><cell><m>-277</m></cell><cell><m>-0{\cdot}282</m></cell><cell/><cell/><cell/><cell>221</cell><cell/></row>
-                <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell>929</cell><cell><m>-82</m></cell><cell>0·11</cell><cell/><cell>13·0</cell><cell>860</cell><cell/><cell/><cell>1·420</cell><cell>975</cell><cell>1384</cell><cell/><cell><m>h_8</m></cell></row>
-                <row><cell/><cell>1666</cell><cell><m>-147</m></cell><cell>1813</cell><cell/><cell/><cell/><cell>894</cell><cell/><cell/><cell>1248</cell><cell>1·012</cell><cell/><cell/><cell/><cell>92</cell><cell/></row>
-                <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-0{\cdot}200</m><nbsp/>‡</cell><cell>1143</cell><cell><m>-229</m></cell><cell/><cell><m>h_G</m></cell></row>
+                <row><cell/><cell>2050</cell><cell><m>-149</m></cell><cell>215</cell><cell/><cell/><cell/><cell>82</cell><cell/><cell/><cell>62*</cell><cell>0.433<nbsp/>†</cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell><m>h_2</m></cell><cell/><cell/><cell/><cell><m>-221</m></cell><cell><m>-46</m></cell><cell><m>-1.14</m></cell><cell/><cell>1.3</cell><cell><m>-265</m></cell><cell/><cell/><cell><m>-2.465</m></cell><cell>337</cell><cell><m>-831</m></cell><cell/><cell><m>h_2</m></cell></row>
+                <row><cell/><cell>2040</cell><cell>57</cell><cell><m>-237</m></cell><cell/><cell/><cell/><cell>356</cell><cell/><cell/><cell><m>-480</m></cell><cell><m>-1.152</m></cell><cell/><cell/><cell/><cell>188</cell><cell/></row>
+                <row><cell><m>h_4</m></cell><cell/><cell/><cell/><cell>506</cell><cell><m>-27</m></cell><cell>2.84</cell><cell/><cell><m>-1.3</m></cell><cell>475</cell><cell/><cell/><cell>2.833</cell><cell>582</cell><cell>1648</cell><cell/><cell><m>h_4</m></cell></row>
+                <row><cell/><cell>1989</cell><cell><m>-111</m></cell><cell>782</cell><cell/><cell/><cell/><cell>92</cell><cell/><cell/><cell>477</cell><cell>0.678</cell><cell/><cell/><cell/><cell>341</cell><cell/></row>
+                <row><cell><m>h_6</m></cell><cell/><cell/><cell/><cell><m>-318</m></cell><cell><m>-64</m></cell><cell>0.31</cell><cell/><cell><m>-7.8</m></cell><cell><m>-390</m></cell><cell/><cell/><cell>0.800</cell><cell>785</cell><cell>628</cell><cell/><cell><m>h_6</m></cell></row>
+                <row><cell/><cell>1881</cell><cell><m>-17</m></cell><cell>167</cell><cell/><cell/><cell/><cell><m>-1422</m></cell><cell/><cell/><cell><m>-277</m></cell><cell><m>-0.282</m></cell><cell/><cell/><cell/><cell>221</cell><cell/></row>
+                <row><cell><m>h_8</m></cell><cell/><cell/><cell/><cell>929</cell><cell><m>-82</m></cell><cell>0.11</cell><cell/><cell>13.0</cell><cell>860</cell><cell/><cell/><cell>1.420</cell><cell>975</cell><cell>1384</cell><cell/><cell><m>h_8</m></cell></row>
+                <row><cell/><cell>1666</cell><cell><m>-147</m></cell><cell>1813</cell><cell/><cell/><cell/><cell>894</cell><cell/><cell/><cell>1248</cell><cell>1.012</cell><cell/><cell/><cell/><cell>92</cell><cell/></row>
+                <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><m>-0.200</m><nbsp/>‡</cell><cell>1143</cell><cell><m>-229</m></cell><cell/><cell><m>h_G</m></cell></row>
                 <row><cell colspan="17" halign="left">* From <m>\partial v_H/\partial p</m> in subsequent column.<nbsp/><nbsp/><nbsp/><nbsp/> † From foot of Form <xref ref="ch9-form-P14" text="custom">P XIV</xref>.<nbsp/><nbsp/><nbsp/><nbsp/> ‡ From slope of ground via <xref ref="ch8" text="custom">Ch. 8</xref>/2/23 # 2.<!-- printed as footnotes under the form --></cell></row>
             </tabular>
         </table>
@@ -1949,7 +1948,7 @@
                     <cell colspan="10"><line>The equations may be typified by the following, which is modelled on <xref ref="ch4" text="custom">Ch. 4</xref>/3 # 8</line><line><m>+\dfrac{\partial W_{86}}{\partial t}=R_{86}\dfrac{D\mu_{86}}{Dt}-\dfrac{\partial}{\partial e}\left(M_E\mu\right)_{86}-\dfrac{\partial}{\partial n}\left(M_N\mu\right)_{86}+\left(M_N\mu\right)_{86}\dfrac{\tan\phi}{a}+\mu_8 m_{H8}{}^{*}-\mu_6 m_{H6}-\dfrac{2}{a}\mu_{86}\,.\,M_{H86}</m>.</line></cell>
                 </row>
                 <row bottom="minor">
-                    <cell colspan="10">Longitude 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5400 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>a^{-1}\tan\phi=1{\cdot}78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
+                    <cell colspan="10">Longitude 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5400 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>a^{-1}\tan\phi=1.78\times 10^{-9}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
                 </row>
                 <!-- The height labels stand on the rules between the pairs of columns. The subscript of the third is worn and at first sight looks like an 8; at 600 dpi it has the hooked top of a 6, unlike the clean 8 of the fourth, and the same worn 6 is printed among the labels of Form M I. -->
                 <row>
@@ -1973,10 +1972,10 @@
                 <row bottom="minor"><cell/><cell><m>+\left(M_N\mu\right)\dfrac{\tan\phi}{a}</m></cell><cell colspan="2">zero</cell><cell>12</cell><cell/><cell>30</cell><cell/><cell>64</cell><cell/></row>
                 <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref> †</cell><cell><m>+\mu m_H</m> at lower limit</cell><cell>33</cell><cell/><cell>69</cell><cell/><cell>470</cell><cell/><cell colspan="2">no term here*</cell></row>
                 <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref> †</cell><cell><m>-\mu m_H</m> at upper limit</cell><cell colspan="2">zero</cell><cell/><cell>33</cell><cell/><cell>69</cell><cell/><cell>470</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-\dfrac{2}{a}\,\mu M_H</m></cell><cell colspan="2">zero</cell><cell/><cell>0·05</cell><cell/><cell>0·15</cell><cell/><cell>0·15</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-\dfrac{2}{a}\,\mu M_H</m></cell><cell colspan="2">zero</cell><cell/><cell>0.05</cell><cell/><cell>0.15</cell><cell/><cell>0.15</cell></row>
                 <row bottom="major"><cell/><cell><line>sums</line><line>+ and <m>-</m></line></cell><cell>33</cell><cell>0</cell><cell>309</cell><cell>196</cell><cell>880</cell><cell>192</cell><cell>2514</cell><cell>651</cell></row>
                 <row bottom="minor"><cell/><cell><m>\partial W/\partial t</m></cell><cell colspan="2"><m>+33\times 10^{-8}</m></cell><cell colspan="2"><m>+113\times 10^{-8}</m></cell><cell colspan="2"><m>+688\times 10^{-8}</m></cell><cell colspan="2"><m>+1863\times 10^{-8}</m></cell></row>
-                <row><cell/><cell><m>\partial W/\partial t\,.\,\delta t</m></cell><cell colspan="2"><m>+0{\cdot}007</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0{\cdot}024</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0{\cdot}149</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0{\cdot}402</m> <em>grm</em> cm<m>^{-2}</m></cell></row>
+                <row><cell/><cell><m>\partial W/\partial t\,.\,\delta t</m></cell><cell colspan="2"><m>+0.007</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0.024</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0.149</m> <em>grm</em> cm<m>^{-2}</m></cell><cell colspan="2"><m>+0.402</m> <em>grm</em> cm<m>^{-2}</m></cell></row>
                 <row><cell colspan="10" halign="left">
                     <!-- printed as footnotes under the form -->
                     <line>* Note that in the equation for the lowest stratum the corresponding term <m>\mu_G m_{HG}</m> does not appear.</line>
@@ -2031,11 +2030,11 @@
                 <!-- The first column holds the depths of the boundaries, the second the depths within the layers, half a row lower, as do the entries of the form. -->
                 <row><cell/><cell/><cell>*<!-- in a cell ruled round with a heavy line --></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell>0</cell><cell/><cell/><cell/><cell/><cell/><cell><line>rate of pre-</line><line>cipitation</line></cell><cell/><cell/><cell/><cell/><cell>†</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>1·7</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>1·7</cell></row>
-                <row><cell>6·4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>19·1</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>19·1</cell></row>
-                <row><cell>53·6</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>147·5</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>147·5</cell></row>
+                <row><cell/><cell>1.7</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>1.7</cell></row>
+                <row><cell>6.4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>19.1</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>19.1</cell></row>
+                <row><cell>53.6</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>147.5</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>147.5</cell></row>
                 <row bottom="minor"><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="17" halign="left">* Mass of snow per area.<nbsp/><nbsp/><nbsp/><nbsp/> † Evaporation from surface from Form <xref ref="ch9-form-P7" text="custom">P VII</xref>.<!-- printed as footnotes under the form --></cell></row>
             </tabular>
@@ -2044,7 +2043,7 @@
         <!-- page 206 (PDF 224): Form P XIX, set sideways -->
         <!-- Original: Computing Form P XIX -->
         <table xml:id="ch9-form-P19">
-            <title>Computing Form P XIX. For Temperature in Soil. The equation is Ch. 4/10/2 # 10<!-- XREF: ch4, Ch. 4/10/2 # 10 -->, namely <m>\dfrac{\partial\theta}{\partial t}=\dfrac{1}{u}\dfrac{\partial}{\partial z}\left(k\dfrac{\partial\theta}{\partial z}\right)+\dfrac{\text{latent heat of evaporation}}{u}\dfrac{\partial}{\partial z}\left[\copticjanja(w)\dfrac{\partial\soilvapourdensity(w,\theta)}{\partial z}\right]+\dfrac{4{\cdot}2\times 10^7}{u}\dfrac{\partial}{\partial z}\left[\theta\,.\,\copticshai(w)\left\{\dfrac{\partial\Psi(w)}{\partial z}-g\right\}\right]</m><!-- FLAG: ϫ, ϣ, the hooked F and the curled Ψ, as in Form P XVIII (conventions: not settled) --></title>
+            <title>Computing Form P XIX. For Temperature in Soil. The equation is Ch. 4/10/2 # 10<!-- XREF: ch4, Ch. 4/10/2 # 10 -->, namely <m>\dfrac{\partial\theta}{\partial t}=\dfrac{1}{u}\dfrac{\partial}{\partial z}\left(k\dfrac{\partial\theta}{\partial z}\right)+\dfrac{\text{latent heat of evaporation}}{u}\dfrac{\partial}{\partial z}\left[\copticjanja(w)\dfrac{\partial\soilvapourdensity(w,\theta)}{\partial z}\right]+\dfrac{4.2\times 10^7}{u}\dfrac{\partial}{\partial z}\left[\theta\,.\,\copticshai(w)\left\{\dfrac{\partial\Psi(w)}{\partial z}-g\right\}\right]</m><!-- FLAG: ϫ, ϣ, the hooked F and the curled Ψ, as in Form P XVIII (conventions: not settled) --></title>
             <tabular halign="center" top="major" bottom="major" left="major" right="major">
                 <col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/>
                 <col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/>
@@ -2074,7 +2073,7 @@
                     <cell><line>Thermal</line><line>capacity</line><line>per</line><line>volume</line><line><m>u</m></line></cell>
                     <cell><line>Part of</line><line><m>\dfrac{\partial\theta}{\partial t}</m></line><line>due to</line><line>conduction</line></cell>
                     <cell><line>Part of</line><line><m>\dfrac{\partial\theta}{\partial t}</m></line><line>due to</line><line>evapora-</line><line>tion</line></cell>
-                    <cell><line><m>\theta\times 4{\cdot}2\times 10^7\times</m></line><line>(flux of water by</line><line>percolation)</line><!-- printed reading the other way up --></cell>
+                    <cell><line><m>\theta\times 4.2\times 10^7\times</m></line><line>(flux of water by</line><line>percolation)</line><!-- printed reading the other way up --></cell>
                     <cell><line><m>\dfrac{\delta}{\delta z}</m></line><line>of</line><line>foregoing</line></cell>
                     <cell><line>Part of</line><line><m>\dfrac{\partial\theta}{\partial t}</m></line><line>due to</line><line>percolation</line></cell>
                     <cell><line>Total</line><line><m>\dfrac{\partial\theta}{\partial t}</m></line></cell>
@@ -2082,12 +2081,12 @@
                     <cell><m>z</m></cell>
                 </row>
                 <row><cell/><cell/><cell/><cell/><cell/><cell><m>10^4\times</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell>0</cell><cell/><cell/><cell/><cell><m>1{\cdot}6\times 10^5</m></cell><cell>31·3*</cell><cell/><cell/><cell/><cell/><cell>†</cell><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>1·7</cell><cell>290<degree/></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>1·7</cell></row>
-                <row><cell>6·4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>19·1</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>19·1</cell></row>
-                <row><cell>53·6</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>147·5</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>147·5</cell></row>
+                <row><cell>0</cell><cell/><cell/><cell/><cell><m>1.6\times 10^5</m></cell><cell>31.3*</cell><cell/><cell/><cell/><cell/><cell>†</cell><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>1.7</cell><cell>290<degree/></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>1.7</cell></row>
+                <row><cell>6.4</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>19.1</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>19.1</cell></row>
+                <row><cell>53.6</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
+                <row><cell/><cell>147.5</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>147.5</cell></row>
                 <row bottom="minor"><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="16" halign="left">* This number is <m>f_{10}</m> from Form <xref ref="ch9-form-P8" text="custom">P VIII</xref>.<nbsp/><nbsp/><nbsp/><nbsp/> † Use <m>\theta</m> of precipitation.<!-- printed as footnotes under the form --></cell></row>
             </tabular>
@@ -2142,24 +2141,24 @@
                     <cell/>
                 </row>
                 <row><cell><m>h_0</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
-                <row><cell/><cell>2·048</cell><cell/><cell/><cell><m>-266</m></cell><cell/><cell/><cell/><cell><m>-86</m></cell><cell/><cell/><cell/></row>
-                <row><cell><m>h_2</m></cell><cell/><cell>2·04</cell><cell>0</cell><cell/><cell><m>-212</m></cell><cell>0</cell><cell/><cell/><cell><m>-103</m></cell><cell>0</cell><cell/></row>
-                <row><cell/><cell>2·040</cell><cell/><cell/><cell><m>-698</m></cell><cell/><cell/><cell>0·000</cell><cell><m>-297</m></cell><cell/><cell/><cell>0·000</cell></row>
-                <row><cell><m>h_4</m></cell><cell/><cell>2·02</cell><cell>50</cell><cell/><cell><m>+114</m></cell><cell><m>+0{\cdot}06</m></cell><cell/><cell/><cell><m>+218</m></cell><cell><m>+0{\cdot}11</m></cell><cell/></row>
-                <row><cell/><cell>1·992</cell><cell/><cell/><cell><m>-467</m></cell><cell/><cell/><cell><m>-0{\cdot}001</m></cell><cell><m>+142</m></cell><cell/><cell/><cell><m>-0{\cdot}001</m></cell></row>
-                <row><cell><m>h_6</m><!-- the subscript is worn and at first sight looks like an 8; at 600 dpi it has the hooked top of a 6, unlike the clean 8 of the next label --></cell><cell/><cell>1·94</cell><cell>1000</cell><cell/><cell><m>+103</m></cell><cell><m>+1{\cdot}05</m></cell><cell/><cell/><cell><m>+82</m></cell><cell><m>+0{\cdot}85</m></cell><cell/></row>
-                <row><cell/><cell>1·888</cell><cell/><cell/><cell><m>-270</m></cell><cell/><cell/><cell><m>+0{\cdot}215</m></cell><cell><m>+301</m></cell><cell/><cell/><cell><m>-0{\cdot}014</m></cell></row>
-                <row><cell><m>h_8</m></cell><cell/><cell>1·78</cell><cell>100000</cell><cell/><cell><m>-212</m></cell><cell><m>-214{\cdot}</m><!-- so printed, with a point after the figures --></cell><cell/><cell/><cell><m>+13</m></cell><cell><m>+13{\cdot}</m><!-- so printed --></cell><cell/></row>
-                <row><cell/><cell>1·67</cell><cell/><cell/><cell><m>-647</m></cell><cell/><cell/><cell><m>-1{\cdot}40</m><!-- a blot before the minus sign --></cell><cell><m>+324</m></cell><cell/><cell/><cell><m>+0{\cdot}153</m></cell></row>
-                <row><cell><m>h_L</m></cell><cell/><cell/><cell/><cell/><cell/><cell><m>+1190{\cdot}</m><!-- so printed --></cell><cell/><cell/><cell/><cell><m>-140{\cdot}</m><!-- so printed --></cell><cell/></row>
+                <row><cell/><cell>2.048</cell><cell/><cell/><cell><m>-266</m></cell><cell/><cell/><cell/><cell><m>-86</m></cell><cell/><cell/><cell/></row>
+                <row><cell><m>h_2</m></cell><cell/><cell>2.04</cell><cell>0</cell><cell/><cell><m>-212</m></cell><cell>0</cell><cell/><cell/><cell><m>-103</m></cell><cell>0</cell><cell/></row>
+                <row><cell/><cell>2.040</cell><cell/><cell/><cell><m>-698</m></cell><cell/><cell/><cell>0.000</cell><cell><m>-297</m></cell><cell/><cell/><cell>0.000</cell></row>
+                <row><cell><m>h_4</m></cell><cell/><cell>2.02</cell><cell>50</cell><cell/><cell><m>+114</m></cell><cell><m>+0.06</m></cell><cell/><cell/><cell><m>+218</m></cell><cell><m>+0.11</m></cell><cell/></row>
+                <row><cell/><cell>1.992</cell><cell/><cell/><cell><m>-467</m></cell><cell/><cell/><cell><m>-0.001</m></cell><cell><m>+142</m></cell><cell/><cell/><cell><m>-0.001</m></cell></row>
+                <row><cell><m>h_6</m><!-- the subscript is worn and at first sight looks like an 8; at 600 dpi it has the hooked top of a 6, unlike the clean 8 of the next label --></cell><cell/><cell>1.94</cell><cell>1000</cell><cell/><cell><m>+103</m></cell><cell><m>+1.05</m></cell><cell/><cell/><cell><m>+82</m></cell><cell><m>+0.85</m></cell><cell/></row>
+                <row><cell/><cell>1.888</cell><cell/><cell/><cell><m>-270</m></cell><cell/><cell/><cell><m>+0.215</m></cell><cell><m>+301</m></cell><cell/><cell/><cell><m>-0.014</m></cell></row>
+                <row><cell><m>h_8</m></cell><cell/><cell>1.78</cell><cell>100000</cell><cell/><cell><m>-212</m></cell><cell><m>-214.</m><!-- so printed, with a point after the figures --></cell><cell/><cell/><cell><m>+13</m></cell><cell><m>+13.</m><!-- so printed --></cell><cell/></row>
+                <row><cell/><cell>1.67</cell><cell/><cell/><cell><m>-647</m></cell><cell/><cell/><cell><m>-1.40</m><!-- a blot before the minus sign --></cell><cell><m>+324</m></cell><cell/><cell/><cell><m>+0.153</m></cell></row>
+                <row><cell><m>h_L</m></cell><cell/><cell/><cell/><cell/><cell/><cell><m>+1190.</m><!-- so printed --></cell><cell/><cell/><cell/><cell><m>-140.</m><!-- so printed --></cell><cell/></row>
                 <row bottom="minor"><cell><m>h_G</m></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
                 <row><cell colspan="12" halign="left">
                     <!-- printed below the form -->
-                    <line>To find, according to <xref ref="ch4" text="custom">Ch. 4</xref>/8/3, the stress at ground: <m>M_{EG8}=-110\times 10^3</m>; <m>M_{NG8}=+55\times 10^3</m>; <m>\mathbf{M}_{G8}=\sqrt{M_E^2+M_N^2}=123\times 10^3</m>; <m>\bar{\mathbf{m}}=\dfrac{\mathbf{M}_{G8}}{h_8-h_G}=0{\cdot}77</m>.</line>
+                    <line>To find, according to <xref ref="ch4" text="custom">Ch. 4</xref>/8/3, the stress at ground: <m>M_{EG8}=-110\times 10^3</m>; <m>M_{NG8}=+55\times 10^3</m>; <m>\mathbf{M}_{G8}=\sqrt{M_E^2+M_N^2}=123\times 10^3</m>; <m>\bar{\mathbf{m}}=\dfrac{\mathbf{M}_{G8}}{h_8-h_G}=0.77</m>.</line>
                     <line>From roughness of the surface, and from thermal stability the resultant stress is 2 times <m>(\bar{m})^2</m>.</line>
-                    <line>So resultant stress is 1·2 dynes cm<m>^{-2}</m>. Veer of <m>\bar{\mathbf{m}}</m> from surface-stress estimated to be 20<degree/>.</line>
-                    <line>Component of stress with <m>\bar{\mathbf{m}}=-1{\cdot}13=A</m>, say. Component of stress to left of <m>\bar{\mathbf{m}}=-0{\cdot}41=B</m>, say.</line>
-                    <line>Component dragging air eastward <m>=\dfrac{1}{M}\left(AM_E-BM_N\right)=+1{\cdot}19</m> dynes cm<m>^{-2}</m>.<nbsp/><nbsp/><nbsp/><nbsp/> Component dragging air to north <m>=\dfrac{1}{M}\left(AM_N+BM_E\right)=-0{\cdot}14</m> dynes cm<m>^{-2}</m>.</line>
+                    <line>So resultant stress is 1.2 dynes cm<m>^{-2}</m>. Veer of <m>\bar{\mathbf{m}}</m> from surface-stress estimated to be 20<degree/>.</line>
+                    <line>Component of stress with <m>\bar{\mathbf{m}}=-1.13=A</m>, say. Component of stress to left of <m>\bar{\mathbf{m}}=-0.41=B</m>, say.</line>
+                    <line>Component dragging air eastward <m>=\dfrac{1}{M}\left(AM_E-BM_N\right)=+1.19</m> dynes cm<m>^{-2}</m>.<nbsp/><nbsp/><nbsp/><nbsp/> Component dragging air to north <m>=\dfrac{1}{M}\left(AM_N+BM_E\right)=-0.14</m> dynes cm<m>^{-2}</m>.</line>
                     <!-- Clarendon (bold) M and m-bar as printed; the M of 1/M in the last line is italic -->
                 </cell></row>
             </tabular>
@@ -2173,36 +2172,36 @@
             <tabular halign="left" top="major" bottom="major" left="major" right="major">
                 <col right="minor"/><col right="major"/><col right="minor"/><col right="minor"/><col/>
                 <row bottom="minor">
-                    <cell colspan="5">Longitude = 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude = 5600 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1{\cdot}124\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em>; <m>\delta t=6</m> <em>hours</em></cell>
+                    <cell colspan="5">Longitude = 11<degree/> <em>East</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude = 5600 <em>km North</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1.124\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em>; <m>\delta t=6</m> <em>hours</em></cell>
                 </row>
                 <row>
-                    <cell colspan="2"><line><m>p_2=2048\times 10^2</m>; <m>\theta=213^\circ</m>; <m>\rho_2=0{\cdot}335\times 10^{-3}</m>; <m>R_{20}=210</m></line></cell>
+                    <cell colspan="2"><line><m>p_2=2048\times 10^2</m>; <m>\theta=213^\circ</m>; <m>\rho_2=0.335\times 10^{-3}</m>; <m>R_{20}=210</m></line></cell>
                     <cell colspan="3" halign="center">Plan showing horizontal distribution of various quantities</cell>
                 </row>
                 <row bottom="major">
-                    <cell colspan="2"><m>\dfrac{\delta\theta}{\delta e}=+0{\cdot}47\times 10^{-7}</m>; <m>\dfrac{\delta\theta}{\delta n}=+0{\cdot}50\times 10^{-7}</m>; <m>g=975{\cdot}</m>; <m>\dfrac{b\theta}{g}=6{\cdot}27\times 10^5</m></cell>
-                    <cell><line><m>\delta e=3{\cdot}83\times 10^7</m> for <m>\delta\lambda=6^\circ</m></line><line>400 km north } of<!-- a brace joins the two lines to "of centre" --></line><line>6<degree/> west } centre</line></cell>
-                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0{\cdot}273\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0{\cdot}261\times 10^{-14}</m></line></cell>
+                    <cell colspan="2"><m>\dfrac{\delta\theta}{\delta e}=+0.47\times 10^{-7}</m>; <m>\dfrac{\delta\theta}{\delta n}=+0.50\times 10^{-7}</m>; <m>g=975.</m>; <m>\dfrac{b\theta}{g}=6.27\times 10^5</m></cell>
+                    <cell><line><m>\delta e=3.83\times 10^7</m> for <m>\delta\lambda=6^\circ</m></line><line>400 km north } of<!-- a brace joins the two lines to "of centre" --></line><line>6<degree/> west } centre</line></cell>
+                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0.273\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0.261\times 10^{-14}</m></line></cell>
                     <cell/>
                 </row>
                 <row>
                     <cell halign="center">Eastward velocity</cell>
                     <cell halign="center">Northward velocity</cell>
-                    <cell><line><m>\delta e=4{\cdot}25\times 10^7</m> for <m>\delta\lambda=6^\circ</m></line><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0{\cdot}063\times 10^{-14}</m><!-- a speck after the exponent --></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=-0{\cdot}294\times 10^{-14}</m></line></cell>
-                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0{\cdot}222\times 10^{-14}</m></line><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0{\cdot}250\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0{\cdot}235\times 10^{-14}</m></line></cell>
-                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0{\cdot}250\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0{\cdot}235\times 10^{-14}</m></line></cell>
+                    <cell><line><m>\delta e=4.25\times 10^7</m> for <m>\delta\lambda=6^\circ</m></line><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0.063\times 10^{-14}</m><!-- a speck after the exponent --></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=-0.294\times 10^{-14}</m></line></cell>
+                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0.222\times 10^{-14}</m></line><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0.250\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0.235\times 10^{-14}</m></line></cell>
+                    <cell><line><m>\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0.250\times 10^{-14}</m></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=+0.235\times 10^{-14}</m></line></cell>
                 </row>
                 <row bottom="minor">
                     <cell><m>\dfrac{M_{E20}}{R_{20}}=-267</m> <em>cm sec</em><m>^{-1}</m><!-- a speck after the fraction --></cell>
                     <cell><m>\dfrac{M_{N20}}{R_{20}}=-86</m></cell>
-                    <cell><m>\delta e=4{\cdot}58\times 10^7</m> for <m>\delta\lambda=6^\circ</m></cell>
+                    <cell><m>\delta e=4.58\times 10^7</m> for <m>\delta\lambda=6^\circ</m></cell>
                     <cell><line><m>\left(\dfrac{\delta\theta}{\delta e}\right)^2=</m> <em>zero</em></line><line><m>\dfrac{\delta\theta}{\delta e}\,.\,\dfrac{\delta\theta}{\delta n}=</m> <em>zero</em></line></cell>
                     <cell><line>400 km south } of</line><line>6<degree/> east } centre</line></cell>
                 </row>
                 <row>
                     <cell colspan="2"><line>The above are the velocities at the level <m>h_2+b\theta/g</m></line><line><m>\dfrac{b\theta}{g}\dfrac{\partial v_E}{\partial h}=-\dfrac{b}{2\omega\sin\phi}\dfrac{\partial\theta}{\partial n}=-1280</m><nbsp/><nbsp/>|<nbsp/><nbsp/><m>\dfrac{b\theta}{g}\dfrac{\partial v_N}{\partial h}=+\dfrac{b}{2\omega\sin\phi}\dfrac{\partial\theta}{\partial e}=+1200</m><!-- the two formulae are divided by a short rule --></line><line>So, extrapolating from above by these formulae:<mdash/></line></cell>
-                    <cell colspan="2"><line><m>+\dfrac{\delta}{\delta e}\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0{\cdot}0220\times 10^{-21}</m></line><line><m>-\dfrac{\delta}{\delta n}\left(\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}\right)=-0{\cdot}0326\times 10^{-21}</m></line><line><m>+\dfrac{2\tan\phi}{a}\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}=+0{\cdot}0089\times 10^{-21}</m></line><line>Sum <m>=-0{\cdot}0017\times 10^{-21}</m></line></cell>
-                    <cell><line><m>-\dfrac{\delta}{\delta e}\left(\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}\right)=-0{\cdot}0622\times 10^{-21}</m></line><line><m>+\dfrac{\delta}{\delta n}\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0{\cdot}0341\times 10^{-21}</m></line><line><m>+\dfrac{\tan\phi}{a}\left\{\left(\dfrac{\delta\theta}{\delta n}\right)^2-\left(\dfrac{\delta\theta}{\delta e}\right)^2\right\}=+0{\cdot}0005\times 10^{-21}</m></line><line>Sum <m>=-0{\cdot}0276\times 10^{-21}</m></line></cell>
+                    <cell colspan="2"><line><m>+\dfrac{\delta}{\delta e}\left(\dfrac{\delta\theta}{\delta n}\right)^2=+0.0220\times 10^{-21}</m></line><line><m>-\dfrac{\delta}{\delta n}\left(\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}\right)=-0.0326\times 10^{-21}</m></line><line><m>+\dfrac{2\tan\phi}{a}\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}=+0.0089\times 10^{-21}</m></line><line>Sum <m>=-0.0017\times 10^{-21}</m></line></cell>
+                    <cell><line><m>-\dfrac{\delta}{\delta e}\left(\dfrac{\delta\theta}{\delta e}\dfrac{\delta\theta}{\delta n}\right)=-0.0622\times 10^{-21}</m></line><line><m>+\dfrac{\delta}{\delta n}\left(\dfrac{\delta\theta}{\delta e}\right)^2=+0.0341\times 10^{-21}</m></line><line><m>+\dfrac{\tan\phi}{a}\left\{\left(\dfrac{\delta\theta}{\delta n}\right)^2-\left(\dfrac{\delta\theta}{\delta e}\right)^2\right\}=+0.0005\times 10^{-21}</m></line><line>Sum <m>=-0.0276\times 10^{-21}</m></line></cell>
                 </row>
                 <row>
                     <cell><m>v_{E2}=+1013</m></cell>
@@ -2211,8 +2210,8 @@
                     <cell/>
                 </row>
                 <row bottom="minor">
-                    <cell>whence <m>m_{E2}=\rho_2 v_{E2}=+0{\cdot}339</m></cell>
-                    <cell><m>m_{N2}=\rho_2 v_{N2}=-0{\cdot}431</m></cell>
+                    <cell>whence <m>m_{E2}=\rho_2 v_{E2}=+0.339</m></cell>
+                    <cell><m>m_{N2}=\rho_2 v_{N2}=-0.431</m></cell>
                     <cell colspan="2"/>
                     <cell/>
                 </row>
@@ -2222,30 +2221,30 @@
                     <cell/>
                 </row>
                 <row bottom="minor">
-                    <cell><m>\dfrac{M_{E42}}{h_2-h_4}=m_{E2}=-0{\cdot}317</m></cell>
-                    <cell><m>\dfrac{M_{N42}}{h_2-h_4}=m_{N2}=-0{\cdot}135</m></cell>
+                    <cell><m>\dfrac{M_{E42}}{h_2-h_4}=m_{E2}=-0.317</m></cell>
+                    <cell><m>\dfrac{M_{N42}}{h_2-h_4}=m_{N2}=-0.135</m></cell>
                     <cell colspan="2"/>
                     <cell/>
                 </row>
                 <row>
                     <cell colspan="2">Accept mean of the two extrapolations, as follows:<mdash/></cell>
-                    <cell colspan="2"><line><m>R_{20}\left[\dfrac{b}{2\omega\sin\phi}\right]^2\times\text{sum}=-0{\cdot}23</m></line><line><m>C\,\dfrac{b\theta}{g}\dfrac{\partial v_E}{\partial h}=(-0{\cdot}003)</m></line></cell>
-                    <cell><line><m>R_{20}\left[\dfrac{b}{2\omega\sin\phi}\right]^2\times\text{sum}=-3{\cdot}78</m></line><line><m>C\,\dfrac{b\theta}{g}\dfrac{\partial v_N}{\partial h}=(+0{\cdot}003)</m></line></cell>
+                    <cell colspan="2"><line><m>R_{20}\left[\dfrac{b}{2\omega\sin\phi}\right]^2\times\text{sum}=-0.23</m></line><line><m>C\,\dfrac{b\theta}{g}\dfrac{\partial v_E}{\partial h}=(-0.003)</m></line></cell>
+                    <cell><line><m>R_{20}\left[\dfrac{b}{2\omega\sin\phi}\right]^2\times\text{sum}=-3.78</m></line><line><m>C\,\dfrac{b\theta}{g}\dfrac{\partial v_N}{\partial h}=(+0.003)</m></line></cell>
                 </row>
                 <row bottom="major">
-                    <cell><m>m_{E2}=+0{\cdot}011</m></cell>
-                    <cell><m>m_{N2}=-0{\cdot}283</m></cell>
-                    <cell colspan="2" halign="center">Transfer SUM <m>=-0{\cdot}23</m></cell>
-                    <cell halign="center">Transfer SUM <m>=-3{\cdot}78</m></cell>
+                    <cell><m>m_{E2}=+0.011</m></cell>
+                    <cell><m>m_{N2}=-0.283</m></cell>
+                    <cell colspan="2" halign="center">Transfer SUM <m>=-0.23</m></cell>
+                    <cell halign="center">Transfer SUM <m>=-3.78</m></cell>
                 </row>
                 <row bottom="minor">
-                    <cell><m>\dfrac{\tan\phi}{a}=1{\cdot}897\times 10^{-9}</m></cell>
+                    <cell><m>\dfrac{\tan\phi}{a}=1.897\times 10^{-9}</m></cell>
                     <cell><m>R_{20}\left[\dfrac{b}{2\omega\sin\phi}\right]^2=137\times 10^{21}</m></cell>
                     <cell colspan="2">as contribution to <m>-\dfrac{\partial M_{E20}}{\partial t}</m> on Form <xref ref="ch9-form-M3" text="custom">M III</xref></cell>
                     <cell>as contribution to <m>-\dfrac{\partial M_{N20}}{\partial t}</m> on Form <xref ref="ch9-form-M4" text="custom">M IV</xref></cell>
                 </row>
                 <row>
-                    <cell colspan="2"><line><m>\dfrac{3}{a}R_{20}\dfrac{b\theta}{g}\left\{\dfrac{\partial v_H}{\partial h}\text{ at }\left(p_2+\text{twice }\dfrac{b\theta}{g}\right)\right\}=(+26{\cdot}9\times 10^{-7})=C</m> say</line><line>Here <m>\dfrac{\partial v_H}{\partial h}</m> should be mean of four surrounding values at neighbouring points on the map.</line></cell>
+                    <cell colspan="2"><line><m>\dfrac{3}{a}R_{20}\dfrac{b\theta}{g}\left\{\dfrac{\partial v_H}{\partial h}\text{ at }\left(p_2+\text{twice }\dfrac{b\theta}{g}\right)\right\}=(+26.9\times 10^{-7})=C</m> say</line><line>Here <m>\dfrac{\partial v_H}{\partial h}</m> should be mean of four surrounding values at neighbouring points on the map.</line></cell>
                     <cell colspan="3"/>
                 </row>
             </tabular>
@@ -2265,11 +2264,11 @@
                     <cell colspan="12"><line><m>-\dfrac{\partial M_{EG8}}{\partial t}=\dfrac{\partial P_{G8}}{\partial e}+\left[p\,\dfrac{\partial h}{\partial e}\right]_G^{*}+\dfrac{\partial}{\partial e}\left(\dfrac{M_E^2}{R}\right)_{G8}+\dfrac{\partial}{\partial n}\left(\dfrac{M_E M_N}{R}\right)_{G8}+\left[m_E v_H\right]_8</m><nbsp/> †<nbsp/> <m>-2\omega\sin\phi\,M_{NG8}+2\omega\cos\phi\,M_{HG8}+\left(\dfrac{3M_E M_H-2M_E M_N\tan\phi}{aR}\right)_{G8}</m>.</line><line>* No corresponding term in upper layers.<nbsp/><nbsp/><nbsp/><nbsp/> † A term <m>\left[m_E v_H\right]_G</m> absent because ground impervious to wind.</line></cell>
                 </row>
                 <row bottom="minor">
-                    <cell colspan="12">Longitude 11<degree/> <em>E</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5600 <em>km N</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1{\cdot}124\times 10^{-4}</m>, <m>2\omega\cos\phi=0{\cdot}930\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
+                    <cell colspan="12">Longitude 11<degree/> <em>E</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5600 <em>km N</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1.124\times 10^{-4}</m>, <m>2\omega\cos\phi=0.930\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
                 </row>
                 <!-- The height labels stand on the rules between the pairs of columns. -->
                 <row>
-                    <cell colspan="2"><m>\dfrac{\tan\phi}{a}=1{\cdot}897\times 10^{-9}</m><nbsp/><nbsp/> <m>\delta e=425\times 10^5</m> for <m>\delta\lambda=6^\circ</m></cell>
+                    <cell colspan="2"><m>\dfrac{\tan\phi}{a}=1.897\times 10^{-9}</m><nbsp/><nbsp/> <m>\delta e=425\times 10^5</m> for <m>\delta\lambda=6^\circ</m></cell>
                     <cell><m>h_0</m></cell><cell/>
                     <cell><m>h_2</m></cell><cell/>
                     <cell><m>h_4</m></cell><cell/>
@@ -2280,20 +2279,20 @@
                     <cell>Ref.</cell><cell>Term</cell>
                     <cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell>
                 </row>
-                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta e</m></cell><cell>31·3<!-- the point is lost in the print ("31 3") --></cell><cell/><cell>4·9</cell><cell/><cell>9·4</cell><cell/><cell>12·9</cell><cell/><cell/><cell>215·5</cell></row>
-                <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta e]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell>230·3</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_E^2/R\right)</m></cell><cell>0·5</cell><cell/><cell/><cell>3·4</cell><cell/><cell>2·7</cell><cell/><cell>0·5</cell><cell>2·6</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_E M_N/R\right)</m></cell><cell>0·2</cell><cell/><cell/><cell>0·1</cell><cell>1·5</cell><cell/><cell>0·6</cell><cell/><cell/><cell>0·7</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>m_E v_H</m> at upper limit</cell><cell colspan="2"><mdash/></cell><cell/><cell>(0·0)</cell><cell/><cell>(0·9)</cell><cell/><cell>(0·2)</cell><cell/><cell>(0·7)</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-m_E v_H</m> at lower limit</cell><cell>(0·0)</cell><cell/><cell>(0·9)</cell><cell/><cell>(0·2)</cell><cell/><cell>(0·7)</cell><cell/><cell colspan="2">* no term here</cell></row>
-                <row bottom="minor"><cell/><cell><m>-2\omega\sin\phi\,.\,M_N</m></cell><cell>2·0</cell><cell/><cell>7·0</cell><cell/><cell/><cell>3·3</cell><cell/><cell>6·5</cell><cell/><cell>6·2</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>+2\omega\cos\phi\,.\,M_H</m></cell><cell>(0·01)</cell><cell/><cell>(0·02)</cell><cell/><cell>(0·03)</cell><cell/><cell>(0·02)</cell><cell/><cell>(0·01)</cell><cell/></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>+3M_E M_H/(aR)</m></cell><cell/><cell>(0·0)</cell><cell/><cell>(0·0)</cell><cell/><cell>(0·0008)</cell><cell/><cell>(0·0)</cell><cell/><cell>(0·0)</cell></row>
-                <row bottom="minor"><cell/><cell><m>-2M_E M_N\tan\phi/(aR)</m></cell><cell/><cell>0·0</cell><cell/><cell>0·2</cell><cell/><cell>0·1</cell><cell/><cell>0·1</cell><cell/><cell>0·1</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-M1" text="custom">M I</xref></cell><cell>viscosity terms</cell><cell/><cell>0·0</cell><cell/><cell>0·0</cell><cell/><cell>0·0</cell><cell>0·2</cell><cell/><cell/><cell>1·4</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-M2" text="custom">M II</xref></cell><cell>stratosphere, special</cell><cell/><cell>0·2</cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell></row>
-                <row bottom="minor"><cell/><cell>sums + and <m>-</m></cell><cell>34·0</cell><cell>0·2</cell><cell>12·8</cell><cell>3·7</cell><cell>11·1</cell><cell>7·0</cell><cell>14·4</cell><cell>7·3</cell><cell>232·9</cell><cell>224·6</cell></row>
-                <row bottom="minor"><cell/><cell><m>-\partial M_E/\partial t</m></cell><cell colspan="2"><m>+33{\cdot}8</m></cell><cell colspan="2"><m>+9{\cdot}1</m></cell><cell colspan="2"><m>+4{\cdot}1</m></cell><cell colspan="2"><m>+7{\cdot}1</m></cell><cell colspan="2"><m>+8{\cdot}3</m><!-- the point is lost in the print --></cell></row>
+                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta e</m></cell><cell>31.3<!-- the point is lost in the print ("31 3") --></cell><cell/><cell>4.9</cell><cell/><cell>9.4</cell><cell/><cell>12.9</cell><cell/><cell/><cell>215.5</cell></row>
+                <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta e]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell>230.3</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_E^2/R\right)</m></cell><cell>0.5</cell><cell/><cell/><cell>3.4</cell><cell/><cell>2.7</cell><cell/><cell>0.5</cell><cell>2.6</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_E M_N/R\right)</m></cell><cell>0.2</cell><cell/><cell/><cell>0.1</cell><cell>1.5</cell><cell/><cell>0.6</cell><cell/><cell/><cell>0.7</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>m_E v_H</m> at upper limit</cell><cell colspan="2"><mdash/></cell><cell/><cell>(0.0)</cell><cell/><cell>(0.9)</cell><cell/><cell>(0.2)</cell><cell/><cell>(0.7)</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-m_E v_H</m> at lower limit</cell><cell>(0.0)</cell><cell/><cell>(0.9)</cell><cell/><cell>(0.2)</cell><cell/><cell>(0.7)</cell><cell/><cell colspan="2">* no term here</cell></row>
+                <row bottom="minor"><cell/><cell><m>-2\omega\sin\phi\,.\,M_N</m></cell><cell>2.0</cell><cell/><cell>7.0</cell><cell/><cell/><cell>3.3</cell><cell/><cell>6.5</cell><cell/><cell>6.2</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>+2\omega\cos\phi\,.\,M_H</m></cell><cell>(0.01)</cell><cell/><cell>(0.02)</cell><cell/><cell>(0.03)</cell><cell/><cell>(0.02)</cell><cell/><cell>(0.01)</cell><cell/></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>+3M_E M_H/(aR)</m></cell><cell/><cell>(0.0)</cell><cell/><cell>(0.0)</cell><cell/><cell>(0.0008)</cell><cell/><cell>(0.0)</cell><cell/><cell>(0.0)</cell></row>
+                <row bottom="minor"><cell/><cell><m>-2M_E M_N\tan\phi/(aR)</m></cell><cell/><cell>0.0</cell><cell/><cell>0.2</cell><cell/><cell>0.1</cell><cell/><cell>0.1</cell><cell/><cell>0.1</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-M1" text="custom">M I</xref></cell><cell>viscosity terms</cell><cell/><cell>0.0</cell><cell/><cell>0.0</cell><cell/><cell>0.0</cell><cell>0.2</cell><cell/><cell/><cell>1.4</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-M2" text="custom">M II</xref></cell><cell>stratosphere, special</cell><cell/><cell>0.2</cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell></row>
+                <row bottom="minor"><cell/><cell>sums + and <m>-</m></cell><cell>34.0</cell><cell>0.2</cell><cell>12.8</cell><cell>3.7</cell><cell>11.1</cell><cell>7.0</cell><cell>14.4</cell><cell>7.3</cell><cell>232.9</cell><cell>224.6</cell></row>
+                <row bottom="minor"><cell/><cell><m>-\partial M_E/\partial t</m></cell><cell colspan="2"><m>+33.8</m></cell><cell colspan="2"><m>+9.1</m></cell><cell colspan="2"><m>+4.1</m></cell><cell colspan="2"><m>+7.1</m></cell><cell colspan="2"><m>+8.3</m><!-- the point is lost in the print --></cell></row>
                 <row><cell/><cell><m>+\delta t\,.\,\partial M_E/\partial t</m></cell><cell colspan="2"><m>-730\times 10^3</m></cell><cell colspan="2"><m>-196\times 10^3</m></cell><cell colspan="2"><m>-89\times 10^3</m></cell><cell colspan="2"><m>-153\times 10^3</m></cell><cell colspan="2"><m>-179\times 10^3</m></cell></row>
             </tabular>
         </table>
@@ -2312,11 +2311,11 @@
                     <cell colspan="12"><line><m>-\dfrac{\partial M_N}{\partial t}=-g_N R+\dfrac{\partial P}{\partial n}+\left[p\,\dfrac{\partial h}{\partial n}\right]_G+\dfrac{\partial}{\partial e}\left(\dfrac{M_N M_E}{R}\right)+\dfrac{\partial}{\partial n}\left(\dfrac{M_N^2}{R}\right)+\left[m_N v_H\right]_8+2\omega\sin\phi\,.\,M_E+\dfrac{3M_N M_H}{aR}+\dfrac{\tan\phi\left\{M_E^2-M_N^2\right\}}{aR}</m>.</line><line>The above equation relates to the stratum <m>h_G</m> to <m>h_8</m>. For upper strata, omit the term <m>p\,\dfrac{\partial h}{\partial n}</m>, and subtract a term <m>m_N v_H</m> at the lower boundary.</line></cell>
                 </row>
                 <row bottom="minor">
-                    <cell colspan="12">Longitude 11<degree/> <em>E</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5600 <em>km N</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1{\cdot}124\times 10^{-4}</m>, <m>2\omega\cos\phi=0{\cdot}930\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
+                    <cell colspan="12">Longitude 11<degree/> <em>E</em><nbsp/><nbsp/><nbsp/><nbsp/> Latitude 5600 <em>km N</em><nbsp/><nbsp/><nbsp/><nbsp/> <m>2\omega\sin\phi=1.124\times 10^{-4}</m>, <m>2\omega\cos\phi=0.930\times 10^{-4}</m><nbsp/><nbsp/><nbsp/><nbsp/> Instant 1910 <em>May</em> <m>20^{\text{d}}\,7^{\text{h}}</m> <em>G.M.T.</em><nbsp/><nbsp/> <m>\delta t=6</m> <em>hours</em></cell>
                 </row>
                 <!-- The height labels stand on the rules between the pairs of columns. -->
                 <row>
-                    <cell colspan="2"><m>\dfrac{\tan\phi}{a}=1{\cdot}897\times 10^{-9}</m><nbsp/><nbsp/> <m>\delta e=425\times 10^5</m> for <m>\delta\lambda=6^\circ</m></cell>
+                    <cell colspan="2"><m>\dfrac{\tan\phi}{a}=1.897\times 10^{-9}</m><nbsp/><nbsp/> <m>\delta e=425\times 10^5</m> for <m>\delta\lambda=6^\circ</m></cell>
                     <cell><m>h_0</m></cell><cell/>
                     <cell><m>h_2</m></cell><cell/>
                     <cell><m>h_4</m></cell><cell/>
@@ -2327,20 +2326,20 @@
                     <cell>Ref.</cell><cell>Term</cell>
                     <cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell><cell>+</cell><cell><m>-</m></cell>
                 </row>
-                <row bottom="minor"><cell>Table in <xref ref="ch4" text="custom">Ch. 4</xref>/4</cell><cell><m>-g_N R</m></cell><cell>2·7</cell><cell/><cell>1·5</cell><cell/><cell>0·9</cell><cell/><cell>0·4</cell><cell/><cell>0·1</cell><cell/></row>
-                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta n</m></cell><cell>24·1<!-- a speck over the 2 --></cell><cell/><cell/><cell>1·7<!-- the point is faint --></cell><cell>2·3</cell><cell/><cell>7·7</cell><cell/><cell>498·3</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta n]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell/><cell>487·8</cell></row>
-                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_N M_E/R\right)</m></cell><cell/><cell>0·0</cell><cell>4·1</cell><cell/><cell>2·5</cell><cell/><cell>0·4</cell><cell/><cell/><cell>2·1</cell></row>
-                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_N^2/R\right)</m></cell><cell/><cell>0·4</cell><cell>0·5</cell><cell/><cell/><cell>1·3</cell><cell/><cell>0·4</cell><cell>0·3</cell><cell/></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>m_N v_H</m> at upper limit</cell><cell colspan="2"><mdash/></cell><cell>(0·7)</cell><cell/><cell/><cell>(0·1)</cell><cell>(0·1)</cell><cell/><cell>(0·4)</cell><cell/></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-m_N v_H</m> at lower limit</cell><cell/><cell>(0·7)</cell><cell>(0·1)</cell><cell/><cell/><cell>(0·1)</cell><cell/><cell>(0·4)</cell><cell colspan="2">no term here</cell></row>
-                <row bottom="minor"><cell/><cell><m>+2\omega\sin\phi\,.\,M_E</m></cell><cell/><cell>6·3</cell><cell/><cell>16·4</cell><cell/><cell>10·7</cell><cell/><cell>5·8</cell><cell/><cell>12·4</cell></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>3M_N M_H/(aR)</m></cell><cell/><cell>(0·0)</cell><cell/><cell>(0·0)</cell><cell>(0·0002)</cell><cell/><cell>(0·0)</cell><cell/><cell>(0·0)</cell><cell/></row>
-                <row bottom="minor"><cell/><cell><m>\tan\phi\left\{M_E^2-M_N^2\right\}/(aR)</m></cell><cell>0·0</cell><cell/><cell>0·2</cell><cell/><cell>0·1</cell><cell/><cell/><cell>0·0</cell><cell>0·1</cell><cell/></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-M1" text="custom">M I</xref></cell><cell>viscosity terms</cell><cell/><cell>0·0</cell><cell/><cell>0·0</cell><cell/><cell>0·0</cell><cell/><cell>0·0</cell><cell>0·2</cell><cell/></row>
-                <row bottom="minor"><cell>Form <xref ref="ch9-form-M2" text="custom">M II</xref></cell><cell>stratosphere, special</cell><cell/><cell>3·8</cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell></row>
-                <row bottom="minor"><cell/><cell>sums + and <m>-</m></cell><cell>26·8</cell><cell>11·2</cell><cell>7·1</cell><cell>18·1</cell><cell>5·8</cell><cell>12·2</cell><cell>8·6</cell><cell>6·6</cell><cell>499·4</cell><cell>502·3</cell></row>
-                <row bottom="minor"><cell/><cell><m>-\partial M_N/\partial t</m></cell><cell colspan="2"><m>+15{\cdot}6</m><!-- the point is lost in the print --></cell><cell colspan="2"><m>-11{\cdot}0</m></cell><cell colspan="2"><m>-6{\cdot}4</m></cell><cell colspan="2"><m>+2{\cdot}0</m></cell><cell colspan="2"><m>-2{\cdot}9</m></cell></row>
+                <row bottom="minor"><cell>Table in <xref ref="ch4" text="custom">Ch. 4</xref>/4</cell><cell><m>-g_N R</m></cell><cell>2.7</cell><cell/><cell>1.5</cell><cell/><cell>0.9</cell><cell/><cell>0.4</cell><cell/><cell>0.1</cell><cell/></row>
+                <row bottom="minor"><cell><xref ref="ch4" text="custom">Ch. 4</xref>/4 # 14<!-- printed once, joined by a brace to this row and the next --></cell><cell><m>\delta P/\delta n</m></cell><cell>24.1<!-- a speck over the 2 --></cell><cell/><cell/><cell>1.7<!-- the point is faint --></cell><cell>2.3</cell><cell/><cell>7.7</cell><cell/><cell>498.3</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>[p\,.\,\delta h/\delta n]_G</m></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell/><cell>487.8</cell></row>
+                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta e}\left(M_N M_E/R\right)</m></cell><cell/><cell>0.0</cell><cell>4.1</cell><cell/><cell>2.5</cell><cell/><cell>0.4</cell><cell/><cell/><cell>2.1</cell></row>
+                <row bottom="minor"><cell/><cell><m>\dfrac{\delta}{\delta n}\left(M_N^2/R\right)</m></cell><cell/><cell>0.4</cell><cell>0.5</cell><cell/><cell/><cell>1.3</cell><cell/><cell>0.4</cell><cell>0.3</cell><cell/></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>m_N v_H</m> at upper limit</cell><cell colspan="2"><mdash/></cell><cell>(0.7)</cell><cell/><cell/><cell>(0.1)</cell><cell>(0.1)</cell><cell/><cell>(0.4)</cell><cell/></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>-m_N v_H</m> at lower limit</cell><cell/><cell>(0.7)</cell><cell>(0.1)</cell><cell/><cell/><cell>(0.1)</cell><cell/><cell>(0.4)</cell><cell colspan="2">no term here</cell></row>
+                <row bottom="minor"><cell/><cell><m>+2\omega\sin\phi\,.\,M_E</m></cell><cell/><cell>6.3</cell><cell/><cell>16.4</cell><cell/><cell>10.7</cell><cell/><cell>5.8</cell><cell/><cell>12.4</cell></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-P16" text="custom">P XVI</xref></cell><cell><m>3M_N M_H/(aR)</m></cell><cell/><cell>(0.0)</cell><cell/><cell>(0.0)</cell><cell>(0.0002)</cell><cell/><cell>(0.0)</cell><cell/><cell>(0.0)</cell><cell/></row>
+                <row bottom="minor"><cell/><cell><m>\tan\phi\left\{M_E^2-M_N^2\right\}/(aR)</m></cell><cell>0.0</cell><cell/><cell>0.2</cell><cell/><cell>0.1</cell><cell/><cell/><cell>0.0</cell><cell>0.1</cell><cell/></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-M1" text="custom">M I</xref></cell><cell>viscosity terms</cell><cell/><cell>0.0</cell><cell/><cell>0.0</cell><cell/><cell>0.0</cell><cell/><cell>0.0</cell><cell>0.2</cell><cell/></row>
+                <row bottom="minor"><cell>Form <xref ref="ch9-form-M2" text="custom">M II</xref></cell><cell>stratosphere, special</cell><cell/><cell>3.8</cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell><cell colspan="2"><mdash/></cell></row>
+                <row bottom="minor"><cell/><cell>sums + and <m>-</m></cell><cell>26.8</cell><cell>11.2</cell><cell>7.1</cell><cell>18.1</cell><cell>5.8</cell><cell>12.2</cell><cell>8.6</cell><cell>6.6</cell><cell>499.4</cell><cell>502.3</cell></row>
+                <row bottom="minor"><cell/><cell><m>-\partial M_N/\partial t</m></cell><cell colspan="2"><m>+15.6</m><!-- the point is lost in the print --></cell><cell colspan="2"><m>-11.0</m></cell><cell colspan="2"><m>-6.4</m></cell><cell colspan="2"><m>+2.0</m></cell><cell colspan="2"><m>-2.9</m></cell></row>
                 <row><cell/><cell><m>+\delta t\,.\,\partial M_N/\partial t</m></cell><cell colspan="2"><m>-387\times 10^3</m></cell><cell colspan="2"><m>+238\times 10^3</m></cell><cell colspan="2"><m>+138\times 10^3</m></cell><cell colspan="2"><m>-43\times 10^3</m></cell><cell colspan="2"><m>+63\times 10^3</m><!-- a speck over the 6 --></cell></row>
             </tabular>
         </table>
@@ -2378,15 +2377,15 @@
                 <tabular halign="left">
                     <col/><col right="minor"/><col/><col/>
                     <row><cell/><cell halign="right"><m>100\times</m></cell><cell/><cell/></row>
-                    <row><cell/><cell/><cell><m>\Delta\theta_1</m></cell><cell>19<degree/>·6</cell></row>
+                    <row><cell/><cell/><cell><m>\Delta\theta_1</m></cell><cell>19<degree/>.6</cell></row>
                     <row><cell><m>\Delta p_2</m></cell><cell halign="right">483</cell><cell/><cell/></row>
-                    <row><cell/><cell/><cell><m>\Delta W_{42}</m></cell><cell>0·007</cell></row>
+                    <row><cell/><cell/><cell><m>\Delta W_{42}</m></cell><cell>0.007</cell></row>
                     <row><cell><m>\Delta p_4</m></cell><cell halign="right">770</cell><cell/><cell/></row>
-                    <row><cell/><cell/><cell><m>\Delta W_{64}</m></cell><cell>0·024</cell></row>
+                    <row><cell/><cell/><cell><m>\Delta W_{64}</m></cell><cell>0.024</cell></row>
                     <row><cell><m>\Delta p_6</m></cell><cell halign="right">1032</cell><cell/><cell/></row>
-                    <row><cell/><cell/><cell><m>\Delta W_{86}</m></cell><cell>0·149</cell></row>
+                    <row><cell/><cell/><cell><m>\Delta W_{86}</m></cell><cell>0.149</cell></row>
                     <row><cell><m>\Delta p_8</m></cell><cell halign="right">1265</cell><cell/><cell/></row>
-                    <row><cell/><cell/><cell><m>\Delta W_{G8}</m></cell><cell>0·402</cell></row>
+                    <row><cell/><cell/><cell><m>\Delta W_{G8}</m></cell><cell>0.402</cell></row>
                     <row><cell><m>\Delta p_G</m></cell><cell halign="right">1451</cell><cell/><cell/></row>
                 </tabular>
             </table>
@@ -2432,7 +2431,7 @@
             up the figures in the last column. Their sum is <m>+305\times 10^{-5}</m> grm
             cm<m>^{-2}</m> sec<m>^{-1}</m>. As the whole mass of the atmosphere is about one kilogram
             per horizontal square centimetre, this rate of increase implies a barometric rise of
-            0·003 millibar per second, that is about 60 millibars in six hours. Actually at
+            0.003 millibar per second, that is about 60 millibars in six hours. Actually at
             Bayreuth<fn xml:id="ch9-fn-12"><pubtitle>Deutsches Meteorologisches Jahrbuch für
             1909</pubtitle>, Bayern.</fn>, which lies near the middle of the triangle, the barometric
             readings were as follows:
@@ -2445,7 +2444,7 @@
                 <col right="minor"/><col right="minor"/><col/>
                 <row bottom="minor"><cell/><cell colspan="3">May 19</cell><cell colspan="3">May 20</cell></row>
                 <row><cell>hour <ellipsis/><!-- printed with dot leaders --></cell><cell>7</cell><cell>14</cell><cell>21</cell><cell>7</cell><cell>14</cell><cell>21</cell></row>
-                <row><cell>700 mm of Hg +</cell><cell>25·8</cell><cell>25·0</cell><cell>25·3</cell><cell>25·6</cell><cell>24·7</cell><cell>25·6</cell></row>
+                <row><cell>700 mm of Hg +</cell><cell>25.8</cell><cell>25.0</cell><cell>25.3</cell><cell>25.6</cell><cell>24.7</cell><cell>25.6</cell></row>
             </tabular>
         </table>
         <p>
@@ -2460,7 +2459,7 @@
             <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
                 <col halign="left" right="minor"/><col right="minor"/><col right="minor"/><col/>
                 <row bottom="minor"><cell/><cell>HAMBURG</cell><cell>VIENNA</cell><cell>STRASSBURG</cell></row>
-                <row><cell>Length of perpendicular</cell><cell><m>5{\cdot}7\times 10^7</m> cm</cell><cell><m>6{\cdot}1\times 10^7</m> cm</cell><cell><m>4{\cdot}8\times 10^7</m> cm</cell></row>
+                <row><cell>Length of perpendicular</cell><cell><m>5.7\times 10^7</m> cm</cell><cell><m>6.1\times 10^7</m> cm</cell><cell><m>4.8\times 10^7</m> cm</cell></row>
                 <row><cell>Azimuth of perpendicular</cell><cell>S (exactly)</cell><cell>W 19<degree/> N</cell><cell>N 50<degree/> E</cell></row>
             </tabular>
         </table>
@@ -2489,10 +2488,10 @@
             divergence which does not appear in the table and which would have to be explained
             by casting the blame on the newcomer: the extrapolation in the stratosphere. That
             explanation would imply an upward current in the middle layers of some 700
-            metres in 6 hours at a height of 4·2 kilometres. So large an upward speed would
+            metres in 6 hours at a height of 4.2 kilometres. So large an upward speed would
             probably have produced cloud, whereas the sky remained almost clear<fn xml:id="ch9-fn-13">An
-            uplift of 1·4 km would have produced general cloud, whereas the mean cloud amount at
-            16 Bavarian stations was below 2·5/10 until after May <m>21^{\text{d}}\,7^{\text{h}}</m>.</fn>.
+            uplift of 1.4 km would have produced general cloud, whereas the mean cloud amount at
+            16 Bavarian stations was below 2.5/10 until after May <m>21^{\text{d}}\,7^{\text{h}}</m>.</fn>.
             So we turn to the alternative explanation, which is that stations as far apart as 700
             kilometres did not give an adequate representation of the wind in the lower layers. That
             appears almost certain when one thinks of the irregularities of the surface wind
@@ -2500,7 +2499,7 @@
             pattern are nearer to one another, being 400 kilometres apart, and that distance might
             well have to be halved in practice. This being admitted, let us refer again to the
             convergence of the horizontal winds set out in the last column of the table. It is seen
-            that for the layers above 7·2 kilometres the divergence is quite small and therefore
+            that for the layers above 7.2 kilometres the divergence is quite small and therefore
             credible. The suggestion is that at these great heights the flow was so smooth and
             lacking in detail that observations even as far apart as 700 kilometres gave a fair
             representation of it; and further that the extrapolation for the upper part of the
