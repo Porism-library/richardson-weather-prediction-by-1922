@@ -1,0 +1,21 @@
+figure: ch9-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "meridian at 12.5 degrees E, where it crosses the label Munchen, x = 1038, y = 535 to 573"
+    scan_shows: "The meridian stops just above the label Munchen (at about y = 573) and starts again at the 5300 km parallel (y = 532). The line is broken so the label sits in a gap between the M and the u."
+    redraw_shows: "The meridian runs straight through the label Munchen, between its M and u, with no break."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "south end of the meridian at 12.5 degrees E, below the Verona coast, x = 1044, y = 226 to 256"
+    scan_shows: "Below the 5100 km parallel the meridian runs down past the point where the Verona coast crosses it (y about 282) and stops at about y = 226, just above the label Verona. It starts again below the label at about y = 195."
+    redraw_shows: "The meridian stops at y = 256 (diagram.xml polygon ending (1044,256)), about 30 units short of where the scan's ends, so the gap above Verona is longer."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "two short thin vertical strokes: one at x = 455, y = 326 to 359 (right of Puy de Dome, above its label), one very faint at x = 1316, y = 211 to 232 (right of Pola)"
+    scan_shows: "Two short thin isolated vertical marks. They are on no line, and the second is very faint. Most likely blemishes in the printing, not parts of the map."
+    redraw_shows: "Neither mark is drawn."
+    confidence: low
+summary: "The redraw is faithful. Every coast, chequer line, station symbol, P/M letter, scale label and station name matches the scan in place, shape and topology, and the annotations are correct and complete for the text. The only differences are small breaks in the 12.5 degree meridian (none at Munchen; a shorter end above Verona) and two likely print blemishes left out."

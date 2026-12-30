@@ -1688,8 +1688,223 @@
             <!-- The figure stands in the middle of PDF 65 with no number and no caption; a reader's pencil mark at its top left is part of the crop. -->
             <figure xml:id="ch4-figure-radiation-absorption">
                 <caption/>
-                <image source="ch4-figure-1" width="80%">
+                <image width="80%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-1.pdf, which stays beside it. -->
                     <description><p>Upper panel: the radiation of a full radiator at 270<degree/> A plotted against wave length from 0 to 60 microns, the ordinate (marked <q>See Table</q>) from 0 to 40; the curve rises from about 4 microns to a peak near 11 microns and falls slowly towards 60 microns. Dots at 14·6 microns mark the values for temperatures from 200 to 300<degree/> A. Labelled <q>Full radiator at 270<degree/> A and 14·6 microns at various temperatures</q>. Below, on the same scale of microns, four panels of percentage absorptions (0 to 100) of a stratum 200 millibars thick for a vertical ray: O2 and N2 (none); CO2, Rubens and Aschkinass (a dashed band near 15 microns); H2O, Fowle, Rubens and Aschkinass, 0·25 g per horizontal square centimetre (a band near 6 microns and rising absorption beyond about 12 microns); Ozone, Ladenburg, Lehman, Fowle (a narrow line near 10 microns).</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch4-figure-1-diagram">
+                        <diagram dimensions="(1658,1925)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1658,1925)">
+                            <!-- upper panel: 0 microns at x=168.5, 60 at x=1231.5 (17.72 units per micron);
+                                 ordinate 0 at y=1100.8, 40 at y=1810.5 (17.74 units per unit).
+                                 Dots at 14.6 microns, heights from the Table (per day). -->
+                            <definition>D300=(427.2,1860.1)</definition>
+                            <definition>D290=(427.2,1774.9)</definition>
+                            <definition>D280=(427.2,1695.1)</definition>
+                            <definition>D270=(427.2,1618.8)</definition>
+                            <definition>D260=(427.2,1547.8)</definition>
+                            <definition>D250=(427.2,1484.0)</definition>
+                            <definition>D240=(427.2,1423.7)</definition>
+                            <definition>D230=(427.2,1370.4)</definition>
+                            <definition>D220=(427.2,1320.8)</definition>
+                            <definition>D210=(427.2,1278.2)</definition>
+                            <definition>D200=(427.2,1239.2)</definition>
+
+                            <group at="top-grid">
+                              <polygon points="((168.5,1100.8),(1231.5,1100.8),(1231.5,1810.5),(168.5,1810.5))" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="((344,1100.8),(344,1810.5))" thickness="5"/>
+                              <line endpoints="((521,1100.8),(521,1810.5))" thickness="5"/>
+                              <line endpoints="((698.5,1100.8),(698.5,1810.5))" thickness="5"/>
+                              <line endpoints="((876,1100.8),(876,1810.5))" thickness="5"/>
+                              <line endpoints="((1054.2,1100.8),(1054.2,1810.5))" thickness="5"/>
+                              <line endpoints="((168.5,1278.5),(357,1278.5))" thickness="5"/>
+                              <line endpoints="((426,1278.5),(1231.5,1278.5))" thickness="5"/>
+                              <line endpoints="((168.5,1456.8),(1231.5,1456.8))" thickness="5"/>
+                              <line endpoints="((168.5,1634),(1231.5,1634))" thickness="5"/>
+                            </group>
+                            <group at="top-ticks">
+                              <label anchor="(152,1810.5)" alignment="w" scale="2.1"><m>40</m></label>
+                              <label anchor="(152,1634)" alignment="w" scale="2.1"><m>30</m></label>
+                              <label anchor="(152,1456.8)" alignment="w" scale="2.1"><m>20</m></label>
+                              <label anchor="(152,1278.5)" alignment="w" scale="2.1"><m>10</m></label>
+                              <label anchor="(169.5,1078)" alignment="c" scale="2.1"><m>0</m></label>
+                              <label anchor="(344,1078)" alignment="c" scale="2.1"><m>10</m></label>
+                              <label anchor="(520,1078)" alignment="c" scale="2.1"><m>20</m></label>
+                              <label anchor="(697.5,1078)" alignment="c" scale="2.1"><m>30</m></label>
+                              <label anchor="(875,1078)" alignment="c" scale="2.1"><m>40</m></label>
+                              <label anchor="(1053,1078)" alignment="c" scale="2.1"><m>50</m></label>
+                              <label anchor="(1229,1078)" alignment="c" scale="2.1"><m>60</m></label>
+                            </group>
+                            <label at="lab-microns" anchor="(696,1042)" alignment="c" scale="2.1"><m>\text{Microns}</m></label>
+                            <label at="lab-see-table" anchor="(76,1438)" alignment="c" rotate="90" scale="2.1"><m>\text{See Table}</m></label>
+
+                            <spline at="radiator-curve" stroke="black" thickness="6" points="((185,1104),(215,1104.5),(230,1108),(240,1120),(247,1145),(258,1203),(270.4,1279),(282.7,1369),(291.2,1456.8),(307.2,1572),(317.8,1634),(326.3,1678.5),(335.9,1704),(345.4,1715.7),(359.2,1717.8),(374.1,1714.6),(385.8,1704),(399.6,1680.6),D270,(471.9,1512.8),(522.9,1402),(588,1306.8),(636,1259),(708,1208.8),(804,1166.8),(900,1141.8),(1020,1118),(1140,1110.8),(1231.5,1106))"/>
+                            <group at="lab-radiator">
+                              <label anchor="(1384,1576.6)" alignment="c" scale="2.1"><m>\text{FULL}</m></label>
+                              <label anchor="(1384,1528.5)" alignment="c" scale="2.1"><m>\text{RADIATOR}</m></label>
+                              <label anchor="(1384,1480.4)" alignment="c" scale="2.1"><m>\text{AT}</m></label>
+                              <label anchor="(1384,1431.2)" alignment="c" scale="2.1"><m>270^\circ\ \text{A}</m></label>
+                            </group>
+                            <group at="lab-dots">
+                              <label anchor="(1384,1394)" alignment="c" scale="2.1"><m>\text{and } 14{\cdot}6 \text{ microns}</m></label>
+                              <label anchor="(1384,1358)" alignment="c" scale="2.1"><m>\text{at various}</m></label>
+                              <label anchor="(1384,1322)" alignment="c" scale="2.1"><m>\text{temperatures}</m></label>
+                            </group>
+
+                            <point at="d300" p="D300" size="4.5" fill="black"/>
+                            <point at="d290" p="D290" size="4.5" fill="black"/>
+                            <point at="d280" p="D280" size="4.5" fill="black"/>
+                            <point at="d270" p="D270" size="4.5" fill="black"/>
+                            <point at="d260" p="D260" size="4.5" fill="black"/>
+                            <point at="d250" p="D250" size="4.5" fill="black"/>
+                            <point at="d240" p="D240" size="4.5" fill="black"/>
+                            <point at="d230" p="D230" size="4.5" fill="black"/>
+                            <point at="d220" p="D220" size="4.5" fill="black"/>
+                            <point at="d210" p="D210" size="4.5" fill="black"/>
+                            <point at="d200" p="D200" size="4.5" fill="black"/>
+                            <label at="lab-d300" anchor="D300" alignment="e" offset="(8,0)" scale="2.1"><m>300^\circ\ \text{A}</m></label>
+                            <label at="lab-d290" anchor="D290" alignment="e" offset="(4,0)" scale="2.1"><m>290</m></label>
+                            <label at="lab-d280" anchor="D280" alignment="e" offset="(8,0)" scale="2.1"><m>280</m></label>
+                            <label at="lab-d270" anchor="D270" alignment="e" offset="(8,-12)" scale="2.1"><m>270</m></label>
+                            <label at="lab-d260" anchor="D260" alignment="w" offset="(-6,0)" scale="2.1"><m>260</m></label>
+                            <label at="lab-d250" anchor="D250" alignment="w" offset="(-6,0)" scale="2.1"><m>250</m></label>
+                            <label at="lab-d240" anchor="D240" alignment="w" offset="(-6,0)" scale="2.1"><m>240</m></label>
+                            <label at="lab-d230" anchor="D230" alignment="w" offset="(-6,0)" scale="2.1"><m>230</m></label>
+                            <label at="lab-d220" anchor="D220" alignment="w" offset="(-6,0)" scale="2.1"><m>220</m></label>
+                            <label at="lab-d210" anchor="D210" alignment="w" offset="(-6,0)" scale="2.1"><m>210</m></label>
+                            <label at="lab-d200" anchor="D200" alignment="w" offset="(-6,0)" scale="2.1"><m>200</m></label>
+
+                            <!-- lower panels: 0 to 100 per cent over about 177 units; their rules sag slightly to the right -->
+                            <group at="lab-absorption-axis">
+                              <label anchor="(32,504)" alignment="c" rotate="90" scale="2.1"><m>\text{PERCENTAGE ABSORPTIONS}</m></label>
+                              <label anchor="(74,535)" alignment="c" rotate="90" scale="2"><m>\text{of stratum 200 millibars thick for vertical ray}</m></label>
+                            </group>
+
+                            <group at="o2-panel">
+                              <polygon points="((168.5,833.5),(1231.5,832.3),(1231.5,1009),(168.5,1012))" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="((344,833.3),(344,1011.5))" thickness="5"/>
+                              <line endpoints="((521,833.1),(521,1011))" thickness="5"/>
+                              <line endpoints="((698.5,832.9),(698.5,1010.5))" thickness="5"/>
+                              <line endpoints="((876,832.7),(876,1010))" thickness="5"/>
+                              <line endpoints="((1054.2,832.5),(1054.2,1009.5))" thickness="5"/>
+                            </group>
+                            <group at="o2-ticks">
+                              <label anchor="(157,1014)" alignment="w" scale="2.1"><m>100</m></label>
+                              <label anchor="(157,840)" alignment="w" scale="2.1"><m>0</m></label>
+                            </group>
+                            <label at="lab-o2" anchor="(1430,925)" alignment="c" scale="2.1"><m>\mathrm{O}_2\text{ and }\mathrm{N}_2</m></label>
+
+                            <group at="co2-panel">
+                              <polygon points="((168.5,568.5),(1231.5,565.5),(1231.5,741.5),(168.5,746))" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="((344,568),(344,745.3))" thickness="5"/>
+                              <line endpoints="((521,567.5),(521,744.5))" thickness="5"/>
+                              <line endpoints="((698.5,567),(698.5,743.8))" thickness="5"/>
+                              <line endpoints="((876,566.5),(876,743))" thickness="5"/>
+                              <line endpoints="((1054.2,566),(1054.2,742.3))" thickness="5"/>
+                            </group>
+                            <group at="co2-ticks">
+                              <label anchor="(157,747.5)" alignment="w" scale="2.1"><m>100</m></label>
+                              <label anchor="(157,573)" alignment="w" scale="2.1"><m>0</m></label>
+                            </group>
+                            <spline at="co2-curve" stroke="black" thickness="5" dash="18 11" points="((376.3,570.5),(386.3,581.8),(396.3,591.8),(400,613),(402.5,651.1),(405.6,683),(410,711.8),(417.5,728),(425,732.4),(430,729.9),(436.9,713),(441.9,687.4),(444.4,658),(446.9,630.5),(448.8,606.8),(451.9,588),(460,578),(468.8,570.5))"/>
+                            <group at="lab-co2">
+                              <label anchor="(1433,675.5)" alignment="c" scale="2.1"><m>\mathrm{CO}_2</m></label>
+                              <label anchor="(1433,642)" alignment="c" scale="2.1"><m>\text{Rubens and Aschkinass}</m></label>
+                            </group>
+
+                            <group at="h2o-panel">
+                              <polygon points="((168.5,301.5),(1231.5,297.7),(1231.5,474.6),(168.5,479))" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="((344,300.9),(344,478.3))" thickness="5"/>
+                              <line endpoints="((521,300.2),(521,477.5))" thickness="5"/>
+                              <line endpoints="((698.5,299.6),(698.5,476.8))" thickness="5"/>
+                              <line endpoints="((876,299),(876,476.1))" thickness="5"/>
+                              <line endpoints="((1054.2,298.3),(1054.2,475.3))" thickness="5"/>
+                            </group>
+                            <group at="h2o-ticks">
+                              <label anchor="(157,479.5)" alignment="w" scale="2.1"><m>100</m></label>
+                              <label anchor="(157,306.5)" alignment="w" scale="2.1"><m>0</m></label>
+                            </group>
+                            <polygon at="h2o-solid" stroke="black" thickness="5" points="((252.5,380.2),(266.3,450.4),(269,466),(274,470.9),(295,469.6),(329,302),(370,301),(390,322.8),(400,335.5),(411.3,347))"/>
+                            <spline at="h2o-dashed" stroke="black" thickness="5" dash="8 7" points="((411.3,347),(422.5,363.6),(436.3,382.8),(450,407),(461.3,427.5),(470,445.3),(477.5,459.4),(486.3,472),(497,470.5),(512,471))"/>
+                            <group at="lab-h2o">
+                              <label anchor="(1430,461.6)" alignment="c" scale="2.1"><m>\mathrm{H}_2\mathrm{O}</m></label>
+                              <label anchor="(1430,426.7)" alignment="c" scale="2.1"><m>\text{Fowle, Rubens and}</m></label>
+                              <label anchor="(1430,390.7)" alignment="c" scale="2.1"><m>\text{Aschkinass}</m></label>
+                              <label anchor="(1430,355.8)" alignment="c" scale="2.1"><m>0{\cdot}25\text{ g per}</m></label>
+                              <label anchor="(1430,322.2)" alignment="c" scale="2.1"><m>\text{horizontal cm}^2</m></label>
+                            </group>
+
+                            <group at="ozone-panel">
+                              <polygon points="((168.5,36),(1231.5,32.8),(1231.5,207.3),(168.5,211.5))" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="((344,35.5),(344,210.8))" thickness="5"/>
+                              <line endpoints="((521,34.9),(521,210.1))" thickness="5"/>
+                              <line endpoints="((698.5,34.4),(698.5,209.4))" thickness="5"/>
+                              <line endpoints="((876,33.9),(876,208.7))" thickness="5"/>
+                              <line endpoints="((1054.2,33.3),(1054.2,208))" thickness="5"/>
+                            </group>
+                            <group at="ozone-ticks">
+                              <label anchor="(157,215)" alignment="w" scale="2.1"><m>100</m></label>
+                              <label anchor="(157,43.5)" alignment="w" scale="2.1"><m>0</m></label>
+                            </group>
+                            <polygon at="ozone-band" points="((331,36),(344,45.5),(357,36))" closed="yes" stroke="black" fill="black" thickness="1"/>
+                            <group at="lab-ozone">
+                              <label anchor="(1430,144.4)" alignment="c" scale="2.1"><m>\text{Ozone}</m></label>
+                              <label anchor="(1430,108.3)" alignment="c" scale="2.1"><m>\text{Ladenburg, Lehman,}</m></label>
+                              <label anchor="(1428,73.5)" alignment="c" scale="2.1"><m>\text{Fowle}</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Radiation of a full radiator, and percentage absorptions of the atmospheric gases, against wave length in microns from 0 to 60. Above, the radiation curve with dots at 14·6 microns; below, four absorption panels. Two parts.">
+                              <annotation ref="top-panel" text="Upper panel: radiation of a full radiator against wave length. Three parts: the grid, the curve for 270 A, and the dots at 14·6 microns.">
+                                <annotation ref="top-grid" text="The grid: wave length across, 0 to 60 microns in steps of 10, marked Microns; the ordinate up, 0 to 40 in steps of 10, marked See Table.">
+                                  <annotation ref="top-ticks" text="The numbers along the axes: 0 to 60 below, 10 to 40 at the left."/>
+                                  <annotation ref="lab-microns"/>
+                                  <annotation ref="lab-see-table"/>
+                                </annotation>
+                                <annotation ref="radiator-curve" text="The spectrum of a full radiator at 270 A. Near zero up to about 3 microns, it rises steeply to a peak of about 35 near 11 microns, then falls slowly, to nearly zero at 60 microns. It passes through the dot for 270.">
+                                  <annotation ref="lab-radiator"/>
+                                </annotation>
+                                <annotation ref="dots" text="Eleven dots in a column at 14·6 microns, the radiation at that wave length for temperatures from 300 A down to 200 A, as in the Table. Top to bottom.">
+                                  <annotation ref="lab-dots"/>
+                                  <annotation ref="d300" text="300 degrees A: 42·8, above the top of the grid."><annotation ref="lab-d300"/></annotation>
+                                  <annotation ref="d290" text="290: 38·0."><annotation ref="lab-d290"/></annotation>
+                                  <annotation ref="d280" text="280: 33·5."><annotation ref="lab-d280"/></annotation>
+                                  <annotation ref="d270" text="270: 29·2, on the curve for 270 A."><annotation ref="lab-d270"/></annotation>
+                                  <annotation ref="d260" text="260: 25·2."><annotation ref="lab-d260"/></annotation>
+                                  <annotation ref="d250" text="250: 21·6."><annotation ref="lab-d250"/></annotation>
+                                  <annotation ref="d240" text="240: 18·2."><annotation ref="lab-d240"/></annotation>
+                                  <annotation ref="d230" text="230: 15·2."><annotation ref="lab-d230"/></annotation>
+                                  <annotation ref="d220" text="220: 12·4."><annotation ref="lab-d220"/></annotation>
+                                  <annotation ref="d210" text="210: 10·0, on the line at 10."><annotation ref="lab-d210"/></annotation>
+                                  <annotation ref="d200" text="200: 7·8."><annotation ref="lab-d200"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="absorption" text="Four panels on the same scale of microns: percentage absorptions, 0 to 100, of a stratum 200 millibars thick for a vertical ray. Top to bottom: oxygen and nitrogen, carbon dioxide, water vapour, ozone.">
+                                <annotation ref="lab-absorption-axis"/>
+                                <annotation ref="o2-panel" text="O 2 and N 2: an empty panel, no absorption drawn.">
+                                  <annotation ref="o2-ticks" text="0 and 100 at the left."/>
+                                  <annotation ref="lab-o2"/>
+                                </annotation>
+                                <annotation ref="co2-panel" text="C O 2, after Rubens and Aschkinass: a dashed band from about 12 to 17 microns, peaking near 14·5 microns at about 90 per cent.">
+                                  <annotation ref="co2-ticks" text="0 and 100 at the left."/>
+                                  <annotation ref="lab-co2"/>
+                                  <annotation ref="co2-curve" text="The dashed band."/>
+                                </annotation>
+                                <annotation ref="h2o-panel" text="H 2 O, after Fowle, Rubens and Aschkinass, 0·25 g per horizontal square centimetre. Two parts of the curve.">
+                                  <annotation ref="h2o-ticks" text="0 and 100 at the left."/>
+                                  <annotation ref="lab-h2o"/>
+                                  <annotation ref="h2o-solid" text="Solid line: starting at about 45 per cent near 5 microns, it rises to about 95 per cent, level from about 6 to 7 microns, drops to zero by 9 microns, stays at zero to about 11·5, then rises to about 25 per cent near 14 microns."/>
+                                  <annotation ref="h2o-dashed" text="Dashed line, continuing it: rising to about 95 per cent near 18 microns, then level to about 19 microns."/>
+                                </annotation>
+                                <annotation ref="ozone-panel" text="Ozone, after Ladenburg, Lehman and Fowle: only a small narrow peak at 10 microns, a few per cent high.">
+                                  <annotation ref="ozone-ticks" text="0 and 100 at the left."/>
+                                  <annotation ref="lab-ozone"/>
+                                  <annotation ref="ozone-band" text="The small peak at 10 microns."/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -3982,8 +4197,247 @@
                 <!-- The diagram has no number; its axis label, the notation for the diffusing substances and the two lines under it are part of the crop except the last two lines, which form the caption. -->
                 <figure xml:id="ch4-figure-eddy-diffusivity">
                     <caption>The numbers are <m>\log_{10}</m> of <m>10^4c</m>. See description on <xref ref="ch4-sec-8-1-diagram" text="custom">p. 79</xref>.</caption>
-                    <image source="ch4-figure-2" width="75%">
+                    <image width="75%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-2.pdf, which stays beside it. -->
                         <description><p>Diagram with a logarithmic vertical scale of height above ground from 10 cm to 100 km, and a horizontal scale of the angle <m>\tan^{-1}\left[\left\{\left(\frac{\partial v_x}{\partial h}\right)^2+\left(\frac{\partial v_y}{\partial h}\right)^2\right\}\Big/\frac{g}{\gamma_p}\frac{\partial\sigma}{\partial h}\right]</m>, the ratio of the sum of the squares of the vertical shears of the two horizontal velocity components to (g over gamma_p) times the vertical gradient of entropy, from 0 to 120 degrees. Each observation is a symbol enclosing the logarithm to base 10 of <m>10^4c</m>: a triangle for potential temperature, a square for velocity, a diamond for water, a pentagon for carbon dioxide, a circle for artificial smoke. Plotted values include 1 and 3 near 10 km; 4·3, 4·6, 4·5, 5·6 and 6·0 near 100 m to 1 km; 6·0, 6·4, 7·0, 6·1 near 1 km at 90 degrees; 3·2, 5·4 and 4·8 between 1 m and 10 m; 3·1 below 1 m. Curves join some of the points, one of them dashed.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch4-figure-2-diagram">
+                            <diagram dimensions="(1571,1729)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,1571,1729)">
+
+                                <!-- frame -->
+                                <group at="frame">
+                                  <line endpoints="((158,332),(1522.5,332))" thickness="5.5"/>
+                                  <line endpoints="((158,1706.5),(1523,1706.5))" thickness="5.5"/>
+                                  <line endpoints="((158,332),(161.5,1706.5))" thickness="5.5"/>
+                                  <line endpoints="((1522,332),(1523,1706.5))" thickness="4"/>
+                                </group>
+
+                                <!-- horizontal rules of the height scale -->
+                                <group at="height-lines">
+                                  <line at="h-10km" endpoints="((238,1477.5),(1523,1477.5))" thickness="4.5"/>
+                                  <line at="h-1km" endpoints="((160,1248.2),(1523,1248.2))" thickness="4.5"/>
+                                  <line at="h-100m" endpoints="((160,1019.5),(1523,1019.5))" thickness="5"/>
+                                  <line at="h-10m" endpoints="((159,790.5),(1523,790.5))" thickness="4.5"/>
+                                  <line at="h-1m" endpoints="((158.5,560.5),(1523,560.5))" thickness="5"/>
+                                </group>
+                                <group at="double-line">
+                                  <line endpoints="((160,1413.5),(1523,1413.5))" thickness="3.5"/>
+                                  <line endpoints="((160,1406),(1523,1406))" thickness="3.5"/>
+                                </group>
+
+                                <!-- vertical rules at 30, 60 and 90 degrees -->
+                                <group at="angle-lines">
+                                  <line at="v-30" endpoints="((498.5,332),(502,1706.5))" thickness="4"/>
+                                  <line at="v-60" endpoints="((839,332),(842,1706.5))" thickness="4"/>
+                                  <group at="v-90">
+                                    <line endpoints="((1182,1347.5),(1182,1706.5))" thickness="4.5"/>
+                                    <line endpoints="((1181.5,751),(1181.5,1146))" thickness="4.5"/>
+                                    <line endpoints="((1180.5,332),(1180.5,685))" thickness="4.5"/>
+                                  </group>
+                                </group>
+
+                                <!-- ticks every 10 degrees -->
+                                <group at="ticks">
+                                  <line endpoints="((273.3,332),(273.3,362))" thickness="3.5"/>
+                                  <line endpoints="((386.7,332),(386.7,362))" thickness="3.5"/>
+                                  <line endpoints="((613.3,332),(613.3,362))" thickness="3.5"/>
+                                  <line endpoints="((726.7,332),(726.7,362))" thickness="3.5"/>
+                                  <line endpoints="((953.3,332),(953.3,362))" thickness="3.5"/>
+                                  <line endpoints="((1066.7,332),(1066.7,362))" thickness="3.5"/>
+                                  <line endpoints="((1293.3,332),(1293.3,362))" thickness="3.5"/>
+                                  <line endpoints="((1406.7,332),(1406.7,362))" thickness="3.5"/>
+                                </group>
+
+                                <!-- height labels -->
+                                <label at="lab-100km" anchor="(146,1707)" alignment="w" scale="1.9"><m>100\,K\!M</m></label>
+                                <label at="lab-10km" anchor="(146,1478)" alignment="w" scale="1.9"><m>10\,K\!M</m></label>
+                                <label at="lab-1km" anchor="(146,1247)" alignment="w" scale="1.9"><m>1\,K\!M</m></label>
+                                <label at="lab-100m" anchor="(146,1019)" alignment="w" scale="1.9"><m>100\,m</m></label>
+                                <label at="lab-10m" anchor="(146,791)" alignment="w" scale="1.9"><m>10\,m</m></label>
+                                <label at="lab-1m" anchor="(146,561)" alignment="w" scale="1.9"><m>1\,m</m></label>
+                                <label at="lab-10cm" anchor="(146,333)" alignment="w" scale="1.9"><m>10\,cm</m></label>
+
+                                <!-- angle labels -->
+                                <label at="lab-0" anchor="(168,305)" alignment="c" scale="2"><m>0^\circ</m></label>
+                                <label at="lab-10" anchor="(277,305)" alignment="c" scale="2"><m>10^\circ</m></label>
+                                <label at="lab-20" anchor="(390,305)" alignment="c" scale="2"><m>20^\circ</m></label>
+                                <label at="lab-30" anchor="(503,305)" alignment="c" scale="2"><m>30^\circ</m></label>
+                                <label at="lab-40" anchor="(617,305)" alignment="c" scale="2"><m>40^\circ</m></label>
+                                <label at="lab-50" anchor="(730,305)" alignment="c" scale="2"><m>50^\circ</m></label>
+                                <label at="lab-60" anchor="(843,305)" alignment="c" scale="2"><m>60^\circ</m></label>
+                                <label at="lab-70" anchor="(957,305)" alignment="c" scale="2"><m>70^\circ</m></label>
+                                <label at="lab-80" anchor="(1070,305)" alignment="c" scale="2"><m>80^\circ</m></label>
+                                <label at="lab-90" anchor="(1184,305)" alignment="c" scale="2"><m>90^\circ</m></label>
+                                <label at="lab-100" anchor="(1297,305)" alignment="c" scale="2"><m>100^\circ</m></label>
+                                <label at="lab-110" anchor="(1410,305)" alignment="c" scale="2"><m>110^\circ</m></label>
+                                <label at="lab-120" anchor="(1525,305)" alignment="c" scale="2"><m>120^\circ</m></label>
+
+                                <label at="lab-abscissa" anchor="(782,211)" alignment="c" scale="1.75"><m>\tan^{-1}\left[\left\{\left(\dfrac{\partial v_x}{\partial h}\right)^2+\left(\dfrac{\partial v_y}{\partial h}\right)^2\right\}\Big/\dfrac{g}{\gamma_p}\dfrac{\partial\sigma}{\partial h}\right].</m></label>
+
+                                <!-- curves -->
+                                <spline at="curve-a" stroke="black" thickness="5" points="((483,1416),(450,1399),(400,1370.5),(350,1332),(300,1287),(270,1245),(250,1195),(243,1160),(250,1115),(275,1040),(300,990),(350,909),(400,848),(450,795),(500,745),(550,700),(600,658),(640,631))"/>
+
+                                <group at="curve-b">
+                                  <spline stroke="black" thickness="5" points="((533,1285),(525,1273),(510,1250),(502,1236),(494,1211),(490,1184))"/>
+                                  <spline stroke="black" thickness="5" points="((506,1125),(523,1086),(546,1048),(564,1019),(590,987),(621,961),(629,954))"/>
+                                  <spline stroke="black" thickness="5" dash="24 18" points="((629,954),(686,894),(726,856),(761,825),(798,790),(839,756),(876,724),(922,689),(968,650),(1014,616),(1060,585),(1106,560),(1146,542),(1175,531),(1210,528.5),(1261,534),(1307,549),(1348,563),(1394,586),(1428,606),(1448,618))"/>
+                                </group>
+
+                                <spline at="curve-c" stroke="black" thickness="5" points="((1155,1326),(1090,1300),(1030,1247.5),(982.5,1195),(960,1145),(956,1094))"/>
+                                <spline at="curve-d" stroke="black" thickness="5" points="((969,1034),(982.5,1021),(1017.5,1014),(1070,1021),(1125,1046),(1180,1076),(1200,1087.5))"/>
+
+                                <!-- observations: triangles (tau) -->
+                                <polygon at="tri-31" closed="yes" stroke="black" thickness="5" points="((333,492),(278,423),(392,420))"/>
+                                <label at="lab-tri-31" anchor="(334,445)" alignment="c" scale="2"><m>3{\cdot}1</m></label>
+                                <polygon at="tri-45" closed="yes" stroke="black" thickness="5" points="((642.7,1106),(590,1042),(698.8,1036))"/>
+                                <label at="lab-tri-45" anchor="(645,1060)" alignment="c" scale="2"><m>4{\cdot}5</m></label>
+
+                                <!-- squares (v) -->
+                                <polygon at="sq-48" closed="yes" stroke="black" thickness="5" points="((474.5,1127.5),(538,1127.5),(538,1181.5),(474.5,1181.5))"/>
+                                <label at="lab-sq-48" anchor="(506,1154)" alignment="c" scale="2"><m>4{\cdot}8</m></label>
+                                <polygon at="sq-46" closed="yes" stroke="black" thickness="5" points="((472.5,988),(530,988),(530,1042.5),(472.5,1042.5))"/>
+                                <label at="lab-sq-46" anchor="(501,1015)" alignment="c" scale="2"><m>4{\cdot}6</m></label>
+                                <polygon at="sq-56" closed="yes" stroke="black" thickness="5" points="((804,989.5),(868.5,989.5),(868.5,1047),(804,1047))"/>
+                                <label at="lab-sq-56" anchor="(836,1018)" alignment="c" scale="2"><m>5{\cdot}6</m></label>
+                                <polygon at="sq-60-low" closed="yes" stroke="black" thickness="5" points="((932.5,1037.5),(1000,1037.5),(1000,1091),(932.5,1091))"/>
+                                <label at="lab-sq-60-low" anchor="(966,1064)" alignment="c" scale="2"><m>6{\cdot}0</m></label>
+                                <polygon at="sq-60" closed="yes" stroke="black" thickness="5" points="((1162,1302),(1224.5,1302),(1224.5,1345),(1162,1345))"/>
+                                <label at="lab-sq-60" anchor="(1193,1323)" alignment="c" scale="2"><m>6{\cdot}0</m></label>
+                                <polygon at="sq-64" closed="yes" stroke="black" thickness="5" points="((1165.5,1251.5),(1235,1251.5),(1235,1291),(1165.5,1291))"/>
+                                <label at="lab-sq-64" anchor="(1200,1271)" alignment="c" scale="2"><m>6{\cdot}4</m></label>
+                                <polygon at="sq-70" closed="yes" stroke="black" thickness="5" points="((1164.5,1203.5),(1229.5,1203.5),(1229.5,1240),(1164.5,1240))"/>
+                                <label at="lab-sq-70" anchor="(1197,1222)" alignment="c" scale="2"><m>7{\cdot}0</m></label>
+                                <polygon at="sq-61" closed="yes" stroke="black" thickness="5" points="((1161.5,1148.5),(1214.5,1148.5),(1214.5,1195.5),(1161.5,1195.5))"/>
+                                <label at="lab-sq-61" anchor="(1188,1172)" alignment="c" scale="2"><m>6{\cdot}1</m></label>
+
+                                <!-- diamond (mu) and pentagon (CO2) -->
+                                <polygon at="dia-3" closed="yes" stroke="black" thickness="5" points="((243.7,1472),(267,1438.4),(228.7,1412),(204,1449.6))"/>
+                                <label at="lab-dia-3" anchor="(235,1442)" alignment="c" scale="2"><m>3</m></label>
+                                <polygon at="pent-1" closed="yes" stroke="black" thickness="5" points="((170.5,1479.6),(184.5,1506),(220,1505),(233.5,1474),(202.5,1451.5))"/>
+                                <label at="lab-pent-1" anchor="(201,1480)" alignment="c" scale="2"><m>1</m></label>
+
+                                <!-- circles (artificial smoke) -->
+                                <circle at="circ-32" center="(670.5,609)" radius="34" stroke="black" thickness="4.5"/>
+                                <label at="lab-circ-32" anchor="(670.5,609)" alignment="c" scale="2"><m>3{\cdot}2</m></label>
+                                <circle at="circ-54" center="(1189,718)" radius="32" stroke="black" thickness="4.5"/>
+                                <label at="lab-circ-54" anchor="(1189,718)" alignment="c" scale="2"><m>5{\cdot}4</m></label>
+                                <circle at="circ-48" center="(1478.5,636.5)" radius="31" stroke="black" thickness="4.5"/>
+                                <label at="lab-circ-48" anchor="(1478.5,636.5)" alignment="c" scale="2"><m>4{\cdot}8</m></label>
+
+                                <!-- legend -->
+                                <label at="lab-notation-1" anchor="(298,148)" alignment="c" scale="2.2"><m>\text{Notation}</m></label>
+                                <label at="lab-notation-2" anchor="(298,107)" alignment="c" scale="2.2"><m>\text{for}</m></label>
+                                <label at="lab-notation-3" anchor="(298,66)" alignment="c" scale="2.2"><m>\text{diffusing}</m></label>
+                                <label at="lab-notation-4" anchor="(298,25)" alignment="c" scale="2.2"><m>\text{substance}</m></label>
+                                <path at="brace" start="(394,162)" stroke="black" thickness="2.5">
+                                  <cubic-bezier controls="((403,160),(404,150),(404,135))"/>
+                                  <lineto point="(404,100)"/>
+                                  <cubic-bezier controls="((404,90),(406,86),(412,85))"/>
+                                  <cubic-bezier controls="((406,84),(404,80),(404,70))"/>
+                                  <lineto point="(404,35)"/>
+                                  <cubic-bezier controls="((404,20),(403,10),(394,8))"/>
+                                </path>
+                                <polygon at="key-tri" closed="yes" stroke="black" thickness="6" points="((491,146),(464,111),(518,111))"/>
+                                <label at="lab-key-tri" anchor="(542,130)" alignment="e" scale="2.2"><m>\text{for }\tau</m></label>
+                                <polygon at="key-sq" closed="yes" stroke="black" thickness="6" points="((709,112),(758,112),(758,148),(709,148))"/>
+                                <label at="lab-key-sq" anchor="(784,130)" alignment="e" scale="2.2"><m>\text{for }v</m></label>
+                                <polygon at="key-dia" closed="yes" stroke="black" thickness="5" points="((935,128.6),(963.5,155),(992,128.6),(963.5,102))"/>
+                                <label at="lab-key-dia" anchor="(1014,130)" alignment="e" scale="2.2"><m>\text{for }\mu</m></label>
+                                <polygon at="key-pent" closed="yes" stroke="black" thickness="6" points="((1163,136.5),(1178,153.5),(1209.5,153.5),(1220,136.5),(1192,108))"/>
+                                <label at="lab-key-pent" anchor="(1245,130)" alignment="e" scale="2.2"><m>\text{for CO}_2</m></label>
+                                <circle at="key-circ" center="(652.5,40)" radius="23" stroke="black" thickness="4"/>
+                                <label at="lab-key-circ" anchor="(707,41)" alignment="e" scale="2.2"><m>\text{for artificial smoke}</m></label>
+
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Diagram of observations of eddy diffusivity: height above the ground on a logarithmic scale up against an angle measuring stability from 0 to 120 degrees. Each observation is a small symbol enclosing the number 4 plus log ten of c. Six parts follow.">
+                                  <annotation ref="scales" text="The two scales and the rules of the grid.">
+                                    <annotation ref="height-lines" text="The height scale, logarithmic, up the left side: 10 centimetres at the bottom, then 1 metre, 10 metres, 100 metres, 1 kilometre, 10 kilometres and 100 kilometres at the top, each a horizontal rule across the diagram.">
+                                      <annotation ref="lab-10cm"/>
+                                      <annotation ref="lab-1m"/>
+                                      <annotation ref="lab-10m"/>
+                                      <annotation ref="lab-100m"/>
+                                      <annotation ref="lab-1km"/>
+                                      <annotation ref="lab-10km"/>
+                                      <annotation ref="lab-100km"/>
+                                    </annotation>
+                                    <annotation ref="double-line" text="A double horizontal rule across the diagram at about 5 kilometres, as drawn; the text does not explain it."/>
+                                    <annotation ref="angle-scale" text="The angle scale along the bottom, 0 to 120 degrees, ticked every 10 degrees, with vertical rules at 30, 60 and 90 degrees. Its title, beneath: the inverse tangent of the sum of the squares of d v x by d h and d v y by d h, divided by g over gamma p times d sigma by d h.">
+                                      <annotation ref="lab-abscissa"/>
+                                      <annotation ref="ticks" text="Ticks every 10 degrees along the bottom edge.">
+                                        <annotation ref="lab-0"/>
+                                        <annotation ref="lab-10"/>
+                                        <annotation ref="lab-20"/>
+                                        <annotation ref="lab-30"/>
+                                        <annotation ref="lab-40"/>
+                                        <annotation ref="lab-50"/>
+                                        <annotation ref="lab-60"/>
+                                        <annotation ref="lab-70"/>
+                                        <annotation ref="lab-80"/>
+                                        <annotation ref="lab-90"/>
+                                        <annotation ref="lab-100"/>
+                                        <annotation ref="lab-110"/>
+                                        <annotation ref="lab-120"/>
+                                      </annotation>
+                                      <annotation ref="angle-lines" text="Vertical rules at 30, 60 and 90 degrees."/>
+                                    </annotation>
+                                    <annotation ref="frame" text="The rectangular frame of the diagram."/>
+                                  </annotation>
+
+                                  <annotation ref="tau-obs" text="Triangles, for tau, potential temperature: two observations.">
+                                    <annotation ref="tri-31" text="Triangle 3 point 1, at about 15 degrees and 30 centimetres, the lowest observation."><annotation ref="lab-tri-31"/></annotation>
+                                    <annotation ref="tri-45" text="Triangle 4 point 5, at about 43 degrees and 150 metres."><annotation ref="lab-tri-45"/></annotation>
+                                  </annotation>
+
+                                  <annotation ref="v-obs" text="Squares, for v, velocity: eight observations, from about 100 metres to 2 kilometres.">
+                                    <annotation ref="sq-46" text="Square 4 point 6, at 30 degrees and 100 metres, where those two rules cross."><annotation ref="lab-sq-46"/></annotation>
+                                    <annotation ref="sq-48" text="Square 4 point 8, at 30 degrees and about 400 metres. The second curve passes through it."><annotation ref="lab-sq-48"/></annotation>
+                                    <annotation ref="sq-56" text="Square 5 point 6, at 60 degrees and 100 metres, where those two rules cross."><annotation ref="lab-sq-56"/></annotation>
+                                    <annotation ref="sq-60-low" text="Square 6 point 0, at about 71 degrees and 160 metres. Two curves leave it, one up and one down."><annotation ref="lab-sq-60-low"/></annotation>
+                                    <annotation ref="v-column" text="A column of four squares stacked on the 90 degree rule, from top to bottom 6 point 0, 6 point 4, 7 point 0, 6 point 1.">
+                                      <annotation ref="sq-60" text="Square 6 point 0, at the top of the column, about 2 kilometres. The third curve ends at its left side."><annotation ref="lab-sq-60"/></annotation>
+                                      <annotation ref="sq-64" text="Square 6 point 4, on the 1 kilometre rule."><annotation ref="lab-sq-64"/></annotation>
+                                      <annotation ref="sq-70" text="Square 7 point 0, at about 800 metres."><annotation ref="lab-sq-70"/></annotation>
+                                      <annotation ref="sq-61" text="Square 6 point 1, at the bottom of the column, about 500 metres."><annotation ref="lab-sq-61"/></annotation>
+                                    </annotation>
+                                  </annotation>
+
+                                  <annotation ref="other-obs" text="The remaining observations: a pentagon and a diamond near 10 kilometres, and three circles near the ground.">
+                                    <annotation ref="pent-1" text="Pentagon 1, for carbon dioxide, at about 4 degrees and 10 kilometres, against the left edge."><annotation ref="lab-pent-1"/></annotation>
+                                    <annotation ref="dia-3" text="Diamond 3, for mu, water, just below and right of the pentagon, at about 7 kilometres."><annotation ref="lab-dia-3"/></annotation>
+                                    <annotation ref="smoke-obs" text="Circles, for artificial smoke: three observations between 1 and 10 metres.">
+                                      <annotation ref="circ-32" text="Circle 3 point 2, at about 45 degrees and 1 and a half metres. The first curve ends at it."><annotation ref="lab-circ-32"/></annotation>
+                                      <annotation ref="circ-54" text="Circle 5 point 4, on the 90 degree rule at about 5 metres."><annotation ref="lab-circ-54"/></annotation>
+                                      <annotation ref="circ-48" text="Circle 4 point 8, at about 116 degrees and 2 metres, the rightmost observation. The dashed part of the second curve ends at it."><annotation ref="lab-circ-48"/></annotation>
+                                    </annotation>
+                                  </annotation>
+
+                                  <annotation ref="curves" text="Four curves joining some of the observations, as drawn.">
+                                    <annotation ref="curve-a" text="First curve, solid: from the double rule at about 28 degrees it sweeps down and left to about 7 degrees near 400 metres, then down and right to circle 3 point 2."/>
+                                    <annotation ref="curve-b" text="Second curve: solid from about 33 degrees and 1 and a half kilometres down through square 4 point 8 to about 41 degrees and 50 metres, then dashed, down to a lowest point just under 1 metre at about 92 degrees, and up to circle 4 point 8."/>
+                                    <annotation ref="curve-c" text="Third curve, solid: from the top of square 6 point 0 at 71 degrees it rises in an arc to the left side of square 6 point 0 at the top of the 90 degree column."/>
+                                    <annotation ref="curve-d" text="Fourth curve, solid: from the bottom of square 6 point 0 at 71 degrees it dips to the 100 metre rule and rises to the right, crossing the 90 degree rule, ending at about 92 degrees."/>
+                                  </annotation>
+
+                                  <annotation ref="legend" text="Under the diagram, the key: Notation for diffusing substance. Triangle for tau, square for v, diamond for mu, pentagon for carbon dioxide, circle for artificial smoke.">
+                                    <annotation ref="notation" text="The heading of the key, Notation for diffusing substance, closed by a brace.">
+                                      <annotation ref="lab-notation-1"/>
+                                      <annotation ref="lab-notation-2"/>
+                                      <annotation ref="lab-notation-3"/>
+                                      <annotation ref="lab-notation-4"/>
+                                      <annotation ref="brace" text="A brace gathering the heading."/>
+                                    </annotation>
+                                    <annotation ref="key-tri" text="Triangle, for tau."><annotation ref="lab-key-tri"/></annotation>
+                                    <annotation ref="key-sq" text="Square, for v."><annotation ref="lab-key-sq"/></annotation>
+                                    <annotation ref="key-dia" text="Diamond, for mu."><annotation ref="lab-key-dia"/></annotation>
+                                    <annotation ref="key-pent" text="Pentagon, for C O 2."><annotation ref="lab-key-pent"/></annotation>
+                                    <annotation ref="key-circ" text="Circle, for artificial smoke."><annotation ref="lab-key-circ"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <!-- page 79 (PDF 97) -->

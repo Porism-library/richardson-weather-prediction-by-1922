@@ -1,0 +1,7 @@
+NOT REDRAWABLE: a halftone-shaded map, not a line drawing. It is a map of western and central Europe whose coastlines are traced freehand (Britain, Ireland, Scandinavia, the Baltic, Iberia, Italy, the Adriatic, many small islands). Over it lies a 20 x 14 chequer-board of curved, converging cells shaded with a halftone screen, and it carries about 75 station names and 50 margin numbers.
+
+What I measured: `./fig sample 400` shows the halftone shading as ink. At x=1200 and x=1600 there is one dark run 2218 units long, the whole height of the figure, and at x=800 runs of 614 and 1236 units. So the overlay could not tell a misplaced line from shading, and the build's comparison would mean nothing.
+
+Why it cannot be redrawn faithfully: the coastlines would need many hundreds of hand-traced spline knots to match within a line's width, and they would still not reproduce the printed map. The grey screen of the shaded cells cannot be reproduced as PreFigure strokes either. The chequer geometry alone (arcs of latitude, converging meridians) could be drawn, but without the coastlines it would not be the printed figure, and approximate coastlines would mean drawing what the original does not show.
+
+Suggestion: keep the scan, with the transcription's description and the caption as alt text. The station layout could be given as a table (row latitude, column longitude, shaded or white, station name) if an accessible version is wanted.
