@@ -53,7 +53,7 @@
         difference of pressure between cyclones and anticyclones up to 14 km, and at 20 km, when
         combined with the extrapolation into the stratosphere according to the method to be
         described in <xref ref="ch6" text="custom">Ch. 6</xref> below, indicate that
-        <m>H' = 9{\cdot}2\ \text{km} = 0{\cdot}92\times 10^6\ \text{cm}</m>, on the average.
+        <m>H' = 9.2\ \text{km} = 0.92\times 10^6\ \text{cm}</m>, on the average.
     </p>
     <p>
         Proof of <xref ref="ch2-eq-1" text="global"/>, <xref ref="ch2-eq-2" text="global"/>,
@@ -148,8 +148,8 @@
         The isobars are shown in <xref ref="ch2-fig-1" text="custom">Fig. 1</xref><fn xml:id="ch2-corrected-1">The original prints <m>\sin l</m> in the caption of Fig. 1, an apparent misprint. The initial distribution is given with <m>\sin\lambda</m>.</fn> on the map of
         the globe. The equator and the meridian of Greenwich are isobars. There is high pressure
         over Asia, and over the south Indian Ocean. Low pressure is at the antipodes of each
-        high. The maxima and minima of pressure occur in latitude <m>54^\circ{\cdot}7</m>, that is
-        <m>6{\cdot}08\times 10^8</m> cm from the equator, and amount to 38·5 millibars above or
+        high. The maxima and minima of pressure occur in latitude <m>54^\circ.7</m>, that is
+        <m>6.08\times 10^8</m> cm from the equator, and amount to 38.5 millibars above or
         below the mean.
     </p>
     <!-- Original: Fig. 1 -->
@@ -162,8 +162,8 @@
                 A map of the globe seen from above the equator, with meridians and parallels drawn
                 every ten degrees and the coastlines of Europe, Asia, Africa and Australia. Heavy
                 closed curves (isobars) surround a high-pressure centre over Asia, marked
-                <q>0·385 HIGH</q>, with the surrounding curves labelled 0·8 <times/> 0·385,
-                0·6 <times/> 0·385, 0·4 <times/> 0·385 and 0·2 <times/> 0·385; a matching set
+                <q>0.385 HIGH</q>, with the surrounding curves labelled 0.8 <times/> 0.385,
+                0.6 <times/> 0.385, 0.4 <times/> 0.385 and 0.2 <times/> 0.385; a matching set
                 surrounds a second <q>HIGH</q> over the south Indian Ocean. The equator and a
                 meridian are marked <q>ZERO</q>, and arrows show the geostrophic winds circulating
                 round the highs.
@@ -203,34 +203,34 @@
         <m>p_G</m>. These rates have been multiplied by a <m>\delta t</m> equal to 2700 seconds,
         that is by <m>\tfrac34</m> hour, in order to get the increases in that time. An example of
         the calculation of the increase of <m>M_E</m> will now be given at the point having
-        longitude <m>-3\delta\lambda</m>, latitude <m>6{\cdot}4\times 10^8</m> cm from equator,
+        longitude <m>-3\delta\lambda</m>, latitude <m>6.4\times 10^8</m> cm from equator,
         which will be found in the top left-hand corner of the table of initial data:
         <md>
-            <mrow>M_N = 827578{\cdot}6\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
-            <mrow>2\omega\sin\phi\,.\,\delta t = 0{\cdot}3324746, \text{ a pure number};</mrow>
+            <mrow>M_N = 827578.6\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
+            <mrow>2\omega\sin\phi\,.\,\delta t = 0.3324746, \text{ a pure number};</mrow>
         </md>
         multiplying these together we get
         <md>
-            <mrow>2\omega\sin\phi\,.\,M_N \amp = +275148{\cdot}9\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
-            <mrow>\text{Nearest } \Delta p_G \text{ to east} \amp = -3744{\cdot}11\ \text{grm cm}^{-1}\,\text{sec}^{-2}</mrow>
-            <mrow>\text{Nearest } \Delta p_G \text{ to west} \amp = \underline{-7452{\cdot}17}\qquad\text{,,}\qquad\text{,,}</mrow>
-            <mrow>\text{difference} \amp \phantom{=}\ \ {+3708{\cdot}06}\qquad\text{,,}\qquad\text{,,}</mrow>
+            <mrow>2\omega\sin\phi\,.\,M_N \amp = +275148.9\ \text{grm cm}^{-1}\,\text{sec}^{-1},</mrow>
+            <mrow>\text{Nearest } \Delta p_G \text{ to east} \amp = -3744.11\ \text{grm cm}^{-1}\,\text{sec}^{-2}</mrow>
+            <mrow>\text{Nearest } \Delta p_G \text{ to west} \amp = \underline{-7452.17}\qquad\text{,,}\qquad\text{,,}</mrow>
+            <mrow>\text{difference} \amp \phantom{=}\ \ {+3708.06}\qquad\text{,,}\qquad\text{,,}</mrow>
         </md>
         but
         <md>
-            \frac{\delta t\,.\,H'}{\delta e} = +74{\cdot}17322\ \text{seconds};
+            \frac{\delta t\,.\,H'}{\delta e} = +74.17322\ \text{seconds};
         </md>
         multiplying, we get
         <md>
-            -\frac{\delta t\,.\,H'\,.\,\delta p_G}{\delta e} = -275038{\cdot}8\ \text{grm cm}^{-1}\,\text{sec}^{-1};
+            -\frac{\delta t\,.\,H'\,.\,\delta p_G}{\delta e} = -275038.8\ \text{grm cm}^{-1}\,\text{sec}^{-1};
         </md>
         adding, we get from equation <xref ref="ch2-eq-1" text="global"/>,
         <md>
-            \frac{\partial M_E}{\partial t}\,\delta t = +110{\cdot}1\ \text{grm cm}^{-1}\,\text{sec}^{-1}.
+            \frac{\partial M_E}{\partial t}\,\delta t = +110.1\ \text{grm cm}^{-1}\,\text{sec}^{-1}.
         </md>
     </p>
     <p>
-        This change of 110·1 is entered on the initial table in parenthesis under the value of
+        This change of 110.1 is entered on the initial table in parenthesis under the value of
         <m>M_E</m>. Its value is, in this case, a measure of the error due to the finite
         difference, for we took <m>M_N</m> such as to make <m>\partial M_E/\partial t</m> vanish,
         when the calculation was performed
@@ -273,163 +273,163 @@
             </row>
             <!-- row 6.6 -->
             <row bottom="minor">
-                <cell><m>78{\cdot}07616</m></cell>
-                <cell><m>0{\cdot}3389380</m></cell>
-                <cell><m>8{\cdot}308322\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}7953772</m></cell>
-                <cell><m>6{\cdot}6</m></cell>
+                <cell><m>78.07616</m></cell>
+                <cell><m>0.3389380</m></cell>
+                <cell><m>8.308322\times 10^{-2}</m></cell>
+                <cell><m>.7953772</m></cell>
+                <cell><m>6.6</m></cell>
                 <cell/>
-                <cell><m>\Delta p_G\ {-5533{\cdot}74}</m></cell>
-                <cell><m>M_N\ 848791{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ {-1850{\cdot}52}</m></cell>
-                <cell><m>M_N\ 852898{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ 1850{\cdot}52</m></cell>
-                <cell><m>M_N\ 848791{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ 5533{\cdot}74</m></cell>
+                <cell><m>\Delta p_G\ {-5533.74}</m></cell>
+                <cell><m>M_N\ 848791.2</m></cell>
+                <cell><m>\Delta p_G\ {-1850.52}</m></cell>
+                <cell><m>M_N\ 852898.2</m></cell>
+                <cell><m>\Delta p_G\ 1850.52</m></cell>
+                <cell><m>M_N\ 848791.2</m></cell>
+                <cell><m>\Delta p_G\ 5533.74</m></cell>
                 <cell/>
             </row>
             <!-- row 6.4 -->
             <row bottom="minor">
-                <cell><m>74{\cdot}17322</m></cell>
-                <cell><m>{\cdot}3324746</m></cell>
-                <cell><m>7{\cdot}892998\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}8372294</m></cell>
-                <cell><m>6{\cdot}4</m></cell>
-                <cell><m>\Delta p_G\ {-7452{\cdot}17}</m></cell>
-                <cell><line><m>M_E\ {-20161{\cdot}5}</m></line><line><m>(+110{\cdot}1)</m></line><line><m>M_N\ 827578{\cdot}6</m></line><line><m>(-6{\cdot}7)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-3744{\cdot}11}</m></line><line><m>(+2192{\cdot}21)</m></line></cell>
-                <cell><line><m>M_E\ {-6742{\cdot}2}</m></line><line><m>(+111{\cdot}7)</m></line><line><m>M_N\ 835626{\cdot}0</m></line><line><m>(-2{\cdot}1)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2202{\cdot}79)</m></line></cell>
-                <cell><line><m>M_E\ 6742{\cdot}2</m></line><line><m>(+111{\cdot}7)</m></line><line><m>M_N\ 835626{\cdot}0</m></line><line><m>(+2{\cdot}1)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 3744{\cdot}11</m></line><line><m>(+2192{\cdot}21)</m></line></cell>
-                <cell><line><m>M_E\ 20161{\cdot}5</m></line><line><m>(+110{\cdot}1)</m></line><line><m>M_N\ 827578{\cdot}6</m></line><line><m>(+6{\cdot}7)</m></line></cell>
-                <cell><m>\Delta p_G\ 7452{\cdot}17</m></cell>
+                <cell><m>74.17322</m></cell>
+                <cell><m>.3324746</m></cell>
+                <cell><m>7.892998\times 10^{-2}</m></cell>
+                <cell><m>.8372294</m></cell>
+                <cell><m>6.4</m></cell>
+                <cell><m>\Delta p_G\ {-7452.17}</m></cell>
+                <cell><line><m>M_E\ {-20161.5}</m></line><line><m>(+110.1)</m></line><line><m>M_N\ 827578.6</m></line><line><m>(-6.7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3744.11}</m></line><line><m>(+2192.21)</m></line></cell>
+                <cell><line><m>M_E\ {-6742.2}</m></line><line><m>(+111.7)</m></line><line><m>M_N\ 835626.0</m></line><line><m>(-2.1)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0.00</m></line><line><m>(+2202.79)</m></line></cell>
+                <cell><line><m>M_E\ 6742.2</m></line><line><m>(+111.7)</m></line><line><m>M_N\ 835626.0</m></line><line><m>(+2.1)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3744.11</m></line><line><m>(+2192.21)</m></line></cell>
+                <cell><line><m>M_E\ 20161.5</m></line><line><m>(+110.1)</m></line><line><m>M_N\ 827578.6</m></line><line><m>(+6.7)</m></line></cell>
+                <cell><m>\Delta p_G\ 7452.17</m></cell>
             </row>
             <!-- row 6.2; two increases are printed without a sign: (2285.89) and (2308.14) -->
             <row bottom="minor">
-                <cell><m>70{\cdot}70837</m></cell>
-                <cell><m>{\cdot}3256830</m></cell>
-                <cell><m>7{\cdot}524293\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}8782553</m></cell>
-                <cell><m>6{\cdot}2</m></cell>
-                <cell><m>M_E\ {-10088{\cdot}4}</m></cell>
-                <cell><line><m>\Delta p_G\ {-5641{\cdot}79}</m></line><line><m>(2285{\cdot}89)</m></line></cell>
-                <cell><line><m>M_E\ {-5068{\cdot}6}</m></line><line><m>(+106{\cdot}3)</m></line><line><m>M_N\ 815597{\cdot}2</m></line><line><m>(-7{\cdot}9)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-1886{\cdot}65}</m></line><line><m>(+2308{\cdot}14)</m></line></cell>
-                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+107{\cdot}5)</m></line><line><m>M_N\ 819543{\cdot}4</m></line><line><m>(0{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 1886{\cdot}65</m></line><line><m>(2308{\cdot}14)</m></line></cell>
-                <cell><line><m>M_E\ 5068{\cdot}6</m></line><line><m>(+106{\cdot}3)</m></line><line><m>M_N\ 815597{\cdot}2</m></line><line><m>(+7{\cdot}9)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 5641{\cdot}79</m></line><line><m>(+2285{\cdot}89)</m></line></cell>
-                <cell><m>M_E\ 10088{\cdot}4</m></cell>
+                <cell><m>70.70837</m></cell>
+                <cell><m>.3256830</m></cell>
+                <cell><m>7.524293\times 10^{-2}</m></cell>
+                <cell><m>.8782553</m></cell>
+                <cell><m>6.2</m></cell>
+                <cell><m>M_E\ {-10088.4}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5641.79}</m></line><line><m>(2285.89)</m></line></cell>
+                <cell><line><m>M_E\ {-5068.6}</m></line><line><m>(+106.3)</m></line><line><m>M_N\ 815597.2</m></line><line><m>(-7.9)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1886.65}</m></line><line><m>(+2308.14)</m></line></cell>
+                <cell><line><m>M_E\ 0.0</m></line><line><m>(+107.5)</m></line><line><m>M_N\ 819543.4</m></line><line><m>(0.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1886.65</m></line><line><m>(2308.14)</m></line></cell>
+                <cell><line><m>M_E\ 5068.6</m></line><line><m>(+106.3)</m></line><line><m>M_N\ 815597.2</m></line><line><m>(+7.9)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5641.79</m></line><line><m>(+2285.89)</m></line></cell>
+                <cell><m>M_E\ 10088.4</m></cell>
             </row>
             <!-- row 6.0 -->
             <row bottom="minor">
-                <cell><m>67{\cdot}61653</m></cell>
-                <cell><m>{\cdot}3185700</m></cell>
-                <cell><m>7{\cdot}195281\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}9184145</m></cell>
-                <cell><m>6{\cdot}0</m></cell>
-                <cell><m>\Delta p_G\ {-7505{\cdot}32}</m></cell>
-                <cell><line><m>M_E\ {+5303{\cdot}1}</m></line><line><m>(+101{\cdot}8)</m></line><line><m>M_N\ 792967{\cdot}7</m></line><line><m>(-17{\cdot}7)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-3770{\cdot}82}</m></line><line><m>(+2405{\cdot}14)</m></line></cell>
+                <cell><m>67.61653</m></cell>
+                <cell><m>.3185700</m></cell>
+                <cell><m>7.195281\times 10^{-2}</m></cell>
+                <cell><m>.9184145</m></cell>
+                <cell><m>6.0</m></cell>
+                <cell><m>\Delta p_G\ {-7505.32}</m></cell>
+                <cell><line><m>M_E\ {+5303.1}</m></line><line><m>(+101.8)</m></line><line><m>M_N\ 792967.7</m></line><line><m>(-17.7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3770.82}</m></line><line><m>(+2405.14)</m></line></cell>
                 <!-- A stray vertical stroke is printed before this M_N; not transcribed. -->
-                <cell><line><m>M_E\ {+1773{\cdot}2}</m></line><line><m>(+102{\cdot}5)</m></line><line><m>M_N\ 800679{\cdot}0</m></line><line><m>(-6{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2416{\cdot}75)</m></line></cell>
-                <cell><line><m>M_E\ {-1773{\cdot}2}</m></line><line><m>(+102{\cdot}5)</m></line><line><m>M_N\ 800679{\cdot}0</m></line><line><m>(+6{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 3770{\cdot}82</m></line><line><m>(+2405{\cdot}14)</m></line></cell>
-                <cell><line><m>M_E\ {-5303{\cdot}1}</m></line><line><m>(+101{\cdot}8)</m></line><line><m>M_N\ 792967{\cdot}7</m></line><line><m>(+17{\cdot}7)</m></line></cell>
-                <cell><m>\Delta p_G\ 7505{\cdot}32</m></cell>
+                <cell><line><m>M_E\ {+1773.2}</m></line><line><m>(+102.5)</m></line><line><m>M_N\ 800679.0</m></line><line><m>(-6.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0.00</m></line><line><m>(+2416.75)</m></line></cell>
+                <cell><line><m>M_E\ {-1773.2}</m></line><line><m>(+102.5)</m></line><line><m>M_N\ 800679.0</m></line><line><m>(+6.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3770.82</m></line><line><m>(+2405.14)</m></line></cell>
+                <cell><line><m>M_E\ {-5303.1}</m></line><line><m>(+101.8)</m></line><line><m>M_N\ 792967.7</m></line><line><m>(+17.7)</m></line></cell>
+                <cell><m>\Delta p_G\ 7505.32</m></cell>
             </row>
             <!-- row 5.8 -->
             <row bottom="minor">
-                <cell><m>64{\cdot}84507</m></cell>
-                <cell><m>{\cdot}3111427</m></cell>
-                <cell><m>6{\cdot}900361\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}9576673</m></cell>
-                <cell><m>5{\cdot}8</m></cell>
-                <cell><m>M_E\ {+24543{\cdot}9}</m></cell>
-                <cell><line><m>\Delta p_G\ {-5614{\cdot}87}</m></line><line><m>(+2492{\cdot}95)</m></line></cell>
-                <cell><line><m>M_E\ 12331{\cdot}3</m></line><line><m>(+97{\cdot}2)</m></line><line><m>M_N\ 779184{\cdot}4</m></line><line><m>(-15{\cdot}8)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-1877{\cdot}65}</m></line><line><m>(+2517{\cdot}16)</m></line></cell>
-                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+97{\cdot}9)</m></line><line><m>M_N\ 782954{\cdot}5</m></line><line><m>(0{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 1877{\cdot}65</m></line><line><m>(+2517{\cdot}16)</m></line></cell>
-                <cell><line><m>M_E\ {-12331{\cdot}3}</m></line><line><m>(+97{\cdot}2)</m></line><line><m>M_N\ 779184{\cdot}4</m></line><line><m>(+15{\cdot}8)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 5614{\cdot}87</m></line><line><m>(+2492{\cdot}95)</m></line></cell>
-                <cell><m>M_E\ {-24543{\cdot}9}</m></cell>
+                <cell><m>64.84507</m></cell>
+                <cell><m>.3111427</m></cell>
+                <cell><m>6.900361\times 10^{-2}</m></cell>
+                <cell><m>.9576673</m></cell>
+                <cell><m>5.8</m></cell>
+                <cell><m>M_E\ {+24543.9}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5614.87}</m></line><line><m>(+2492.95)</m></line></cell>
+                <cell><line><m>M_E\ 12331.3</m></line><line><m>(+97.2)</m></line><line><m>M_N\ 779184.4</m></line><line><m>(-15.8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1877.65}</m></line><line><m>(+2517.16)</m></line></cell>
+                <cell><line><m>M_E\ 0.0</m></line><line><m>(+97.9)</m></line><line><m>M_N\ 782954.5</m></line><line><m>(0.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1877.65</m></line><line><m>(+2517.16)</m></line></cell>
+                <cell><line><m>M_E\ {-12331.3}</m></line><line><m>(+97.2)</m></line><line><m>M_N\ 779184.4</m></line><line><m>(+15.8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5614.87</m></line><line><m>(+2492.95)</m></line></cell>
+                <cell><m>M_E\ {-24543.9}</m></cell>
             </row>
             <!-- row 5.6 -->
             <row bottom="minor">
-                <cell><m>62{\cdot}35096</m></cell>
-                <cell><m>{\cdot}3034082</m></cell>
-                <cell><m>6{\cdot}634956\times 10^{-2}</m></cell>
-                <cell><m>{\cdot}9959750</m></cell>
-                <cell><m>5{\cdot}6</m></cell>
-                <cell><m>\Delta p_G\ {-7382{\cdot}85}</m></cell>
-                <cell><line><m>M_E\ {+31830{\cdot}7}</m></line><line><m>(+92{\cdot}4)</m></line><line><m>M_N\ 755228{\cdot}0</m></line><line><m>(-28{\cdot}5)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-3709{\cdot}29}</m></line><line><m>(+2608{\cdot}54)</m></line></cell>
-                <cell><line><m>M_E\ 10644{\cdot}4</m></line><line><m>(+92{\cdot}8)</m></line><line><m>M_N\ 762572{\cdot}0</m></line><line><m>(-9{\cdot}7)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(+2621{\cdot}15)</m></line></cell>
-                <cell><line><m>M_E\ {-10644{\cdot}4}</m></line><line><m>(+92{\cdot}8)</m></line><line><m>M_N\ 762572{\cdot}0</m></line><line><m>(+9{\cdot}7)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 3709{\cdot}29</m></line><line><m>(+2608{\cdot}54)</m></line></cell>
-                <cell><line><m>M_E\ {-31830{\cdot}7}</m></line><line><m>(+92{\cdot}4)</m></line><line><m>M_N\ 755228{\cdot}0</m></line><line><m>(+28{\cdot}5)</m></line></cell>
-                <cell><m>\Delta p_G\ 7382{\cdot}85</m></cell>
+                <cell><m>62.35096</m></cell>
+                <cell><m>.3034082</m></cell>
+                <cell><m>6.634956\times 10^{-2}</m></cell>
+                <cell><m>.9959750</m></cell>
+                <cell><m>5.6</m></cell>
+                <cell><m>\Delta p_G\ {-7382.85}</m></cell>
+                <cell><line><m>M_E\ {+31830.7}</m></line><line><m>(+92.4)</m></line><line><m>M_N\ 755228.0</m></line><line><m>(-28.5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3709.29}</m></line><line><m>(+2608.54)</m></line></cell>
+                <cell><line><m>M_E\ 10644.4</m></line><line><m>(+92.8)</m></line><line><m>M_N\ 762572.0</m></line><line><m>(-9.7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0.00</m></line><line><m>(+2621.15)</m></line></cell>
+                <cell><line><m>M_E\ {-10644.4}</m></line><line><m>(+92.8)</m></line><line><m>M_N\ 762572.0</m></line><line><m>(+9.7)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3709.29</m></line><line><m>(+2608.54)</m></line></cell>
+                <cell><line><m>M_E\ {-31830.7}</m></line><line><m>(+92.4)</m></line><line><m>M_N\ 755228.0</m></line><line><m>(+28.5)</m></line></cell>
+                <cell><m>\Delta p_G\ 7382.85</m></cell>
             </row>
             <!-- row 5.4 -->
             <row bottom="minor">
-                <cell><m>60{\cdot}09873</m></cell>
-                <cell><m>{\cdot}2953744</m></cell>
-                <cell><m>6{\cdot}395288\times 10^{-2}</m></cell>
-                <cell><m>1{\cdot}0332998</m></cell>
-                <cell><m>5{\cdot}4</m></cell>
-                <cell><m>M_E\ {+60313{\cdot}5}</m></cell>
-                <cell><line><m>\Delta p_G\ {-5459{\cdot}81}</m></line><line><m>(+2690{\cdot}07)</m></line></cell>
-                <cell><line><m>M_E\ 30302{\cdot}7</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 739696{\cdot}5</m></line><line><m>(-22{\cdot}5)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-1825{\cdot}80}</m></line><line><m>(+2716{\cdot}23)</m></line></cell>
-                <cell><line><m>M_E\ 0{\cdot}0</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 743275{\cdot}3</m></line><line><m>(0{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 1825{\cdot}80</m></line><line><m>(+2716{\cdot}23)</m></line></cell>
-                <cell><line><m>M_E\ {-30302{\cdot}7}</m></line><line><m>(+88{\cdot}0)</m></line><line><m>M_N\ 739696{\cdot}5</m></line><line><m>(+22{\cdot}5)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 5459{\cdot}81</m></line><line><m>(+2690{\cdot}07)</m></line></cell>
-                <cell><m>M_E\ {-60313{\cdot}5}</m></cell>
+                <cell><m>60.09873</m></cell>
+                <cell><m>.2953744</m></cell>
+                <cell><m>6.395288\times 10^{-2}</m></cell>
+                <cell><m>1.0332998</m></cell>
+                <cell><m>5.4</m></cell>
+                <cell><m>M_E\ {+60313.5}</m></cell>
+                <cell><line><m>\Delta p_G\ {-5459.81}</m></line><line><m>(+2690.07)</m></line></cell>
+                <cell><line><m>M_E\ 30302.7</m></line><line><m>(+88.0)</m></line><line><m>M_N\ 739696.5</m></line><line><m>(-22.5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-1825.80}</m></line><line><m>(+2716.23)</m></line></cell>
+                <cell><line><m>M_E\ 0.0</m></line><line><m>(+88.0)</m></line><line><m>M_N\ 743275.3</m></line><line><m>(0.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 1825.80</m></line><line><m>(+2716.23)</m></line></cell>
+                <cell><line><m>M_E\ {-30302.7}</m></line><line><m>(+88.0)</m></line><line><m>M_N\ 739696.5</m></line><line><m>(+22.5)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 5459.81</m></line><line><m>(+2690.07)</m></line></cell>
+                <cell><m>M_E\ {-60313.5}</m></cell>
             </row>
             <!-- row 5.2; one increase is printed without a sign: (2815.24) -->
             <row bottom="minor">
-                <cell><m>58{\cdot}05882</m></cell>
-                <cell><m>{\cdot}2870490</m></cell>
-                <cell><m>6{\cdot}178216\times 10^{-2}</m></cell>
-                <cell><m>1{\cdot}0696048</m></cell>
-                <cell><m>5{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ {-7096{\cdot}70}</m></cell>
-                <cell><line><m>M_E\ {+59004{\cdot}1}</m></line><line><m>(+82{\cdot}5)</m></line><line><m>M_N\ 714507{\cdot}5</m></line><line><m>(-39{\cdot}0)</m></line></cell>
-                <cell><line><m>\Delta p_G\ {-3565{\cdot}52}</m></line><line><m>(+2801{\cdot}67)</m></line></cell>
-                <cell><line><m>M_E\ 19731{\cdot}4</m></line><line><m>(+83{\cdot}2)</m></line><line><m>M_N\ 721455{\cdot}5</m></line><line><m>(-12{\cdot}8)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 0{\cdot}00</m></line><line><m>(2815{\cdot}24)</m></line></cell>
-                <cell><line><m>M_E\ {-19731{\cdot}4}</m></line><line><m>(+83{\cdot}2)</m></line><line><m>M_N\ 721455{\cdot}5</m></line><line><m>(+12{\cdot}8)</m></line></cell>
-                <cell><line><m>\Delta p_G\ 3565{\cdot}52</m></line><line><m>(+2801{\cdot}67)</m></line></cell>
-                <cell><line><m>M_E\ {-59004{\cdot}1}</m></line><line><m>(+82{\cdot}5)</m></line><line><m>M_N\ 714507{\cdot}5</m></line><line><m>(+39{\cdot}0)</m></line></cell>
-                <cell><m>\Delta p_G\ 7096{\cdot}70</m></cell>
+                <cell><m>58.05882</m></cell>
+                <cell><m>.2870490</m></cell>
+                <cell><m>6.178216\times 10^{-2}</m></cell>
+                <cell><m>1.0696048</m></cell>
+                <cell><m>5.2</m></cell>
+                <cell><m>\Delta p_G\ {-7096.70}</m></cell>
+                <cell><line><m>M_E\ {+59004.1}</m></line><line><m>(+82.5)</m></line><line><m>M_N\ 714507.5</m></line><line><m>(-39.0)</m></line></cell>
+                <cell><line><m>\Delta p_G\ {-3565.52}</m></line><line><m>(+2801.67)</m></line></cell>
+                <cell><line><m>M_E\ 19731.4</m></line><line><m>(+83.2)</m></line><line><m>M_N\ 721455.5</m></line><line><m>(-12.8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 0.00</m></line><line><m>(2815.24)</m></line></cell>
+                <cell><line><m>M_E\ {-19731.4}</m></line><line><m>(+83.2)</m></line><line><m>M_N\ 721455.5</m></line><line><m>(+12.8)</m></line></cell>
+                <cell><line><m>\Delta p_G\ 3565.52</m></line><line><m>(+2801.67)</m></line></cell>
+                <cell><line><m>M_E\ {-59004.1}</m></line><line><m>(+82.5)</m></line><line><m>M_N\ 714507.5</m></line><line><m>(+39.0)</m></line></cell>
+                <cell><m>\Delta p_G\ 7096.70</m></cell>
             </row>
             <!-- row 5.0 -->
             <row>
-                <cell><m>56{\cdot}20651</m></cell>
-                <cell><m>{\cdot}2784404</m></cell>
-                <cell><m>5{\cdot}981105\times 10^{-2}</m></cell>
-                <cell><m>1{\cdot}1048544</m></cell>
-                <cell><m>5{\cdot}0</m></cell>
+                <cell><m>56.20651</m></cell>
+                <cell><m>.2784404</m></cell>
+                <cell><m>5.981105\times 10^{-2}</m></cell>
+                <cell><m>1.1048544</m></cell>
+                <cell><m>5.0</m></cell>
                 <cell/>
-                <cell><m>\Delta p_G\ {-5187{\cdot}70}</m></cell>
-                <cell><m>M_N\ 697289{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ {-1734{\cdot}80}</m></cell>
-                <cell><m>M_N\ 700663{\cdot}0</m></cell>
-                <cell><m>\Delta p_G\ 1734{\cdot}80</m></cell>
-                <cell><m>M_N\ 697289{\cdot}2</m></cell>
-                <cell><m>\Delta p_G\ 5187{\cdot}70</m></cell>
+                <cell><m>\Delta p_G\ {-5187.70}</m></cell>
+                <cell><m>M_N\ 697289.2</m></cell>
+                <cell><m>\Delta p_G\ {-1734.80}</m></cell>
+                <cell><m>M_N\ 700663.0</m></cell>
+                <cell><m>\Delta p_G\ 1734.80</m></cell>
+                <cell><m>M_N\ 697289.2</m></cell>
+                <cell><m>\Delta p_G\ 5187.70</m></cell>
                 <cell/>
             </row>
         </tabular>
     </table>
     <p>
         Note: <m>\dfrac{2700\,H'}{\delta n}</m> and <m>\dfrac{2700\,g}{\delta n}</m> are constant
-        and equal to 62·1 exactly and 0·06608250 respectively. For <m>H'</m>, <m>g</m> and
+        and equal to 62.1 exactly and 0.06608250 respectively. For <m>H'</m>, <m>g</m> and
         <m>\omega</m> see <xref ref="ch2-p-constants" text="custom">page 13</xref>.
     </p>
     <p>
@@ -446,7 +446,7 @@
         where the suffixes in <m>\delta_t</m>, <m>\delta_E</m>, <m>\delta_N</m> indicate the
         variable which alone is varied. As an example of the computation of these
         pressure-changes we may take the following, which refers to the point at longitude
-        <m>-3\delta\lambda</m>, latitude <m>6{\cdot}2\times 10^8</m> cm north.
+        <m>-3\delta\lambda</m>, latitude <m>6.2\times 10^8</m> cm north.
     </p>
     <tabular halign="left">
         <col/>
@@ -455,44 +455,44 @@
         <col/>
         <row>
             <cell>Cm from equator</cell>
-            <cell halign="right"><m>10^8\times 6{\cdot}4</m></cell>
-            <cell halign="center"><m>10^8\times 6{\cdot}2</m></cell>
-            <cell><m>10^8\times 6{\cdot}0</m></cell>
+            <cell halign="right"><m>10^8\times 6.4</m></cell>
+            <cell halign="center"><m>10^8\times 6.2</m></cell>
+            <cell><m>10^8\times 6.0</m></cell>
         </row>
         <row>
             <cell><m>M_N</m></cell>
-            <cell halign="right"><m>827578{\cdot}6</m></cell>
+            <cell halign="right"><m>827578.6</m></cell>
             <cell halign="center"><mdash/></cell>
-            <cell><m>792967{\cdot}7\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
+            <cell><m>792967.7\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
         </row>
         <row>
             <cell><m>M_N\dfrac{\delta e}{\delta n}</m></cell>
-            <cell halign="right"><m>692873{\cdot}1</m></cell>
+            <cell halign="right"><m>692873.1</m></cell>
             <cell/>
-            <cell><m>728273{\cdot}0\qquad\text{,,}\qquad\text{,,}</m></cell>
+            <cell><m>728273.0\qquad\text{,,}\qquad\text{,,}</m></cell>
         </row>
         <row>
             <cell><m>\delta_N\left(M_N\dfrac{\delta e}{\delta n}\right)</m></cell>
             <cell/>
-            <cell><m>-35399{\cdot}9\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
+            <cell><m>-35399.9\ \text{grm cm}^{-1}\,\text{sec}^{-1}</m></cell>
             <cell/>
         </row>
         <row>
             <cell><m>\delta_E M_E</m></cell>
             <cell/>
-            <cell bottom="minor"><m>+\ \ 5019{\cdot}8\qquad\text{,,}\qquad\text{,,}</m></cell>
+            <cell bottom="minor"><m>+\ \ 5019.8\qquad\text{,,}\qquad\text{,,}</m></cell>
             <cell/>
         </row>
         <row>
             <cell>Sum</cell>
             <cell/>
-            <cell><m>-30380{\cdot}1\qquad\text{,,}\qquad\text{,,}</m></cell>
+            <cell><m>-30380.1\qquad\text{,,}\qquad\text{,,}</m></cell>
             <cell/>
         </row>
     </tabular>
     <p>
         <md>
-            \text{Sum}\times -g\,.\,\delta t/\delta e = +2285{\cdot}89 = \delta_t p\ \text{ expressed in dynes cm}^{-2}\text{ per 2700 secs.}
+            \text{Sum}\times -g\,.\,\delta t/\delta e = +2285.89 = \delta_t p\ \text{ expressed in dynes cm}^{-2}\text{ per 2700 secs.}
         </md>
         This time-change is written in parenthesis under the initial pressure. The
         pressure-changes at all the points are worked in the same way, except that the
@@ -541,7 +541,7 @@
         <m>\delta p_G/\delta e</m> by the excess of pressure at Bath over that at Roche's Point,
         an interval of space which has Pembroke nearly at its centre, he finds for observations
         at <m>7^{\text{h}}</m> and <m>18^{\text{h}}</m> on 1915 July 1st to 26th a correlation of
-        <m>-0{\cdot}5_7</m>, the negative sign of which is in direct conflict with the equation
+        <m>-0.5_7</m>, the negative sign of which is in direct conflict with the equation
         above.
     </p>
     <p>
@@ -569,72 +569,72 @@
                 <cell><m>3\delta\lambda</m></cell>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>6{\cdot}4</m></cell>
+                <cell right="minor"><m>6.4</m></cell>
                 <cell right="minor"/>
                 <cell right="minor"/>
-                <cell right="minor"><m>M_E''\ {-785{\cdot}5}</m></cell>
+                <cell right="minor"><m>M_E''\ {-785.5}</m></cell>
                 <cell right="minor"/>
-                <cell right="minor"><m>M_E''\ 785{\cdot}5</m></cell>
+                <cell right="minor"><m>M_E''\ 785.5</m></cell>
                 <cell right="minor"/>
                 <cell/>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>6{\cdot}2</m></cell>
+                <cell right="minor"><m>6.2</m></cell>
                 <cell right="minor"/>
-                <cell right="minor"><line><m>M_E''\ {-1575{\cdot}9}</m></line><line><m>M_N''\ 13188{\cdot}4</m></line></cell>
-                <cell right="minor"><m>p_G''\ {-0{\cdot}43}</m></cell>
-                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(4255{\cdot}1)</m></line><line><m>M_N''\ 13251{\cdot}9</m></line><line><m>(0{\cdot}0)</m></line></cell>
-                <cell right="minor"><m>p_G''\ 0{\cdot}43</m></cell>
-                <cell right="minor"><line><m>M_E''\ \ 1575{\cdot}9</m></line><line><m>M_N''\ 13188{\cdot}4</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ {-1575.9}</m></line><line><m>M_N''\ 13188.4</m></line></cell>
+                <cell right="minor"><m>p_G''\ {-0.43}</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(4255.1)</m></line><line><m>M_N''\ 13251.9</m></line><line><m>(0.0)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0.43</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1575.9</m></line><line><m>M_N''\ 13188.4</m></line></cell>
                 <cell/>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>6{\cdot}0</m></cell>
-                <cell right="minor"><m>M_N''\ 12826{\cdot}0</m></cell>
-                <cell right="minor"><m>p_G''\ {-0{\cdot}64}</m></cell>
-                <cell right="minor"><line><m>M_E''\ {-786{\cdot}9}</m></line><line><m>(4081{\cdot}4)</m></line><line><m>M_N''\ 12947{\cdot}4</m></line><line><m>(256{\cdot}3)</m></line></cell>
-                <cell right="minor"><line><m>p_G''\ 0{\cdot}00</m></line><line><m>(-78{\cdot}12)</m></line></cell>
-                <cell right="minor"><line><m>M_E''\ 786{\cdot}9</m></line><line><m>(4081{\cdot}4)</m></line><line><m>M_N''\ 12947{\cdot}4</m></line><line><m>(-256{\cdot}3)</m></line></cell>
-                <cell right="minor"><m>p_G''\ 0{\cdot}64</m></cell>
-                <cell><m>M_N''\ 12826{\cdot}0</m></cell>
+                <cell right="minor"><m>6.0</m></cell>
+                <cell right="minor"><m>M_N''\ 12826.0</m></cell>
+                <cell right="minor"><m>p_G''\ {-0.64}</m></cell>
+                <cell right="minor"><line><m>M_E''\ {-786.9}</m></line><line><m>(4081.4)</m></line><line><m>M_N''\ 12947.4</m></line><line><m>(256.3)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ 0.00</m></line><line><m>(-78.12)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ 786.9</m></line><line><m>(4081.4)</m></line><line><m>M_N''\ 12947.4</m></line><line><m>(-256.3)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0.64</m></cell>
+                <cell><m>M_N''\ 12826.0</m></cell>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>5{\cdot}8</m></cell>
+                <cell right="minor"><m>5.8</m></cell>
                 <cell right="minor"/>
-                <cell right="minor"><line><m>M_E''\ {-1574{\cdot}8}</m></line><line><m>M_N''\ 12600{\cdot}9</m></line><line><m>(+494{\cdot}3)</m></line></cell>
-                <cell right="minor"><line><m>p_G''\ {-0{\cdot}34}</m></line><line><m>(-81{\cdot}53)</m></line></cell>
-                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3895{\cdot}8)</m></line><line><m>M_N''\ {+12662{\cdot}7}</m></line><line><m>(0{\cdot}0)</m></line></cell>
-                <cell right="minor"><line><m>p_G''\ \ {+0{\cdot}34}</m></line><line><m>(-81{\cdot}53)</m></line></cell>
-                <cell right="minor"><line><m>M_E''\ \ 1574{\cdot}8</m></line><line><m>M_N''\ 12600{\cdot}9</m></line><line><m>(-494{\cdot}3)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ {-1574.8}</m></line><line><m>M_N''\ 12600.9</m></line><line><m>(+494.3)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ {-0.34}</m></line><line><m>(-81.53)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3895.8)</m></line><line><m>M_N''\ {+12662.7}</m></line><line><m>(0.0)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ \ {+0.34}</m></line><line><m>(-81.53)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1574.8</m></line><line><m>M_N''\ 12600.9</m></line><line><m>(-494.3)</m></line></cell>
                 <cell/>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>5{\cdot}6</m></cell>
-                <cell right="minor"><m>M_N''\ 12213{\cdot}2</m></cell>
-                <cell right="minor"><m>p_G''\ {-0{\cdot}57}</m></cell>
-                <cell right="minor"><line><m>M_E''\ {-789{\cdot}1}</m></line><line><m>(3706{\cdot}7)</m></line><line><m>M_N''\ 12334{\cdot}0</m></line><line><m>(244{\cdot}4)</m></line></cell>
-                <cell right="minor"><line><m>p_G''\ 0{\cdot}00</m></line><line><m>(-84{\cdot}75)</m></line></cell>
-                <cell right="minor"><line><m>M_E''\ 789{\cdot}1</m></line><line><m>(3706{\cdot}7)</m></line><line><m>M_N''\ 12334{\cdot}0</m></line><line><m>(-244{\cdot}4)</m></line></cell>
-                <cell right="minor"><m>p_G''\ 0{\cdot}57</m></cell>
-                <cell><m>M_N''\ 12213{\cdot}2</m></cell>
+                <cell right="minor"><m>5.6</m></cell>
+                <cell right="minor"><m>M_N''\ 12213.2</m></cell>
+                <cell right="minor"><m>p_G''\ {-0.57}</m></cell>
+                <cell right="minor"><line><m>M_E''\ {-789.1}</m></line><line><m>(3706.7)</m></line><line><m>M_N''\ 12334.0</m></line><line><m>(244.4)</m></line></cell>
+                <cell right="minor"><line><m>p_G''\ 0.00</m></line><line><m>(-84.75)</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ 789.1</m></line><line><m>(3706.7)</m></line><line><m>M_N''\ 12334.0</m></line><line><m>(-244.4)</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0.57</m></cell>
+                <cell><m>M_N''\ 12213.2</m></cell>
             </row>
             <row bottom="minor">
-                <cell right="minor"><m>5{\cdot}4</m></cell>
+                <cell right="minor"><m>5.4</m></cell>
                 <cell right="minor"/>
-                <cell right="minor"><line><m>M_E''\ {-1579{\cdot}2}</m></line><line><m>M_N''\ 11967{\cdot}4</m></line></cell>
-                <cell right="minor"><m>p_G''\ {-0{\cdot}26}</m></cell>
-                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3521{\cdot}2)</m></line><line><m>M_N''\ 12027{\cdot}0</m></line></cell>
-                <cell right="minor"><m>p_G''\ 0{\cdot}26</m></cell>
-                <cell right="minor"><line><m>M_E''\ \ 1579{\cdot}2</m></line><line><m>M_N''\ 11967{\cdot}4</m></line></cell>
+                <cell right="minor"><line><m>M_E''\ {-1579.2}</m></line><line><m>M_N''\ 11967.4</m></line></cell>
+                <cell right="minor"><m>p_G''\ {-0.26}</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 0</m></line><line><m>(3521.2)</m></line><line><m>M_N''\ 12027.0</m></line></cell>
+                <cell right="minor"><m>p_G''\ 0.26</m></cell>
+                <cell right="minor"><line><m>M_E''\ \ 1579.2</m></line><line><m>M_N''\ 11967.4</m></line></cell>
                 <cell/>
             </row>
             <row>
-                <cell right="minor"><m>5{\cdot}2</m></cell>
+                <cell right="minor"><m>5.2</m></cell>
                 <cell right="minor"/>
                 <cell right="minor"/>
-                <cell right="minor"><m>M_E''\ {-791{\cdot}6}</m></cell>
+                <cell right="minor"><m>M_E''\ {-791.6}</m></cell>
                 <cell right="minor"/>
-                <cell right="minor"><m>M_E''\ 791{\cdot}6</m></cell>
+                <cell right="minor"><m>M_E''\ 791.6</m></cell>
                 <cell right="minor"/>
                 <cell/>
             </row>
@@ -780,7 +780,7 @@
         namely: the earth is taken as a sphere having a circumference of
         <m>4\times 10^9</m> centim,
         <md>
-            H' = 0{\cdot}92\times 10^6\ \text{cm},\quad g = 979\ \text{cm sec}^{-2},\quad 2\omega = 1{\cdot}458423\times 10^{-4}\ \text{sec}^{-1}.
+            H' = 0.92\times 10^6\ \text{cm},\quad g = 979\ \text{cm sec}^{-2},\quad 2\omega = 1.458423\times 10^{-4}\ \text{sec}^{-1}.
         </md>
         The numbers obtained by finite and infinitesimal differences are contrasted in the
         tables below. Bearing in mind that the resultant momentum is of the order of a million,
@@ -806,10 +806,10 @@
         </p>
         <p>
             For <m>M_E</m>, <m>M_N</m>, at the centre of the region, in longitude
-            <m>0^\circ</m>, latitude <m>5{\cdot}8\times 10^8</m> cm north from the equator.
+            <m>0^\circ</m>, latitude <m>5.8\times 10^8</m> cm north from the equator.
         </p>
         <table xml:id="ch2-table-centre">
-            <title>At longitude 0; latitude <m>5{\cdot}8\times 10^8</m> cm north of equator</title>
+            <title>At longitude 0; latitude <m>5.8\times 10^8</m> cm north of equator</title>
             <!-- No caption is printed over this table; the title is supplied from the sentence -->
             <!-- before it, to match the captions of the two tables on page 14. -->
             <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
@@ -827,7 +827,7 @@
                 </row>
                 <row>
                     <cell right="minor"><m>t/2700</m></cell>
-                    <cell right="minor"><m>97{\cdot}9</m></cell>
+                    <cell right="minor"><m>97.9</m></cell>
                     <cell right="minor">zero</cell>
                     <cell right="minor">zero</cell>
                     <cell>zero</cell>
@@ -836,13 +836,13 @@
                     <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
                     <cell right="minor">zero</cell>
                     <cell right="minor">zero</cell>
-                    <cell right="minor"><m>12662{\cdot}7</m></cell>
-                    <cell><m>12684{\cdot}53</m></cell>
+                    <cell right="minor"><m>12662.7</m></cell>
+                    <cell><m>12684.53</m></cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
-                    <cell right="minor"><m>3895{\cdot}8</m></cell>
-                    <cell right="minor"><m>3946{\cdot}7</m></cell>
+                    <cell right="minor"><m>3895.8</m></cell>
+                    <cell right="minor"><m>3946.7</m></cell>
                     <cell right="minor">zero</cell>
                     <cell>zero</cell>
                 </row>
@@ -850,13 +850,13 @@
                     <cell right="minor"><m>\dfrac{1}{4\,!}(t/2700)^4</m></cell>
                     <cell right="minor">zero</cell>
                     <cell right="minor">zero</cell>
-                    <cell right="minor"><m>-1623{\cdot}8</m></cell>
-                    <cell><m>-1639{\cdot}0</m></cell>
+                    <cell right="minor"><m>-1623.8</m></cell>
+                    <cell><m>-1639.0</m></cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{5\,!}(t/2700)^5</m></cell>
                     <cell right="minor">unfindable</cell>
-                    <cell right="minor"><m>-612{\cdot}4</m></cell>
+                    <cell right="minor"><m>-612.4</m></cell>
                     <cell right="minor">unfindable</cell>
                     <cell>zero</cell>
                 </row>
@@ -865,7 +865,7 @@
                     <cell right="minor">unfindable</cell>
                     <cell right="minor">zero</cell>
                     <cell right="minor">unfindable</cell>
-                    <cell><m>219{\cdot}53</m></cell>
+                    <cell><m>219.53</m></cell>
                 </row>
             </tabular>
         </table>
@@ -881,7 +881,7 @@
             point away from the origin of longitude.
         </p>
         <table xml:id="ch2-table-minus-dl-me">
-            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>6{\cdot}0\times 10^8</m> cm north of equator</title>
+            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>6.0\times 10^8</m> cm north of equator</title>
             <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
                 <row header="yes" bottom="minor">
                     <cell right="minor">Coefficient of</cell>
@@ -897,24 +897,24 @@
                 </row>
                 <row>
                     <cell right="minor"><m>t/2700</m></cell>
-                    <cell right="minor"><m>+102{\cdot}5</m></cell>
+                    <cell right="minor"><m>+102.5</m></cell>
                     <cell right="minor">zero</cell>
-                    <cell right="minor"><m>-6{\cdot}0</m></cell>
+                    <cell right="minor"><m>-6.0</m></cell>
                     <cell>zero</cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
-                    <cell right="minor"><m>-786{\cdot}9</m></cell>
-                    <cell right="minor"><m>-787{\cdot}7</m></cell>
-                    <cell right="minor"><m>+12947{\cdot}4</m></cell>
-                    <cell><m>12971{\cdot}7</m></cell>
+                    <cell right="minor"><m>-786.9</m></cell>
+                    <cell right="minor"><m>-787.7</m></cell>
+                    <cell right="minor"><m>+12947.4</m></cell>
+                    <cell><m>12971.7</m></cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
-                    <cell right="minor"><m>4081{\cdot}4</m></cell>
-                    <cell right="minor"><m>4132{\cdot}4</m></cell>
-                    <cell right="minor"><m>256{\cdot}3</m></cell>
-                    <cell><m>250{\cdot}9</m></cell>
+                    <cell right="minor"><m>4081.4</m></cell>
+                    <cell right="minor"><m>4132.4</m></cell>
+                    <cell right="minor"><m>256.3</m></cell>
+                    <cell><m>250.9</m></cell>
                 </row>
             </tabular>
         </table>
@@ -925,7 +925,7 @@
             To test the progress of <m>p_G</m>, a comparison has been made as follows:
         </p>
         <table xml:id="ch2-table-minus-dl-pg">
-            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>5{\cdot}8\times 10^8</m> cm north of equator</title>
+            <title>At longitude <m>-\delta\lambda</m>; Latitude <m>5.8\times 10^8</m> cm north of equator</title>
             <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
                 <row header="yes" bottom="minor">
                     <cell right="minor">Coefficient of</cell>
@@ -938,18 +938,18 @@
                 </row>
                 <row>
                     <cell right="minor"><m>t/2700</m></cell>
-                    <cell right="minor"><m>2517{\cdot}16</m></cell>
-                    <cell><m>2518{\cdot}62</m></cell>
+                    <cell right="minor"><m>2517.16</m></cell>
+                    <cell><m>2518.62</m></cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{2\,!}(t/2700)^2</m></cell>
-                    <cell right="minor"><m>-0{\cdot}34</m></cell>
+                    <cell right="minor"><m>-0.34</m></cell>
                     <cell>zero</cell>
                 </row>
                 <row>
                     <cell right="minor"><m>\dfrac{1}{3\,!}(t/2700)^3</m></cell>
-                    <cell right="minor"><m>-81{\cdot}53</m></cell>
-                    <cell><m>-81{\cdot}61</m></cell>
+                    <cell right="minor"><m>-81.53</m></cell>
+                    <cell><m>-81.61</m></cell>
                 </row>
             </tabular>
         </table>

@@ -27,7 +27,7 @@
         p. 87, l. 14<!-- XREF: ch4, page 87 (PDF 105), line 14, the name Regers -->. <em>For</em> Regers <em>read</em> Regers'
     </p>
     <p xml:id="errata-8">
-        p. 105, l. 10<!-- XREF: ch4, page 105 (PDF 123), line 10, the number 1·92 -->. <em>For</em> 1·92 <em>read</em> 1·72<!-- FLAG: raised decimal point (conventions: raised decimal point, not settled) -->
+        p. 105, l. 10<!-- XREF: ch4, page 105 (PDF 123), line 10, the number 1·92 -->. <em>For</em> 1.92 <em>read</em> 1.72
     </p>
     <p xml:id="errata-9">
         p. 107, l. 7<!-- XREF: ch4, page 107 (PDF 125), line 7, the name Rothamstead -->. <em>For</em> Rothamstead <em>read</em> Rothamsted
@@ -54,7 +54,7 @@
             p. 77, equation <xref ref="ch4-eq-8-1-22" text="custom">22</xref>. <em>For</em> <m>-\dfrac{2\kappa\pi^2}{l^2}\Theta</m> <em>read</em> <m>+\dfrac{2\kappa\pi^2}{l^2}\Theta</m>.
         </p>
         <p xml:id="errata-additional-4">
-            <xref ref="ch4-fn-wrong-sign-362" text="custom">p. 77, footnote</xref>. After <q>a wrong sign</q> insert the words <q>before the second term of (5·2) and (5·3) and.</q><!-- FLAG: raised point in the equation labels (5·2), (5·3) (conventions: raised decimal point, not settled) -->
+            <xref ref="ch4-fn-wrong-sign-362" text="custom">p. 77, footnote</xref>. After <q>a wrong sign</q> insert the words <q>before the second term of (5·2) and (5·3) and.</q>
         </p>
         <p xml:id="errata-additional-5">
             p. 89<!-- XREF: ch4, page 89 (PDF 107) -->. Please refer to Ch. <xref ref="ch8-sec-2-15" text="custom">8/2/15</xref> beginning on p. 171<!-- XREF: ch8, Ch. 8/2/15, page 171 (PDF 189) -->.
